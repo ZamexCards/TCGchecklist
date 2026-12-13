@@ -1,0 +1,11 @@
+# Open punten bij de nulmeting van 13 december 2026
+
+Zie [projectstatus](PROJECT_STATUS.md) voor de bronversie en [CSV](docs/nulmeting-2026-12-13.csv) voor de uitsplitsing.
+
+- My First Battle (mfb) heeft 34 records tegenover 48 verwacht. Onderzoek of het verschil door herhaalde kaarten of ontbrekende records komt.
+- 191 sets hebben sourceMetadata.abbreviation.official. Bij 7 extra sets is alleen ptcgoCode beschikbaar. 19 hebben geen van beide, waaronder alle 15 Pocket-sets en xya, exu, ex5.5 en miscp. Controleer of officiële codes bestaan. Houd aliassen afzonderlijk.
+- 547 lege illustratorvelden. De werklijst bevat 535 onderzoekspunten. Het verschil in aantallen zit bij tk-sm-l, waar ook niet-toepasselijke velden voorkomen. Beoordeel dit per kaart.
+- data/research/batches.json meldt 101 kaartteksten en 3 mislukte broncontroles (me04, sm5, sv07, HTTP 503). Opnieuw controleren.
+- Volgens dataQuality zijn alle basisbeelden gearchiveerd. Er ontbreken 3.828 speciale beelden, waarvan 4 eerder zonder resultaat onderzocht. De 8.425 gewone reverse-overlays zijn uitgesloten.
+- De werklijst bevat 220 beelddelen en 29 gegevensdelen. Deze aantallen staan los van de 40 projectstappen.
+- De gegevens dateren van 16 november 2026. Controleer bij stap 2 of latere uitgaven ontbreken en onderzoek bij stap 38 de wekelijkse updates.

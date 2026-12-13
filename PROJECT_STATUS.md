@@ -1,0 +1,50 @@
+# ZamexCards · Pokémon-database
+
+Nulmeting op 13 december 2026 van [9bf0de2](https://github.com/ZamexCards/TCGchecklist/commit/9bf0de2041879d143f6904b5856613c2629cefab). De setlijst is van 16 november 2026. Zie [bevindingen](DATABASE_PROBLEMEN.md), [meetgegevens per set](docs/nulmeting-2026-12-13.csv) en [vervolg](VOLGENDE_STAP.md).
+
+Alle 217 setbestanden vergeleken met data/cards-index.json en de set- en serielijsten. 21 series, 23.923 Engelse kaarten en 37.977 uitvoeringen. 15 digitale Pocket-sets met 2.480 kaarten. De overige 202 sets bevatten 21.443 kaarten.
+
+Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de index. Per set gelijke aantallen in index en bestand. Elke kaart heeft een ID, naam, nummer, zeldzaamheidsveld en minstens één uitvoering. Geen afwijkende naam, nummer of setkoppeling gevonden bij vergelijking op ID. Alle sets komen voor bij de bijbehorende serienaam. Dit meet interne consistentie. Juistheid tegenover externe bronnen en daadwerkelijke beschikbaarheid van beeldbestanden blijven afzonderlijke controles.
+
+## Werkplan
+
+- [x] 1. Nulmeting van de database
+- [ ] 2. Series en sets vergelijken met bronlijsten
+- [ ] 3. Officiële setcodes en zoekaliassen controleren
+- [ ] 4. Ontbrekende en onjuiste kaartnummers onderzoeken
+- [ ] 5. Dubbele kaarten en foutieve koppelingen onderzoeken
+- [ ] 6. Volledigheidsrapport per set opstellen
+- [ ] 7. Ontbrekende sets en kaarten aanvullen
+- [ ] 8. Namen, nummers en zeldzaamheid controleren
+- [ ] 9. Illustratoren aanvullen
+- [ ] 10. Kaartteksten aanvullen
+- [ ] 11. Kaartkenmerken controleren per kaarttype
+- [ ] 12. Releasedatums, logo’s en symbolen controleren
+- [ ] 13. Uitvoeringen controleren en koppelen
+- [ ] 14. Hercontrole van de database
+- [ ] 15. Beeldimport delen 5–7 hervatten en verifiëren (eerder zoekwerk, publicatie onbevestigd)
+- [ ] 16. Basisafbeeldingen aanvullen
+- [ ] 17. Poké Ball en Master Ball aanvullen
+- [ ] 18. Speciale holo’s aanvullen
+- [ ] 19. Promo’s, stempels en Jumbo aanvullen
+- [ ] 20. Beeldkwaliteit en koppelingen toetsen
+- [ ] 21. Centrale zoekindex bouwen
+- [ ] 22. Serie, setnaam en setcode doorzoekbaar maken
+- [ ] 23. Naam en nummer doorzoekbaar maken
+- [ ] 24. Alle zeven combinaties en schrijfwijzen ondersteunen
+- [ ] 25. Zoekresultaten en uitvoeringen tonen
+- [ ] 26. Zoekkwaliteit en snelheid testen
+- [ ] 27. Webshop koppelen
+- [ ] 28. Zoekscherm voor verkopers bouwen
+- [ ] 29. Kaart en uitvoering selecteren
+- [ ] 30. Productinformatie automatisch invullen
+- [ ] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
+- [ ] 32. Publicatie op de lossekaartenpagina
+- [ ] 33. Filters, SEO en meerdere verkopers
+- [ ] 34. Japans toevoegen
+- [ ] 35. Koreaans toevoegen
+- [ ] 36. Chinees toevoegen
+- [ ] 37. Taalversies koppelen
+- [ ] 38. Wekelijkse verwerking verbeteren
+- [ ] 39. Kwaliteitscontrole, waarschuwingen en herstel
+- [ ] 40. Eindcontrole database, zoekfunctie en webshop
