@@ -13,3 +13,7 @@ Zie [projectstatus](PROJECT_STATUS.md) voor de bronversie en [CSV](docs/nulmetin
 ## Stap 2 · 14 december 2026
 
 Onderzoek wp, jumbo, sp, rc, sm10 en mep voor import. Controleer detailmetadata van sm5 en sv07 opnieuw bij aanvulling.
+
+## Stap 3 · 14 december 2026
+
+Alle sets hebben een zoekingang. Gebruik bij ambigue codes alle treffers. 19 ID-terugvallen zijn geen officiële afkortingen. Zie [codes](docs/03-setcodes.md).

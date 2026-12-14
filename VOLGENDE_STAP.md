@@ -1,5 +1,5 @@
-# Hervatten bij stap 3
+# Hervatten bij stap 4
 
-Controleer de codes voor alle sets en registreer aliassen apart.
+Vergelijk kaartnummers en signaleer afwijkingen zonder automatisch te importeren.
 
 Lees [status](PROJECT_STATUS.md) en [problemen](DATABASE_PROBLEMEN.md). Bewaar handmatige correcties. Eerder beeldwerk staat in [database-werkdelen](docs/database-werkdelen.md) voor stap 15.
