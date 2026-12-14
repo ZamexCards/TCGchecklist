@@ -1,5 +1,5 @@
-# Hervatten bij stap 13 · Uitvoeringen controleren en koppelen
+# Hervatten bij stap 14 · Hercontrole van de database
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 12](docs/12-sets.md). Start met 218 Engelse sets met 23.944 kaarten en 37.998 uitvoeringen. Controleer koppelingen, dubbele en ontbrekende uitvoeringen per kaart. Behoud bestaande ID’s en handmatige correcties. Houd fysieke kaarten en Pocket gescheiden. Gewone reverse holo’s gebruiken de basisafbeelding met glanslaag. Controleer bijzondere uitvoeringen apart.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 13](docs/13-uitvoeringen.md). Controleer de 218 actieve sets, 23.996 kaarten en 38.045 uitvoeringen tegen de openbare export en bronnen. Controleer expliciet de 57 letterkoppelingen in beide richtingen, de zes oude sleutels en de vier onzekere productgroepen. Houd fysieke kaarten en Pocket apart.
 
-De 13 vermeldingen met cardsAvailable=false hebben nog geen kaartbestanden. Zie stap 14 voor opvolging. Werk de voortgang bij na de controles.
+Neem ook de 13 sets met alleen setgegevens uit stap 12 mee bij de controle op ontbrekende kaarten en de geplande import. Behoud eerdere correcties, identiteiten en bronverwijzingen. Werk de open punten en de voortgang bij. Stap 15 betreft de eerdere beeldimport.

@@ -53,3 +53,7 @@ MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontb
 ## Stap 12 · 14 december 2026
 
 Zie [controle per set](docs/12-sets.csv). Bij stap 14 de 13 sets met alleen setgegevens apart importeren en controleren. Houd Pocket gescheiden van fysieke kaarten. MFB blijft 34/48. Verifieer symbolen MFB en MEE en zoek een eventueel afzonderlijk Sample-logo. De drie eerdere 503-meldingen voor me04, sv07 en sm5 zijn opgelost.
+
+## Stap 13 · Uitvoeringen
+
+De 52 vragen uit stap 8 over letterkaarten zijn afgehandeld. Zie [rapport](docs/13-uitvoeringen.md). Controleer vóór webshopgebruik de 5.787 fysieke bronstandaarden, de vier kaarten met meerdere gelijknamige productvermeldingen en de 579 zeldzaamheidswaarden None. Er staan 3.839 variantbeelden open, waaronder vier Poké Ball-beelden van me02.5. De 17 ontbrekende basisbeelden blijven apart. Gebruik variantOf, numberedVariants en keyAliases bij het inlezen.
