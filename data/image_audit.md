@@ -10,11 +10,11 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 - missing_cards: 17
 - external_cards: 0
 - broken_cards: 0
-- local_logos: 211
-- missing_logos: 7
+- local_logos: 217
+- missing_logos: 1
 - external_logos: 0
 - broken_logos: 0
-- complete_sets: 210
+- complete_sets: 216
 
 ## Per set
 
@@ -96,7 +96,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | ex2 – Sandstorm | local | 100/100 | 0 | 0 | 0 |
 | ex3 – Dragon | local | 100/100 | 0 | 0 | 0 |
 | ex4 – Team Magma vs Team Aqua | local | 97/97 | 0 | 0 | 0 |
-| ex5.5 – Poké Card Creator Pack | missing | 5/5 | 0 | 0 | 0 |
+| ex5.5 – Poké Card Creator Pack | local | 5/5 | 0 | 0 | 0 |
 | ex5 – Hidden Legends | local | 102/102 | 0 | 0 | 0 |
 | ex6 – FireRed & LeafGreen | local | 116/116 | 0 | 0 | 0 |
 | ex7 – Team Rocket Returns | local | 111/111 | 0 | 0 | 0 |
@@ -119,7 +119,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | me03 – Perfect Order | local | 124/124 | 0 | 0 | 0 |
 | me04 – Chaos Rising | local | 122/122 | 0 | 0 | 0 |
 | me05 – Pitch Black | local | 120/120 | 0 | 0 | 0 |
-| me06 – Delta Reign | missing | 141/141 | 0 | 0 | 0 |
+| me06 – Delta Reign | local | 141/141 | 0 | 0 | 0 |
 | mee – Mega Evolution Energy | local | 16/16 | 0 | 0 | 0 |
 | mep – MEP Black Star Promos | local | 112/119 | 7 | 0 | 0 |
 | mfb – My First Battle | local | 34/34 | 0 | 0 | 0 |
@@ -150,12 +150,12 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | sm115 – Hidden Fates | local | 69/69 | 0 | 0 | 0 |
 | sm12 – Cosmic Eclipse | local | 271/271 | 0 | 0 | 0 |
 | sm2 – Guardians Rising | local | 169/169 | 0 | 0 | 0 |
-| sm3.5 – Shining Legends | missing | 78/78 | 0 | 0 | 0 |
+| sm3.5 – Shining Legends | local | 78/78 | 0 | 0 | 0 |
 | sm3 – Burning Shadows | local | 169/169 | 0 | 0 | 0 |
 | sm4 – Crimson Invasion | local | 125/125 | 0 | 0 | 0 |
 | sm5 – Ultra Prism | local | 173/173 | 0 | 0 | 0 |
 | sm6 – Forbidden Light | local | 146/146 | 0 | 0 | 0 |
-| sm7.5 – Dragon Majesty | missing | 78/78 | 0 | 0 | 0 |
+| sm7.5 – Dragon Majesty | local | 78/78 | 0 | 0 | 0 |
 | sm7 – Celestial Storm | local | 183/183 | 0 | 0 | 0 |
 | sm8 – Lost Thunder | local | 236/236 | 0 | 0 | 0 |
 | sm9 – Team Up | local | 196/196 | 0 | 0 | 0 |
@@ -187,14 +187,14 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | swsh11 – Lost Origin | local | 217/217 | 0 | 0 | 0 |
 | swsh11tg – Lost Origin Trainer Gallery | local | 30/30 | 0 | 0 | 0 |
 | swsh12.5 – Crown Zenith | local | 160/160 | 0 | 0 | 0 |
-| swsh12.5gg – Crown Zenith Galarian Gallery | missing | 70/70 | 0 | 0 | 0 |
+| swsh12.5gg – Crown Zenith Galarian Gallery | local | 70/70 | 0 | 0 | 0 |
 | swsh12 – Silver Tempest | local | 215/215 | 0 | 0 | 0 |
 | swsh12tg – Silver Tempest Trainer Gallery | local | 30/30 | 0 | 0 | 0 |
 | swsh2 – Rebel Clash | local | 209/209 | 0 | 0 | 0 |
 | swsh3.5 – Champion's Path | local | 80/80 | 0 | 0 | 0 |
 | swsh3 – Darkness Ablaze | local | 201/201 | 0 | 0 | 0 |
 | swsh4.5 – Shining Fates | local | 73/73 | 0 | 0 | 0 |
-| swsh4.5sv – Shining Fates Shiny Vault | missing | 122/122 | 0 | 0 | 0 |
+| swsh4.5sv – Shining Fates Shiny Vault | local | 122/122 | 0 | 0 | 0 |
 | swsh4 – Vivid Voltage | local | 203/203 | 0 | 0 | 0 |
 | swsh5 – Battle Styles | local | 183/183 | 0 | 0 | 0 |
 | swsh6 – Chilling Reign | local | 233/233 | 0 | 0 | 0 |
@@ -241,13 +241,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 
 ## Ontbrekende of ongeldige setlogo’s
 
-- ex5.5 – Poké Card Creator Pack: missing
-- me06 – Delta Reign: missing
-- sm3.5 – Shining Legends: missing
-- sm7.5 – Dragon Majesty: missing
 - sp – Sample: missing
-- swsh12.5gg – Crown Zenith Galarian Gallery: missing
-- swsh4.5sv – Shining Fates Shiny Vault: missing
 
 ## Kaarten zonder lokale afbeelding (per set)
 

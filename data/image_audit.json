@@ -7,11 +7,11 @@
     "missing_cards": 17,
     "external_cards": 0,
     "broken_cards": 0,
-    "local_logos": 211,
-    "missing_logos": 7,
+    "local_logos": 217,
+    "missing_logos": 1,
     "external_logos": 0,
     "broken_logos": 0,
-    "complete_sets": 210
+    "complete_sets": 216
   },
   "sets": [
     {
@@ -777,7 +777,7 @@
     {
       "id": "ex5.5",
       "name": "Poké Card Creator Pack",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 5,
       "local_cards": 5,
       "missing_cards": [],
@@ -1007,7 +1007,7 @@
     {
       "id": "me06",
       "name": "Delta Reign",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 141,
       "local_cards": 141,
       "missing_cards": [],
@@ -1353,7 +1353,7 @@
     {
       "id": "sm3.5",
       "name": "Shining Legends",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 78,
       "local_cards": 78,
       "missing_cards": [],
@@ -1403,7 +1403,7 @@
     {
       "id": "sm7.5",
       "name": "Dragon Majesty",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 78,
       "local_cards": 78,
       "missing_cards": [],
@@ -1774,7 +1774,7 @@
     {
       "id": "swsh12.5gg",
       "name": "Crown Zenith Galarian Gallery",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 70,
       "local_cards": 70,
       "missing_cards": [],
@@ -1844,7 +1844,7 @@
     {
       "id": "swsh4.5sv",
       "name": "Shining Fates Shiny Vault",
-      "logo_status": "missing",
+      "logo_status": "local",
       "total_cards": 122,
       "local_cards": 122,
       "missing_cards": [],
