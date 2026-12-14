@@ -3,15 +3,15 @@
   "totals": {
     "sets": 218,
     "cards": 23996,
-    "local_cards": 23979,
-    "missing_cards": 17,
+    "local_cards": 23996,
+    "missing_cards": 0,
     "external_cards": 0,
     "broken_cards": 0,
     "local_logos": 217,
     "missing_logos": 1,
     "external_logos": 0,
     "broken_logos": 0,
-    "complete_sets": 216
+    "complete_sets": 217
   },
   "sets": [
     {
@@ -1029,44 +1029,8 @@
       "name": "MEP Black Star Promos",
       "logo_status": "local",
       "total_cards": 119,
-      "local_cards": 112,
-      "missing_cards": [
-        {
-          "id": "mep-111",
-          "number": "111",
-          "name": "Masquerain"
-        },
-        {
-          "id": "mep-112",
-          "number": "112",
-          "name": "Magmortar"
-        },
-        {
-          "id": "mep-113",
-          "number": "113",
-          "name": "Enamorus"
-        },
-        {
-          "id": "mep-114",
-          "number": "114",
-          "name": "Kommo-o"
-        },
-        {
-          "id": "mep-115",
-          "number": "115",
-          "name": "Spritzee"
-        },
-        {
-          "id": "mep-116",
-          "number": "116",
-          "name": "Seel"
-        },
-        {
-          "id": "mep-117",
-          "number": "117",
-          "name": "Kyogre"
-        }
-      ],
+      "local_cards": 119,
+      "missing_cards": [],
       "external_unverified_cards": [],
       "broken_cards": []
     },
@@ -1465,59 +1429,8 @@
       "name": "Sample",
       "logo_status": "missing",
       "total_cards": 10,
-      "local_cards": 0,
-      "missing_cards": [
-        {
-          "id": "sp-002",
-          "number": "002",
-          "name": "Hoppip"
-        },
-        {
-          "id": "sp-004",
-          "number": "004",
-          "name": "Koffing"
-        },
-        {
-          "id": "sp-016",
-          "number": "016",
-          "name": "Pikachu"
-        },
-        {
-          "id": "sp-019",
-          "number": "019",
-          "name": "Gastly"
-        },
-        {
-          "id": "sp-021",
-          "number": "021",
-          "name": "Machop"
-        },
-        {
-          "id": "sp-042",
-          "number": "042",
-          "name": "Machoke"
-        },
-        {
-          "id": "sp-048",
-          "number": "048",
-          "name": "Chansey"
-        },
-        {
-          "id": "sp-074",
-          "number": "074",
-          "name": "Rapidash"
-        },
-        {
-          "id": "sp-083",
-          "number": "083",
-          "name": "Pichu"
-        },
-        {
-          "id": "sp-088",
-          "number": "088",
-          "name": "Machamp"
-        }
-      ],
+      "local_cards": 10,
+      "missing_cards": [],
       "external_unverified_cards": [],
       "broken_cards": []
     },

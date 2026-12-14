@@ -6,15 +6,15 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 
 - sets: 218
 - cards: 23996
-- local_cards: 23979
-- missing_cards: 17
+- local_cards: 23996
+- missing_cards: 0
 - external_cards: 0
 - broken_cards: 0
 - local_logos: 217
 - missing_logos: 1
 - external_logos: 0
 - broken_logos: 0
-- complete_sets: 216
+- complete_sets: 217
 
 ## Per set
 
@@ -121,7 +121,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | me05 – Pitch Black | local | 120/120 | 0 | 0 | 0 |
 | me06 – Delta Reign | local | 141/141 | 0 | 0 | 0 |
 | mee – Mega Evolution Energy | local | 16/16 | 0 | 0 | 0 |
-| mep – MEP Black Star Promos | local | 112/119 | 7 | 0 | 0 |
+| mep – MEP Black Star Promos | local | 119/119 | 0 | 0 | 0 |
 | mfb – My First Battle | local | 34/34 | 0 | 0 | 0 |
 | miscp – Miscellaneous Promos | local | 1/1 | 0 | 0 | 0 |
 | neo1 – Neo Genesis | local | 111/111 | 0 | 0 | 0 |
@@ -161,7 +161,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | sm9 – Team Up | local | 198/198 | 0 | 0 | 0 |
 | sma – Hidden Fates Shiny Vault | local | 94/94 | 0 | 0 | 0 |
 | smp – SM Black Star Promos | local | 251/251 | 0 | 0 | 0 |
-| sp – Sample | missing | 0/10 | 10 | 0 | 0 |
+| sp – Sample | missing | 10/10 | 0 | 0 | 0 |
 | sv01 – Scarlet & Violet | local | 258/258 | 0 | 0 | 0 |
 | sv02 – Paldea Evolved | local | 279/279 | 0 | 0 | 0 |
 | sv03.5 – 151 | local | 207/207 | 0 | 0 | 0 |
@@ -244,10 +244,4 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 - sp – Sample: missing
 
 ## Kaarten zonder lokale afbeelding (per set)
-
-### mep – MEP Black Star Promos
-**Geen bronlink (7):** 111, 112, 113, 114, 115, 116, 117
-
-### sp – Sample
-**Geen bronlink (10):** 002, 004, 016, 019, 021, 042, 048, 074, 083, 088
 
