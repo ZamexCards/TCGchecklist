@@ -33,3 +33,8 @@ class FieldChecks(unittest.TestCase):
         for change in ({'localId':'SWSH136'},{'name':'Zamazenta'},{'set':{'id':'other'}}):
             with self.assertRaises(ValueError):
                 m.identity(c,dict(d,**change),'swshp')
+
+    def test_scanned_spelling(self):
+        c = dict(id='base4-102',number='102',name='Imposter Professor Oak')
+        self.assertTrue(m.checked_name(c, 'Impostor Professor Oak'))
+        self.assertFalse(m.checked_name(dict(c,id='base4-103'), 'Impostor Professor Oak'))

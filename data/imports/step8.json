@@ -3657,5 +3657,15 @@
       "rarity": "Two Star"
     },
     "reference": "scan"
+  },
+  "base4-102": {
+    "setId": "base4",
+    "number": "102",
+    "name": "Impostor Professor Oak",
+    "rarity": "Rare",
+    "values": {
+      "name": "Imposter Professor Oak"
+    },
+    "reference": "base4-102"
   }
 }

@@ -58,7 +58,6 @@ def valid_image(path):
 def checked_name(old,source_name):
  if norm(old['name']) == norm(source_name):return True
  # Only accept a verified previous spelling for this exact card.
- if not old['name'].endswith(' LV.X'):return False
  path=ROOT/'data/imports/step8.json'
  rule=read(path).get(old['id'],{}) if path.exists() else {}
  return rule.get('values',{}).get('name')==old['name'] and rule.get('name')==source_name
