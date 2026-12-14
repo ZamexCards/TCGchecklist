@@ -1,5 +1,3 @@
-# Hervatten bij stap 11 · kaartkenmerken per kaarttype
+# Stap 11 · publicatie controleren
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 10](docs/10-kaartteksten.md). Controleer eerst de tien Sample-kaarten met de scanverwijzingen in data/imports/step10.json. HP en aanvallen zijn al ingevuld. Controleer onder meer types, evoluties, zwaktes, resistenties en terugtrekkosten.
-
-Controleer daarna per kaarttype welke kenmerken van toepassing zijn. Houd rekening met meerdelige kaarten en afwijkende Trainer Kits. Werk in controleerbare delen, behoud eerdere correcties en vergelijk index en openbare export na publicatie.
+Controleer de workflow en de openbare export voor de 2.839 correctieregels uit data/imports/step11. Werk daarna de voortgang bij voor stap 12.
