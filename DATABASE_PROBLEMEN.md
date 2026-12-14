@@ -57,3 +57,9 @@ Zie [controle per set](docs/12-sets.csv). Bij stap 14 de 13 sets met alleen setg
 ## Stap 13 · Uitvoeringen
 
 De 52 vragen uit stap 8 over letterkaarten zijn afgehandeld. Zie [rapport](docs/13-uitvoeringen.md). Controleer vóór webshopgebruik de 5.787 fysieke bronstandaarden, de vier kaarten met meerdere gelijknamige productvermeldingen en de 579 zeldzaamheidswaarden None. Er staan 3.839 variantbeelden open, waaronder vier Poké Ball-beelden van me02.5. De 17 ontbrekende basisbeelden blijven apart. Gebruik variantOf, numberedVariants en keyAliases bij het inlezen.
+
+## Stap 14 · Hercontrole
+
+[Uitkomsten](docs/14-hercontrole.md) en [afzonderlijke import](data/imports/step14.json). Controleer vóór activering de 15 fysieke M26-kaarten en 2.097 Pocket-kaarten, inclusief P-A 101–117. Vul ontbrekende details, scans, officiële namen en uitvoeringen aan. Voorkom dubbele import bij nieuwe bronupdates. De 107 vergelijkingen uit stap 11 blijven behouden.
+
+Bij stap 21–24 de suffixen opnemen in de zoektermen. Toon alle resultaten voor gedeelde codes 30C, HIF en B2. Maak Pocket niet standaard verkoopbaar als fysieke kaart. Kijk bij stap 19 naar de stempelpositie van Zekrom ex en de drie resterende productgroepen.

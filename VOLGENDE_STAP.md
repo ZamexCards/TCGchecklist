@@ -1,5 +1,5 @@
-# Hervatten bij stap 14 · Hercontrole van de database
+# Hervatten bij stap 15 · Beeldimport delen 5–7
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 13](docs/13-uitvoeringen.md). Controleer de 218 actieve sets, 23.996 kaarten en 38.045 uitvoeringen tegen de openbare export en bronnen. Controleer expliciet de 57 letterkoppelingen in beide richtingen, de zes oude sleutels en de vier onzekere productgroepen. Houd fysieke kaarten en Pocket apart.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 14](docs/14-hercontrole.md). Vergelijk de resultaten van het eerdere zoekwerk in delen 5–7 met de 231 eerder beoordeelde variantbeelden, de actuele setbestanden en de openbare export. Controleer publicatie, nummer, taal, uitvoering, koppeling en dubbele beelden vóór aanvullen. Gebruik voor gewone reverse holo’s de glanslaag. Behoud alle oude sleutels en handmatige correcties.
 
-Neem ook de 13 sets met alleen setgegevens uit stap 12 mee bij de controle op ontbrekende kaarten en de geplande import. Behoud eerdere correcties, identiteiten en bronverwijzingen. Werk de open punten en de voortgang bij. Stap 15 betreft de eerdere beeldimport.
+Beginstand 23.996 kaarten en 38.045 uitvoeringen. Er staan 3.839 variantbeelden en 17 basisbeelden open. Houd de aparte import van 2.112 nummers buiten deze telling tot de betreffende records zijn gecontroleerd. Behoud de fysieke en digitale scheiding. Actualiseer de status na controle.

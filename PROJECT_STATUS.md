@@ -21,7 +21,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 11. Kaartkenmerken controleren per kaarttype
 - [x] 12. Releasedatums, logo’s en symbolen controleren
 - [x] 13. Uitvoeringen controleren en koppelen
-- [ ] 14. Hercontrole van de database
+- [x] 14. Hercontrole van de database
 - [ ] 15. Beeldimport delen 5–7 hervatten en verifiëren (eerder zoekwerk, publicatie onbevestigd)
 - [ ] 16. Basisafbeeldingen aanvullen
 - [ ] 17. Poké Ball en Master Ball aanvullen
@@ -72,3 +72,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 12](docs/12-sets.md) · 231 sets geregistreerd, waarvan 218 met kaarten. 23 releasedatums gecorrigeerd.
 
 - 14 december 2026 · [Stap 13](docs/13-uitvoeringen.md) · 57 letterkaarten gekoppeld, waarvan 52 nieuw. 23.996 kaarten en 38.045 uitvoeringen.
+
+- 14 december 2026 · [Stap 14](docs/14-hercontrole.md) · 218 actieve sets vergeleken met de openbare export. Aparte import van 2.112 nog te beoordelen nummers.
