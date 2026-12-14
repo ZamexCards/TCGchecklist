@@ -17,3 +17,7 @@ Onderzoek wp, jumbo, sp, rc, sm10 en mep voor import. Controleer detailmetadata 
 ## Stap 3 · 14 december 2026
 
 Alle sets hebben een zoekingang. Gebruik bij ambigue codes alle treffers. 19 ID-terugvallen zijn geen officiële afkortingen. Zie [codes](docs/03-setcodes.md).
+
+## Stap 4 · 14 december 2026
+
+MEP 111–117 ontbreken. Zie [nummercontrole](docs/04-nummers.md) voor de overige signalen en bronlinks.

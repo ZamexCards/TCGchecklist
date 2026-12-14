@@ -1,5 +1,5 @@
-# Hervatten bij stap 4
+# Hervatten bij stap 5
 
-Vergelijk kaartnummers en signaleer afwijkingen zonder automatisch te importeren.
+Onderzoek sleutels, setrelaties en conflicten tussen beide bronnen.
 
 Lees [status](PROJECT_STATUS.md) en [problemen](DATABASE_PROBLEMEN.md). Bewaar handmatige correcties. Eerder beeldwerk staat in [database-werkdelen](docs/database-werkdelen.md) voor stap 15.
