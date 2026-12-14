@@ -5,8 +5,8 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 ## Totaaloverzicht
 
 - sets: 218
-- cards: 23944
-- local_cards: 23927
+- cards: 23996
+- local_cards: 23979
 - missing_cards: 17
 - external_cards: 0
 - broken_cards: 0
@@ -144,23 +144,23 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | pop9 – POP Series 9 | local | 17/17 | 0 | 0 | 0 |
 | ru1 – Pokémon Rumble | local | 16/16 | 0 | 0 | 0 |
 | si1 – Southern Islands | local | 18/18 | 0 | 0 | 0 |
-| sm1 – Sun & Moon | local | 172/172 | 0 | 0 | 0 |
+| sm1 – Sun & Moon | local | 173/173 | 0 | 0 | 0 |
 | sm10 – Unbroken Bonds | local | 238/238 | 0 | 0 | 0 |
-| sm11 – Unified Minds | local | 258/258 | 0 | 0 | 0 |
+| sm11 – Unified Minds | local | 261/261 | 0 | 0 | 0 |
 | sm115 – Hidden Fates | local | 69/69 | 0 | 0 | 0 |
-| sm12 – Cosmic Eclipse | local | 271/271 | 0 | 0 | 0 |
-| sm2 – Guardians Rising | local | 169/169 | 0 | 0 | 0 |
-| sm3.5 – Shining Legends | local | 78/78 | 0 | 0 | 0 |
-| sm3 – Burning Shadows | local | 169/169 | 0 | 0 | 0 |
-| sm4 – Crimson Invasion | local | 125/125 | 0 | 0 | 0 |
-| sm5 – Ultra Prism | local | 173/173 | 0 | 0 | 0 |
-| sm6 – Forbidden Light | local | 146/146 | 0 | 0 | 0 |
-| sm7.5 – Dragon Majesty | local | 78/78 | 0 | 0 | 0 |
-| sm7 – Celestial Storm | local | 183/183 | 0 | 0 | 0 |
-| sm8 – Lost Thunder | local | 236/236 | 0 | 0 | 0 |
-| sm9 – Team Up | local | 196/196 | 0 | 0 | 0 |
+| sm12 – Cosmic Eclipse | local | 272/272 | 0 | 0 | 0 |
+| sm2 – Guardians Rising | local | 180/180 | 0 | 0 | 0 |
+| sm3.5 – Shining Legends | local | 81/81 | 0 | 0 | 0 |
+| sm3 – Burning Shadows | local | 177/177 | 0 | 0 | 0 |
+| sm4 – Crimson Invasion | local | 126/126 | 0 | 0 | 0 |
+| sm5 – Ultra Prism | local | 178/178 | 0 | 0 | 0 |
+| sm6 – Forbidden Light | local | 150/150 | 0 | 0 | 0 |
+| sm7.5 – Dragon Majesty | local | 80/80 | 0 | 0 | 0 |
+| sm7 – Celestial Storm | local | 187/187 | 0 | 0 | 0 |
+| sm8 – Lost Thunder | local | 240/240 | 0 | 0 | 0 |
+| sm9 – Team Up | local | 198/198 | 0 | 0 | 0 |
 | sma – Hidden Fates Shiny Vault | local | 94/94 | 0 | 0 | 0 |
-| smp – SM Black Star Promos | local | 248/248 | 0 | 0 | 0 |
+| smp – SM Black Star Promos | local | 251/251 | 0 | 0 | 0 |
 | sp – Sample | missing | 0/10 | 10 | 0 | 0 |
 | sv01 – Scarlet & Violet | local | 258/258 | 0 | 0 | 0 |
 | sv02 – Paldea Evolved | local | 279/279 | 0 | 0 | 0 |
