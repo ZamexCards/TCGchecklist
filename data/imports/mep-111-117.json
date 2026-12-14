@@ -1,0 +1,735 @@
+[
+  {
+    "id": "mep-111",
+    "number": "111",
+    "name": "Masquerain",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "Anderson J",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 110,
+    "types": [
+      "Grass"
+    ],
+    "stage": "Stage1",
+    "dexId": [
+      284
+    ],
+    "evolveFrom": "Surskit",
+    "attacks": [
+      {
+        "name": "Frightening Pattern",
+        "effect": "During your opponent's next turn, the Defending Pokémon can't use attacks.",
+        "damage": 30,
+        "cost": [
+          "Colorless"
+        ]
+      },
+      {
+        "name": "Bug Out",
+        "effect": "Reveal the bottom 7 cards of your deck, and this attack does 50 damage for each Pokémon you find there that has the Bug Out attack. Then, shuffle any revealed Pokémon back into your deck. Discard the other cards.",
+        "damage": "50×",
+        "cost": [
+          "Grass"
+        ]
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Fire",
+        "value": "x2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Stage1"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/111.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/111.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/111.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.697302+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-112",
+    "number": "112",
+    "name": "Magmortar",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "Kazumasa Yasukuni",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 140,
+    "types": [
+      "Fire"
+    ],
+    "stage": "Stage1",
+    "dexId": [
+      467
+    ],
+    "evolveFrom": "Magmar",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Buddy Boost",
+        "effect": "Once during your turn, you may use this Ability. Attach a Basic Fire Energy card, a Basic Lightning Energy card, or 1 of each from your hand to your Electivire and Magmortar in any way you like."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Heat Crash",
+        "damage": 80,
+        "cost": [
+          "Fire",
+          "Fire",
+          "Colorless"
+        ]
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Water",
+        "value": "x2"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Stage1"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/112.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/112.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/112.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.700475+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-113",
+    "number": "113",
+    "name": "Enamorus",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "CHORISO",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 120,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "dexId": [
+      905
+    ],
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Incarnate Solidarity",
+        "effect": "If you have Tornadus, Thundurus, Landorus, and Enamorus in play, ignore all Colorless Energy in the costs of attacks used by this Pokémon."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Rising Heart",
+        "effect": "If your opponent's Active Pokémon is a Pokémon <em>ex</em>, this attack does 100 more damage.",
+        "damage": "100+",
+        "cost": [
+          "Psychic",
+          "Psychic",
+          "Colorless",
+          "Colorless"
+        ]
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "x2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Basic"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/113.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/113.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/113.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.703523+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-114",
+    "number": "114",
+    "name": "Kommo-o",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "Kazuki Minami",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 160,
+    "types": [
+      "Dragon"
+    ],
+    "stage": "Stage2",
+    "dexId": [
+      784
+    ],
+    "evolveFrom": "Hakamo-o",
+    "abilities": [
+      {
+        "type": "Ability",
+        "name": "Beat Scales",
+        "effect": "Once during your turn, you may use this Ability. Look at the top 6 cards of your deck and attach any number of Basic Energy cards you find there to your Dragon Pokémon in any way you like. Shuffle the other cards back into your deck."
+      }
+    ],
+    "attacks": [
+      {
+        "name": "Hammer In",
+        "damage": 170,
+        "cost": [
+          "Lightning",
+          "Fighting",
+          "Colorless"
+        ]
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Stage2"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/114.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/114.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/114.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.706521+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-115",
+    "number": "115",
+    "name": "Spritzee",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "Terada Tera",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 70,
+    "types": [
+      "Psychic"
+    ],
+    "stage": "Basic",
+    "dexId": [
+      682
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Colorless"
+        ],
+        "name": "Sweet Scent",
+        "effect": "Heal 30 damage from 1 of your Pokémon."
+      },
+      {
+        "cost": [
+          "Psychic"
+        ],
+        "name": "Ram",
+        "damage": 10
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Metal",
+        "value": "x2"
+      }
+    ],
+    "retreat": 1,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Basic"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/115.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/115.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/115.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.708554+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-116",
+    "number": "116",
+    "name": "Seel",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "cochi8i",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 80,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "dexId": [
+      86
+    ],
+    "attacks": [
+      {
+        "cost": [
+          "Water"
+        ],
+        "name": "Rain Splash",
+        "damage": 10
+      },
+      {
+        "cost": [
+          "Water",
+          "Water"
+        ],
+        "name": "Wave Splash",
+        "damage": 30
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "x2"
+      }
+    ],
+    "retreat": 2,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Basic"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/116.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/116.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/116.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.710368+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  },
+  {
+    "id": "mep-117",
+    "number": "117",
+    "name": "Kyogre",
+    "images": {
+      "small": ""
+    },
+    "illustrator": "Nurikabe",
+    "rarity": "Promo",
+    "category": "Pokemon",
+    "hp": 150,
+    "types": [
+      "Water"
+    ],
+    "stage": "Basic",
+    "dexId": [
+      382
+    ],
+    "attacks": [
+      {
+        "name": "Waterfall",
+        "damage": 40,
+        "cost": [
+          "Water",
+          "Colorless"
+        ]
+      },
+      {
+        "name": "Brutal Whirlpool",
+        "effect": "If a Stadium that has \"Legendary\" in its name is in play, this attack also does 50 damage to each of your opponent's Benched Pokémon. <em>(Don't apply Weakness and Resistance for Benched Pokémon.)</em>",
+        "damage": 100,
+        "cost": [
+          "Water",
+          "Water",
+          "Colorless"
+        ]
+      }
+    ],
+    "weaknesses": [
+      {
+        "type": "Lightning",
+        "value": "x2"
+      }
+    ],
+    "retreat": 3,
+    "regulationMark": "J",
+    "variants": {
+      "holo": true
+    },
+    "language": "en",
+    "setId": "mep",
+    "supertype": "Pokemon",
+    "subtypes": [
+      "Basic"
+    ],
+    "printings": [
+      {
+        "type": "holo",
+        "size": "standard",
+        "key": "source-d202be242a57690b",
+        "_baseReference": true,
+        "label": "Holo",
+        "images": {
+          "small": ""
+        },
+        "source": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/117.ts",
+        "verification": "source_record",
+        "imageStatus": "needs_additional_sources",
+        "imagePresentation": {
+          "mode": "not_available",
+          "simulatedEffect": false
+        }
+      }
+    ],
+    "availableVariants": [
+      "Holo"
+    ],
+    "baseVariant": "Holo",
+    "_enrichedSource": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/117.ts",
+    "_schemaVersion": "2.0",
+    "provenance": {
+      "primary": {
+        "provider": "TCGdex",
+        "url": "https://github.com/tcgdex/cards-database/blob/110917524aefd6eee70d40e008e73bf629c227ff/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/117.ts",
+        "language": "en",
+        "fetchedAt": "2026-12-14T06:44:38.713844+00:00",
+        "sourceUpdatedAt": null,
+        "identityChecked": [
+          "id",
+          "setId",
+          "number",
+          "name"
+        ]
+      }
+    },
+    "dataQuality": {
+      "detailsArchived": true,
+      "baseImageArchived": false,
+      "printings": 1,
+      "openResearch": 2,
+      "notApplicable": [],
+      "variantImagesArchived": 0,
+      "ordinaryReverseOverlays": 0,
+      "variantImagesToResearch": 1,
+      "variantDisplaysReady": 0
+    }
+  }
+]

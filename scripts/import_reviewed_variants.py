@@ -44,6 +44,8 @@ def main():
    payload['summary'].update(actualImages=sum(m.valid_image(v.get('images',{}).get('small',''))for x in payload['cards']for v in x['printings']),openImageResearch=sum(i.get('type')=='variant_image'for i in research['issues']))
   m.write(path,payload);m.write(rp,research);count+=1
   print('REVIEWED IMAGE',c['id'],p['label'],asset['path'],flush=True)
+ from restore_mep import restore
+ restore(ROOT)
  m.exports(m.read(ROOT/'data/sets.json'))
  print('Reviewed English variant images applied:',count,flush=True)
 if __name__=='__main__':main()
