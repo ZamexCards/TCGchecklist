@@ -205,6 +205,8 @@ def supplement(card,other,source):
 
 def process_card(old,info,secondary,secondary_url,refresh=False,templates=None,image_reviews=None):
  sid=info['id'];issues=[];card=copy.deepcopy(old);detail=None
+ # These numbered alternates were verified separately and lack a TCGdex record.
+ if old.get('variantOf') and old.get('provenance',{}).get('primary',{}).get('sourceId') and old.get('dataQuality',{}).get('detailsArchived') and all(valid_image(p['images']['small']) for p in old['printings']):return card,[]
  cached=card.get('_schemaVersion')==SCHEMA and (card.get('provenance',{}).get('primary',{}).get('fetchedAt')or card.get('provenance',{}).get('primary',{}).get('recoveredAt',''))> (dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=7)).isoformat()
  try:
   reviewed=reviewed_template(old,sid,templates or{})
@@ -302,6 +304,8 @@ def exports(manifest):
  # Apply reviewed features last so corrected attack and ability classifications persist.
  from reviewed_features import apply as apply_features
  apply_features(ROOT, write)
+ from reviewed_printings import apply as review_printings
+ review_printings(ROOT,write)
  from reviewed_sets import apply as review_sets
  additional_sets=review_sets(ROOT,manifest,write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
@@ -329,7 +333,7 @@ def exports(manifest):
  checked=now();write(ROOT/'data/catalogue-quality.json',{'schemaVersion':SCHEMA,'checked':checked,'totals':totals,'sets':byset,'scope':'All stored English sets; digital Pocket collections remain explicitly separate.','complete':totals['openResearch']==0})
  write(ROOT/'data/research/open.json',{'checked':checked,'total':len(issues),'issues':issues})
  write(ROOT/'data/series.json',{'schemaVersion':SCHEMA,'language':'en','series':[{'id':re.sub(r'[^a-z0-9]+','-',n.casefold()).strip('-'),'name':n,'sets':ids}for n,ids in series.items()]})
- write(ROOT/'data/cards-index.json',{'schemaVersion':SCHEMA,'language':'en','cards':[{'id':c['id'],'name':c['name'],'number':c['number'],'setId':c.get('setId'),**({'collectorNumber':c['collectorNumber']} if c.get('collectorNumber') else {}),'setDataUrl':PUBLIC+'data/sets/'+c.get('setId','')+'.json','images':c.get('images',{})}for c in allcards]})
+ write(ROOT/'data/cards-index.json',{'schemaVersion':SCHEMA,'language':'en','cards':[{'id':c['id'],'name':c['name'],'number':c['number'],'setId':c.get('setId'),**({'collectorNumber':c['collectorNumber']} if c.get('collectorNumber') else {}), **{k:c[k] for k in ('variantOf','numberedVariants') if k in c},'setDataUrl':PUBLIC+'data/sets/'+c.get('setId','')+'.json','images':c.get('images',{})}for c in allcards]})
  for item in additional_sets:
   for path in item['images'].values():
    f=local(path)

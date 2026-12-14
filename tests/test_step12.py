@@ -47,6 +47,9 @@ class SetReviewTests(unittest.TestCase):
         for sid in ('sv07','sm5','me04'):
             payload = read(ROOT / ('data/sets/'+sid+'.json'))
             proof = self.rules[sid]['recovered']
-            self.assertEqual(proof['ids'], sorted(c['id'] for c in payload['cards']))
+            # The frozen TCGdex snapshot predates reviewed PokemonTCG letter cards.
+            extras = {r['id'] for r in read(ROOT/'data/imports/step13.json') if r['id'].startswith(sid+'-')}
+            ids = sorted(c['id'] for c in payload['cards'])
+            self.assertIn(ids, [proof['ids'], sorted(proof['ids'] + list(extras))])
             clear_recovered(ROOT/'data', payload, {**proof,'ids':[]},
                             lambda *args: self.fail('Changed membership must stay open'))
