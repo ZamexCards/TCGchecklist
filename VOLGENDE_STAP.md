@@ -1,5 +1,5 @@
-# Hervatten bij stap 15 · Beeldimport delen 5–7
+# Hervatten bij stap 16 · Basisafbeeldingen aanvullen
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 14](docs/14-hercontrole.md). Vergelijk de resultaten van het eerdere zoekwerk in delen 5–7 met de 231 eerder beoordeelde variantbeelden, de actuele setbestanden en de openbare export. Controleer publicatie, nummer, taal, uitvoering, koppeling en dubbele beelden vóór aanvullen. Gebruik voor gewone reverse holo’s de glanslaag. Behoud alle oude sleutels en handmatige correcties.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 15](docs/15-beeldimport.md). Start met de 17 open basisbeelden uit data/research/open.json. Het gaat om mep-111 tot en met mep-117 en Sample 002, 004, 016, 019, 021, 042, 048, 074, 083 en 088. Controleer Engels, juiste kaart, nummer en uitvoering. Houd de aparte import van stap 14 buiten deze telling.
 
-Beginstand 23.996 kaarten en 38.045 uitvoeringen. Er staan 3.839 variantbeelden en 17 basisbeelden open. Houd de aparte import van 2.112 nummers buiten deze telling tot de betreffende records zijn gecontroleerd. Behoud de fysieke en digitale scheiding. Actualiseer de status na controle.
+Behoud de 274 beoordeelde variantbeelden, de oude sleutels, de 57 letterkoppelingen en eerdere handmatige correcties. Maak geen vervangende scans. Controleer na publicatie opnieuw de bestanden, export en open punten. Werk de voortgang bij. Stap 17 betreft Poké Ball en Master Ball.

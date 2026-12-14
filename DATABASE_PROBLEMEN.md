@@ -63,3 +63,7 @@ De 52 vragen uit stap 8 over letterkaarten zijn afgehandeld. Zie [rapport](docs/
 [Uitkomsten](docs/14-hercontrole.md) en [afzonderlijke import](data/imports/step14.json). Controleer vóór activering de 15 fysieke M26-kaarten en 2.097 Pocket-kaarten, inclusief P-A 101–117. Vul ontbrekende details, scans, officiële namen en uitvoeringen aan. Voorkom dubbele import bij nieuwe bronupdates. De 107 vergelijkingen uit stap 11 blijven behouden.
 
 Bij stap 21–24 de suffixen opnemen in de zoektermen. Toon alle resultaten voor gedeelde codes 30C, HIF en B2. Maak Pocket niet standaard verkoopbaar als fysieke kaart. Kijk bij stap 19 naar de stempelpositie van Zekrom ex en de drie resterende productgroepen.
+
+## Stap 15 · Beeldimport delen 5–7
+
+[Overzicht](docs/15-beeldimport.md). De actieve lijst bevat nu 3.796 open variantbeelden, inclusief zes gevallen die pas bij een nieuwe bron of expliciete vraag opnieuw worden onderzocht. Twee daarvan zijn de gestempelde Lugia ex 082 in standaard- en Jumbo-formaat zonder bevestigde holo. Controleer of dit echt aparte drukken zijn. De Holofoil-beelden niet hergebruiken voor deze sleutels. De 25 Delta Reign-beelden zijn catalogusbeelden van Holofoil-producten. Controleer de door de bron gegenereerde normale uitvoering afzonderlijk voordat die als verkoopoptie wordt vrijgegeven.
