@@ -49,3 +49,7 @@ MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontb
 ## Stap 11 · 14 december 2026
 
 [Kaartkenmerken](docs/11-kenmerken.md). De controle op ontbrekende verplichte kenmerken is geslaagd. Bewaar bij stap 14 de [107 bronverschillen](docs/11-bronverschillen.csv) als vergelijkingslijst. De 173 Trainer-kaarten zonder afzonderlijk subtype kunnen als Trainer worden getoond. Voor 3.712 kaarten was geen tweede bron gekoppeld. De tien Sample-kaarten missen nog volledige bronrecords en lokale basisafbeeldingen.
+
+## Stap 12 · 14 december 2026
+
+Zie [controle per set](docs/12-sets.csv). Bij stap 14 de 13 sets met alleen setgegevens apart importeren en controleren. Houd Pocket gescheiden van fysieke kaarten. MFB blijft 34/48. Verifieer symbolen MFB en MEE en zoek een eventueel afzonderlijk Sample-logo. De drie eerdere 503-meldingen voor me04, sv07 en sm5 zijn opgelost.

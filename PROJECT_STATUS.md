@@ -19,7 +19,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 9. Illustratoren aanvullen
 - [x] 10. Kaartteksten aanvullen
 - [x] 11. Kaartkenmerken controleren per kaarttype
-- [ ] 12. Releasedatums, logo’s en symbolen controleren
+- [x] 12. Releasedatums, logo’s en symbolen controleren
 - [ ] 13. Uitvoeringen controleren en koppelen
 - [ ] 14. Hercontrole van de database
 - [ ] 15. Beeldimport delen 5–7 hervatten en verifiëren (eerder zoekwerk, publicatie onbevestigd)
@@ -68,3 +68,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 10](docs/10-kaartteksten.md) · 111 kaartteksten en 10 HP-waarden aangevuld.
 
 - 14 december 2026 · [Stap 11](docs/11-kenmerken.md) · 23.944 kaarten gecontroleerd, 2.842 gewijzigd.
+
+- 14 december 2026 · [Stap 12](docs/12-sets.md) · 231 sets geregistreerd, waarvan 218 met kaarten. 23 releasedatums gecorrigeerd.

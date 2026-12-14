@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engelse Pokémon-sets · ZamexCards</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071422;color:#f5fbff;font:16px/1.5 system-ui,sans-serif;min-height:100vh}
+main{width:min(1210px,93%);margin:auto;padding:28px 0 70px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:32px}
+header img{width:62px;height:62px;object-fit:contain}
+a{color:#7ce6d0;text-underline-offset:4px}header a{margin-left:auto;font-size:14px}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.15;letter-spacing:-.04em;margin:0}
+p{margin:8px 0 20px;color:#b1c8db}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+input,select{width:100%;font:inherit;border:1px solid #36516c;color:white;border-radius:10px;padding:12px 14px;background:#10273d;min-width:0}
+input::placeholder{color:#a5bdd3}input:focus,select:focus,a:focus{outline:2px solid #63f4be;outline-offset:3px}
+#total{margin:24px 0 15px;color:#78edc4;font-weight:600}
+section{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,255px),1fr));gap:16px}
+article{background:#102438;border:1px solid #253e57;border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+figure{margin:0;background:radial-gradient(ellipse at center,#254c69,#10263f);height:132px;display:grid;place-items:center}
+figure img{max-width:90%;max-height:106px;object-fit:contain}
+.body{padding:16px;flex:auto;display:flex;flex-direction:column}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+code{font:bold 14px ui-monospace,monospace;color:#85e9ce;letter-spacing:.03em}
+.row img{display:block;max-height:30px;max-width:76px;object-fit:contain}
+h2{font-size:19px;line-height:1.25;margin:11px 0 5px}
+small,.muted{color:#b0c9de;font-size:13px}.body p{font-size:14px;margin:6px 0 16px}
+footer{margin-top:auto;border-top:1px solid #27435c;padding-top:12px;display:flex;justify-content:space-between;gap:6px;font-size:13px;flex-wrap:wrap}
+.pending{color:#ffda8c}footer strong{color:#84e4cf;font-weight:500}
+@media(max-width:670px){main{padding-top:16px}header{margin-bottom:20px;gap:8px}header img{width:48px;height:48px}.controls{grid-template-columns:1fr}section{gap:12px}header a{font-size:13px}}
+</style>
+<main>
+<header><img alt="" src="./zamexcards-logo.png"><strong>ZamexCards</strong><a href="./">Kaartenchecklist</a></header>
+<h1>Engelse Pokémon-sets</h1>
+<p>Bekijk logo’s, symbolen en releasedatums. Bij ‘Alleen setgegevens’ volgen de kaarten nog.</p>
+<div class="controls">
+<input type="search" id="query" placeholder="Zoek op set, serie of code zoals BRS" aria-label="Zoek op set, serie of code">
+<select id="game" aria-label="Spel"><option value="">Alle spellen</option><option value="pokemon-tcg">Fysieke kaarten</option><option value="pokemon-tcg-pocket">TCG Pocket</option></select>
+<select id="state" aria-label="Beschikbaarheid"><option value="">Alle sets</option><option value="yes">Met kaarten</option><option value="no">Alleen setgegevens</option></select>
+</div>
+<div role="status" id="total">Sets laden…</div>
+<section aria-label="Sets"></section>
+</main>
+<script>
+const $=s=>document.querySelector(s), grid=$('section'), controls=[$('#query'),$('#game'),$('#state')];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+const el=(tag,txt,cls)=>{const a=document.createElement(tag);if(txt)a.textContent=txt;if(cls)a.className=cls;return a};
+let sets=[];
+function mark(path,alt){
+ const link=el('a'),img=el('img');link.href=path;img.alt=alt;img.src=path;img.loading='lazy';link.append(img);return link;
+}
+function tile(s){
+ const card=el('article'),fig=el('figure'),box=el('div','','body'),row=el('div','','row'),foot=el('footer');
+ const meta=s.setReview||{}, images=s.images||{},p=meta.datePrecision;
+ fig.append(images.logo?mark(images.logo,'Logo van '+s.name):el('span','Geen apart logo','muted'));
+ row.append(el('code',s.codes[0]),images.symbol?mark(images.symbol,'Symbool van '+s.name):el('small',({'no-printed-symbol':'Geen setsymbool','varies-by-card':'Verschilt per kaart','sample-mark':'Sample-opdruk'})[meta.symbolStatus]||'Symbool onbekend'));
+ const date=new Date(s.releaseDate+'T00:00:00Z').toLocaleDateString('nl-NL',{timeZone:'UTC',day:p==='month'?undefined:'numeric',month:'long',year:'numeric'});
+ box.append(row,el('h2',s.name),el('small',s.series),el('p',p==='collection'?'Verzamelreeks':date+(p==='regional'?' · per regio':' ')));
+ foot.append(s.cardsAvailable?el('strong',s.storedCards.toLocaleString('nl-NL')+' kaarten'):el('span','Alleen setgegevens','pending'));
+ if(meta.dateSource){const a=el('a','Bron');a.href=meta.dateSource;foot.append(a)}
+ box.append(foot);card.append(fig,box);return card;
+}
+function render(){
+ const [q,g,t]=controls.map(c=>c.value),key=norm(q);
+ const found=sets.filter(s=>(!g||s.game===g)&&(!t||s.cardsAvailable===(t==='yes'))&&[s.name,s.id,s.series,...s.codes].some(v=>norm(v).includes(key)));
+ const exact=s=>norm(s.codes[0])===key?2:s.codes.some(v=>norm(v)===key)?1:0;
+ if(key)found.sort((a,b)=>Number(exact(b))-Number(exact(a)));
+ $('#total').textContent=found.length?found.length+' van '+sets.length+' sets':'Geen sets gevonden. Probeer een andere naam of code.';
+ grid.replaceChildren(...found.map(tile));
+}
+for(const c of controls)c.addEventListener('input',render);
+fetch('./data/set-catalogue.json').then(r=>r.json()).then(data=>{sets=data.sets;render()}).catch(()=>$('#total').textContent='De sets konden niet worden geladen. Vernieuw de pagina.');
+</script>
+</html>
