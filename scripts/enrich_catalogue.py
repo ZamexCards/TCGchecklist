@@ -302,6 +302,8 @@ def exports(manifest):
  # Apply reviewed features last so corrected attack and ability classifications persist.
  from reviewed_features import apply as apply_features
  apply_features(ROOT, write)
+ from reviewed_sets import apply as review_sets
+ additional_sets=review_sets(ROOT,manifest,write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
  for s in manifest['sets']:
   data=read(ROOT/'data/sets'/(s['id']+'.json'));cards=data['cards'];totals['sets']+=1
@@ -328,10 +330,15 @@ def exports(manifest):
  write(ROOT/'data/research/open.json',{'checked':checked,'total':len(issues),'issues':issues})
  write(ROOT/'data/series.json',{'schemaVersion':SCHEMA,'language':'en','series':[{'id':re.sub(r'[^a-z0-9]+','-',n.casefold()).strip('-'),'name':n,'sets':ids}for n,ids in series.items()]})
  write(ROOT/'data/cards-index.json',{'schemaVersion':SCHEMA,'language':'en','cards':[{'id':c['id'],'name':c['name'],'number':c['number'],'setId':c.get('setId'),**({'collectorNumber':c['collectorNumber']} if c.get('collectorNumber') else {}),'setDataUrl':PUBLIC+'data/sets/'+c.get('setId','')+'.json','images':c.get('images',{})}for c in allcards]})
+ for item in additional_sets:
+  for path in item['images'].values():
+   f=local(path)
+   with Image.open(f)as im:w,h=im.size
+   assets[path]={'url':PUBLIC+path[2:],'sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'width':w,'height':h,'bytes':f.stat().st_size,'sourceStatus':'reviewed_set_artwork'}
  write(ROOT/'data/image-assets.json',{'schemaVersion':SCHEMA,'checked':checked,'assets':assets})
  out=ROOT/'data/exports';out.mkdir(exist_ok=True)
  with gzip.GzipFile(filename=str(out/'pokemon-en.json.gz'),mode='wb',mtime=0)as f:f.write(json.dumps({'schemaVersion':SCHEMA,'language':'en','updated':checked,'sets':manifest['sets'],'cards':allcards},ensure_ascii=False,separators=(',',':')).encode())
- write(ROOT/'data/catalogue.json',{'schemaVersion':SCHEMA,'language':'en','baseUrl':PUBLIC,'updated':checked,'endpoints':{'sets':'data/sets.json','series':'data/series.json','cardIndex':'data/cards-index.json','set':'data/sets/{setId}.json','bulk':'data/exports/pokemon-en.json.gz','images':'data/image-assets.json','quality':'data/catalogue-quality.json','research':'data/research/open.json'},'totals':totals,'imagePolicyUrl':'data/catalogue-policy.json','imagePolicy':'Only genuine source images are archived. A reverse shine overlay is a UI effect, not a scan. Source image rights remain with their respective rights holders.'})
+ write(ROOT/'data/catalogue.json',{'schemaVersion':SCHEMA,'language':'en','baseUrl':PUBLIC,'updated':checked,'endpoints':{'sets':'data/sets.json','setCatalogue':'data/set-catalogue.json','series':'data/series.json','cardIndex':'data/cards-index.json','set':'data/sets/{setId}.json','bulk':'data/exports/pokemon-en.json.gz','images':'data/image-assets.json','quality':'data/catalogue-quality.json','research':'data/research/open.json'},'totals':totals,'imagePolicyUrl':'data/catalogue-policy.json','imagePolicy':'Only genuine source images are archived. A reverse shine overlay is a UI effect, not a scan. Source image rights remain with their respective rights holders.'})
  print('CATALOGUE TOTALS '+json.dumps(totals),flush=True)
  return totals
 

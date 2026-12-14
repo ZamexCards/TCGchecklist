@@ -1,0 +1,3982 @@
+{
+ "me06": {
+  "name": "Delta Reign",
+  "releaseDate": "2026-11-06",
+  "assets": {
+   "logo": {
+    "source": "https://images.scrydex.com/pokemon/me6-logo/logo",
+    "path": "./assets/sets/me06/logo-reviewed.png",
+    "sha256": "9440f8a7e0965bf257dc2f3b9ef41baf56c2bfcf8aa5ac316265623f537b404d",
+    "width": 273,
+    "height": 140
+   },
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/me6-symbol/symbol",
+    "path": "./assets/sets/me06/symbol-reviewed.png",
+    "sha256": "5bedd56130dbe02b81afc2c10bbc5b411b1ffbc245836efe58bcb759b4031c82",
+    "width": 38,
+    "height": 23
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "30th-c": {
+  "name": "30th Classic Collection",
+  "releaseDate": "2026-09-16",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/me55c-symbol/symbol",
+    "path": "./assets/sets/30th-c/symbol-reviewed.jpeg",
+    "sha256": "04b5cac1b9779ba5761867ea87669c36a969cb9b3fcf96281680ac505ea736c2",
+    "width": 38,
+    "height": 21
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/30th-c",
+  "logoKind": "parent"
+ },
+ "30th": {
+  "name": "30th Celebration",
+  "releaseDate": "2026-09-16",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/30th/symbol.png",
+    "path": "./assets/sets/30th/symbol-reviewed.png",
+    "sha256": "d97430543c10f3015a608dd1fcd3adecb3e275b620b1d842be83c4c8df646090",
+    "width": 40,
+    "height": 40
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "me05": {
+  "name": "Pitch Black",
+  "releaseDate": "2026-07-17",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/pitchblack-th.png",
+    "path": "./assets/sets/me05/symbol-reviewed.png",
+    "sha256": "fd6805ca88dbf2ab5d94665ef74e7a1831a11066a6ba3fb4b7322a81ac507cc3",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "me04": {
+  "name": "Chaos Rising",
+  "releaseDate": "2026-05-22",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/me04/symbol.webp",
+    "path": "./assets/sets/me04/symbol-reviewed.webp",
+    "sha256": "a2617abfc48a52a25cce76eebbee57531c23a146daffa9bacdf243cad49f327f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3",
+  "recovered": {
+   "id": "me04",
+   "name": "Chaos Rising",
+   "date": "2026-05-22",
+   "total": 122,
+   "ids": [
+    "me04-001",
+    "me04-002",
+    "me04-003",
+    "me04-004",
+    "me04-005",
+    "me04-006",
+    "me04-007",
+    "me04-008",
+    "me04-009",
+    "me04-010",
+    "me04-011",
+    "me04-012",
+    "me04-013",
+    "me04-014",
+    "me04-015",
+    "me04-016",
+    "me04-017",
+    "me04-018",
+    "me04-019",
+    "me04-020",
+    "me04-021",
+    "me04-022",
+    "me04-023",
+    "me04-024",
+    "me04-025",
+    "me04-026",
+    "me04-027",
+    "me04-028",
+    "me04-029",
+    "me04-030",
+    "me04-031",
+    "me04-032",
+    "me04-033",
+    "me04-034",
+    "me04-035",
+    "me04-036",
+    "me04-037",
+    "me04-038",
+    "me04-039",
+    "me04-040",
+    "me04-041",
+    "me04-042",
+    "me04-043",
+    "me04-044",
+    "me04-045",
+    "me04-046",
+    "me04-047",
+    "me04-048",
+    "me04-049",
+    "me04-050",
+    "me04-051",
+    "me04-052",
+    "me04-053",
+    "me04-054",
+    "me04-055",
+    "me04-056",
+    "me04-057",
+    "me04-058",
+    "me04-059",
+    "me04-060",
+    "me04-061",
+    "me04-062",
+    "me04-063",
+    "me04-064",
+    "me04-065",
+    "me04-066",
+    "me04-067",
+    "me04-068",
+    "me04-069",
+    "me04-070",
+    "me04-071",
+    "me04-072",
+    "me04-073",
+    "me04-074",
+    "me04-075",
+    "me04-076",
+    "me04-077",
+    "me04-078",
+    "me04-079",
+    "me04-080",
+    "me04-081",
+    "me04-082",
+    "me04-083",
+    "me04-084",
+    "me04-085",
+    "me04-086",
+    "me04-087",
+    "me04-088",
+    "me04-089",
+    "me04-090",
+    "me04-091",
+    "me04-092",
+    "me04-093",
+    "me04-094",
+    "me04-095",
+    "me04-096",
+    "me04-097",
+    "me04-098",
+    "me04-099",
+    "me04-100",
+    "me04-101",
+    "me04-102",
+    "me04-103",
+    "me04-104",
+    "me04-105",
+    "me04-106",
+    "me04-107",
+    "me04-108",
+    "me04-109",
+    "me04-110",
+    "me04-111",
+    "me04-112",
+    "me04-113",
+    "me04-114",
+    "me04-115",
+    "me04-116",
+    "me04-117",
+    "me04-118",
+    "me04-119",
+    "me04-120",
+    "me04-121",
+    "me04-122"
+   ]
+  }
+ },
+ "me03": {
+  "name": "Perfect Order",
+  "releaseDate": "2026-03-27",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/me03/symbol.png",
+    "path": "./assets/sets/me03/symbol-reviewed.png",
+    "sha256": "863ab893883c4b27898069abb31e847635e0820fc03b1613c0e8f8acbe115aee",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "B2a": {
+  "name": "Paldean Wonders",
+  "releaseDate": "2026-02-26",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/paldeanwonders.png",
+    "path": "./assets/sets/B2a/logo-reviewed.png",
+    "sha256": "ff6932816ea238190e140a18787b63edb8fd3509dc0ea529514e86c435780fba",
+    "width": 300,
+    "height": 136,
+    "previous": "./assets/sets/B2a/logo.webp"
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/paldeanwonders-th.png",
+    "path": "./assets/sets/B2a/symbol-reviewed.png",
+    "sha256": "7e9b368ee5e4411c562c583c15137caf47ac0aa1380a0bf488be5b3ee8423f80",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "me02.5": {
+  "name": "Ascended Heroes",
+  "releaseDate": "2026-01-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/me02.5/symbol.webp",
+    "path": "./assets/sets/me02.5/symbol-reviewed.webp",
+    "sha256": "a52897aa29391fd29c595a0b0589a1684c49c4b98b148f76309fd3feb72ad358",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "B2": {
+  "name": "Fantastical Parade",
+  "releaseDate": "2026-01-29",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/tcgp/B2/symbol.webp",
+    "path": "./assets/sets/B2/symbol-reviewed.webp",
+    "sha256": "37c8f49014e11fc6e176cfa9ff43c9968a1c64333f5aba4b50b417aa968afced",
+    "width": 90,
+    "height": 35
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "B1a": {
+  "name": "Crimson Blaze",
+  "releaseDate": "2025-12-17",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/crimsonblaze.png",
+    "path": "./assets/sets/B1a/logo-reviewed.png",
+    "sha256": "24800f86b897bd30726af7787fc93ab52951584c36e21ec46c1136123ef3900c",
+    "width": 300,
+    "height": 74,
+    "previous": "./assets/sets/B1a/logo.webp"
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/crimsonblaze-th.png",
+    "path": "./assets/sets/B1a/symbol-reviewed.png",
+    "sha256": "52327eb4c69eae659bb2bc3f0b39e3f4bdde3b1da62da85a7cfb84b76185cd49",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "me02": {
+  "name": "Phantasmal Flames",
+  "releaseDate": "2025-11-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/me02/symbol.png",
+    "path": "./assets/sets/me02/symbol-reviewed.png",
+    "sha256": "0af13c6e2f6940314414da40b6604c8cc2969a6f10609fc979a8f1e138ffeb0f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "B1": {
+  "name": "Mega Rising",
+  "releaseDate": "2025-10-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/tcgp/B1/symbol.webp",
+    "path": "./assets/sets/B1/symbol-reviewed.webp",
+    "sha256": "5a7607367d21bb64f3235096f836553cd1982ead6ead0fe357f2ac115ca85895",
+    "width": 120,
+    "height": 47
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "me01": {
+  "name": "Mega Evolution",
+  "releaseDate": "2025-09-26",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/me01/symbol.webp",
+    "path": "./assets/sets/me01/symbol-reviewed.webp",
+    "sha256": "71c5f33164bf9fc991f9d1e0e6b279b8099d5ea83dad0b284badb09877e2a917",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "mep": {
+  "name": "MEP Black Star Promos",
+  "releaseDate": "2025-09-26",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/me/mep/symbol.webp",
+    "path": "./assets/sets/mep/symbol-reviewed.webp",
+    "sha256": "dd19c6bd82d36092a7e7628c24a2d1386eb8ac766624605570591f0b18e5a14c",
+    "width": 200,
+    "height": 181
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/mep"
+ },
+ "mee": {
+  "name": "Mega Evolution Energy",
+  "releaseDate": "2025-09-26",
+  "assets": {},
+  "previousDate": "2025-09-25",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions",
+  "symbolStatus": "unverified"
+ },
+ "A4a": {
+  "name": "Secluded Springs",
+  "releaseDate": "2025-08-28",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/secludedsprings-th.png",
+    "path": "./assets/sets/A4a/symbol-reviewed.png",
+    "sha256": "ddce38e29edd21f254920611762c0ecd3b735678973ff5c2893a884ad555bd30",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "A4": {
+  "name": "Wisdom of Sea and Sky",
+  "releaseDate": "2025-07-30",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/wisdomofseaandsky-th.png",
+    "path": "./assets/sets/A4/symbol-reviewed.png",
+    "sha256": "04e71a26f0ce44c076ac00a55892b1ea32bfe9c01cb5963cc09806fbf56764df",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "sv10.5w": {
+  "name": "White Flare",
+  "releaseDate": "2025-07-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv10.5w/symbol.webp",
+    "path": "./assets/sets/sv10.5w/symbol-reviewed.webp",
+    "sha256": "dfc36007767bcf7c88bb047db7ab8f8892e195cb031fabc97df6ab6d1abf6a84",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "previousDate": "2025-07-17",
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv10.5b": {
+  "name": "Black Bolt",
+  "releaseDate": "2025-07-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv10.5b/symbol.webp",
+    "path": "./assets/sets/sv10.5b/symbol-reviewed.webp",
+    "sha256": "cbe6a48e9dc1d27adda178d8da76f0791eb67b1abfb0565e597222184b998e83",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "previousDate": "2025-07-17",
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "A3b": {
+  "name": "Eevee Grove",
+  "releaseDate": "2025-06-26",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/eeveegrove.png",
+    "path": "./assets/sets/A3b/logo-reviewed.png",
+    "sha256": "b156735e09ae759c879673ceef502358dfca35f579bd74fdd07319f1ebf9321b",
+    "width": 300,
+    "height": 81,
+    "previous": "./assets/sets/A3b/logo.webp"
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/eeveegrove-th.png",
+    "path": "./assets/sets/A3b/symbol-reviewed.png",
+    "sha256": "62c5c615c76c6273eef842ca194519792104dba9884fc9ddcdab80129a02d22d",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "sv10": {
+  "name": "Destined Rivals",
+  "releaseDate": "2025-05-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv10/symbol.webp",
+    "path": "./assets/sets/sv10/symbol-reviewed.webp",
+    "sha256": "91cdc7965700d6c18858067b66fbf3206ffc5cdc0276c134f38d1db2c7f378e9",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "A3a": {
+  "name": "Extradimensional Crisis",
+  "releaseDate": "2025-05-29",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/extradimensionalcrisis.png",
+    "path": "./assets/sets/A3a/logo-reviewed.png",
+    "sha256": "413857c2d8b55615da670d7d2b9db6e341c220def0c10aeb95c12336ee00ba30",
+    "width": 300,
+    "height": 112,
+    "previous": "./assets/sets/A3a/logo.webp"
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/extradimensionalcrisis-th.png",
+    "path": "./assets/sets/A3a/symbol-reviewed.png",
+    "sha256": "a3a5a2158b8b9ef0a0d9235534c0509582ebfbce70224b8ce11001ee1bb766ce",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "A3": {
+  "name": "Celestial Guardians",
+  "releaseDate": "2025-04-30",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/celestialguardians-th.png",
+    "path": "./assets/sets/A3/symbol-reviewed.png",
+    "sha256": "6698930d316b446d2274fa362f2afa0fa12195750af3d4f6d07ec5ed5956c996",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "sv09": {
+  "name": "Journey Together",
+  "releaseDate": "2025-03-28",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/journeytogether-th.png",
+    "path": "./assets/sets/sv09/symbol-reviewed.png",
+    "sha256": "51f6c8fa96ef603709caebd1143eca7483fa7cbd8a6a8a9271dfb890d114188e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "A2b": {
+  "name": "Shining Revelry",
+  "releaseDate": "2025-03-27",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/tcgp/A2b/symbol.webp",
+    "path": "./assets/sets/A2b/symbol-reviewed.webp",
+    "sha256": "917d85cc9d0caefe8c0e550f114760648cc193352125e18e86bf591369d7e2ce",
+    "width": 90,
+    "height": 35
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "A2a": {
+  "name": "Triumphant Light",
+  "releaseDate": "2025-02-28",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/triumphantlight-th.png",
+    "path": "./assets/sets/A2a/symbol-reviewed.png",
+    "sha256": "af054845a41f9163a7af1d09dd06d1fec42dce91e857b5f6f6c5e7bc9c4c290b",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "A2": {
+  "name": "Space-Time Smackdown",
+  "releaseDate": "2025-01-30",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/space-timesmackdown-th.png",
+    "path": "./assets/sets/A2/symbol-reviewed.png",
+    "sha256": "9247c6032bddf81eef56e8c91b0ec80b8314916a77b7d4fefbfcbae385581623",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "sv08.5": {
+  "name": "Prismatic Evolutions",
+  "releaseDate": "2025-01-17",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/prismaticevolutions-th.png",
+    "path": "./assets/sets/sv08.5/symbol-reviewed.png",
+    "sha256": "4c78ceb552073d457b6769fb2ad6d46191dcb89039b9e692249d6354629fbee1",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "A1a": {
+  "name": "Mythical Island",
+  "releaseDate": "2024-12-17",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/mythicalisland-th.png",
+    "path": "./assets/sets/A1a/symbol-reviewed.png",
+    "sha256": "f53496b6b2886097c4ac0670e13bb140a2cfe7493262d31195c003018235e6e1",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "2024sv": {
+  "name": "McDonald's Collection 2024",
+  "releaseDate": "2024-12-04",
+  "assets": {
+   "logo": {
+    "source": "https://img.cardcorpus.com/s1/480/722123fce209d2f1bf3fa7a3992522d2.avif",
+    "path": "./assets/sets/2024sv/logo-reviewed.avif",
+    "sha256": "ee445bc9470c00e7db667e6e79f24935efcaff7a4872eeea74ae803d88013489",
+    "width": 480,
+    "height": 377,
+    "previous": "./assets/sets/2024sv/logo.webp"
+   },
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/1d96981ff9063c8e05cace6ac36e8bef",
+    "path": "./assets/sets/2024sv/symbol-reviewed.webp",
+    "sha256": "2133b0648199618a0a6338cf134643e080fb2a455f58d311d2ed18c631fc0064",
+    "width": 54,
+    "height": 31
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions",
+  "precision": "regional"
+ },
+ "sv08": {
+  "name": "Surging Sparks",
+  "releaseDate": "2024-11-08",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/surgingsparks-th.png",
+    "path": "./assets/sets/sv08/symbol-reviewed.png",
+    "sha256": "c22ca40bc9319445fc8d7180defaf9dd7841121370a9f17e03be40d26a23d55c",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "P-A": {
+  "name": "Promos-A",
+  "releaseDate": "2024-10-30",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/promo-a-th.png",
+    "path": "./assets/sets/P-A/symbol-reviewed.png",
+    "sha256": "cbf46bf96c36d63a03707c6461205b0d7d2d1cce8c9b8b6182c609594c9b6078",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "A1": {
+  "name": "Genetic Apex",
+  "releaseDate": "2024-10-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/tcgp/A1/symbol.webp",
+    "path": "./assets/sets/A1/symbol-reviewed.webp",
+    "sha256": "395e6bfe5ac35c27bb41df2834460018ecdd21f193549b97a8240e6eed5e302b",
+    "width": 64,
+    "height": 25
+   }
+  },
+  "dateSource": "https://www.serebii.net/tcgpocket/sets.shtml"
+ },
+ "sv07": {
+  "name": "Stellar Crown",
+  "releaseDate": "2024-09-13",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/stellarcrown-th.png",
+    "path": "./assets/sets/sv07/symbol-reviewed.png",
+    "sha256": "95a0b9c24578af164b18cd79d8ccf7e08361d36eebc741064a9b2a7ad1782487",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3",
+  "recovered": {
+   "id": "sv07",
+   "name": "Stellar Crown",
+   "date": "2024-09-13",
+   "total": 175,
+   "ids": [
+    "sv07-001",
+    "sv07-002",
+    "sv07-003",
+    "sv07-004",
+    "sv07-005",
+    "sv07-006",
+    "sv07-007",
+    "sv07-008",
+    "sv07-009",
+    "sv07-010",
+    "sv07-011",
+    "sv07-012",
+    "sv07-013",
+    "sv07-014",
+    "sv07-015",
+    "sv07-016",
+    "sv07-017",
+    "sv07-018",
+    "sv07-019",
+    "sv07-020",
+    "sv07-021",
+    "sv07-022",
+    "sv07-023",
+    "sv07-024",
+    "sv07-025",
+    "sv07-026",
+    "sv07-027",
+    "sv07-028",
+    "sv07-029",
+    "sv07-030",
+    "sv07-031",
+    "sv07-032",
+    "sv07-033",
+    "sv07-034",
+    "sv07-035",
+    "sv07-036",
+    "sv07-037",
+    "sv07-038",
+    "sv07-039",
+    "sv07-040",
+    "sv07-041",
+    "sv07-042",
+    "sv07-043",
+    "sv07-044",
+    "sv07-045",
+    "sv07-046",
+    "sv07-047",
+    "sv07-048",
+    "sv07-049",
+    "sv07-050",
+    "sv07-051",
+    "sv07-052",
+    "sv07-053",
+    "sv07-054",
+    "sv07-055",
+    "sv07-056",
+    "sv07-057",
+    "sv07-058",
+    "sv07-059",
+    "sv07-060",
+    "sv07-061",
+    "sv07-062",
+    "sv07-063",
+    "sv07-064",
+    "sv07-065",
+    "sv07-066",
+    "sv07-067",
+    "sv07-068",
+    "sv07-069",
+    "sv07-070",
+    "sv07-071",
+    "sv07-072",
+    "sv07-073",
+    "sv07-074",
+    "sv07-075",
+    "sv07-076",
+    "sv07-077",
+    "sv07-078",
+    "sv07-079",
+    "sv07-080",
+    "sv07-081",
+    "sv07-082",
+    "sv07-083",
+    "sv07-084",
+    "sv07-085",
+    "sv07-086",
+    "sv07-087",
+    "sv07-088",
+    "sv07-089",
+    "sv07-090",
+    "sv07-091",
+    "sv07-092",
+    "sv07-093",
+    "sv07-094",
+    "sv07-095",
+    "sv07-096",
+    "sv07-097",
+    "sv07-098",
+    "sv07-099",
+    "sv07-100",
+    "sv07-101",
+    "sv07-102",
+    "sv07-103",
+    "sv07-104",
+    "sv07-105",
+    "sv07-106",
+    "sv07-107",
+    "sv07-108",
+    "sv07-109",
+    "sv07-110",
+    "sv07-111",
+    "sv07-112",
+    "sv07-113",
+    "sv07-114",
+    "sv07-115",
+    "sv07-116",
+    "sv07-117",
+    "sv07-118",
+    "sv07-119",
+    "sv07-120",
+    "sv07-121",
+    "sv07-122",
+    "sv07-123",
+    "sv07-124",
+    "sv07-125",
+    "sv07-126",
+    "sv07-127",
+    "sv07-128",
+    "sv07-129",
+    "sv07-130",
+    "sv07-131",
+    "sv07-132",
+    "sv07-133",
+    "sv07-134",
+    "sv07-135",
+    "sv07-136",
+    "sv07-137",
+    "sv07-138",
+    "sv07-139",
+    "sv07-140",
+    "sv07-141",
+    "sv07-142",
+    "sv07-143",
+    "sv07-144",
+    "sv07-145",
+    "sv07-146",
+    "sv07-147",
+    "sv07-148",
+    "sv07-149",
+    "sv07-150",
+    "sv07-151",
+    "sv07-152",
+    "sv07-153",
+    "sv07-154",
+    "sv07-155",
+    "sv07-156",
+    "sv07-157",
+    "sv07-158",
+    "sv07-159",
+    "sv07-160",
+    "sv07-161",
+    "sv07-162",
+    "sv07-163",
+    "sv07-164",
+    "sv07-165",
+    "sv07-166",
+    "sv07-167",
+    "sv07-168",
+    "sv07-169",
+    "sv07-170",
+    "sv07-171",
+    "sv07-172",
+    "sv07-173",
+    "sv07-174",
+    "sv07-175"
+   ]
+  }
+ },
+ "sv06.5": {
+  "name": "Shrouded Fable",
+  "releaseDate": "2024-08-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv06.5/symbol.webp",
+    "path": "./assets/sets/sv06.5/symbol-reviewed.webp",
+    "sha256": "6d4fcf97be1cd9477c1a16e3b8787f60509009b8fd1d9ca3e08496867a664d29",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv06": {
+  "name": "Twilight Masquerade",
+  "releaseDate": "2024-05-24",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv06/symbol.webp",
+    "path": "./assets/sets/sv06/symbol-reviewed.webp",
+    "sha256": "3dccb9a7570b188d8ff198c03cf1c3b41d6a24a569b29a73274963fdcba079d7",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv05": {
+  "name": "Temporal Forces",
+  "releaseDate": "2024-03-22",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv05/symbol.webp",
+    "path": "./assets/sets/sv05/symbol-reviewed.webp",
+    "sha256": "463b0c5878a70d92b237481ee9579b75094507ea4d38b55ac7fb2360edfe938e",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv04.5": {
+  "name": "Paldean Fates",
+  "releaseDate": "2024-01-26",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/paldeanfates-th.png",
+    "path": "./assets/sets/sv04.5/symbol-reviewed.png",
+    "sha256": "e0013e74b0ee0d405ef12877920a67bdc57558ee66090ca0c4f9b2ccf1505f93",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv04": {
+  "name": "Paradox Rift",
+  "releaseDate": "2023-11-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv04/symbol.webp",
+    "path": "./assets/sets/sv04/symbol-reviewed.webp",
+    "sha256": "8812007616891129c91e5c8efff58e66cfd376295e9f46928ea4897babdf6592",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "mfb": {
+  "name": "My First Battle",
+  "releaseDate": "2023-09-29",
+  "assets": {},
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3",
+  "symbolStatus": "unverified"
+ },
+ "sv03.5": {
+  "name": "151",
+  "releaseDate": "2023-09-22",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv03.5/symbol.webp",
+    "path": "./assets/sets/sv03.5/symbol-reviewed.webp",
+    "sha256": "b54d488ab45e0d2d04830280597554021c697bfe025c48b2a1480739bab6e4b0",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sv03": {
+  "name": "Obsidian Flames",
+  "releaseDate": "2023-08-11",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv03/symbol.webp",
+    "path": "./assets/sets/sv03/symbol-reviewed.webp",
+    "sha256": "248ba23eb47bb3f6990f7c44ab59c54e88a3ab899a6696802247a69c4ca1fb3b",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "2023sv": {
+  "name": "McDonald's Collection 2023",
+  "releaseDate": "2023-08-01",
+  "assets": {
+   "logo": {
+    "source": "https://img.cardcorpus.com/s1/480/9b996e3623516bc4bd1440af4a247c4c.avif",
+    "path": "./assets/sets/2023sv/logo-reviewed.avif",
+    "sha256": "f1fdbd2e37adc5fa10fa4e789a6158dae8cc98db68e4e9a4b6aa7c8c62d4fd52",
+    "width": 480,
+    "height": 156,
+    "previous": "./assets/sets/2023sv/logo.webp"
+   },
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/0819f3bee31542bfccc2053d5bed5aec",
+    "path": "./assets/sets/2023sv/symbol-reviewed.png",
+    "sha256": "39bae20cc9ce37532ac1d2d6a85faf4e1d6b426e9ec8c49cf156d7972ce801a4",
+    "width": 54,
+    "height": 31
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/2023sv",
+  "precision": "regional"
+ },
+ "sv02": {
+  "name": "Paldea Evolved",
+  "releaseDate": "2023-06-09",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv02/symbol.webp",
+    "path": "./assets/sets/sv02/symbol-reviewed.webp",
+    "sha256": "d059e60775fa82e2cf6755fbd19c3f33cf2ae6167f810cca4f45ad6c1753da2d",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sve": {
+  "name": "Scarlet & Violet Energy",
+  "releaseDate": "2023-03-31",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/sve-symbol/symbol",
+    "path": "./assets/sets/sve/symbol-reviewed.png",
+    "sha256": "c7bbbab57d935236a0370c2ba01795513df2e4d7298c01841455f4f1fe436479",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sv01": {
+  "name": "Scarlet & Violet",
+  "releaseDate": "2023-03-31",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sv/sv01/symbol.webp",
+    "path": "./assets/sets/sv01/symbol-reviewed.webp",
+    "sha256": "52d296021a396b7fdaebe544fb87f9ad2a0716d1377dfad88a9a7faba5625181",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "svp": {
+  "name": "SVP Black Star Promos",
+  "releaseDate": "2023-03-31",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/svp-symbol/symbol",
+    "path": "./assets/sets/svp/symbol-reviewed.png",
+    "sha256": "1ab2a8e09a87a6719df943756ac4671851ba7ce9ec7790a55fb77734747b672d",
+    "width": 38,
+    "height": 34
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/svp"
+ },
+ "swsh12.5gg": {
+  "name": "Crown Zenith Galarian Gallery",
+  "releaseDate": "2023-01-20",
+  "assets": {
+   "logo": {
+    "source": "https://images.scrydex.com/pokemon/swsh12pt5gg-logo/logo",
+    "path": "./assets/sets/swsh12.5gg/logo-reviewed.png",
+    "sha256": "8c6ed0f91469fa8367275749e314f62caf5d057a7b62819db5db12941a2874a3",
+    "width": 370,
+    "height": 140
+   },
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh12pt5gg-symbol/symbol",
+    "path": "./assets/sets/swsh12.5gg/symbol-reviewed.png",
+    "sha256": "5d5801a0af8c0c6b0e55ecddebd6315b2a42f8cc42c5fe31e836916c24cef494",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh12.5gg",
+  "logoKind": "parent"
+ },
+ "swsh12.5": {
+  "name": "Crown Zenith",
+  "releaseDate": "2023-01-20",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh12.5/symbol.webp",
+    "path": "./assets/sets/swsh12.5/symbol-reviewed.webp",
+    "sha256": "f59bf1a6f3498856407bbfa2882899120e6348892f3b6e57f8a6a57becc4711d",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh12tg": {
+  "name": "Silver Tempest Trainer Gallery",
+  "releaseDate": "2022-11-11",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh12tg-symbol/symbol",
+    "path": "./assets/sets/swsh12tg/symbol-reviewed.png",
+    "sha256": "ac5f8a07b69aadb1d4ceedc41248fb65d495f1bbbe7123bb557b6bd6ab82a21d",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh12tg",
+  "logoKind": "parent"
+ },
+ "swsh12": {
+  "name": "Silver Tempest",
+  "releaseDate": "2022-11-11",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh12/symbol.webp",
+    "path": "./assets/sets/swsh12/symbol-reviewed.webp",
+    "sha256": "c31dc395e219506c7e3bef71836a6f5c97748526ab8b4d0c770a86e04350253c",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh11tg": {
+  "name": "Lost Origin Trainer Gallery",
+  "releaseDate": "2022-09-09",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh11tg-symbol/symbol",
+    "path": "./assets/sets/swsh11tg/symbol-reviewed.png",
+    "sha256": "1f50a908c93d135c0a435c0bde3af7c787dbcb74ed979e35dfed0bfa6b7b241e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh11tg",
+  "logoKind": "parent"
+ },
+ "swsh11": {
+  "name": "Lost Origin",
+  "releaseDate": "2022-09-09",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/lostorigin-th.png",
+    "path": "./assets/sets/swsh11/symbol-reviewed.png",
+    "sha256": "65d5ee9a72239ec17eb8668c7352bc466d7221c8af957512296882764c284524",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "2022swsh": {
+  "name": "McDonald's Collection 2022",
+  "releaseDate": "2022-08-03",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd22-symbol/symbol",
+    "path": "./assets/sets/2022swsh/symbol-reviewed.png",
+    "sha256": "f98e6db6592d979cf56600fef24ce3857bc8a6b1e919bfdaa94ea28830adfcb1",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh10.5": {
+  "name": "Pokémon GO",
+  "releaseDate": "2022-07-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh10.5/symbol.webp",
+    "path": "./assets/sets/swsh10.5/symbol-reviewed.webp",
+    "sha256": "9e19cb9bf64220591d43b5cb62d7aff005be4e41e4420a5f21f079e5d602f821",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh10tg": {
+  "name": "Astral Radiance Trainer Gallery",
+  "releaseDate": "2022-05-27",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh10tg-symbol/symbol",
+    "path": "./assets/sets/swsh10tg/symbol-reviewed.png",
+    "sha256": "70fb6afb706f539c81119993c306711313f8130794c4fdbffe00c442f1a9403f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh10tg",
+  "logoKind": "parent"
+ },
+ "swsh10": {
+  "name": "Astral Radiance",
+  "releaseDate": "2022-05-27",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh10/symbol.webp",
+    "path": "./assets/sets/swsh10/symbol-reviewed.webp",
+    "sha256": "2f61bf197ee0a207048cd01b45969c71bfbb2578539a94059cc3d24a0221295d",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh9tg": {
+  "name": "Brilliant Stars Trainer Gallery",
+  "releaseDate": "2022-02-25",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh9tg-symbol/symbol",
+    "path": "./assets/sets/swsh9tg/symbol-reviewed.png",
+    "sha256": "f216e6cd10135021d943ca7da171f777aea7bdf844c2c615890aeb25e4f0314e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh9tg",
+  "logoKind": "parent"
+ },
+ "swsh9": {
+  "name": "Brilliant Stars",
+  "releaseDate": "2022-02-25",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh9/symbol.webp",
+    "path": "./assets/sets/swsh9/symbol-reviewed.webp",
+    "sha256": "cac400ced60ca7225a02c55b72789949429d34738b04f6ec3e9301f8f08cfc9f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh8": {
+  "name": "Fusion Strike",
+  "releaseDate": "2021-11-12",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh8/symbol.webp",
+    "path": "./assets/sets/swsh8/symbol-reviewed.webp",
+    "sha256": "8280806f55b8446521894c6a515ca0a3ebd7ff8a51b716fc39b72817951b8c7e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "cel25cc": {
+  "name": "Celebrations Classic Collection",
+  "releaseDate": "2021-10-08",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/cel25c-symbol/symbol",
+    "path": "./assets/sets/cel25cc/symbol-reviewed.png",
+    "sha256": "34a48d8af869beeac6d1d539efcb6384ef0fef04215be9d3da53f551c2e17362",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/cel25cc",
+  "logoKind": "parent"
+ },
+ "cel25": {
+  "name": "Celebrations",
+  "releaseDate": "2021-10-08",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/cel25/symbol.webp",
+    "path": "./assets/sets/cel25/symbol-reviewed.webp",
+    "sha256": "2812c18528630f16e3ef253a6060367ed99db87ad1353c96e9ba4f197dfb84ca",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh7": {
+  "name": "Evolving Skies",
+  "releaseDate": "2021-08-27",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh7/symbol.webp",
+    "path": "./assets/sets/swsh7/symbol-reviewed.webp",
+    "sha256": "4407a7914917b4bb5ecf85ffd22f7806f6e275a8724a7e3f8a730d6f260f8355",
+    "width": 25,
+    "height": 25
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh6": {
+  "name": "Chilling Reign",
+  "releaseDate": "2021-06-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh6/symbol.webp",
+    "path": "./assets/sets/swsh6/symbol-reviewed.webp",
+    "sha256": "5fb2ede6addb8a572ec4cf147c1f7440ac1edac851c3f7b3c6900f952893fe00",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "swsh5": {
+  "name": "Battle Styles",
+  "releaseDate": "2021-03-19",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh5/symbol.webp",
+    "path": "./assets/sets/swsh5/symbol-reviewed.webp",
+    "sha256": "ed66adc4453f4b6333518032ac84d605f2aa81b82ca48dd96038c5e3051d12cd",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh4.5sv": {
+  "name": "Shining Fates Shiny Vault",
+  "releaseDate": "2021-02-19",
+  "assets": {
+   "logo": {
+    "source": "https://images.scrydex.com/pokemon/swsh45sv-logo/logo",
+    "path": "./assets/sets/swsh4.5sv/logo-reviewed.png",
+    "sha256": "377d838ebc18c35e8eb3e5a10be2871d29f4fd4411ea0884805713abdf45533e",
+    "width": 282,
+    "height": 140
+   },
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/swsh45sv-symbol/symbol",
+    "path": "./assets/sets/swsh4.5sv/symbol-reviewed.png",
+    "sha256": "101101d941f02bf1d8dd848e667378ec6a782526429ae380f6318336bd97fd3b",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swsh4.5sv",
+  "logoKind": "parent"
+ },
+ "swsh4.5": {
+  "name": "Shining Fates",
+  "releaseDate": "2021-02-19",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh4.5/symbol.webp",
+    "path": "./assets/sets/swsh4.5/symbol-reviewed.webp",
+    "sha256": "7298583b031a0967154f8fd996800fbb02f502b67b123db20af43e88421473b0",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2021swsh": {
+  "name": "McDonald's Collection 2021",
+  "releaseDate": "2021-02-09",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd21-symbol/symbol",
+    "path": "./assets/sets/2021swsh/symbol-reviewed.png",
+    "sha256": "a550db9418256401b19c2651fdf612ceed72c7742248cb50c3fb5896e77e2e7e",
+    "width": 38,
+    "height": 25
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh4": {
+  "name": "Vivid Voltage",
+  "releaseDate": "2020-11-13",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/vividvoltage-th.png",
+    "path": "./assets/sets/swsh4/symbol-reviewed.png",
+    "sha256": "54a79365aa65f4cae78dd5e79ead6e3231677d3311c9d3210cb97570a5bd278b",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh3.5": {
+  "name": "Champion's Path",
+  "releaseDate": "2020-09-25",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh3.5/symbol.webp",
+    "path": "./assets/sets/swsh3.5/symbol-reviewed.webp",
+    "sha256": "1b4ea7e5f769561f1e4ec932822d3c11047339f6d2a23137bf9a19de713a2016",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "fut2020": {
+  "name": "Pokémon Futsal 2020",
+  "releaseDate": "2020-09-11",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/fut2020/symbol.webp",
+    "path": "./assets/sets/fut2020/symbol-reviewed.webp",
+    "sha256": "3f66d42dfa8ab2e9af2191cb1dde589342c277c1ad10bdd9bf47c7ddda8e4b0f",
+    "width": 31,
+    "height": 31
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/fut2020"
+ },
+ "swsh3": {
+  "name": "Darkness Ablaze",
+  "releaseDate": "2020-08-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh3/symbol.webp",
+    "path": "./assets/sets/swsh3/symbol-reviewed.webp",
+    "sha256": "b5f8c35be6255179d702e4cb6d08decaf1b3490f95bb845b3b0ce3dd2770b44e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh2": {
+  "name": "Rebel Clash",
+  "releaseDate": "2020-05-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh2/symbol.webp",
+    "path": "./assets/sets/swsh2/symbol-reviewed.webp",
+    "sha256": "3791a58afb977de0625277f5aaa71d8fdc65b1fcb76a6eba16612271e66377cc",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swsh1": {
+  "name": "Sword & Shield",
+  "releaseDate": "2020-02-07",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swsh1/symbol.webp",
+    "path": "./assets/sets/swsh1/symbol-reviewed.webp",
+    "sha256": "22d8eac35b0ddf69c7821f89f03c8d603fbb82cccc4dfc04d47797f30f282fc8",
+    "width": 40,
+    "height": 40
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "swshp": {
+  "name": "SWSH Black Star Promos",
+  "releaseDate": "2019-11-15",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/swsh/swshp/symbol.webp",
+    "path": "./assets/sets/swshp/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/swshp"
+ },
+ "sm12": {
+  "name": "Cosmic Eclipse",
+  "releaseDate": "2019-11-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm12/symbol.webp",
+    "path": "./assets/sets/sm12/symbol-reviewed.webp",
+    "sha256": "2c1ff9e378b78bda829ec6435d4cc6f19399791c43323e5b9348f9e7ace5654b",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2019sm": {
+  "name": "McDonald's Collection 2019",
+  "releaseDate": "2019-10-15",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd19-symbol/symbol",
+    "path": "./assets/sets/2019sm/symbol-reviewed.png",
+    "sha256": "e9c4da66da728bf40acf7f923c208c6b4b76adc262c2e7d5ee4d82157f12f907",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sma": {
+  "name": "Hidden Fates Shiny Vault",
+  "releaseDate": "2019-08-23",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sma/symbol.webp",
+    "path": "./assets/sets/sma/symbol-reviewed.webp",
+    "sha256": "349ddd3e355a2914f9776ea240c12076e4441c5cf52cc2c07c26164fdab4a358",
+    "width": 40,
+    "height": 40
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/sma"
+ },
+ "sm115": {
+  "name": "Hidden Fates",
+  "releaseDate": "2019-08-23",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm115/symbol.webp",
+    "path": "./assets/sets/sm115/symbol-reviewed.webp",
+    "sha256": "ed873bbab5716abbb166a124b2e4118b999eb133b34d6b044cbe1c94938df1df",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm11": {
+  "name": "Unified Minds",
+  "releaseDate": "2019-08-02",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/unifiedminds-th.png",
+    "path": "./assets/sets/sm11/symbol-reviewed.png",
+    "sha256": "996df2c48941991f90666cd79b3692943ac3260a42e9998c02087564e06eab39",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm10": {
+  "name": "Unbroken Bonds",
+  "releaseDate": "2019-05-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm10/symbol.webp",
+    "path": "./assets/sets/sm10/symbol-reviewed.webp",
+    "sha256": "74ed7eb14e46238ca4a610c35922a2587682c74ce6d0625c6136a13dcd6f1eb7",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "det1": {
+  "name": "Detective Pikachu",
+  "releaseDate": "2019-04-05",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/det1/symbol.webp",
+    "path": "./assets/sets/det1/symbol-reviewed.webp",
+    "sha256": "515c31ebbea0cfeed122f4bae4779c9f1346429d4aaab2cd2c4d0f3edaff4985",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "previousDate": "2019-03-29",
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sm9": {
+  "name": "Team Up",
+  "releaseDate": "2019-02-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm9/symbol.webp",
+    "path": "./assets/sets/sm9/symbol-reviewed.webp",
+    "sha256": "2954d8d9590934c6372f0cc617f02f17cefa05c877cd687ef1eebaef251d7098",
+    "width": 64,
+    "height": 64
+   }
+  },
+  "previousDate": "2019-01-31",
+  "dateSource": "https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3"
+ },
+ "sm8": {
+  "name": "Lost Thunder",
+  "releaseDate": "2018-11-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm8/symbol.webp",
+    "path": "./assets/sets/sm8/symbol-reviewed.webp",
+    "sha256": "487162eb178b401cbfee136d8db1506585a76adfbaf9ad8dceade824554e44bc",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2018sm": {
+  "name": "McDonald's Collection 2018",
+  "releaseDate": "2018-10-16",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd18-symbol/symbol",
+    "path": "./assets/sets/2018sm/symbol-reviewed.png",
+    "sha256": "31ec7a9d34861f3aeeb9e4157af7d5940721e4db269e21302438fd12148ca387",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "previousDate": "2018-10-19",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm7.5": {
+  "name": "Dragon Majesty",
+  "releaseDate": "2018-09-07",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/card/logo/dragonmajesty.png",
+    "path": "./assets/sets/sm7.5/logo-reviewed.png",
+    "sha256": "803d4a23d60e027298be3ed55b8a1d3c75dfa1eb4a93c824da1459ce0ecb869f",
+    "width": 142,
+    "height": 80
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/dragonmajesty-th.png",
+    "path": "./assets/sets/sm7.5/symbol-reviewed.png",
+    "sha256": "3cef48a4c331f6ce072173458248c9b725da7ccdf32e8ab342d2a73d835bb4b7",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm7": {
+  "name": "Celestial Storm",
+  "releaseDate": "2018-08-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm7/symbol.webp",
+    "path": "./assets/sets/sm7/symbol-reviewed.webp",
+    "sha256": "4712b73b9fe0d789d71ebd0002bec8c9119c9a70941d765fce154c29d1d7720f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm6": {
+  "name": "Forbidden Light",
+  "releaseDate": "2018-05-04",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm6/symbol.webp",
+    "path": "./assets/sets/sm6/symbol-reviewed.webp",
+    "sha256": "f79be5362e6fbbad874ba4a7ed8fdaa4231185669c6afd3314ec132661720c9c",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm5": {
+  "name": "Ultra Prism",
+  "releaseDate": "2018-02-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm5/symbol.webp",
+    "path": "./assets/sets/sm5/symbol-reviewed.webp",
+    "sha256": "a10fe89169a30717e38c54a987ba351a4bed2615f07d2b6dfd525b43ad78b216",
+    "width": 40,
+    "height": 40
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions",
+  "recovered": {
+   "id": "sm5",
+   "name": "Ultra Prism",
+   "date": "2018-02-02",
+   "total": 173,
+   "ids": [
+    "sm5-1",
+    "sm5-10",
+    "sm5-100",
+    "sm5-101",
+    "sm5-102",
+    "sm5-103",
+    "sm5-104",
+    "sm5-105",
+    "sm5-106",
+    "sm5-107",
+    "sm5-108",
+    "sm5-109",
+    "sm5-11",
+    "sm5-110",
+    "sm5-111",
+    "sm5-112",
+    "sm5-113",
+    "sm5-114",
+    "sm5-115",
+    "sm5-116",
+    "sm5-117",
+    "sm5-118",
+    "sm5-119",
+    "sm5-12",
+    "sm5-120",
+    "sm5-121",
+    "sm5-122",
+    "sm5-123",
+    "sm5-124",
+    "sm5-125",
+    "sm5-126",
+    "sm5-127",
+    "sm5-128",
+    "sm5-129",
+    "sm5-13",
+    "sm5-130",
+    "sm5-131",
+    "sm5-132",
+    "sm5-133",
+    "sm5-134",
+    "sm5-135",
+    "sm5-136",
+    "sm5-137",
+    "sm5-138",
+    "sm5-139",
+    "sm5-14",
+    "sm5-140",
+    "sm5-141",
+    "sm5-142",
+    "sm5-143",
+    "sm5-144",
+    "sm5-145",
+    "sm5-146",
+    "sm5-147",
+    "sm5-148",
+    "sm5-149",
+    "sm5-15",
+    "sm5-150",
+    "sm5-151",
+    "sm5-152",
+    "sm5-153",
+    "sm5-154",
+    "sm5-155",
+    "sm5-156",
+    "sm5-157",
+    "sm5-158",
+    "sm5-159",
+    "sm5-16",
+    "sm5-160",
+    "sm5-161",
+    "sm5-162",
+    "sm5-163",
+    "sm5-164",
+    "sm5-165",
+    "sm5-166",
+    "sm5-167",
+    "sm5-168",
+    "sm5-169",
+    "sm5-17",
+    "sm5-170",
+    "sm5-171",
+    "sm5-172",
+    "sm5-173",
+    "sm5-18",
+    "sm5-19",
+    "sm5-2",
+    "sm5-20",
+    "sm5-21",
+    "sm5-22",
+    "sm5-23",
+    "sm5-24",
+    "sm5-25",
+    "sm5-26",
+    "sm5-27",
+    "sm5-28",
+    "sm5-29",
+    "sm5-3",
+    "sm5-30",
+    "sm5-31",
+    "sm5-32",
+    "sm5-33",
+    "sm5-34",
+    "sm5-35",
+    "sm5-36",
+    "sm5-37",
+    "sm5-38",
+    "sm5-39",
+    "sm5-4",
+    "sm5-40",
+    "sm5-41",
+    "sm5-42",
+    "sm5-43",
+    "sm5-44",
+    "sm5-45",
+    "sm5-46",
+    "sm5-47",
+    "sm5-48",
+    "sm5-49",
+    "sm5-5",
+    "sm5-50",
+    "sm5-51",
+    "sm5-52",
+    "sm5-53",
+    "sm5-54",
+    "sm5-55",
+    "sm5-56",
+    "sm5-57",
+    "sm5-58",
+    "sm5-59",
+    "sm5-6",
+    "sm5-60",
+    "sm5-61",
+    "sm5-62",
+    "sm5-63",
+    "sm5-64",
+    "sm5-65",
+    "sm5-66",
+    "sm5-67",
+    "sm5-68",
+    "sm5-69",
+    "sm5-7",
+    "sm5-70",
+    "sm5-71",
+    "sm5-72",
+    "sm5-73",
+    "sm5-74",
+    "sm5-75",
+    "sm5-76",
+    "sm5-77",
+    "sm5-78",
+    "sm5-79",
+    "sm5-8",
+    "sm5-80",
+    "sm5-81",
+    "sm5-82",
+    "sm5-83",
+    "sm5-84",
+    "sm5-85",
+    "sm5-86",
+    "sm5-87",
+    "sm5-88",
+    "sm5-89",
+    "sm5-9",
+    "sm5-90",
+    "sm5-91",
+    "sm5-92",
+    "sm5-93",
+    "sm5-94",
+    "sm5-95",
+    "sm5-96",
+    "sm5-97",
+    "sm5-98",
+    "sm5-99"
+   ]
+  }
+ },
+ "sm4": {
+  "name": "Crimson Invasion",
+  "releaseDate": "2017-11-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm4/symbol.webp",
+    "path": "./assets/sets/sm4/symbol-reviewed.webp",
+    "sha256": "c5d0ac1c36a1c212173ed41e8e6dcf2566d77a60734b23642f1cb614990d8312",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm3.5": {
+  "name": "Shining Legends",
+  "releaseDate": "2017-10-06",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/card/logo/shininglegends.png",
+    "path": "./assets/sets/sm3.5/logo-reviewed.png",
+    "sha256": "c073b09c5924b457491891ecc66d87b3d873c0c537df4d2e7b7bbd1584033107",
+    "width": 202,
+    "height": 80
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/shininglegends-th.png",
+    "path": "./assets/sets/sm3.5/symbol-reviewed.png",
+    "sha256": "7a938369ce6a9bf5d2e36ed34f573a6882d4c2f5062a53501e6cb74cd48ab2d2",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "sm3": {
+  "name": "Burning Shadows",
+  "releaseDate": "2017-08-04",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm3/symbol.webp",
+    "path": "./assets/sets/sm3/symbol-reviewed.webp",
+    "sha256": "a7b6396b6d5c235028b9b09916db9f11d05632c4e66fc04c7d62be3187ccf048",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2017sm": {
+  "name": "McDonald's Collection 2017",
+  "releaseDate": "2017-08-03",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd17-symbol/symbol",
+    "path": "./assets/sets/2017sm/symbol-reviewed.png",
+    "sha256": "09a0e4fe50fe4b5952e3f35f1693e74f359698f7e2bfb29b042ffd76df8ca717",
+    "width": 30,
+    "height": 30
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/2017sm",
+  "precision": "regional"
+ },
+ "sm2": {
+  "name": "Guardians Rising",
+  "releaseDate": "2017-05-05",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm2/symbol.webp",
+    "path": "./assets/sets/sm2/symbol-reviewed.webp",
+    "sha256": "bb675f13e4690ce6bba537875a0ee6e120a262c77c16095926d997553a9ddaab",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-sm-l": {
+  "name": "SM trainer Kit (Lycanroc)",
+  "releaseDate": "2017-04-21",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/fc0ee226f9b1e8d1c117ac4228de8146",
+    "path": "./assets/sets/tk-sm-l/symbol-reviewed.png",
+    "sha256": "2167dc8f89d934976f69525610fa77769eff3452f8ffbe99a3526515ba3bea4c",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/sm-trainer-kit-lycanroc"
+ },
+ "tk-sm-r": {
+  "name": "SM trainer Kit (Alolan Raichu)",
+  "releaseDate": "2017-04-21",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/ea97d08e54d0324b194b34a3a798cd78",
+    "path": "./assets/sets/tk-sm-r/symbol-reviewed.png",
+    "sha256": "d1105ed7b10b0a11f2c0ba01f997c2af24ec6efdac80860fc71adda20db00387",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/sm-trainer-kit-alolan-raichu"
+ },
+ "sm1": {
+  "name": "Sun & Moon",
+  "releaseDate": "2017-02-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/sm1/symbol.webp",
+    "path": "./assets/sets/sm1/symbol-reviewed.webp",
+    "sha256": "035f706d9765465888a358dfd500dbf02554311af30257a66daa9f80f57d7f61",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "smp": {
+  "name": "SM Black Star Promos",
+  "releaseDate": "2017-02-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/sm/smp/symbol.webp",
+    "path": "./assets/sets/smp/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/smp"
+ },
+ "xy12": {
+  "name": "Evolutions",
+  "releaseDate": "2016-11-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy12/symbol.webp",
+    "path": "./assets/sets/xy12/symbol-reviewed.webp",
+    "sha256": "7bd99fa7eace7677104549a5e42ae6ff7aac02195ce72c36c0c7a20786fc585e",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2016xy": {
+  "name": "McDonald's Collection 2016",
+  "releaseDate": "2016-08-19",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd16-symbol/symbol",
+    "path": "./assets/sets/2016xy/symbol-reviewed.png",
+    "sha256": "7859f7a040788df17da783d0db81f710d37e910595014454f6947e8598f08355",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "previousDate": "2016-08-20",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy11": {
+  "name": "Steam Siege",
+  "releaseDate": "2016-08-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy11/symbol.webp",
+    "path": "./assets/sets/xy11/symbol-reviewed.webp",
+    "sha256": "652eb8a72e2d5fd4b33b0df40128c59b991f65ea97d4a93755f6b1d3ad0741a6",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy10": {
+  "name": "Fates Collide",
+  "releaseDate": "2016-05-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy10/symbol.webp",
+    "path": "./assets/sets/xy10/symbol-reviewed.webp",
+    "sha256": "2597b0f5e243d680615c57c23484fe467b89774919fe98aa4bee909e81f0a34d",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-xy-su": {
+  "name": "XY trainer Kit (Suicune)",
+  "releaseDate": "2016-04-27",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/cfbb6c53921e29e62bee7464ed899183",
+    "path": "./assets/sets/tk-xy-su/symbol-reviewed.png",
+    "sha256": "c4b2d7d13fa69d93d6edae536d75465fed2a999774716e41d13d07e6ed37ce75",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-suicune"
+ },
+ "tk-xy-p": {
+  "name": "XY trainer Kit (Pikachu Libre)",
+  "releaseDate": "2016-04-27",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/2557c9a3f0ef24849a30b10c85c28a44",
+    "path": "./assets/sets/tk-xy-p/symbol-reviewed.png",
+    "sha256": "3dcf484478ab04e0bea4e4bc04c5c8278ccebcb140d9ead7f2036fcafe1b8ebc",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-pikachu-libre"
+ },
+ "g1": {
+  "name": "Generations",
+  "releaseDate": "2016-02-22",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/generations-th.png",
+    "path": "./assets/sets/g1/symbol-reviewed.png",
+    "sha256": "ea63551fe03da993fc8736403deac8c16def822f62d8cacc6b8eebc230cbd042",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy9": {
+  "name": "BREAKpoint",
+  "releaseDate": "2016-02-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy9/symbol.webp",
+    "path": "./assets/sets/xy9/symbol-reviewed.webp",
+    "sha256": "82e99b24f4bf6b03a7df6d02f5a2774dc3caba25b8e793b0605ca84ddb4aa119",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2015xy": {
+  "name": "McDonald's Collection 2015",
+  "releaseDate": "2015-11-27",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd15-symbol/symbol",
+    "path": "./assets/sets/2015xy/symbol-reviewed.png",
+    "sha256": "964ffaa2eda8a04f5845ce136f02498b9e42da0098d5d47a591b9bd79f193fd2",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/2015xy",
+  "precision": "regional"
+ },
+ "xy8": {
+  "name": "BREAKthrough",
+  "releaseDate": "2015-11-04",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/breakthrough-th.png",
+    "path": "./assets/sets/xy8/symbol-reviewed.png",
+    "sha256": "18e308a3b3a19ca16c17eb77473a22b9cdfaf7fa86fb05949e65a071adc13b3a",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy7": {
+  "name": "Ancient Origins",
+  "releaseDate": "2015-08-12",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy7/symbol.webp",
+    "path": "./assets/sets/xy7/symbol-reviewed.webp",
+    "sha256": "e079968441c621cbd2d983d459fb537ad7aafe4ba98d122bca3ffbd79b670818",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy6": {
+  "name": "Roaring Skies",
+  "releaseDate": "2015-05-06",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy6/symbol.webp",
+    "path": "./assets/sets/xy6/symbol-reviewed.webp",
+    "sha256": "90f55cc9c0636fadb7aebe14b180fefc013a2be1e359b50c3b57c0b12f5d5788",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-xy-latio": {
+  "name": "XY trainer Kit (Latios)",
+  "releaseDate": "2015-04-29",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/9caf9564dd40660f4c54baecce0ae9b2",
+    "path": "./assets/sets/tk-xy-latio/symbol-reviewed.png",
+    "sha256": "e59b28a82340018e7c8ddeff56a65ca213b5d63dc976f6a3e1ddc18d29557323",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-latios"
+ },
+ "tk-xy-latia": {
+  "name": "XY trainer Kit (Latias)",
+  "releaseDate": "2015-04-29",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/f275201368b15d59dbcbee636656de29",
+    "path": "./assets/sets/tk-xy-latia/symbol-reviewed.png",
+    "sha256": "18c33cfa78e5fefb7117ded236199c8e45513ea59d83ecc06dcd851f1147d2e0",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-latias"
+ },
+ "dc1": {
+  "name": "Double Crisis",
+  "releaseDate": "2015-03-25",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/dc1/symbol.webp",
+    "path": "./assets/sets/dc1/symbol-reviewed.webp",
+    "sha256": "f50ca571f200e3c09163aad26af4c426cd24daa895e594f054165223c230ec47",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy5": {
+  "name": "Primal Clash",
+  "releaseDate": "2015-02-04",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy5/symbol.webp",
+    "path": "./assets/sets/xy5/symbol-reviewed.webp",
+    "sha256": "e5bc5c5ca12b8626f94260850a769cc2f0e1267fcde6efdd5b21d4549faf89cb",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy4": {
+  "name": "Phantom Forces",
+  "releaseDate": "2014-11-05",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy4/symbol.webp",
+    "path": "./assets/sets/xy4/symbol-reviewed.webp",
+    "sha256": "8a1e649cebef124219e7309e7c45a014a111c14c76e9038f6408c9fbb85c11aa",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-xy-w": {
+  "name": "XY trainer Kit (Wigglytuff)",
+  "releaseDate": "2014-11-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/77cdfb5f33536720296997de6b504606",
+    "path": "./assets/sets/tk-xy-w/symbol-reviewed.png",
+    "sha256": "f05ea11d454281fcd12d78f96306c8ef167162c886e85f4ec26d6f85c7b17c4a",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-wigglytuff",
+  "precision": "month"
+ },
+ "tk-xy-b": {
+  "name": "XY trainer Kit (Bisharp)",
+  "releaseDate": "2014-11-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/0e4eef4c644f2ec1470d58534d9ff7f6",
+    "path": "./assets/sets/tk-xy-b/symbol-reviewed.png",
+    "sha256": "ded89deeb5c7acb9addad44cc04196d110aa38c423aeded9b02a0fed7aa09620",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-bisharp",
+  "precision": "month"
+ },
+ "xy3": {
+  "name": "Furious Fists",
+  "releaseDate": "2014-08-13",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy3/symbol.webp",
+    "path": "./assets/sets/xy3/symbol-reviewed.webp",
+    "sha256": "ece3ac2e09a602e5b78c19f6b75fe0197fc43c6e43a6a0e9e5cc37871dd6f3a2",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2014xy": {
+  "name": "McDonald's Collection 2014",
+  "releaseDate": "2014-05-23",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd14-symbol/symbol",
+    "path": "./assets/sets/2014xy/symbol-reviewed.png",
+    "sha256": "349af39f5a9bf5833603bf3cb3efe0668660ed03329884a968bd64e546ee537b",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy2": {
+  "name": "Flashfire",
+  "releaseDate": "2014-05-07",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy2/symbol.webp",
+    "path": "./assets/sets/xy2/symbol-reviewed.webp",
+    "sha256": "52cd2dc62decef73412cd7083fb37708b71e5c42208dabe29ba8b597d67ba6a7",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-xy-sy": {
+  "name": "XY trainer Kit (Sylveon)",
+  "releaseDate": "2014-03-12",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/314de0d0e10632ec1c81e1c1e74fcd6b",
+    "path": "./assets/sets/tk-xy-sy/symbol-reviewed.png",
+    "sha256": "991bc7e608d1842db34ea59157d801a032fce4b17ea4d1fc6338f29ceb7a21ff",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-sylveon"
+ },
+ "tk-xy-n": {
+  "name": "XY trainer Kit (Noivern)",
+  "releaseDate": "2014-03-12",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/41176046c74b235271c9e48d4190b812",
+    "path": "./assets/sets/tk-xy-n/symbol-reviewed.png",
+    "sha256": "63b01f9d84dafe7d3b16b0aa8d6b78ec8770e63e53b1d85d58345e43fc994cfd",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/xy-trainer-kit-noivern"
+ },
+ "xya": {
+  "name": "Yellow A Alternate",
+  "releaseDate": "2014-02-05",
+  "assets": {},
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/xya",
+  "precision": "collection",
+  "symbolStatus": "varies-by-card"
+ },
+ "xy1": {
+  "name": "XY",
+  "releaseDate": "2014-02-05",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/xy-th.png",
+    "path": "./assets/sets/xy1/symbol-reviewed.png",
+    "sha256": "0f48e8e1f08fc289eaff6f8b99fcf377509efcdf92a26f35d7f618daa400dc1f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xy0": {
+  "name": "Kalos Starter Set",
+  "releaseDate": "2013-11-08",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/xy/xy0/symbol.webp",
+    "path": "./assets/sets/xy0/symbol-reviewed.webp",
+    "sha256": "ce62ee3e33b6d6dcf47dc087dbd286fd29b300a6c01c6c1f1cf2d15c482d8bf3",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw11": {
+  "name": "Legendary Treasures",
+  "releaseDate": "2013-11-06",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw11/symbol.webp",
+    "path": "./assets/sets/bw11/symbol-reviewed.webp",
+    "sha256": "8a6d0a0f3cdf605a4058aaf891aff502e3e884bea421e5ed19e67a4674d912bb",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "xyp": {
+  "name": "XY Black Star Promos",
+  "releaseDate": "2013-10-12",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/xyp-symbol/symbol",
+    "path": "./assets/sets/xyp/symbol-reviewed.png",
+    "sha256": "1ab2a8e09a87a6719df943756ac4671851ba7ce9ec7790a55fb77734747b672d",
+    "width": 38,
+    "height": 34
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/xyp"
+ },
+ "bw10": {
+  "name": "Plasma Blast",
+  "releaseDate": "2013-08-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw10/symbol.webp",
+    "path": "./assets/sets/bw10/symbol-reviewed.webp",
+    "sha256": "33c34f4c797ead2493774edb9c8d52e725b55159dfa9947085349ceb5cc0be79",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw9": {
+  "name": "Plasma Freeze",
+  "releaseDate": "2013-05-08",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/plasmafreeze-th.png",
+    "path": "./assets/sets/bw9/symbol-reviewed.png",
+    "sha256": "9cdd95675e98fb4f6666b81d09c7533ab79206aa243a9b553a2dde2b4769754a",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw8": {
+  "name": "Plasma Storm",
+  "releaseDate": "2013-02-06",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw8/symbol.webp",
+    "path": "./assets/sets/bw8/symbol-reviewed.webp",
+    "sha256": "f248aa57c4525cb74b27bda22c52eab93f7e299a6815928b2e0f5b3d876e397f",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw7": {
+  "name": "Boundaries Crossed",
+  "releaseDate": "2012-11-07",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw7/symbol.webp",
+    "path": "./assets/sets/bw7/symbol-reviewed.webp",
+    "sha256": "63d8e8fdc155947b637f2e6cbfe9dba972f307ad2c7bebbdf00f0d1445d36347",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dv1": {
+  "name": "Dragon Vault",
+  "releaseDate": "2012-10-05",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/dv1/symbol.webp",
+    "path": "./assets/sets/dv1/symbol-reviewed.webp",
+    "sha256": "7ad483e43fd7d700e4dff7155b55d33b6d4d6256347eda4c97a52beeb4fc9e5e",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw6": {
+  "name": "Dragons Exalted",
+  "releaseDate": "2012-08-15",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw6/symbol.webp",
+    "path": "./assets/sets/bw6/symbol-reviewed.webp",
+    "sha256": "c1dab7b115e0bd0adca711fcce121dd01f948c970eb11576cd88298d60f10de8",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2012bw": {
+  "name": "McDonald's Collection 2012",
+  "releaseDate": "2012-06-15",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd12-symbol/symbol",
+    "path": "./assets/sets/2012bw/symbol-reviewed.png",
+    "sha256": "0fbce30b7bd801ea232a12b05dab1cd9bcb67e4e03384989781627a5bcd5d268",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw5": {
+  "name": "Dark Explorers",
+  "releaseDate": "2012-05-09",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/darkexplorers-th.png",
+    "path": "./assets/sets/bw5/symbol-reviewed.png",
+    "sha256": "ae9e258eb09a9621f84ed486da06ce90441d254c2f899573e6d735b9c82761d1",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw4": {
+  "name": "Next Destinies",
+  "releaseDate": "2012-02-08",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw4/symbol.webp",
+    "path": "./assets/sets/bw4/symbol-reviewed.webp",
+    "sha256": "deb3f2a713b26ec82557c109827cf7629362824a5aab1d95c21705f404e4ec33",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bw3": {
+  "name": "Noble Victories",
+  "releaseDate": "2011-11-16",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw3/symbol.webp",
+    "path": "./assets/sets/bw3/symbol-reviewed.webp",
+    "sha256": "9338c4b629695bf074bf30d109f3b46e5d072db6cf07c5670e66a0d243fc6070",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-bw-z": {
+  "name": "BW trainer Kit (Zoroark)",
+  "releaseDate": "2011-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/4cc215c01a42ff200771526881d7677d",
+    "path": "./assets/sets/tk-bw-z/symbol-reviewed.png",
+    "sha256": "86a0642e17ac9278b0e120125e483b3b57c22155a7bdecad56460a7b7f82c0c4",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/bw-trainer-kit-zoroark",
+  "precision": "month"
+ },
+ "tk-bw-e": {
+  "name": "BW trainer Kit (Excadrill)",
+  "releaseDate": "2011-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/6a47cd22c88dfe495ff5c509f626e013",
+    "path": "./assets/sets/tk-bw-e/symbol-reviewed.png",
+    "sha256": "a21bff384ec549b0244c78ea213ac231f07a63af350b66d8cd44df574db756e5",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/bw-trainer-kit-excadrill",
+  "precision": "month"
+ },
+ "bw2": {
+  "name": "Emerging Powers",
+  "releaseDate": "2011-08-31",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/emergingpowers-th.png",
+    "path": "./assets/sets/bw2/symbol-reviewed.png",
+    "sha256": "1cc7cc969168613ef0054c7088ee3eed0a699c4c561909858d1790715330d3fb",
+    "width": 19,
+    "height": 19
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "2011bw": {
+  "name": "McDonald's Collection 2011",
+  "releaseDate": "2011-06-17",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/mcd11-symbol/symbol",
+    "path": "./assets/sets/2011bw/symbol-reviewed.png",
+    "sha256": "13eccec3a10e4a9be799d01c701cca256dfe421aa7a2bb09bf0e2417f17ac56f",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bwp": {
+  "name": "BW Black Star Promos",
+  "releaseDate": "2011-04-26",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bwp/symbol.webp",
+    "path": "./assets/sets/bwp/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/bwp"
+ },
+ "bw1": {
+  "name": "Black & White",
+  "releaseDate": "2011-04-25",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/bw/bw1/symbol.webp",
+    "path": "./assets/sets/bw1/symbol-reviewed.webp",
+    "sha256": "d2623a33edd94624d2be8836c012cf139c3bd2d4e20c97e329f6e349554b154e",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "col1": {
+  "name": "Call of Legends",
+  "releaseDate": "2011-02-09",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/calloflegends-th.png",
+    "path": "./assets/sets/col1/symbol-reviewed.png",
+    "sha256": "4f807db56e793746983f610b1309869360d960f482017ef3ca31b62e3476d485",
+    "width": 38,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/col1"
+ },
+ "hgss4": {
+  "name": "Triumphant",
+  "releaseDate": "2010-11-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/hgss/hgss4/symbol.webp",
+    "path": "./assets/sets/hgss4/symbol-reviewed.webp",
+    "sha256": "77a37181e0a8da36b44869b5604657e770fb55b640414a89874c5abdbb03120c",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "hgss3": {
+  "name": "Undaunted",
+  "releaseDate": "2010-08-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/hgss/hgss3/symbol.webp",
+    "path": "./assets/sets/hgss3/symbol-reviewed.webp",
+    "sha256": "7b2c632ddd26222187d255e3b7e5fce00f76ecbad77491a8eee42b51ffcf9efb",
+    "width": 455,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "hgss2": {
+  "name": "Unleashed",
+  "releaseDate": "2010-05-12",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/hgss/hgss2/symbol.webp",
+    "path": "./assets/sets/hgss2/symbol-reviewed.webp",
+    "sha256": "f448464894ef13ae74c1b2690902a20ed62cc812be509741042d9c66103d876a",
+    "width": 500,
+    "height": 464
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "tk-hs-r": {
+  "name": "HS trainer Kit (Raichu)",
+  "releaseDate": "2010-05-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/7e13ff6c0ea18f13c4904a9b124a7ebf",
+    "path": "./assets/sets/tk-hs-r/symbol-reviewed.png",
+    "sha256": "1bcd01520e37aa65b770beef16c8231ffe749ce2274e5561a0a80313a3b666c0",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/hs-trainer-kit-raichu",
+  "precision": "month"
+ },
+ "tk-hs-g": {
+  "name": "HS trainer Kit (Gyarados)",
+  "releaseDate": "2010-05-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/f8b1693cf60dd9f577b908ebe7c7a795",
+    "path": "./assets/sets/tk-hs-g/symbol-reviewed.png",
+    "sha256": "e6482da1b7d178d8c7ab7f8165ef28328b51d048fbc2d5f385f1d65556c7a1f4",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/hs-trainer-kit-gyarados",
+  "precision": "month"
+ },
+ "hgssp": {
+  "name": "HGSS Black Star Promos",
+  "releaseDate": "2010-02-11",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/hgss/hgssp/symbol.webp",
+    "path": "./assets/sets/hgssp/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/hgssp"
+ },
+ "hgss1": {
+  "name": "HeartGold SoulSilver",
+  "releaseDate": "2010-02-10",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/hgss/hgss1/symbol.webp",
+    "path": "./assets/sets/hgss1/symbol-reviewed.webp",
+    "sha256": "d216c6a32bf6c03c6185374fbff1231035db7b0cda7c4f601ae78c49d786410e",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ru1": {
+  "name": "Pokémon Rumble",
+  "releaseDate": "2009-12-02",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pl/ru1/symbol.webp",
+    "path": "./assets/sets/ru1/symbol-reviewed.webp",
+    "sha256": "e91f9ddefe2c614629e8fbe4569c14074c591fc6501fccafd988e7f280529e78",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/ru1"
+ },
+ "pl4": {
+  "name": "Arceus",
+  "releaseDate": "2009-11-04",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/arceus-th.png",
+    "path": "./assets/sets/pl4/symbol-reviewed.png",
+    "sha256": "aa29504aa9dceb454c9815fdf6ce4d0f48ded016ca41f97227151f36fdbb0502",
+    "width": 37,
+    "height": 37
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pl3": {
+  "name": "Supreme Victors",
+  "releaseDate": "2009-08-19",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pl/pl3/symbol.webp",
+    "path": "./assets/sets/pl3/symbol-reviewed.webp",
+    "sha256": "631c7df5fa0ed33bf7ba40dfa215e012eafbc395f6cb8f3e9741b5adb733e8c2",
+    "width": 500,
+    "height": 465
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pl2": {
+  "name": "Rising Rivals",
+  "releaseDate": "2009-05-16",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/risingrivals-th.png",
+    "path": "./assets/sets/pl2/symbol-reviewed.png",
+    "sha256": "e5fe0f357e07715198026b41153d5c6da732f061b3ee6c01ec8bc0f00d0ae0c7",
+    "width": 37,
+    "height": 37
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop9": {
+  "name": "POP Series 9",
+  "releaseDate": "2009-03-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop9/symbol.webp",
+    "path": "./assets/sets/pop9/symbol-reviewed.webp",
+    "sha256": "5268640eecf469ec5c15e514bc97ebecad8a2b497b0edd8488c067f910a11327",
+    "width": 500,
+    "height": 306
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop9"
+ },
+ "pl1": {
+  "name": "Platinum",
+  "releaseDate": "2009-02-11",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/platinum-th.png",
+    "path": "./assets/sets/pl1/symbol-reviewed.png",
+    "sha256": "dba650cbc1034f5fe5dc7d83c690eb9f426900a9537a89c92c0ead867a25695e",
+    "width": 37,
+    "height": 37
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dp7": {
+  "name": "Stormfront",
+  "releaseDate": "2008-11-05",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dp7/symbol.webp",
+    "path": "./assets/sets/dp7/symbol-reviewed.webp",
+    "sha256": "e3637c3463b5a47e98056c5cc0ffcf99613c0b0d47b3f4bf39b070f247f7e657",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "previousDate": "2008-11-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop8": {
+  "name": "POP Series 8",
+  "releaseDate": "2008-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop8/symbol.webp",
+    "path": "./assets/sets/pop8/symbol-reviewed.webp",
+    "sha256": "1747bf2fd0dfe4e322bea76898a67cd3d34e27be24a943e448c1eb076d2e61a8",
+    "width": 500,
+    "height": 304
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop8"
+ },
+ "dp6": {
+  "name": "Legends Awakened",
+  "releaseDate": "2008-08-20",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/legendsawakened-th.png",
+    "path": "./assets/sets/dp6/symbol-reviewed.png",
+    "sha256": "f98a8a22ac6cee1e9365d75d70d225cb4e6e8b759459086985ae08b86b472438",
+    "width": 37,
+    "height": 33
+   }
+  },
+  "previousDate": "2008-08-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dp5": {
+  "name": "Majestic Dawn",
+  "releaseDate": "2008-05-21",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dp5/symbol.webp",
+    "path": "./assets/sets/dp5/symbol-reviewed.webp",
+    "sha256": "62f8f21d572fb8748827a969e4a701905572b0bafa987e6bf63ec435295db2c0",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "previousDate": "2008-05-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop7": {
+  "name": "POP Series 7",
+  "releaseDate": "2008-03-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop7/symbol.webp",
+    "path": "./assets/sets/pop7/symbol-reviewed.webp",
+    "sha256": "9a77bbf74eddbb39012703564cd5ced55e01ea4b59f16fc49c7183bef318ee2e",
+    "width": 500,
+    "height": 315
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop7"
+ },
+ "dp4": {
+  "name": "Great Encounters",
+  "releaseDate": "2008-02-13",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dp4/symbol.webp",
+    "path": "./assets/sets/dp4/symbol-reviewed.webp",
+    "sha256": "e2d43ed7d79874c5c366ddfe855b4a2f7725f299fa1cafe9a6c0b3e062eaad75",
+    "width": 500,
+    "height": 433
+   }
+  },
+  "previousDate": "2008-02-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dp3": {
+  "name": "Secret Wonders",
+  "releaseDate": "2007-11-07",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dp3/symbol.webp",
+    "path": "./assets/sets/dp3/symbol-reviewed.webp",
+    "sha256": "8e57c50dad6c7ee2a298f0c8bebd6cd6ff46cee826e6ec2361162ae540d384f3",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "previousDate": "2007-11-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop6": {
+  "name": "POP Series 6",
+  "releaseDate": "2007-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop6/symbol.webp",
+    "path": "./assets/sets/pop6/symbol-reviewed.webp",
+    "sha256": "8775fba01dfae2fb94070fe0ef5467334f02a1757ad829397bdcc8d2a3f65d4a",
+    "width": 500,
+    "height": 304
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop6"
+ },
+ "tk-dp-m": {
+  "name": "DP trainer Kit (Manaphy)",
+  "releaseDate": "2007-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/d3a1602c69974290be14c9a278cc8bcc",
+    "path": "./assets/sets/tk-dp-m/symbol-reviewed.png",
+    "sha256": "4ab46581903267d7fbca85319fcf872a415d340ea000afe88563e563d088c043",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/dp-trainer-kit-manaphy",
+  "precision": "month"
+ },
+ "tk-dp-l": {
+  "name": "DP trainer Kit (Lucario)",
+  "releaseDate": "2007-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/9ec43fcced839413611286edd808446d",
+    "path": "./assets/sets/tk-dp-l/symbol-reviewed.png",
+    "sha256": "7c772dd46787136685142962556aca922e782e249892313de33168d4a85c3958",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/dp-trainer-kit-lucario",
+  "precision": "month"
+ },
+ "dp2": {
+  "name": "Mysterious Treasures",
+  "releaseDate": "2007-08-22",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/mysterioustreasures-th.png",
+    "path": "./assets/sets/dp2/symbol-reviewed.png",
+    "sha256": "aaa2e8fa50d327d9959762dc5c291cc6cdc5ced8356a420916c4337b35492550",
+    "width": 37,
+    "height": 37
+   }
+  },
+  "previousDate": "2007-08-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dp1": {
+  "name": "Diamond & Pearl",
+  "releaseDate": "2007-05-23",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dp1/symbol.webp",
+    "path": "./assets/sets/dp1/symbol-reviewed.webp",
+    "sha256": "f5e92206242c15fd736192e2d908003f566ef1ee5379e501d14024b76e505a80",
+    "width": 500,
+    "height": 476
+   }
+  },
+  "previousDate": "2007-05-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "dpp": {
+  "name": "DP Black Star Promos",
+  "releaseDate": "2007-05-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/dp/dpp/symbol.webp",
+    "path": "./assets/sets/dpp/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/dpp"
+ },
+ "pop5": {
+  "name": "POP Series 5",
+  "releaseDate": "2007-03-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop5/symbol.webp",
+    "path": "./assets/sets/pop5/symbol-reviewed.webp",
+    "sha256": "da8d231a96f6f58a00bd079d64ae62320509107610152ba02105fb46ad9cee9e",
+    "width": 500,
+    "height": 323
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop5"
+ },
+ "ex16": {
+  "name": "Power Keepers",
+  "releaseDate": "2007-02-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex16/symbol.webp",
+    "path": "./assets/sets/ex16/symbol-reviewed.webp",
+    "sha256": "1a5fc8261401deccb5f2e94849b7a83c86749342301c81255f231575987e695f",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "previousDate": "2007-02-17",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex15": {
+  "name": "Dragon Frontiers",
+  "releaseDate": "2006-11-08",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex15/symbol.webp",
+    "path": "./assets/sets/ex15/symbol-reviewed.webp",
+    "sha256": "05da484fa791776601c26bee5ef652fc9d382cd8991b6cb8f82c782b6139243d",
+    "width": 500,
+    "height": 465
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex14": {
+  "name": "Crystal Guardians",
+  "releaseDate": "2006-08-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex14/symbol.webp",
+    "path": "./assets/sets/ex14/symbol-reviewed.webp",
+    "sha256": "baac54a15475b8ecb2c792bd11d5737ec6f9bb8afdb842f22ce18da49e9e59f6",
+    "width": 295,
+    "height": 501
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop4": {
+  "name": "POP Series 4",
+  "releaseDate": "2006-08-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop4/symbol.webp",
+    "path": "./assets/sets/pop4/symbol-reviewed.webp",
+    "sha256": "08d60bf3eb94bd9d230efc15559d0c732aeb7c6e056c9cf2a5edb6696b410e6f",
+    "width": 500,
+    "height": 305
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop4"
+ },
+ "ex13": {
+  "name": "Holon Phantoms",
+  "releaseDate": "2006-05-03",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex13/symbol.webp",
+    "path": "./assets/sets/ex13/symbol-reviewed.webp",
+    "sha256": "7b6c0fcd023af915cc0754f683b37684fa50ad5d8c39cee7640179fde42579f2",
+    "width": 500,
+    "height": 454
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop3": {
+  "name": "POP Series 3",
+  "releaseDate": "2006-04-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop3/symbol.webp",
+    "path": "./assets/sets/pop3/symbol-reviewed.webp",
+    "sha256": "98263251fb9721de1a3c49cef788726780954e57367a19e7449e8ec4e54153b6",
+    "width": 50,
+    "height": 32
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop3"
+ },
+ "tk-ex-p": {
+  "name": "EX trainer Kit 2 (Plusle)",
+  "releaseDate": "2006-03-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/283f143b717030b5ca5b20fc21ddc3cf",
+    "path": "./assets/sets/tk-ex-p/symbol-reviewed.png",
+    "sha256": "d592ece326ca78085c0c5ca3a0261edc91955d06a12d2a0299b2b59f7c47d91e",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/ex-trainer-kit-2-plusle",
+  "precision": "month"
+ },
+ "tk-ex-m": {
+  "name": "EX trainer Kit 2 (Minun)",
+  "releaseDate": "2006-03-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/8a98493fc06c1cbf7d191e7df1aaff9d",
+    "path": "./assets/sets/tk-ex-m/symbol-reviewed.png",
+    "sha256": "71cecabc3f0a0509b1cdb4e97a17f48a42575eacbd3783de908016ef72b39b31",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "dateSource": "https://pennysleeve.app/sets/english/ex-trainer-kit-2-minun",
+  "precision": "month"
+ },
+ "ex12": {
+  "name": "Legend Maker",
+  "releaseDate": "2006-02-13",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex12/symbol.webp",
+    "path": "./assets/sets/ex12/symbol-reviewed.webp",
+    "sha256": "291926597282b24013766aec1156460897b4e89b925baebfde8542d26a5eb17c",
+    "width": 464,
+    "height": 500
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex11": {
+  "name": "Delta Species",
+  "releaseDate": "2005-10-31",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex11/symbol.webp",
+    "path": "./assets/sets/ex11/symbol-reviewed.webp",
+    "sha256": "2c9d39ba510843a6fe358a12f9e1a123bbc7c570abedc4a7bba4598d4fa1d2a5",
+    "width": 500,
+    "height": 426
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "exu": {
+  "name": "Unseen Forces Unown Collection",
+  "releaseDate": "2005-08-22",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex10/symbol.webp",
+    "path": "./assets/sets/exu/symbol-reviewed.webp",
+    "sha256": "658becea3d71619927240324d45aecf1c0f39274f8de227c1f52567417036fd9",
+    "width": 500,
+    "height": 444
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/exu"
+ },
+ "ex10": {
+  "name": "Unseen Forces",
+  "releaseDate": "2005-08-22",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex10/symbol.webp",
+    "path": "./assets/sets/ex10/symbol-reviewed.webp",
+    "sha256": "658becea3d71619927240324d45aecf1c0f39274f8de227c1f52567417036fd9",
+    "width": 500,
+    "height": 444
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop2": {
+  "name": "POP Series 2",
+  "releaseDate": "2005-08-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop2/symbol.webp",
+    "path": "./assets/sets/pop2/symbol-reviewed.webp",
+    "sha256": "331863792980eb1f057691c26e92ee666d1a62180c96a57c1171f861559db473",
+    "width": 50,
+    "height": 32
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop2"
+ },
+ "ex9": {
+  "name": "Emerald",
+  "releaseDate": "2005-05-09",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex9/symbol.webp",
+    "path": "./assets/sets/ex9/symbol-reviewed.webp",
+    "sha256": "432659ee4b98805bdfc6948d1b69e2a882715124554358128de6606d5d5c4c88",
+    "width": 500,
+    "height": 378
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex8": {
+  "name": "Deoxys",
+  "releaseDate": "2005-02-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex8/symbol.webp",
+    "path": "./assets/sets/ex8/symbol-reviewed.webp",
+    "sha256": "fbba8fe98729eadec750201899a1b83be603907aa1c39f1d821069cc07789360",
+    "width": 500,
+    "height": 500
+   }
+  },
+  "previousDate": "2005-02-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex7": {
+  "name": "Team Rocket Returns",
+  "releaseDate": "2004-11-08",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex7/symbol.webp",
+    "path": "./assets/sets/ex7/symbol-reviewed.webp",
+    "sha256": "513ae68dc0e41fa97404d34d2673e5010cfb3db0a31d2a762271f92f99c0a097",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "previousDate": "2004-11-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "pop1": {
+  "name": "POP Series 1",
+  "releaseDate": "2004-09-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/pop/pop1/symbol.webp",
+    "path": "./assets/sets/pop1/symbol-reviewed.webp",
+    "sha256": "b796b41009f47f79db842da71aae50a2bd86da07d0caa42244a3e2f6c0a7f39e",
+    "width": 50,
+    "height": 33
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/pop1"
+ },
+ "ex6": {
+  "name": "FireRed & LeafGreen",
+  "releaseDate": "2004-08-30",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex6/symbol.webp",
+    "path": "./assets/sets/ex6/symbol-reviewed.webp",
+    "sha256": "1e4009e77d4d39696ab7abca090368797d245c20f0c40a14ba3352f7f16a250a",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "previousDate": "2004-09-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex5.5": {
+  "name": "Poké Card Creator Pack",
+  "releaseDate": "2004-07-01",
+  "assets": {
+   "logo": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex5.5/symbol.png",
+    "path": "./assets/sets/ex5.5/symbol-reviewed.png",
+    "sha256": "537899489b8fb59acaa2e5b4ba4c8e1a9527c360b2e6c0cb62f10e6604816baf",
+    "width": 270,
+    "height": 194
+   },
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex5.5/symbol.png",
+    "path": "./assets/sets/ex5.5/symbol-reviewed.png",
+    "sha256": "537899489b8fb59acaa2e5b4ba4c8e1a9527c360b2e6c0cb62f10e6604816baf",
+    "width": 270,
+    "height": 194
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/ex5.5",
+  "precision": "month",
+  "logoKind": "set-mark"
+ },
+ "tk-ex-latio": {
+  "name": "EX trainer Kit (Latios)",
+  "releaseDate": "2004-06-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/b3810690ba944579bdec59057be55613",
+    "path": "./assets/sets/tk-ex-latio/symbol-reviewed.png",
+    "sha256": "5edef7d7a646a4f2c622a0107a04fe93b07d014b23a71deb6dc1cb4c4b76ba26",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "previousDate": "2004-07-01",
+  "dateSource": "https://pennysleeve.app/sets/english/ex-trainer-kit-latios",
+  "precision": "month"
+ },
+ "tk-ex-latia": {
+  "name": "EX trainer Kit (Latias)",
+  "releaseDate": "2004-06-01",
+  "assets": {
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/2b07862dd16b3b7d9e6d39683aa60324",
+    "path": "./assets/sets/tk-ex-latia/symbol-reviewed.png",
+    "sha256": "e2ab3a76d75ab0b21da4b18b4205511a2d6ccd255ca212bd7cfc841198d89a14",
+    "width": 140,
+    "height": 140,
+    "conversion": "SVG to PNG, 140px"
+   }
+  },
+  "previousDate": "2004-07-01",
+  "dateSource": "https://pennysleeve.app/sets/english/ex-trainer-kit-latias",
+  "precision": "month"
+ },
+ "ex5": {
+  "name": "Hidden Legends",
+  "releaseDate": "2004-06-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex5/symbol.webp",
+    "path": "./assets/sets/ex5/symbol-reviewed.webp",
+    "sha256": "e5aaafde8c2d0c58f0338e32783337e551bef0de415fe36f34601352a9887c48",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "previousDate": "2004-06-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex4": {
+  "name": "Team Magma vs Team Aqua",
+  "releaseDate": "2004-03-15",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex4/symbol.webp",
+    "path": "./assets/sets/ex4/symbol-reviewed.webp",
+    "sha256": "d30f667fe10d6b903d201fbc5ad691685b5839636b46a4bc1a49ff1ff09ac187",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "previousDate": "2004-03-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex3": {
+  "name": "Dragon",
+  "releaseDate": "2003-11-24",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex3/symbol.webp",
+    "path": "./assets/sets/ex3/symbol-reviewed.webp",
+    "sha256": "d692621e583d1209c4bfbba0cbbc11c72558894edb69798080fc5409cdef8995",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "np": {
+  "name": "Nintendo Black Star Promos",
+  "releaseDate": "2003-10-01",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/np-symbol/symbol",
+    "path": "./assets/sets/np/symbol-reviewed.png",
+    "sha256": "1ab2a8e09a87a6719df943756ac4671851ba7ce9ec7790a55fb77734747b672d",
+    "width": 38,
+    "height": 34
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/np"
+ },
+ "ex2": {
+  "name": "Sandstorm",
+  "releaseDate": "2003-09-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex2/symbol.webp",
+    "path": "./assets/sets/ex2/symbol-reviewed.webp",
+    "sha256": "77d04a4a1b2d838314aff87e854fde69c7d01a97ae6596aa179f10b388c33062",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ex1": {
+  "name": "Ruby & Sapphire",
+  "releaseDate": "2003-07-18",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ex/ex1/symbol.webp",
+    "path": "./assets/sets/ex1/symbol-reviewed.webp",
+    "sha256": "ebe9e50d6d746474bcf5422a418a3a9da1af96bfe11edfe7c07ebe2bfda604d8",
+    "width": 75,
+    "height": 75
+   }
+  },
+  "previousDate": "2003-07-01",
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ecard3": {
+  "name": "Skyridge",
+  "releaseDate": "2003-05-12",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ecard/ecard3/symbol.webp",
+    "path": "./assets/sets/ecard3/symbol-reviewed.webp",
+    "sha256": "baa4ef9adbb040b8d6f9459f425b589f27dc818093f853657f9cca10d589c5c2",
+    "width": 75,
+    "height": 58
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "ecard2": {
+  "name": "Aquapolis",
+  "releaseDate": "2003-01-15",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ecard/ecard2/symbol.webp",
+    "path": "./assets/sets/ecard2/symbol-reviewed.webp",
+    "sha256": "e79bb3e5caf601bd14e8e5cb1da60d86860474356cf87f13986dbdeab973dfaf",
+    "width": 50,
+    "height": 63
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "bog": {
+  "name": "Best of game",
+  "releaseDate": "2002-12-01",
+  "assets": {
+   "symbol": {
+    "source": "https://images.scrydex.com/pokemon/bp-symbol/symbol",
+    "path": "./assets/sets/bog/symbol-reviewed.png",
+    "sha256": "92afd146849fbfc6440369a4c781db4b8e24fd0594830a688c43b46a8ab5d8ce",
+    "width": 36,
+    "height": 38
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/bog",
+  "precision": "month"
+ },
+ "ecard1": {
+  "name": "Expedition Base Set",
+  "releaseDate": "2002-09-15",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/ecard/ecard1/symbol.webp",
+    "path": "./assets/sets/ecard1/symbol-reviewed.webp",
+    "sha256": "8ff5cabbf98560ae2e9fe09b3a06277732bd5fca5572436195220269cac82b43",
+    "width": 50,
+    "height": 50
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "lc": {
+  "name": "Legendary Collection",
+  "releaseDate": "2002-05-24",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/lc/lc/symbol.webp",
+    "path": "./assets/sets/lc/symbol-reviewed.webp",
+    "sha256": "1c7b5aae2fe720618e197038725b6e1ab27092b6b1e1d0895a743511e11019a0",
+    "width": 28,
+    "height": 50
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "neo4": {
+  "name": "Neo Destiny",
+  "releaseDate": "2002-02-28",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/neo/neo4/symbol.webp",
+    "path": "./assets/sets/neo4/symbol-reviewed.webp",
+    "sha256": "61fd6bd0421c2e3905907793a18fe229632bda18b31a9a319bca635cb36a0830",
+    "width": 75,
+    "height": 52
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "neo3": {
+  "name": "Neo Revelation",
+  "releaseDate": "2001-09-21",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/neo/neo3/symbol.webp",
+    "path": "./assets/sets/neo3/symbol-reviewed.webp",
+    "sha256": "189b662f68ee1b4d1aebbf3591622740025074e1b3822d3c8c6b9ddd4c133811",
+    "width": 159,
+    "height": 103
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "si1": {
+  "name": "Southern Islands",
+  "releaseDate": "2001-07-31",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/neo/si1/symbol.webp",
+    "path": "./assets/sets/si1/symbol-reviewed.webp",
+    "sha256": "3254c686f305cc5f7d52ae48f18be40d14f4328dba86e02da74019c960733979",
+    "width": 132,
+    "height": 102
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/si1"
+ },
+ "neo2": {
+  "name": "Neo Discovery",
+  "releaseDate": "2001-06-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/neo/neo2/symbol.webp",
+    "path": "./assets/sets/neo2/symbol-reviewed.webp",
+    "sha256": "02da8c30b4cd4ce16069512d641b2fdca2c131fdd5bd375224254d759064f197",
+    "width": 121,
+    "height": 86
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "neo1": {
+  "name": "Neo Genesis",
+  "releaseDate": "2000-12-16",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/neo/neo1/symbol.webp",
+    "path": "./assets/sets/neo1/symbol-reviewed.webp",
+    "sha256": "66cc939f5bc10e267543be7d709b10e11defc80dbb6f08eebd9ed5d16a3e87b1",
+    "width": 109,
+    "height": 91
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "gym2": {
+  "name": "Gym Challenge",
+  "releaseDate": "2000-10-16",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/gym/gym2/symbol.webp",
+    "path": "./assets/sets/gym2/symbol-reviewed.webp",
+    "sha256": "37decc18c1f45b5cc4914f088862edadc600fe56aeb302ae96377b5684652f16",
+    "width": 184,
+    "height": 113
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "gym1": {
+  "name": "Gym Heroes",
+  "releaseDate": "2000-08-14",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/gym/gym1/symbol.webp",
+    "path": "./assets/sets/gym1/symbol-reviewed.webp",
+    "sha256": "77aa7f393169305633242d932d0769996669171987e0458ecb9c88584268e06d",
+    "width": 184,
+    "height": 112
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "base5": {
+  "name": "Team Rocket",
+  "releaseDate": "2000-04-24",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/teamrocket-th.png",
+    "path": "./assets/sets/base5/symbol-reviewed.png",
+    "sha256": "e55bbd334d4e80843b9fecc456ddf9268fbe5ae4704010b9e740eff6560523ef",
+    "width": 32,
+    "height": 26
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "base4": {
+  "name": "Base Set 2",
+  "releaseDate": "2000-02-24",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/base/base4/symbol.webp",
+    "path": "./assets/sets/base4/symbol-reviewed.webp",
+    "sha256": "139e4c8201955754787be16bcbe7f2633fac5bc295687852461806688ff0ea27",
+    "width": 91,
+    "height": 96
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "base3": {
+  "name": "Fossil",
+  "releaseDate": "1999-10-10",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/base/base3/symbol.webp",
+    "path": "./assets/sets/base3/symbol-reviewed.webp",
+    "sha256": "9f6cb638ea5ffb400c7cfae28ebf6671f85252b285a0cc8acc5b2b2940100ebf",
+    "width": 129,
+    "height": 101
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "basep": {
+  "name": "Wizards Black Star Promos",
+  "releaseDate": "1999-07-01",
+  "assets": {
+   "symbol": {
+    "source": "https://assets.tcgdex.net/univ/base/basep/symbol.webp",
+    "path": "./assets/sets/basep/symbol-reviewed.webp",
+    "sha256": "20311fd6d9e17ed9b40674fdfbaa35ec0a9715d489f4bd8d5a118b79f07d07e9",
+    "width": 514,
+    "height": 466
+   }
+  },
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/basep"
+ },
+ "base2": {
+  "name": "Jungle",
+  "releaseDate": "1999-06-16",
+  "assets": {
+   "symbol": {
+    "source": "https://www.serebii.net/card/logo/jungle-th.png",
+    "path": "./assets/sets/base2/symbol-reviewed.png",
+    "sha256": "ca88b42fca38e2a2073bf56d21b3389c64b10c132fa7ba7705a0d6327034dbe4",
+    "width": 32,
+    "height": 21
+   }
+  },
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions"
+ },
+ "base1": {
+  "name": "Base Set",
+  "releaseDate": "1999-01-09",
+  "assets": {},
+  "dateSource": "https://bulbapedia.bulbagarden.net/wiki/List_of_Pok%C3%A9mon_Trading_Card_Game_expansions",
+  "symbolStatus": "no-printed-symbol"
+ },
+ "miscp": {
+  "name": "Miscellaneous Promos",
+  "releaseDate": "1996-01-01",
+  "assets": {},
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/miscp",
+  "precision": "collection",
+  "symbolStatus": "varies-by-card"
+ },
+ "sp": {
+  "name": "Sample",
+  "releaseDate": "2002-08-01",
+  "assets": {},
+  "dateSource": "https://api.tcgdex.net/v2/en/sets/sp",
+  "precision": "month",
+  "logoKind": "no-separate-logo",
+  "symbolStatus": "sample-mark"
+ },
+ "C1": {
+  "name": "Dual Fusion",
+  "releaseDate": "2026-10-29",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/dualfusion.png",
+    "path": "./assets/sets/C1/logo-reviewed.png",
+    "sha256": "3194b56d516d1837118ccd411310c60187409fc56eb2e28298d212c7280b22ad",
+    "width": 300,
+    "height": 57
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/dualfusion-th.png",
+    "path": "./assets/sets/C1/symbol-reviewed.png",
+    "sha256": "8adb340684321d1b7b9b5f5c2ce9cb48ae0527d8ebfd03bbcdb1632d3f016a8c",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "P-C": {
+  "name": "Promo C",
+  "releaseDate": "2026-10-29",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/promo-c.png",
+    "path": "./assets/sets/P-C/logo-reviewed.png",
+    "sha256": "b61995288ed0aa751eef15479b05f6d09698813d26b9ad21fa9edb92373575c8",
+    "width": 196,
+    "height": 105
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/promo-c-th.png",
+    "path": "./assets/sets/P-C/symbol-reviewed.png",
+    "sha256": "cd6aca44bbc4cc5a39d05b63f094e06bb9a8e6099c9df61620512cc1c2e8e38e",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B4b": {
+  "name": "Deluxe Pack: Mega",
+  "releaseDate": "2026-09-30",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/deluxepackmega.png",
+    "path": "./assets/sets/B4b/logo-reviewed.png",
+    "sha256": "bdad61c9ef5dc4bc4e89709d762d7d4ba409e2ed02aee343fb14e725cdd0a227",
+    "width": 300,
+    "height": 137
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/deluxepackmega-th.png",
+    "path": "./assets/sets/B4b/symbol-reviewed.png",
+    "sha256": "b758f773dfd4e92861f14a39d8bbfa23340146743ac718397023a32809df8f63",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B4a": {
+  "name": "Team Rocket’s Ambition",
+  "releaseDate": "2026-08-27",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/teamrocket'sambition.png",
+    "path": "./assets/sets/B4a/logo-reviewed.png",
+    "sha256": "a43b7ef301c91f6d697faa6124651be57bce242bb6ce84adc23e80ff27e55381",
+    "width": 300,
+    "height": 88
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/teamrocket'sambition-th.png",
+    "path": "./assets/sets/B4a/symbol-reviewed.png",
+    "sha256": "3ef518499559d54b86ab3fb6a0d2a3f42175ad44d859d3c5aed1231723898f78",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B4": {
+  "name": "Ruler of the Skies",
+  "releaseDate": "2026-07-30",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/ruleroftheskies.png",
+    "path": "./assets/sets/B4/logo-reviewed.png",
+    "sha256": "7da25d43bb40ea0a6f843ccd1764f393af223781891771b33ca30fe09804e163",
+    "width": 241,
+    "height": 100
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/ruleroftheskies-th.png",
+    "path": "./assets/sets/B4/symbol-reviewed.png",
+    "sha256": "20595061dd43dfb72e05683c39e4735661ea0811d6005d11e2cdfe2bb1a3e0a6",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B3b": {
+  "name": "Everyday Wonders",
+  "releaseDate": "2026-06-30",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/everydaywonders.png",
+    "path": "./assets/sets/B3b/logo-reviewed.png",
+    "sha256": "ad09c844c0d9f9aedf49e3a9d3793ef6df8020efc78564554fb4e76fb06ebdf8",
+    "width": 238,
+    "height": 100
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/everydaywonders-th.png",
+    "path": "./assets/sets/B3b/symbol-reviewed.png",
+    "sha256": "dd8ca6fb7adcff98ce7c0a2031e61d3c534407c5ce949dcaaba74a2817acc354",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B3a": {
+  "name": "Paradox Drive",
+  "releaseDate": "2026-05-28",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/paradoxdrive.png",
+    "path": "./assets/sets/B3a/logo-reviewed.png",
+    "sha256": "73bad80e0e23291373ae64addba332e63fd1224af1a650af6b742023b3a57fd5",
+    "width": 300,
+    "height": 135
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/paradoxdrive-th.png",
+    "path": "./assets/sets/B3a/symbol-reviewed.png",
+    "sha256": "910f2cdd5791e602841e503185e9b4ade839908b25153fc95763510d3556fe3d",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B3": {
+  "name": "Pulsing Aura",
+  "releaseDate": "2026-04-28",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/pulsingaura.png",
+    "path": "./assets/sets/B3/logo-reviewed.png",
+    "sha256": "45aa2417a698d3b42ddcf899f1ef2b36c88aad42893f908f03cb16788644a5ee",
+    "width": 300,
+    "height": 55
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/pulsingaura-th.png",
+    "path": "./assets/sets/B3/symbol-reviewed.png",
+    "sha256": "fde970f9dbd401f3e9b5bd4f3ba4c5e8971ec1faff68f076b0cef0c4e0c4ffd5",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "B2b": {
+  "name": "Mega Shine",
+  "releaseDate": "2026-03-26",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/megashine.png",
+    "path": "./assets/sets/B2b/logo-reviewed.png",
+    "sha256": "7fe2b5f1aac22f53e7bbfddfd9bc65932da4446f145a8187e5e5692e91a64d66",
+    "width": 300,
+    "height": 88
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/megashine-th.png",
+    "path": "./assets/sets/B2b/symbol-reviewed.png",
+    "sha256": "f94a6e443572c18815caaa4c8c30885ced44c943a11df94a6d66b8b72ded7d13",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "P-B": {
+  "name": "Promo B",
+  "releaseDate": "2025-10-30",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/promo-b.png",
+    "path": "./assets/sets/P-B/logo-reviewed.png",
+    "sha256": "e808e556d35fa7a044370a45d2c23de31538ff659248f46509d481608c52d807",
+    "width": 197,
+    "height": 113
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/promo-b-th.png",
+    "path": "./assets/sets/P-B/symbol-reviewed.png",
+    "sha256": "10b85303bef6b737676cbf65d4b029119c673252268d21f3dbbb3b18a9ec319a",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "A4b": {
+  "name": "Deluxe Pack: ex",
+  "releaseDate": "2025-09-30",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/deluxepackex.png",
+    "path": "./assets/sets/A4b/logo-reviewed.png",
+    "sha256": "810a4c977aa518e5fff0ddbc727a6260519889cd99acb7937dcf438d46e81105",
+    "width": 300,
+    "height": 154
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/deluxepackex-th.png",
+    "path": "./assets/sets/A4b/symbol-reviewed.png",
+    "sha256": "7d38038501aee5aca2081a507b90157a9607969cb527f93b63874f48d038b5b1",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://pocket.untapped.gg/en/sets"
+ },
+ "SP1": {
+  "name": "First Partners",
+  "releaseDate": "2026-10-31",
+  "assets": {
+   "logo": {
+    "source": "https://www.serebii.net/tcgpocket/logo/firstpartners.png",
+    "path": "./assets/sets/SP1/logo-reviewed.png",
+    "sha256": "b656a198af3c2f1f7df5a9e6922f4d00dc462aaf2998dd68fff04a63fa4f80eb",
+    "width": 166,
+    "height": 97
+   },
+   "symbol": {
+    "source": "https://www.serebii.net/tcgpocket/logo/firstpartners-th.png",
+    "path": "./assets/sets/SP1/symbol-reviewed.png",
+    "sha256": "45060f26292e64882a1b842e94a9b01f00e5702a493f33069ecafa2412af9c80",
+    "width": 128,
+    "height": 50
+   }
+  },
+  "series": "Pokémon TCG Pocket",
+  "game": "pokemon-tcg-pocket",
+  "metadataOnly": true,
+  "dateSource": "https://www.serebii.net/tcgpocket/firstpartners/"
+ },
+ "M26": {
+  "name": "McDonald's Collection 2026",
+  "releaseDate": "2026-11-03",
+  "assets": {
+   "logo": {
+    "source": "https://img.cardcorpus.com/s1/480/93f3272f42bcdc77fe93b8637363c81b.avif",
+    "path": "./assets/sets/M26/logo-reviewed.avif",
+    "sha256": "7f792f0311a032957de1a5ab664cba0746792c10495ead7ab2b6d61b123ea8aa",
+    "width": 480,
+    "height": 377
+   },
+   "symbol": {
+    "source": "https://img.cardcorpus.com/m/bb10dddee1160009c168fb94a806f05b",
+    "path": "./assets/sets/M26/symbol-reviewed.webp",
+    "sha256": "bbb535db24ff6d71a57c65ec84b5af19488e77c25775af747af0653ba0702efa",
+    "width": 220,
+    "height": 128
+   }
+  },
+  "series": "McDonald's Collection",
+  "game": "pokemon-tcg",
+  "metadataOnly": true,
+  "dateSource": "https://pennysleeve.app/sets/english/mcdonald-s-collection-2026"
+ }
+}
