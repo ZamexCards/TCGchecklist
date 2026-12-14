@@ -295,6 +295,8 @@ def process_card(old,info,secondary,secondary_url,refresh=False,templates=None,i
 def exports(manifest):
  from reviewed_fields import apply
  apply(ROOT, write)
+ from reviewed_illustrators import apply as apply_illustrators
+ apply_illustrators(ROOT, write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
  for s in manifest['sets']:
   data=read(ROOT/'data/sets'/(s['id']+'.json'));cards=data['cards'];totals['sets']+=1

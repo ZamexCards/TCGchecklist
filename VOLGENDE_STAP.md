@@ -1,3 +1,3 @@
-# Hervatten bij stap 9 · illustratoren
+# Stap 9 · publicatiecontrole
 
-Lees [stap 8](docs/08-controle.md), PROJECT_STATUS.md en DATABASE_PROBLEMEN.md. Controleer eerst de actuele telling van data/research/batches.json (laatste stand 545 illustratorvragen, inclusief Sample). Onderzoek de illustrator-werkdelen per maximaal 25 kaarten. Houd niet-toepasselijke velden apart, gebruik scan of exact overeenkomende Engelse kaartbron. Bewaar handmatige correcties, verifieer index en export en werk de voortgang per deel bij. De 52 extra uitvoeringen uit stap 8 blijven bij stap 13.
+Alle 22 delen zijn onderzocht. Controleer de importregels in data/imports/step9.json tegen de openbare export en de werklijst. Verwacht 146 aangevulde records, 396 energiekaarten zonder gedrukte vermelding en 3 open vragen. Werk na verificatie de projectstatus bij voor stap 10.
