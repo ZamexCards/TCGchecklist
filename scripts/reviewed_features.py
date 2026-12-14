@@ -30,7 +30,10 @@ def reconcile(card, rule, root):
         elif source not in ('basic-energy-name', 'category'):
             raise ValueError('Unknown source: ' + cid)
     for key, value in values.items():
-        if card.get(key) not in (value, rule['before'][key]):
+        allowed = [value, rule['before'][key]]
+        if key in rule.get('intermediate', {}):
+            allowed.append(rule['intermediate'][key])
+        if card.get(key) not in allowed:
             raise ValueError('Conflicting feature: ' + cid + ' ' + key)
     for key, value in values.items():
         if value is None:

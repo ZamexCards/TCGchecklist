@@ -299,6 +299,7 @@ def exports(manifest):
  apply_illustrators(ROOT, write)
  from reviewed_texts import apply as apply_texts
  apply_texts(ROOT, write)
+ # Reconcile card features only after the numbered text and credit reviews.
  from reviewed_features import apply as apply_features
  apply_features(ROOT, write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
