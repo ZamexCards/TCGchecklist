@@ -1,0 +1,112 @@
+Werkdeel,Kaart-ID,Set,Nummer,Naam,Aanvallen,Vermogen,Spelregel,HP toegevoegd,Scan,SHA256
+metadata-card_text-001,30th-c-019,30th-c,019,Darkrai & Cresselia LEGEND,,,Put this card from your hand onto your Bench only with the other half of Darkrai & Cresselia LEGEND.,,assets/sets/30th-c/019.png,9db59416003c85fb02f2e5881461fe7f8d3af43ec4eeee11389e6e63d2e18bac
+metadata-card_text-001,sp-002,sp,002,Hoppip,Sleep Powder,,,40,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Hoppip_002_093.webp,0a50688c72828078a9ecae5b42f8f3f6112616708dc576b2c92277f9469f3d40
+metadata-card_text-001,sp-004,sp,004,Koffing,Ram / Confusion Gas,,,50,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Koffing_004_093.webp,b3ca62e5b4b9543105e2caf5251ce8c0f755da1c045311df76f5791a0048445d
+metadata-card_text-001,sp-016,sp,016,Pikachu,Lightning Tail / Tackle,,,50,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Pikachu_016_093.webp,1ff03e10fbfd51639010abcb81ca7b2a43da3dcaba3d07c219173ed0c32b9399
+metadata-card_text-001,sp-019,sp,019,Gastly,Bad Dream,,,40,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Gastly_019_093.webp,2fb92d643ff53f2d8ae787dbb99c0c5ef05e12d7b080712f178cd2173098a3d6
+metadata-card_text-001,sp-021,sp,021,Machop,Punch / Double Chop,,,50,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machop_021_093.webp,ae38ce260042a10454237428be515c1770dd4e25e91365fa60b09071c0fe8c7a
+metadata-card_text-001,sp-042,sp,042,Machoke,Punch / Mega Kick,,,80,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machoke_042_093.webp,afb50bc8abdd31efd34742909dce988221a19340d93897a762a6a50bef62b0b4
+metadata-card_text-001,sp-048,sp,048,Chansey,Recovery / All-out Tackle,,,90,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Chansey_048_093.webp,13e92d2a862d99b128c5c31a23823df3c0b687d30e205646368f49f6f105b289
+metadata-card_text-001,sp-074,sp,074,Rapidash,Overrun / Fire Tail,,,70,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Rapidash_074_093.webp,1c7c6e46f952d186854a2fcf9f8e74ddc2506dc06b87247ccb57cdb509c4db6f
+metadata-card_text-001,sp-083,sp,083,Pichu,Power Patch,,"If this Baby Pokémon is your Active Pokémon and your opponent announces an attack, your opponent flips a coin (before doing anything else). If tails, your opponent's turn ends.",30,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Pichu_083_093.webp,684576f6791ec8f277cb8b5c46e3713784f65d8a39052c5570ef659edae928e0
+metadata-card_text-001,sp-088,sp,088,Machamp,Super Iron Fist,Flatten,,120,https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machamp_088_093.webp,b8b8fa9b6a238226453df4e671583e6165ef028caa61c76d35e4b10cd0355863
+metadata-card_text-001,tk-xy-b-1,tk-xy-b,1,Fletchling,Me First / Peck,,,,assets/sets/tk-xy-b/001.png,08fbbc957dc5d09a4ebb0bdf952ef6aa026371a647da34442adf3d6141b39614
+metadata-card_text-001,tk-xy-b-11,tk-xy-b,11,Honedge,Pierce,,,,assets/sets/tk-xy-b/011.png,e80c1f7ba7c5acd928a9b33a4cf9847193b33bf988efe324ff386939d140c8ca
+metadata-card_text-001,tk-xy-b-12,tk-xy-b,12,Bidoof,Hyper Fang,,,,assets/sets/tk-xy-b/012.png,076cab655033a17ccbd9c1a0b9b91f32f37d7e4636bb54c8c74af40ec968efe3
+metadata-card_text-001,tk-xy-b-13,tk-xy-b,13,Pawniard,Pierce / Cut,,,,assets/sets/tk-xy-b/013.png,94b6643498c8395b8fdf182a0207cc3facf9928369913e7e59eace20f158875f
+metadata-card_text-001,tk-xy-b-14,tk-xy-b,14,Doublade,Dual Blades,,,,assets/sets/tk-xy-b/014.png,2a4a463ceb6af7c16f9d103ae347b44d2da6e252342adf9af4d8c484ce26d904
+metadata-card_text-001,tk-xy-b-15,tk-xy-b,15,Slakoth,Big Yawn,,,,assets/sets/tk-xy-b/015.png,88505da4dbfc6ab11975145a6f8937c065022ecf9d2460e1b59a3a6c833f0845
+metadata-card_text-001,tk-xy-b-16,tk-xy-b,16,Bisharp,Wicked Jab / Metal Claw,,,,assets/sets/tk-xy-b/016.png,5adfbb90e01dfd7b789c0edf0a6131f10432af04c197f3f7f688f301e49b332f
+metadata-card_text-001,tk-xy-b-17,tk-xy-b,17,Patrat,Safety Check,,,,assets/sets/tk-xy-b/017.png,5e9d3f04d2bead90f0c9e7fdb0db716a3dc12ef502be62d2caa7aadde8d4f772
+metadata-card_text-001,tk-xy-b-21,tk-xy-b,21,Pawniard,Pierce / Cut,,,,assets/sets/tk-xy-b/021.png,9bac3f1ad6632af7821227d8e62a88cc31b1f2f9e91bb1ee85c87e7ac7f77aff
+metadata-card_text-001,tk-xy-b-23,tk-xy-b,23,Doublade,Dual Blades,,,,assets/sets/tk-xy-b/023.png,aba72fd37104498852eb41836b2cad31cb44e653f7f42c87d88084d365928068
+metadata-card_text-001,tk-xy-b-26,tk-xy-b,26,Slakoth,Big Yawn,,,,assets/sets/tk-xy-b/026.png,69a1c62e4171270bda0c3f20d2efb5b226246ec27cbb8d7c221efdc32d21177e
+metadata-card_text-001,tk-xy-b-27,tk-xy-b,27,Honedge,Pierce,,,,assets/sets/tk-xy-b/027.png,46e3dd58079d81de240c6c3207709c7bb9ea6f06183f4a5e755ee1054b41d230
+metadata-card_text-001,tk-xy-b-28,tk-xy-b,28,Vigoroth,Scratch / Reckless Charge,,,,assets/sets/tk-xy-b/028.png,c9fe53693e824dc53fd67a92f0c5fe305cad5906d6fb671bad4510916003aa5c
+metadata-card_text-001,tk-xy-b-30,tk-xy-b,30,Bisharp,Wicked Jab / Metal Claw,,,,assets/sets/tk-xy-b/030.png,5f46b565366254de613f7b86fc71f4764d8b6d3d381f1397253a32cbc9cfa874
+metadata-card_text-002,tk-xy-b-4,tk-xy-b,4,Vigoroth,Scratch / Reckless Charge,,,,assets/sets/tk-xy-b/004.png,6e64614ac21c60f90a072367540be201a57561f26193776ec3d1c0c8818a8112
+metadata-card_text-002,tk-xy-latia-11,tk-xy-latia,11,Lotad,Beat,,,,assets/sets/tk-xy-latia/011.png,1ad71efab134402a386c86df9102d186ad4d0e27fe323c41bdfe62be1fa912b4
+metadata-card_text-002,tk-xy-latia-12,tk-xy-latia,12,Tangrowth,Mega Drain / Grass Knot,,,,assets/sets/tk-xy-latia/012.png,5102c9d8f050ce7339f01231d5de81b26efe3c68456004b242a882ca032bf6c3
+metadata-card_text-002,tk-xy-latia-13,tk-xy-latia,13,Tangela,Absorb / Vine Whip,,,,assets/sets/tk-xy-latia/013.png,dc6dab20a2803fd0f9f2dbbcb745818e77128ffb776736703d22fca8262ef808
+metadata-card_text-002,tk-xy-latia-16,tk-xy-latia,16,Surskit,Stampede,,,,assets/sets/tk-xy-latia/016.png,92d2059de0a638b552f083ddc910163d37c9140ba612912e34ffe20eac48a847
+metadata-card_text-002,tk-xy-latia-18,tk-xy-latia,18,Grovyle,Pound / Agility,,,,assets/sets/tk-xy-latia/018.png,dc6ef227565c2ae8f5cda79e68e82e9e1ff86da3db57d6ebb611a2b3af71162f
+metadata-card_text-002,tk-xy-latia-21,tk-xy-latia,21,Lombre,Hook / Beat,,,,assets/sets/tk-xy-latia/021.png,fe087eeed908c66e0867ba6a4de73f3626d8f384e9c29cb09c49ac8de3c8db4b
+metadata-card_text-002,tk-xy-latia-23,tk-xy-latia,23,Lotad,Beat,,,,assets/sets/tk-xy-latia/023.png,51afb7f2fda38f9e9359f93d3afe99e77b523dd37fed777c4f4370729e1c3765
+metadata-card_text-002,tk-xy-latia-24,tk-xy-latia,24,Treecko,Quick Attack,,,,assets/sets/tk-xy-latia/024.png,d56ba99b852409601e4dd9572a5780e250d346522ceb85234d04797623d644d2
+metadata-card_text-002,tk-xy-latia-25,tk-xy-latia,25,Tangrowth,Mega Drain / Grass Knot,,,,assets/sets/tk-xy-latia/025.png,7b00f3140257c57b9fc6591b4c88cf44fd4b30f3e0c78182272db1cb25d3af69
+metadata-card_text-002,tk-xy-latia-26,tk-xy-latia,26,Tangela,Absorb / Vine Whip,,,,assets/sets/tk-xy-latia/026.png,995c49d718e097c9319525f7ce0ad5d863a52478805c9d3ea1efe71bbe69de59
+metadata-card_text-002,tk-xy-latia-27,tk-xy-latia,27,Grovyle,Pound / Agility,,,,assets/sets/tk-xy-latia/027.png,fad09b7b95623375b66ba9c5af8c0c6d0bdeeaf48545c45042e63f24142107c0
+metadata-card_text-002,tk-xy-latia-6,tk-xy-latia,6,Lombre,Hook / Beat,,,,assets/sets/tk-xy-latia/006.png,9491de37eba8e92ec15ceaddd72f446d7124f188e9422f17ca77894807f8cbd3
+metadata-card_text-002,tk-xy-latia-7,tk-xy-latia,7,Treecko,Quick Attack,,,,assets/sets/tk-xy-latia/007.png,cfe9a55caa0490c94e2a63b7a22c1aab95ee96b68a29819dc1ba75c82e196e22
+metadata-card_text-002,tk-xy-latio-1,tk-xy-latio,1,Skitty,Charm / Tail Smack,,,,assets/sets/tk-xy-latio/001.png,3649f88555057f74f1c441bf3348d16b0d84ba412a0f843d577b25ff9f94aa9f
+metadata-card_text-002,tk-xy-latio-11,tk-xy-latio,11,Machop,Knuckle Punch,,,,assets/sets/tk-xy-latio/011.png,04434c0adb9558396bdebaae0ad3d2e2a5b80f5672638e1d17ebbd8dfd80df2f
+metadata-card_text-002,tk-xy-latio-12,tk-xy-latio,12,Solrock,Solar Generator / Knock Away,,,,assets/sets/tk-xy-latio/012.png,ea8ad399118b2a2d4ae90b456a760c93de9e490e4c40cc545ff924e016d703b3
+metadata-card_text-002,tk-xy-latio-14,tk-xy-latio,14,Machoke,Beatdown,,,,assets/sets/tk-xy-latio/014.png,de0e06ddf91dc41c41c1fbc733332286230dbd935f41f44fb8b72c6c89eb4e65
+metadata-card_text-002,tk-xy-latio-15,tk-xy-latio,15,Rhyhorn,Take Down,,,,assets/sets/tk-xy-latio/015.png,e5a5031ce369555ec5af3df552b1163f5630ddbc6bfe1072376bfdd1ab502515
+metadata-card_text-002,tk-xy-latio-19,tk-xy-latio,19,Delcatty,Replace / Play Rough,,,,assets/sets/tk-xy-latio/019.png,ae55781b0f244369a41cdfefd430e473b9228f135a406ad43669c56cb307cef0
+metadata-card_text-002,tk-xy-latio-22,tk-xy-latio,22,Machoke,Beatdown,,,,assets/sets/tk-xy-latio/022.png,92ddd260c127430c92c8becb489a1d7acacf36679d1b32f5c362163d4c009438
+metadata-card_text-002,tk-xy-latio-23,tk-xy-latio,23,Rhyhorn,Take Down,,,,assets/sets/tk-xy-latio/023.png,9e8a881cf7e3ffb70fbef482b62dede40bf83a3e70771b92b76470fe9fd13090
+metadata-card_text-002,tk-xy-latio-24,tk-xy-latio,24,Delcatty,Replace / Play Rough,,,,assets/sets/tk-xy-latio/024.png,fcd9ef54723c3a596d4721e5d17f996686ba7c02fceb13446bc66f487ac7e8c0
+metadata-card_text-002,tk-xy-latio-25,tk-xy-latio,25,Rhydon,Take Down / Horn Drill,,,,assets/sets/tk-xy-latio/025.png,e5a53cd013252fe8e3cb9089f1eaa485dac32ce241d325629e72ab582e62844b
+metadata-card_text-002,tk-xy-latio-26,tk-xy-latio,26,Solrock,Solar Generator / Knock Away,,,,assets/sets/tk-xy-latio/026.png,1227b45cfd787e9c5861891269ffed768b2b4558021e62f54b7a1d8fd5bf0842
+metadata-card_text-003,tk-xy-latio-27,tk-xy-latio,27,Skitty,Charm / Tail Smack,,,,assets/sets/tk-xy-latio/027.png,2d7e7b56f29c919b5306bd33fb350ee256b812cc963be9ddfc83ef0ca47dc62b
+metadata-card_text-003,tk-xy-latio-28,tk-xy-latio,28,Machop,Knuckle Punch,,,,assets/sets/tk-xy-latio/028.png,a75d4ff51c079cc85a041a246005a51802a114eb08f7ca33742894694fa5bb8c
+metadata-card_text-003,tk-xy-latio-4,tk-xy-latio,4,Rhydon,Take Down / Horn Drill,,,,assets/sets/tk-xy-latio/004.png,bb555ac1058eb0f712b19d8f0c0daf02eafbf1e8832fa4c1b9a40157a2c0e95c
+metadata-card_text-003,tk-xy-n-1,tk-xy-n,1,Spoink,Splash,,,,assets/sets/tk-xy-n/001.png,b4f659f477e4fd5523385ba27a09fb721c60e1684f7bd5dec19bb20ef32eb22f
+metadata-card_text-003,tk-xy-n-11,tk-xy-n,11,Pumpkaboo,Confuse Ray,,,,assets/sets/tk-xy-n/011.png,d475e2853c5765ddb8863477393cf759e06d1a90b0dee470c6a09decd1bc00e2
+metadata-card_text-003,tk-xy-n-12,tk-xy-n,12,Noibat,Supersonic / Wing Attack,,,,assets/sets/tk-xy-n/012.png,2a2cb0f5645513e19f924e0698f3a03050214f97b7ec14e095aeb84e5028ea2e
+metadata-card_text-003,tk-xy-n-16,tk-xy-n,16,Ekans,Bite,,,,assets/sets/tk-xy-n/016.png,6d8140656dd97175a9f3c7a179c90a9c155760c72f629c48b592429c272e86bb
+metadata-card_text-003,tk-xy-n-18,tk-xy-n,18,Pumpkaboo,Confuse Ray,,,,assets/sets/tk-xy-n/018.png,9112cf68b54a60e886dee930060c79ff3020484e66d0728c482736ce06550bca
+metadata-card_text-003,tk-xy-n-2,tk-xy-n,2,Gourgeist,Eerie Voice / Spirit Scream,,,,assets/sets/tk-xy-n/002.png,dc7eb810af4aed42601b4b37a94e4f269224539da32498c1d588f744097f58d4
+metadata-card_text-003,tk-xy-n-20,tk-xy-n,20,Furfrou,Tight Jaw / Sharp Fang,,,,assets/sets/tk-xy-n/020.png,1707696a381c2d7cea74e4a45d7ae90abb5fec7a2c1f18aab834d554bc523e50
+metadata-card_text-003,tk-xy-n-23,tk-xy-n,23,Noibat,Supersonic / Wing Attack,,,,assets/sets/tk-xy-n/023.png,6677d7e402195da32e9a9b21b5fa03de0b6b08b13d833a36eaa8ef03ebe81e15
+metadata-card_text-003,tk-xy-n-3,tk-xy-n,3,Arbok,Gastro Acid / Poison Jab,,,,assets/sets/tk-xy-n/003.png,c0dc683442455c4561285dcf84e699b000eb33429afed3cb1abf10d072a3fb0e
+metadata-card_text-003,tk-xy-n-4,tk-xy-n,4,Bunnelby,Tackle,,,,assets/sets/tk-xy-n/004.png,d871e8343c6ea20105abdb4f55f440d2a47c55b965f01bd02cc3a6fb3333afc0
+metadata-card_text-003,tk-xy-p-1,tk-xy-p,1,Glameow,Act Cute / Scratch,,,,assets/sets/tk-xy-p/001.png,c7290b920364d2d17f8f840641a371cec24e2d30e50384d069438f76a71c9265
+metadata-card_text-003,tk-xy-p-12,tk-xy-p,12,Blitzle,Reckless Charge,,,,assets/sets/tk-xy-p/012.png,fc7b04c16a947d44717c531f467845db2003a81102750459ac8a8f674e2437d7
+metadata-card_text-003,tk-xy-p-15,tk-xy-p,15,Electabuzz,Knuckle Punch,,,,assets/sets/tk-xy-p/015.png,71235ce136631b3b9448027f7f793dd0f030c6c6448fb3c24ae4feb2cbfe33cd
+metadata-card_text-003,tk-xy-p-19,tk-xy-p,19,Purugly,Slash / Nyan Press,,,,assets/sets/tk-xy-p/019.png,5c8706e25cfc31af72edacca696905f412485e6ae83bc0dff6795eb39a46b039
+metadata-card_text-003,tk-xy-p-23,tk-xy-p,23,Electabuzz,Knuckle Punch,,,,assets/sets/tk-xy-p/023.png,8000d6ae7343423e92453c776256991bcf98f3480a9a3230cabb6cb8206a0231
+metadata-card_text-003,tk-xy-p-24,tk-xy-p,24,Purugly,Slash / Nyan Press,,,,assets/sets/tk-xy-p/024.png,4ec3155382fa8c7922c34b9a2d23f10ea4c7c630b4adfde4f04ce7645545c1d9
+metadata-card_text-003,tk-xy-p-25,tk-xy-p,25,Electivire,Knuckle Punch / Electroslug,,,,assets/sets/tk-xy-p/025.png,cd8c877e181e4f6edec72bd83231f9a5ed0293cac4f4b7e67cd6e25f529e104e
+metadata-card_text-003,tk-xy-p-26,tk-xy-p,26,Blitzle,Reckless Charge,,,,assets/sets/tk-xy-p/026.png,d4df9f33b7636706d9b6bf4ab9acaf3a8c1cf8bc0623c0733d696087297a9f32
+metadata-card_text-003,tk-xy-p-27,tk-xy-p,27,Glameow,Act Cute / Scratch,,,,assets/sets/tk-xy-p/027.png,47287b51f3d282dec7b78d82fa4fa423179950e77adbfc20bf4981d8534e39ae
+metadata-card_text-003,tk-xy-p-4,tk-xy-p,4,Electivire,Knuckle Punch / Electroslug,,,,assets/sets/tk-xy-p/004.png,584e9be30597b6e711e42e67211ea52766e25371c7cdbe8f7ce1cbc64cec1013
+metadata-card_text-003,tk-xy-su-11,tk-xy-su,11,Froakie,Pound,,,,assets/sets/tk-xy-su/011.png,e36f0c1d81b817c5b3b37e5a625bad5a26c9bfaeddd65ca1123d3d86cd822202
+metadata-card_text-003,tk-xy-su-12,tk-xy-su,12,Seaking,Soaking Horn / Reckless Charge,,,,assets/sets/tk-xy-su/012.png,3c4bf5391b1cc56d46301fe4934af1fe7b02f249018eb61f2455b78cd73347d7
+metadata-card_text-004,tk-xy-su-13,tk-xy-su,13,Goldeen,Reckless Charge,,,,assets/sets/tk-xy-su/013.png,118c9e15902c4af50dd8fa19eb34d9d7743282db461ea1e9bc571b7a1983acec
+metadata-card_text-004,tk-xy-su-16,tk-xy-su,16,Piplup,Wave Splash,,,,assets/sets/tk-xy-su/016.png,d278be553228a6839c9daf2cffbe543bdbe7883c724cb8b79938e83cc3884e6f
+metadata-card_text-004,tk-xy-su-18,tk-xy-su,18,Swanna,Wing Attack / Brave Bird,,,,assets/sets/tk-xy-su/018.png,6238c8252a6cdff033f6f85a5d8e63c12171caabcb310b610d6c8c083174a980
+metadata-card_text-004,tk-xy-su-21,tk-xy-su,21,Frogadier,Cut,,,,assets/sets/tk-xy-su/021.png,92bfffff98f84a4b6d838099bcf38949f070d0546d14ccd039d280c3acd72ec9
+metadata-card_text-004,tk-xy-su-23,tk-xy-su,23,Froakie,Pound,,,,assets/sets/tk-xy-su/023.png,e112a92026af9e922323238453fc3599a65c19243ae0c3096c8cee0ad9a09fcb
+metadata-card_text-004,tk-xy-su-24,tk-xy-su,24,Ducklett,Lunge,,,,assets/sets/tk-xy-su/024.png,d71b5b56f907e142bc1e80d8365c63267250b949022268e711fa91bda3c21d85
+metadata-card_text-004,tk-xy-su-25,tk-xy-su,25,Seaking,Soaking Horn / Reckless Charge,,,,assets/sets/tk-xy-su/025.png,c1b9ac1158b7f768c36ab0648ea01028e4016e0bf34aff9fd3056dda6b3a5b33
+metadata-card_text-004,tk-xy-su-26,tk-xy-su,26,Goldeen,Reckless Charge,,,,assets/sets/tk-xy-su/026.png,cee42df0ca1a8ff7d59cd4977a5919366a9150079a22d85be21ad68cb769ef65
+metadata-card_text-004,tk-xy-su-27,tk-xy-su,27,Swanna,Wing Attack / Brave Bird,,,,assets/sets/tk-xy-su/027.png,ad611c39aecd0f1c3640226415b1534871efc06724326bef23f9be9642d3d01b
+metadata-card_text-004,tk-xy-su-6,tk-xy-su,6,Frogadier,Cut,,,,assets/sets/tk-xy-su/006.png,53a2bfe5ee14bf22974071ab739544bcd1a3a6c88e230f6b944dcf36736670b9
+metadata-card_text-004,tk-xy-su-7,tk-xy-su,7,Ducklett,Lunge,,,,assets/sets/tk-xy-su/007.png,60ea8c65ef5e9118099d907099c5048a4144ec477b614c384e463961a69f4185
+metadata-card_text-004,tk-xy-sy-1,tk-xy-sy,1,Fletchling,Razor Wind,,,,assets/sets/tk-xy-sy/001.png,6bd84e309ae7819f819814f59d3d3edf568d0d7c59d2ddf3ee786841ef2e96fb
+metadata-card_text-004,tk-xy-sy-11,tk-xy-sy,11,Snubbull,Headbutt,,,,assets/sets/tk-xy-sy/011.png,6bff54bda3a5e94363c1641fa90d1114bcab65c8e0839bf9ea359fd51dbf9a89
+metadata-card_text-004,tk-xy-sy-13,tk-xy-sy,13,Eevee,Surprise Attack,,,,assets/sets/tk-xy-sy/013.png,d91e8aa1e2e6c2baf11f465bc0ba112f857e91bd8a4b1c0c1ec2c1e5273464be
+metadata-card_text-004,tk-xy-sy-14,tk-xy-sy,14,Granbull,Headbutt / Double Stomp,,,,assets/sets/tk-xy-sy/014.png,8343e253e078a9157e451a49a5db9589cf8f9020e88314582d9e6cc83d015ba4
+metadata-card_text-004,tk-xy-sy-16,tk-xy-sy,16,Furfrou,Tight Jaw / Sharp Fang,,,,assets/sets/tk-xy-sy/016.png,b6c320fecd4266ec2f02b59020f4cf800dae757c0c13d08a5930eab65c94efaa
+metadata-card_text-004,tk-xy-sy-19,tk-xy-sy,19,Fletchling,Razor Wind,,,,assets/sets/tk-xy-sy/019.png,42f926569ab6fc75a453608acfd42341d1956f250c5e1c0409860a24c4fcacbb
+metadata-card_text-004,tk-xy-sy-21,tk-xy-sy,21,Eevee,Surprise Attack,,,,assets/sets/tk-xy-sy/021.png,450538715e1a1ecac3b18a9048bbbc427efb748d235f572624277d389881339c
+metadata-card_text-004,tk-xy-sy-22,tk-xy-sy,22,Furfrou,Tight Jaw / Sharp Fang,,,,assets/sets/tk-xy-sy/022.png,82b802679bf80f98946f48d49489100b4972c8070fbc1545adb0063b499c6289
+metadata-card_text-004,tk-xy-sy-27,tk-xy-sy,27,Snubbull,Headbutt,,,,assets/sets/tk-xy-sy/027.png,dda67372b9ed3b29f496847630c42e52fbefe1f09bff367078e141c176f99141
+metadata-card_text-004,tk-xy-sy-29,tk-xy-sy,29,Granbull,Headbutt / Double Stomp,,,,assets/sets/tk-xy-sy/029.png,37c19c724525eeeeb8fc1d8da5c522182c0392f679bb3146b08c3fbc5f2c9f70
+metadata-card_text-004,tk-xy-w-1,tk-xy-w,1,Swirlix,Draining Kiss,,,,assets/sets/tk-xy-w/001.png,778328750d7c0ff3ab3953accf0a6b4284cb1edd11afc401939f621397042e20
+metadata-card_text-004,tk-xy-w-11,tk-xy-w,11,Pidgey,Peck Off,,,,assets/sets/tk-xy-w/011.png,981daa4ce56d5381020e9c56c50abd0811f301c47d3b976be821243a71072c6f
+metadata-card_text-004,tk-xy-w-12,tk-xy-w,12,Jigglypuff,Rollout / Heartfelt Song,,,,assets/sets/tk-xy-w/012.png,fba678414b08b3331815df995b87dccb893a525a5e879bce6d60ed6f4502cfaf
+metadata-card_text-004,tk-xy-w-13,tk-xy-w,13,Clefairy,Moonlight / Pound,,,,assets/sets/tk-xy-w/013.png,4c066550787780ee89cd917eb2df2131137d75db3323257eba6cd26436c3fddb
+metadata-card_text-005,tk-xy-w-14,tk-xy-w,14,Wigglytuff,Balloon Barrage / Double-Edge,,,,assets/sets/tk-xy-w/014.png,8e1f9610eb379e48b1156f5593cab797ca67cce76b7c0d6d641b0ccdf4a47bcb
+metadata-card_text-005,tk-xy-w-16,tk-xy-w,16,Clefable,Follow Me / Moonblast,,,,assets/sets/tk-xy-w/016.png,4af39da2b8626c05a99dea518461be4dcff3180a244561687e36140d1705fbb2
+metadata-card_text-005,tk-xy-w-18,tk-xy-w,18,Swirlix,Draining Kiss,,,,assets/sets/tk-xy-w/018.png,9a1bd28a3f1fe2064e27dd87c578caa709b6702f4a26a59e910c0e2404afcf94
+metadata-card_text-005,tk-xy-w-19,tk-xy-w,19,Clefairy,Moonlight / Pound,,,,assets/sets/tk-xy-w/019.png,29a14273a8079b65ede5a321582548aa0c16903b19dc1c310c13670983162b78
+metadata-card_text-005,tk-xy-w-2,tk-xy-w,2,Pidgeotto,Sand-Attack / Ambush,,,,assets/sets/tk-xy-w/002.png,9b52d70e50c59431db7c7874dff29415a8d9bc4773e4ec7e27397136c2efa688
+metadata-card_text-005,tk-xy-w-23,tk-xy-w,23,Pidgeotto,Sand-Attack / Ambush,,,,assets/sets/tk-xy-w/023.png,52ae990988fc9e580212a419518c3350972f156649750e060552596e7034614a
+metadata-card_text-005,tk-xy-w-25,tk-xy-w,25,Jigglypuff,Rollout / Heartfelt Song,,,,assets/sets/tk-xy-w/025.png,fad7866209c360a519caabbd6f848cad60d752255b8cdfd6319959f0c89eef40
+metadata-card_text-005,tk-xy-w-28,tk-xy-w,28,Clefable,Follow Me / Moonblast,,,,assets/sets/tk-xy-w/028.png,124043388a5d15ae7a76dd3ecf4d264137dc232400a8521591582c7272e82cc3
+metadata-card_text-005,tk-xy-w-29,tk-xy-w,29,Pidgey,Peck Off,,,,assets/sets/tk-xy-w/029.png,b91126f843a3221e3dbb4c7bbe91de5100d8ed63ac430430b97a91a10f9a759b
+metadata-card_text-005,tk-xy-w-30,tk-xy-w,30,Wigglytuff,Balloon Barrage / Double-Edge,,,,assets/sets/tk-xy-w/030.png,226f226687fc7009d3e7ea04cd32d28b1ee8e88245b3a2a5526c505481186d01
+metadata-card_text-005,tk-xy-w-4,tk-xy-w,4,Sentret,Scratch / Tail Smack,,,,assets/sets/tk-xy-w/004.png,9dbab26ca503bdb5291126d04b0051c014b8de6ff2910d3b0ba582a7ba7885ff

@@ -41,3 +41,7 @@ MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontb
 ## Stap 9 · 14 december 2026
 
 [Resultaten](docs/09-illustratoren.md). Alleen g1-63, miscp-001 en smp-SM170 blijven open voor illustratoren. Bij 396 energiekaarten ontbreekt een gedrukte vermelding. De actuele werklijst bevat 111 kaartteksten.
+
+## Stap 10 · 14 december 2026
+
+[Kaartteksten](docs/10-kaartteksten.md). Alle 111 tekstvragen en 10 HP-vragen zijn afgehandeld. Open blijven 3.845 variantafbeeldingen, 17 basisafbeeldingen, 10 detailrecords, 3 illustratorvragen, 3 vragen over setgegevens en 1 over het kaartaantal van een set. Gebruik de vastgelegde Sample-scans bij de controle van kaartkenmerken en de latere beeldimport.
