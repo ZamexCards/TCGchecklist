@@ -2,16 +2,16 @@
   "note": "External URLs are not downloaded or verified by this audit. Missing means no URL; broken means a local reference is absent, too small or invalid.",
   "totals": {
     "sets": 217,
-    "cards": 23923,
+    "cards": 23930,
     "local_cards": 23923,
-    "missing_cards": 0,
+    "missing_cards": 7,
     "external_cards": 0,
     "broken_cards": 0,
     "local_logos": 211,
     "missing_logos": 6,
     "external_logos": 0,
     "broken_logos": 0,
-    "complete_sets": 211
+    "complete_sets": 210
   },
   "sets": [
     {
@@ -1028,9 +1028,45 @@
       "id": "mep",
       "name": "MEP Black Star Promos",
       "logo_status": "local",
-      "total_cards": 112,
+      "total_cards": 119,
       "local_cards": 112,
-      "missing_cards": [],
+      "missing_cards": [
+        {
+          "id": "mep-111",
+          "number": "111",
+          "name": "Masquerain"
+        },
+        {
+          "id": "mep-112",
+          "number": "112",
+          "name": "Magmortar"
+        },
+        {
+          "id": "mep-113",
+          "number": "113",
+          "name": "Enamorus"
+        },
+        {
+          "id": "mep-114",
+          "number": "114",
+          "name": "Kommo-o"
+        },
+        {
+          "id": "mep-115",
+          "number": "115",
+          "name": "Spritzee"
+        },
+        {
+          "id": "mep-116",
+          "number": "116",
+          "name": "Seel"
+        },
+        {
+          "id": "mep-117",
+          "number": "117",
+          "name": "Kyogre"
+        }
+      ],
       "external_unverified_cards": [],
       "broken_cards": []
     },

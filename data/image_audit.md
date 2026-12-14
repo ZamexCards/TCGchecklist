@@ -5,16 +5,16 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 ## Totaaloverzicht
 
 - sets: 217
-- cards: 23923
+- cards: 23930
 - local_cards: 23923
-- missing_cards: 0
+- missing_cards: 7
 - external_cards: 0
 - broken_cards: 0
 - local_logos: 211
 - missing_logos: 6
 - external_logos: 0
 - broken_logos: 0
-- complete_sets: 211
+- complete_sets: 210
 
 ## Per set
 
@@ -121,7 +121,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | me05 – Pitch Black | local | 120/120 | 0 | 0 | 0 |
 | me06 – Delta Reign | missing | 141/141 | 0 | 0 | 0 |
 | mee – Mega Evolution Energy | local | 16/16 | 0 | 0 | 0 |
-| mep – MEP Black Star Promos | local | 112/112 | 0 | 0 | 0 |
+| mep – MEP Black Star Promos | local | 112/119 | 7 | 0 | 0 |
 | mfb – My First Battle | local | 34/34 | 0 | 0 | 0 |
 | miscp – Miscellaneous Promos | local | 1/1 | 0 | 0 | 0 |
 | neo1 – Neo Genesis | local | 111/111 | 0 | 0 | 0 |
@@ -248,4 +248,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 - swsh4.5sv – Shining Fates Shiny Vault: missing
 
 ## Kaarten zonder lokale afbeelding (per set)
+
+### mep – MEP Black Star Promos
+**Geen bronlink (7):** 111, 112, 113, 114, 115, 116, 117
 
