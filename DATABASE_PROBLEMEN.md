@@ -25,3 +25,7 @@ MEP 111–117 ontbreken. Zie [nummercontrole](docs/04-nummers.md) voor de overig
 ## Stap 5 · 14 december 2026
 
 Geen interne sleutelfouten gevonden. Externe dubbele nummers bij 30th-c, cel25cc en Black Bolt uitsluiten van blind overschrijven.
+
+## Stap 6 · 14 december 2026
+
+Fase 1 afgerond. Gebruik [het rapport](docs/06-rapport.md) voor de prioriteiten. Open onderzoekspunten blijven staan tot verificatie.

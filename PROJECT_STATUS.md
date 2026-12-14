@@ -13,7 +13,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 3. Officiële setcodes en zoekaliassen controleren
 - [x] 4. Ontbrekende en onjuiste kaartnummers onderzoeken
 - [x] 5. Dubbele kaarten en foutieve koppelingen onderzoeken
-- [ ] 6. Volledigheidsrapport per set opstellen
+- [x] 6. Volledigheidsrapport per set opstellen
 - [ ] 7. Ontbrekende sets en kaarten aanvullen
 - [ ] 8. Namen, nummers en zeldzaamheid controleren
 - [ ] 9. Illustratoren aanvullen
@@ -56,3 +56,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 4](docs/04-nummers.md)
 
 - 14 december 2026 · [Stap 5](docs/05-koppelingen.md)
+
+- 14 december 2026 · [Stap 6](docs/06-rapport.md)
