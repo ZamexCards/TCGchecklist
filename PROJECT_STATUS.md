@@ -18,7 +18,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 8. Namen, nummers en zeldzaamheid controleren
 - [x] 9. Illustratoren aanvullen
 - [x] 10. Kaartteksten aanvullen
-- [ ] 11. Kaartkenmerken controleren per kaarttype
+- [x] 11. Kaartkenmerken controleren per kaarttype
 - [ ] 12. Releasedatums, logo’s en symbolen controleren
 - [ ] 13. Uitvoeringen controleren en koppelen
 - [ ] 14. Hercontrole van de database
@@ -66,3 +66,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 9](docs/09-illustratoren.md) · Alle 545 vragen onderzocht, 3 open.
 
 - 14 december 2026 · [Stap 10](docs/10-kaartteksten.md) · 111 kaartteksten en 10 HP-waarden aangevuld.
+
+- 14 december 2026 · [Stap 11](docs/11-kenmerken.md) · 23.944 kaarten gecontroleerd, 2.842 gewijzigd.

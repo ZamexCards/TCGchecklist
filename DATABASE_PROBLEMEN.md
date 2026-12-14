@@ -45,3 +45,7 @@ MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontb
 ## Stap 10 · 14 december 2026
 
 [Kaartteksten](docs/10-kaartteksten.md). Alle 111 tekstvragen en 10 HP-vragen zijn afgehandeld. Open blijven 3.845 variantafbeeldingen, 17 basisafbeeldingen, 10 detailrecords, 3 illustratorvragen, 3 vragen over setgegevens en 1 over het kaartaantal van een set. Gebruik de vastgelegde Sample-scans bij de controle van kaartkenmerken en de latere beeldimport.
+
+## Stap 11 · 14 december 2026
+
+[Kaartkenmerken](docs/11-kenmerken.md). De controle op ontbrekende verplichte kenmerken is geslaagd. Bewaar bij stap 14 de [107 bronverschillen](docs/11-bronverschillen.csv) als vergelijkingslijst. De 173 Trainer-kaarten zonder afzonderlijk subtype kunnen als Trainer worden getoond. Voor 3.712 kaarten was geen tweede bron gekoppeld. De tien Sample-kaarten missen nog volledige bronrecords en lokale basisafbeeldingen.
