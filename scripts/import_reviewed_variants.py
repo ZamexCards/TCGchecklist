@@ -48,6 +48,8 @@ def main():
  restore(ROOT)
  from restore_step7 import restore as restore_extra
  restore_extra(ROOT)
+ from reject_image_links import apply
+ apply(ROOT)
  m.exports(m.read(ROOT/'data/sets.json'))
  print('Reviewed English variant images applied:',count,flush=True)
 if __name__=='__main__':main()
