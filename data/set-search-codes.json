@@ -2813,6 +2813,18 @@
         "MISCP"
       ],
       "pocket": false
+    },
+    {
+      "id": "sp",
+      "name": "Sample",
+      "official": null,
+      "online": null,
+      "local": null,
+      "aliases": [],
+      "codes": [
+        "SP"
+      ],
+      "pocket": false
     }
   ],
   "byCode": {
@@ -4063,6 +4075,9 @@
     ],
     "MISCP": [
       "miscp"
+    ],
+    "SP": [
+      "sp"
     ]
   }
 }

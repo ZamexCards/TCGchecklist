@@ -46,6 +46,8 @@ def main():
   print('REVIEWED IMAGE',c['id'],p['label'],asset['path'],flush=True)
  from restore_mep import restore
  restore(ROOT)
+ from restore_step7 import restore as restore_extra
+ restore_extra(ROOT)
  m.exports(m.read(ROOT/'data/sets.json'))
  print('Reviewed English variant images applied:',count,flush=True)
 if __name__=='__main__':main()
