@@ -306,6 +306,8 @@ def exports(manifest):
  apply_features(ROOT, write)
  from reviewed_printings import apply as review_printings
  review_printings(ROOT,write)
+ from reviewed_base_images import apply as review_bases
+ review_bases(ROOT,read,write,image_quality)
  from reviewed_sets import apply as review_sets
  additional_sets=review_sets(ROOT,manifest,write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
