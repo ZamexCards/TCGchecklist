@@ -67,3 +67,7 @@ Bij stap 21–24 de suffixen opnemen in de zoektermen. Toon alle resultaten voor
 ## Stap 15 · Beeldimport delen 5–7
 
 [Overzicht](docs/15-beeldimport.md). De actieve lijst bevat nu 3.796 open variantbeelden, inclusief zes gevallen die pas bij een nieuwe bron of expliciete vraag opnieuw worden onderzocht. Twee daarvan zijn de gestempelde Lugia ex 082 in standaard- en Jumbo-formaat zonder bevestigde holo. Controleer of dit echt aparte drukken zijn. De Holofoil-beelden niet hergebruiken voor deze sleutels. De 25 Delta Reign-beelden zijn catalogusbeelden van Holofoil-producten. Controleer de door de bron gegenereerde normale uitvoering afzonderlijk voordat die als verkoopoptie wordt vrijgegeven.
+
+## Stap 16 · Basisbeelden
+
+Alle 17 basisbeelden zijn aangevuld. De 10 Sample-detailvragen blijven open. Nog 3.779 variantbeelden te onderzoeken. De losse import van stap 14 is niet inbegrepen. Voor stap 38 is een afzonderlijk probleem vastgesteld. De [eerdere automatische update](https://github.com/ZamexCards/TCGchecklist/actions/runs/49390319140) stopte op Conflicting feature bij base4-21, veld attacks. Vergelijk de nieuwe bron met de eerdere handmatige correctie voordat de wekelijkse update hervat wordt. De publicatie van stap 16 is geslaagd.
