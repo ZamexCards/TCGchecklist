@@ -1,0 +1,2725 @@
+{
+  "30th-c-019": {
+    "setId": "30th-c",
+    "number": "019",
+    "name": "Darkrai & Cresselia LEGEND",
+    "source": "assets/sets/30th-c/019.png",
+    "expectedHp": 150,
+    "sha256": "9db59416003c85fb02f2e5881461fe7f8d3af43ec4eeee11389e6e63d2e18bac",
+    "fields": {
+      "effect": "Put this card from your hand onto your Bench only with the other half of Darkrai & Cresselia LEGEND."
+    }
+  },
+  "sp-002": {
+    "setId": "sp",
+    "number": "002",
+    "name": "Hoppip",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Hoppip_002_093.webp",
+    "sha256": "0a50688c72828078a9ecae5b42f8f3f6112616708dc576b2c92277f9469f3d40",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Sleep Powder",
+          "cost": [
+            "Grass"
+          ],
+          "damage": 10,
+          "effect": "The Defending Pokémon is now Asleep."
+        }
+      ],
+      "hp": 40
+    }
+  },
+  "sp-004": {
+    "setId": "sp",
+    "number": "004",
+    "name": "Koffing",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Koffing_004_093.webp",
+    "sha256": "b3ca62e5b4b9543105e2caf5251ce8c0f755da1c045311df76f5791a0048445d",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Ram",
+          "cost": [
+            "Colorless"
+          ],
+          "damage": 10
+        },
+        {
+          "name": "Confusion Gas",
+          "cost": [
+            "Grass"
+          ],
+          "effect": "Flip a coin. If heads, the Defending Pokémon is now Confused."
+        }
+      ],
+      "hp": 50
+    }
+  },
+  "sp-016": {
+    "setId": "sp",
+    "number": "016",
+    "name": "Pikachu",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Pikachu_016_093.webp",
+    "sha256": "1ff03e10fbfd51639010abcb81ca7b2a43da3dcaba3d07c219173ed0c32b9399",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Lightning Tail",
+          "cost": [
+            "Colorless"
+          ],
+          "effect": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed."
+        },
+        {
+          "name": "Tackle",
+          "cost": [
+            "Lightning",
+            "Colorless"
+          ],
+          "damage": 20
+        }
+      ],
+      "hp": 50
+    }
+  },
+  "sp-019": {
+    "setId": "sp",
+    "number": "019",
+    "name": "Gastly",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Gastly_019_093.webp",
+    "sha256": "2fb92d643ff53f2d8ae787dbb99c0c5ef05e12d7b080712f178cd2173098a3d6",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Bad Dream",
+          "cost": [
+            "Psychic"
+          ],
+          "effect": "Flip a coin. If heads, the Defending Pokémon is now Asleep. If tails, the Defending Pokémon is now Confused."
+        }
+      ],
+      "hp": 40
+    }
+  },
+  "sp-021": {
+    "setId": "sp",
+    "number": "021",
+    "name": "Machop",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machop_021_093.webp",
+    "sha256": "ae38ce260042a10454237428be515c1770dd4e25e91365fa60b09071c0fe8c7a",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Punch",
+          "cost": [
+            "Fighting"
+          ],
+          "damage": 10
+        },
+        {
+          "name": "Double Chop",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "20×",
+          "effect": "Flip 2 coins. This attack does 20 damage times the number of heads."
+        }
+      ],
+      "hp": 50
+    }
+  },
+  "sp-042": {
+    "setId": "sp",
+    "number": "042",
+    "name": "Machoke",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machoke_042_093.webp",
+    "sha256": "afb50bc8abdd31efd34742909dce988221a19340d93897a762a6a50bef62b0b4",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Punch",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 20
+        },
+        {
+          "name": "Mega Kick",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless"
+          ],
+          "damage": 50
+        }
+      ],
+      "hp": 80
+    }
+  },
+  "sp-048": {
+    "setId": "sp",
+    "number": "048",
+    "name": "Chansey",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Chansey_048_093.webp",
+    "sha256": "13e92d2a862d99b128c5c31a23823df3c0b687d30e205646368f49f6f105b289",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Recovery",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "effect": "Flip a coin. If heads, remove 2 damage counters from 1 of your Pokémon. If the Pokémon has just 1 damage counter, remove it."
+        },
+        {
+          "name": "All-out Tackle",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "10×",
+          "effect": "This attack does 10 damage times the number of Pokémon on your Bench to the Defending Pokémon and itself."
+        }
+      ],
+      "hp": 90
+    }
+  },
+  "sp-074": {
+    "setId": "sp",
+    "number": "074",
+    "name": "Rapidash",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Rapidash_074_093.webp",
+    "sha256": "1c7c6e46f952d186854a2fcf9f8e74ddc2506dc06b87247ccb57cdb509c4db6f",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Overrun",
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 20,
+          "effect": "If your opponent has any Benched Pokémon, choose 1 of them and flip a coin. If heads, this attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)"
+        },
+        {
+          "name": "Fire Tail",
+          "cost": [
+            "Fire",
+            "Fire",
+            "Colorless"
+          ],
+          "damage": 40
+        }
+      ],
+      "hp": 70
+    }
+  },
+  "sp-083": {
+    "setId": "sp",
+    "number": "083",
+    "name": "Pichu",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Pichu_083_093.webp",
+    "sha256": "684576f6791ec8f277cb8b5c46e3713784f65d8a39052c5570ef659edae928e0",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Power Patch",
+          "cost": [
+            "Lightning"
+          ],
+          "effect": "Choose 1 Basic Energy card attached to 1 of your Pokémon and attach it to another 1 of your Pokémon."
+        }
+      ],
+      "hp": 30,
+      "effect": "If this Baby Pokémon is your Active Pokémon and your opponent announces an attack, your opponent flips a coin (before doing anything else). If tails, your opponent's turn ends."
+    }
+  },
+  "sp-088": {
+    "setId": "sp",
+    "number": "088",
+    "name": "Machamp",
+    "source": "https://img.pulsetcg.io/cards/images/NY_PCPRESS/Machamp_088_093.webp",
+    "sha256": "b8b8fa9b6a238226453df4e671583e6165ef028caa61c76d35e4b10cd0355863",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Super Iron Fist",
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": "50+",
+          "effect": "Flip a coin. If heads, this attack does 50 damage plus 10 more damage for each of your Pokémon in play (including this one) that has damage counters on it."
+        }
+      ],
+      "hp": 120,
+      "abilities": [
+        {
+          "type": "Poké-POWER",
+          "name": "Flatten",
+          "effect": "Once during your turn (before your attack), look at the top 4 cards from your deck and rearrange them as you like. This power can't be used if Machamp is Poisoned, Burned, Asleep, Confused or Paralyzed."
+        }
+      ]
+    }
+  },
+  "tk-xy-b-1": {
+    "setId": "tk-xy-b",
+    "number": "1",
+    "name": "Fletchling",
+    "source": "assets/sets/tk-xy-b/001.png",
+    "expectedHp": 50,
+    "sha256": "08fbbc957dc5d09a4ebb0bdf952ef6aa026371a647da34442adf3d6141b39614",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Me First",
+          "effect": "Draw a card."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Peck",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-b-11": {
+    "setId": "tk-xy-b",
+    "number": "11",
+    "name": "Honedge",
+    "source": "assets/sets/tk-xy-b/011.png",
+    "expectedHp": 60,
+    "sha256": "e80c1f7ba7c5acd928a9b33a4cf9847193b33bf988efe324ff386939d140c8ca",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Pierce",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-b-27": {
+    "setId": "tk-xy-b",
+    "number": "27",
+    "name": "Honedge",
+    "source": "assets/sets/tk-xy-b/027.png",
+    "expectedHp": 60,
+    "sha256": "46e3dd58079d81de240c6c3207709c7bb9ea6f06183f4a5e755ee1054b41d230",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Pierce",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-b-12": {
+    "setId": "tk-xy-b",
+    "number": "12",
+    "name": "Bidoof",
+    "source": "assets/sets/tk-xy-b/012.png",
+    "expectedHp": 60,
+    "sha256": "076cab655033a17ccbd9c1a0b9b91f32f37d7e4636bb54c8c74af40ec968efe3",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Hyper Fang",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-b-13": {
+    "setId": "tk-xy-b",
+    "number": "13",
+    "name": "Pawniard",
+    "source": "assets/sets/tk-xy-b/013.png",
+    "expectedHp": 60,
+    "sha256": "94b6643498c8395b8fdf182a0207cc3facf9928369913e7e59eace20f158875f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Pierce",
+          "damage": 10
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Cut",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-b-21": {
+    "setId": "tk-xy-b",
+    "number": "21",
+    "name": "Pawniard",
+    "source": "assets/sets/tk-xy-b/021.png",
+    "expectedHp": 60,
+    "sha256": "9bac3f1ad6632af7821227d8e62a88cc31b1f2f9e91bb1ee85c87e7ac7f77aff",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Pierce",
+          "damage": 10
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Cut",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-b-14": {
+    "setId": "tk-xy-b",
+    "number": "14",
+    "name": "Doublade",
+    "source": "assets/sets/tk-xy-b/014.png",
+    "expectedHp": 80,
+    "sha256": "2a4a463ceb6af7c16f9d103ae347b44d2da6e252342adf9af4d8c484ce26d904",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "name": "Dual Blades",
+          "effect": "Flip 2 coins. This attack does 30 damage times the number of heads.",
+          "damage": "30×"
+        }
+      ]
+    }
+  },
+  "tk-xy-b-23": {
+    "setId": "tk-xy-b",
+    "number": "23",
+    "name": "Doublade",
+    "source": "assets/sets/tk-xy-b/023.png",
+    "expectedHp": 80,
+    "sha256": "aba72fd37104498852eb41836b2cad31cb44e653f7f42c87d88084d365928068",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal",
+            "Colorless"
+          ],
+          "name": "Dual Blades",
+          "effect": "Flip 2 coins. This attack does 30 damage times the number of heads.",
+          "damage": "30×"
+        }
+      ]
+    }
+  },
+  "tk-xy-b-15": {
+    "setId": "tk-xy-b",
+    "number": "15",
+    "name": "Slakoth",
+    "source": "assets/sets/tk-xy-b/015.png",
+    "expectedHp": 60,
+    "sha256": "88505da4dbfc6ab11975145a6f8937c065022ecf9d2460e1b59a3a6c833f0845",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Big Yawn",
+          "effect": "Both Active Pokémon are now Asleep."
+        }
+      ]
+    }
+  },
+  "tk-xy-b-26": {
+    "setId": "tk-xy-b",
+    "number": "26",
+    "name": "Slakoth",
+    "source": "assets/sets/tk-xy-b/026.png",
+    "expectedHp": 60,
+    "sha256": "69a1c62e4171270bda0c3f20d2efb5b226246ec27cbb8d7c221efdc32d21177e",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Big Yawn",
+          "effect": "Both Active Pokémon are now Asleep."
+        }
+      ]
+    }
+  },
+  "tk-xy-b-16": {
+    "setId": "tk-xy-b",
+    "number": "16",
+    "name": "Bisharp",
+    "source": "assets/sets/tk-xy-b/016.png",
+    "expectedHp": 90,
+    "sha256": "5adfbb90e01dfd7b789c0edf0a6131f10432af04c197f3f7f688f301e49b332f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Wicked Jab",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Metal Claw",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-b-30": {
+    "setId": "tk-xy-b",
+    "number": "30",
+    "name": "Bisharp",
+    "source": "assets/sets/tk-xy-b/030.png",
+    "expectedHp": 90,
+    "sha256": "5f46b565366254de613f7b86fc71f4764d8b6d3d381f1397253a32cbc9cfa874",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Metal"
+          ],
+          "name": "Wicked Jab",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Metal",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Metal Claw",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-b-17": {
+    "setId": "tk-xy-b",
+    "number": "17",
+    "name": "Patrat",
+    "source": "assets/sets/tk-xy-b/017.png",
+    "expectedHp": 60,
+    "sha256": "5e9d3f04d2bead90f0c9e7fdb0db716a3dc12ef502be62d2caa7aadde8d4f772",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Safety Check",
+          "effect": "Look at 1 of your face-down Prize cards."
+        }
+      ]
+    }
+  },
+  "tk-xy-b-28": {
+    "setId": "tk-xy-b",
+    "number": "28",
+    "name": "Vigoroth",
+    "source": "assets/sets/tk-xy-b/028.png",
+    "expectedHp": 90,
+    "sha256": "c9fe53693e824dc53fd67a92f0c5fe305cad5906d6fb671bad4510916003aa5c",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Scratch",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "Flip a coin. If tails, this Pokémon does 20 damage to itself.",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-b-4": {
+    "setId": "tk-xy-b",
+    "number": "4",
+    "name": "Vigoroth",
+    "source": "assets/sets/tk-xy-b/004.png",
+    "expectedHp": 90,
+    "sha256": "6e64614ac21c60f90a072367540be201a57561f26193776ec3d1c0c8818a8112",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Scratch",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "Flip a coin. If tails, this Pokémon does 20 damage to itself.",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-11": {
+    "setId": "tk-xy-latia",
+    "number": "11",
+    "name": "Lotad",
+    "source": "assets/sets/tk-xy-latia/011.png",
+    "expectedHp": 60,
+    "sha256": "1ad71efab134402a386c86df9102d186ad4d0e27fe323c41bdfe62be1fa912b4",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Beat",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-23": {
+    "setId": "tk-xy-latia",
+    "number": "23",
+    "name": "Lotad",
+    "source": "assets/sets/tk-xy-latia/023.png",
+    "expectedHp": 60,
+    "sha256": "51afb7f2fda38f9e9359f93d3afe99e77b523dd37fed777c4f4370729e1c3765",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Beat",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-12": {
+    "setId": "tk-xy-latia",
+    "number": "12",
+    "name": "Tangrowth",
+    "source": "assets/sets/tk-xy-latia/012.png",
+    "expectedHp": 130,
+    "sha256": "5102c9d8f050ce7339f01231d5de81b26efe3c68456004b242a882ca032bf6c3",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Mega Drain",
+          "effect": "Heal 20 damage from this Pokémon.",
+          "damage": 50
+        },
+        {
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Grass Knot",
+          "effect": "This attack does 10 more damage for each Colorless in your opponent's Active Pokémon's Retreat Cost.",
+          "damage": "80+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-25": {
+    "setId": "tk-xy-latia",
+    "number": "25",
+    "name": "Tangrowth",
+    "source": "assets/sets/tk-xy-latia/025.png",
+    "expectedHp": 130,
+    "sha256": "7b00f3140257c57b9fc6591b4c88cf44fd4b30f3e0c78182272db1cb25d3af69",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Mega Drain",
+          "effect": "Heal 20 damage from this Pokémon.",
+          "damage": 50
+        },
+        {
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Grass Knot",
+          "effect": "This attack does 10 more damage for each Colorless in your opponent's Active Pokémon's Retreat Cost.",
+          "damage": "80+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-13": {
+    "setId": "tk-xy-latia",
+    "number": "13",
+    "name": "Tangela",
+    "source": "assets/sets/tk-xy-latia/013.png",
+    "expectedHp": 80,
+    "sha256": "dc6dab20a2803fd0f9f2dbbcb745818e77128ffb776736703d22fca8262ef808",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "name": "Absorb",
+          "effect": "Heal 20 damage from this Pokémon.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "name": "Vine Whip",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-26": {
+    "setId": "tk-xy-latia",
+    "number": "26",
+    "name": "Tangela",
+    "source": "assets/sets/tk-xy-latia/026.png",
+    "expectedHp": 80,
+    "sha256": "995c49d718e097c9319525f7ce0ad5d863a52478805c9d3ea1efe71bbe69de59",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass",
+            "Colorless"
+          ],
+          "name": "Absorb",
+          "effect": "Heal 20 damage from this Pokémon.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Grass",
+            "Grass",
+            "Colorless"
+          ],
+          "name": "Vine Whip",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-16": {
+    "setId": "tk-xy-latia",
+    "number": "16",
+    "name": "Surskit",
+    "source": "assets/sets/tk-xy-latia/016.png",
+    "expectedHp": 50,
+    "sha256": "92d2059de0a638b552f083ddc910163d37c9140ba612912e34ffe20eac48a847",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Stampede",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-18": {
+    "setId": "tk-xy-latia",
+    "number": "18",
+    "name": "Grovyle",
+    "source": "assets/sets/tk-xy-latia/018.png",
+    "expectedHp": 80,
+    "sha256": "dc6ef227565c2ae8f5cda79e68e82e9e1ff86da3db57d6ebb611a2b3af71162f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Pound",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Agility",
+          "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-27": {
+    "setId": "tk-xy-latia",
+    "number": "27",
+    "name": "Grovyle",
+    "source": "assets/sets/tk-xy-latia/027.png",
+    "expectedHp": 80,
+    "sha256": "fad09b7b95623375b66ba9c5af8c0c6d0bdeeaf48545c45042e63f24142107c0",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Pound",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Grass",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Agility",
+          "effect": "Flip a coin. If heads, prevent all effects of attacks, including damage, done to this Pokémon during your opponent's next turn.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-21": {
+    "setId": "tk-xy-latia",
+    "number": "21",
+    "name": "Lombre",
+    "source": "assets/sets/tk-xy-latia/021.png",
+    "expectedHp": 80,
+    "sha256": "fe087eeed908c66e0867ba6a4de73f3626d8f384e9c29cb09c49ac8de3c8db4b",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Hook",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Beat",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-6": {
+    "setId": "tk-xy-latia",
+    "number": "6",
+    "name": "Lombre",
+    "source": "assets/sets/tk-xy-latia/006.png",
+    "expectedHp": 80,
+    "sha256": "9491de37eba8e92ec15ceaddd72f446d7124f188e9422f17ca77894807f8cbd3",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Hook",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Beat",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-24": {
+    "setId": "tk-xy-latia",
+    "number": "24",
+    "name": "Treecko",
+    "source": "assets/sets/tk-xy-latia/024.png",
+    "expectedHp": 60,
+    "sha256": "d56ba99b852409601e4dd9572a5780e250d346522ceb85234d04797623d644d2",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Quick Attack",
+          "effect": "Flip a coin. If heads, this attack does 10 more damage.",
+          "damage": "10+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latia-7": {
+    "setId": "tk-xy-latia",
+    "number": "7",
+    "name": "Treecko",
+    "source": "assets/sets/tk-xy-latia/007.png",
+    "expectedHp": 60,
+    "sha256": "cfe9a55caa0490c94e2a63b7a22c1aab95ee96b68a29819dc1ba75c82e196e22",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Grass"
+          ],
+          "name": "Quick Attack",
+          "effect": "Flip a coin. If heads, this attack does 10 more damage.",
+          "damage": "10+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-1": {
+    "setId": "tk-xy-latio",
+    "number": "1",
+    "name": "Skitty",
+    "source": "assets/sets/tk-xy-latio/001.png",
+    "expectedHp": 50,
+    "sha256": "3649f88555057f74f1c441bf3348d16b0d84ba412a0f843d577b25ff9f94aa9f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Charm",
+          "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tail Smack",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-27": {
+    "setId": "tk-xy-latio",
+    "number": "27",
+    "name": "Skitty",
+    "source": "assets/sets/tk-xy-latio/027.png",
+    "expectedHp": 50,
+    "sha256": "2d7e7b56f29c919b5306bd33fb350ee256b812cc963be9ddfc83ef0ca47dc62b",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Charm",
+          "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance)."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tail Smack",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-11": {
+    "setId": "tk-xy-latio",
+    "number": "11",
+    "name": "Machop",
+    "source": "assets/sets/tk-xy-latio/011.png",
+    "expectedHp": 70,
+    "sha256": "04434c0adb9558396bdebaae0ad3d2e2a5b80f5672638e1d17ebbd8dfd80df2f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-28": {
+    "setId": "tk-xy-latio",
+    "number": "28",
+    "name": "Machop",
+    "source": "assets/sets/tk-xy-latio/028.png",
+    "expectedHp": 70,
+    "sha256": "a75d4ff51c079cc85a041a246005a51802a114eb08f7ca33742894694fa5bb8c",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-12": {
+    "setId": "tk-xy-latio",
+    "number": "12",
+    "name": "Solrock",
+    "source": "assets/sets/tk-xy-latio/012.png",
+    "expectedHp": 80,
+    "sha256": "ea8ad399118b2a2d4ae90b456a760c93de9e490e4c40cc545ff924e016d703b3",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Solar Generator",
+          "effect": "Search your deck for up to 2 Special Energy cards, reveal them, and put them into your hand. Shuffle your deck afterward."
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "name": "Knock Away",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+          "damage": "20+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-26": {
+    "setId": "tk-xy-latio",
+    "number": "26",
+    "name": "Solrock",
+    "source": "assets/sets/tk-xy-latio/026.png",
+    "expectedHp": 80,
+    "sha256": "1227b45cfd787e9c5861891269ffed768b2b4558021e62f54b7a1d8fd5bf0842",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Solar Generator",
+          "effect": "Search your deck for up to 2 Special Energy cards, reveal them, and put them into your hand. Shuffle your deck afterward."
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Colorless"
+          ],
+          "name": "Knock Away",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+          "damage": "20+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-14": {
+    "setId": "tk-xy-latio",
+    "number": "14",
+    "name": "Machoke",
+    "source": "assets/sets/tk-xy-latio/014.png",
+    "expectedHp": 90,
+    "sha256": "de0e06ddf91dc41c41c1fbc733332286230dbd935f41f44fb8b72c6c89eb4e65",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "name": "Beatdown",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-22": {
+    "setId": "tk-xy-latio",
+    "number": "22",
+    "name": "Machoke",
+    "source": "assets/sets/tk-xy-latio/022.png",
+    "expectedHp": 90,
+    "sha256": "92ddd260c127430c92c8becb489a1d7acacf36679d1b32f5c362163d4c009438",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "name": "Beatdown",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-15": {
+    "setId": "tk-xy-latio",
+    "number": "15",
+    "name": "Rhyhorn",
+    "source": "assets/sets/tk-xy-latio/015.png",
+    "expectedHp": 80,
+    "sha256": "e5a5031ce369555ec5af3df552b1163f5630ddbc6bfe1072376bfdd1ab502515",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "name": "Take Down",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-23": {
+    "setId": "tk-xy-latio",
+    "number": "23",
+    "name": "Rhyhorn",
+    "source": "assets/sets/tk-xy-latio/023.png",
+    "expectedHp": 80,
+    "sha256": "9e8a881cf7e3ffb70fbef482b62dede40bf83a3e70771b92b76470fe9fd13090",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Fighting"
+          ],
+          "name": "Take Down",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-19": {
+    "setId": "tk-xy-latio",
+    "number": "19",
+    "name": "Delcatty",
+    "source": "assets/sets/tk-xy-latio/019.png",
+    "expectedHp": 80,
+    "sha256": "ae55781b0f244369a41cdfefd430e473b9228f135a406ad43669c56cb307cef0",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Replace",
+          "effect": "Move as many Energy attached to your Pokémon to your other Pokémon in any way you like."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Play Rough",
+          "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+          "damage": "30+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-24": {
+    "setId": "tk-xy-latio",
+    "number": "24",
+    "name": "Delcatty",
+    "source": "assets/sets/tk-xy-latio/024.png",
+    "expectedHp": 80,
+    "sha256": "fcd9ef54723c3a596d4721e5d17f996686ba7c02fceb13446bc66f487ac7e8c0",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Replace",
+          "effect": "Move as many Energy attached to your Pokémon to your other Pokémon in any way you like."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Play Rough",
+          "effect": "Flip a coin. If heads, this attack does 30 more damage.",
+          "damage": "30+"
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-25": {
+    "setId": "tk-xy-latio",
+    "number": "25",
+    "name": "Rhydon",
+    "source": "assets/sets/tk-xy-latio/025.png",
+    "expectedHp": 100,
+    "sha256": "e5a53cd013252fe8e3cb9089f1eaa485dac32ce241d325629e72ab582e62844b",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Take Down",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 50
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Horn Drill",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-latio-4": {
+    "setId": "tk-xy-latio",
+    "number": "4",
+    "name": "Rhydon",
+    "source": "assets/sets/tk-xy-latio/004.png",
+    "expectedHp": 100,
+    "sha256": "bb555ac1058eb0f712b19d8f0c0daf02eafbf1e8832fa4c1b9a40157a2c0e95c",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Take Down",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 50
+        },
+        {
+          "cost": [
+            "Fighting",
+            "Fighting",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Horn Drill",
+          "damage": 70
+        }
+      ]
+    }
+  },
+  "tk-xy-n-1": {
+    "setId": "tk-xy-n",
+    "number": "1",
+    "name": "Spoink",
+    "source": "assets/sets/tk-xy-n/001.png",
+    "expectedHp": 60,
+    "sha256": "b4f659f477e4fd5523385ba27a09fb721c60e1684f7bd5dec19bb20ef32eb22f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Psychic"
+          ],
+          "name": "Splash",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-n-11": {
+    "setId": "tk-xy-n",
+    "number": "11",
+    "name": "Pumpkaboo",
+    "source": "assets/sets/tk-xy-n/011.png",
+    "expectedHp": 60,
+    "sha256": "d475e2853c5765ddb8863477393cf759e06d1a90b0dee470c6a09decd1bc00e2",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Psychic"
+          ],
+          "name": "Confuse Ray",
+          "effect": "Your opponent's Active Pokémon is now Confused."
+        }
+      ]
+    }
+  },
+  "tk-xy-n-18": {
+    "setId": "tk-xy-n",
+    "number": "18",
+    "name": "Pumpkaboo",
+    "source": "assets/sets/tk-xy-n/018.png",
+    "expectedHp": 60,
+    "sha256": "9112cf68b54a60e886dee930060c79ff3020484e66d0728c482736ce06550bca",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Psychic"
+          ],
+          "name": "Confuse Ray",
+          "effect": "Your opponent's Active Pokémon is now Confused."
+        }
+      ]
+    }
+  },
+  "tk-xy-n-12": {
+    "setId": "tk-xy-n",
+    "number": "12",
+    "name": "Noibat",
+    "source": "assets/sets/tk-xy-n/012.png",
+    "expectedHp": 60,
+    "sha256": "2a2cb0f5645513e19f924e0698f3a03050214f97b7ec14e095aeb84e5028ea2e",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Supersonic",
+          "cost": [
+            "Colorless"
+          ],
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused."
+        },
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-n-23": {
+    "setId": "tk-xy-n",
+    "number": "23",
+    "name": "Noibat",
+    "source": "assets/sets/tk-xy-n/023.png",
+    "expectedHp": 60,
+    "sha256": "6677d7e402195da32e9a9b21b5fa03de0b6b08b13d833a36eaa8ef03ebe81e15",
+    "fields": {
+      "attacks": [
+        {
+          "name": "Supersonic",
+          "cost": [
+            "Colorless"
+          ],
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Confused."
+        },
+        {
+          "name": "Wing Attack",
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-n-16": {
+    "setId": "tk-xy-n",
+    "number": "16",
+    "name": "Ekans",
+    "source": "assets/sets/tk-xy-n/016.png",
+    "expectedHp": 70,
+    "sha256": "6d8140656dd97175a9f3c7a179c90a9c155760c72f629c48b592429c272e86bb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Bite",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-n-2": {
+    "setId": "tk-xy-n",
+    "number": "2",
+    "name": "Gourgeist",
+    "source": "assets/sets/tk-xy-n/002.png",
+    "expectedHp": 100,
+    "sha256": "dc7eb810af4aed42601b4b37a94e4f269224539da32498c1d588f744097f58d4",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Psychic"
+          ],
+          "name": "Eerie Voice",
+          "effect": "Put 2 damage counters on each of your opponent's Pokémon."
+        },
+        {
+          "cost": [
+            "Psychic",
+            "Psychic"
+          ],
+          "name": "Spirit Scream",
+          "effect": "Put damage counters on both Active Pokémon until the remaining HP of each Pokémon is 10."
+        }
+      ]
+    }
+  },
+  "tk-xy-n-20": {
+    "setId": "tk-xy-n",
+    "number": "20",
+    "name": "Furfrou",
+    "source": "assets/sets/tk-xy-n/020.png",
+    "expectedHp": 90,
+    "sha256": "1707696a381c2d7cea74e4a45d7ae90abb5fec7a2c1f18aab834d554bc523e50",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tight Jaw",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Sharp Fang",
+          "damage": 50
+        }
+      ]
+    }
+  },
+  "tk-xy-n-3": {
+    "setId": "tk-xy-n",
+    "number": "3",
+    "name": "Arbok",
+    "source": "assets/sets/tk-xy-n/003.png",
+    "expectedHp": 90,
+    "sha256": "c0dc683442455c4561285dcf84e699b000eb33429afed3cb1abf10d072a3fb0e",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Gastro Acid",
+          "effect": "The Defending Pokémon has no Abilities until the end of your next turn.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Psychic",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Poison Jab",
+          "effect": "Your opponent's Active Pokémon is now Poisoned.",
+          "damage": 50
+        }
+      ]
+    }
+  },
+  "tk-xy-n-4": {
+    "setId": "tk-xy-n",
+    "number": "4",
+    "name": "Bunnelby",
+    "source": "assets/sets/tk-xy-n/004.png",
+    "expectedHp": 60,
+    "sha256": "d871e8343c6ea20105abdb4f55f440d2a47c55b965f01bd02cc3a6fb3333afc0",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tackle",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-1": {
+    "setId": "tk-xy-p",
+    "number": "1",
+    "name": "Glameow",
+    "source": "assets/sets/tk-xy-p/001.png",
+    "expectedHp": 60,
+    "sha256": "c7290b920364d2d17f8f840641a371cec24e2d30e50384d069438f76a71c9265",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Act Cute",
+          "effect": "Your opponent puts a card from his or her hand on the bottom of his or her deck."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Scratch",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-27": {
+    "setId": "tk-xy-p",
+    "number": "27",
+    "name": "Glameow",
+    "source": "assets/sets/tk-xy-p/027.png",
+    "expectedHp": 60,
+    "sha256": "47287b51f3d282dec7b78d82fa4fa423179950e77adbfc20bf4981d8534e39ae",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Act Cute",
+          "effect": "Your opponent puts a card from his or her hand on the bottom of his or her deck."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Scratch",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-12": {
+    "setId": "tk-xy-p",
+    "number": "12",
+    "name": "Blitzle",
+    "source": "assets/sets/tk-xy-p/012.png",
+    "expectedHp": 60,
+    "sha256": "fc7b04c16a947d44717c531f467845db2003a81102750459ac8a8f674e2437d7",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-26": {
+    "setId": "tk-xy-p",
+    "number": "26",
+    "name": "Blitzle",
+    "source": "assets/sets/tk-xy-p/026.png",
+    "expectedHp": 60,
+    "sha256": "d4df9f33b7636706d9b6bf4ab9acaf3a8c1cf8bc0623c0733d696087297a9f32",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-15": {
+    "setId": "tk-xy-p",
+    "number": "15",
+    "name": "Electabuzz",
+    "source": "assets/sets/tk-xy-p/015.png",
+    "expectedHp": 70,
+    "sha256": "71235ce136631b3b9448027f7f793dd0f030c6c6448fb3c24ae4feb2cbfe33cd",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-23": {
+    "setId": "tk-xy-p",
+    "number": "23",
+    "name": "Electabuzz",
+    "source": "assets/sets/tk-xy-p/023.png",
+    "expectedHp": 70,
+    "sha256": "8000d6ae7343423e92453c776256991bcf98f3480a9a3230cabb6cb8206a0231",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-p-19": {
+    "setId": "tk-xy-p",
+    "number": "19",
+    "name": "Purugly",
+    "source": "assets/sets/tk-xy-p/019.png",
+    "expectedHp": 100,
+    "sha256": "5c8706e25cfc31af72edacca696905f412485e6ae83bc0dff6795eb39a46b039",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Slash",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Nyan Press",
+          "effect": "Flip a coin. If heads, this attack does 40 more damage. If tails, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": "40+"
+        }
+      ]
+    }
+  },
+  "tk-xy-p-24": {
+    "setId": "tk-xy-p",
+    "number": "24",
+    "name": "Purugly",
+    "source": "assets/sets/tk-xy-p/024.png",
+    "expectedHp": 100,
+    "sha256": "4ec3155382fa8c7922c34b9a2d23f10ea4c7c630b4adfde4f04ce7645545c1d9",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Slash",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Nyan Press",
+          "effect": "Flip a coin. If heads, this attack does 40 more damage. If tails, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": "40+"
+        }
+      ]
+    }
+  },
+  "tk-xy-p-25": {
+    "setId": "tk-xy-p",
+    "number": "25",
+    "name": "Electivire",
+    "source": "assets/sets/tk-xy-p/025.png",
+    "expectedHp": 110,
+    "sha256": "cd8c877e181e4f6edec72bd83231f9a5ed0293cac4f4b7e67cd6e25f529e104e",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Electroslug",
+          "damage": 90
+        }
+      ]
+    }
+  },
+  "tk-xy-p-4": {
+    "setId": "tk-xy-p",
+    "number": "4",
+    "name": "Electivire",
+    "source": "assets/sets/tk-xy-p/004.png",
+    "expectedHp": 110,
+    "sha256": "584e9be30597b6e711e42e67211ea52766e25371c7cdbe8f7ce1cbc64cec1013",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Knuckle Punch",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Lightning",
+            "Lightning",
+            "Colorless"
+          ],
+          "name": "Electroslug",
+          "damage": 90
+        }
+      ]
+    }
+  },
+  "tk-xy-su-11": {
+    "setId": "tk-xy-su",
+    "number": "11",
+    "name": "Froakie",
+    "source": "assets/sets/tk-xy-su/011.png",
+    "expectedHp": 50,
+    "sha256": "e36f0c1d81b817c5b3b37e5a625bad5a26c9bfaeddd65ca1123d3d86cd822202",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Pound",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-su-23": {
+    "setId": "tk-xy-su",
+    "number": "23",
+    "name": "Froakie",
+    "source": "assets/sets/tk-xy-su/023.png",
+    "expectedHp": 50,
+    "sha256": "e112a92026af9e922323238453fc3599a65c19243ae0c3096c8cee0ad9a09fcb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Pound",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-su-12": {
+    "setId": "tk-xy-su",
+    "number": "12",
+    "name": "Seaking",
+    "source": "assets/sets/tk-xy-su/012.png",
+    "expectedHp": 90,
+    "sha256": "3c4bf5391b1cc56d46301fe4934af1fe7b02f249018eb61f2455b78cd73347d7",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Water"
+          ],
+          "name": "Soaking Horn",
+          "effect": "If this Pokémon was healed during this turn, this attack does 80 more damage.",
+          "damage": "10+"
+        },
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-su-25": {
+    "setId": "tk-xy-su",
+    "number": "25",
+    "name": "Seaking",
+    "source": "assets/sets/tk-xy-su/025.png",
+    "expectedHp": 90,
+    "sha256": "c1b9ac1158b7f768c36ab0648ea01028e4016e0bf34aff9fd3056dda6b3a5b33",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Water"
+          ],
+          "name": "Soaking Horn",
+          "effect": "If this Pokémon was healed during this turn, this attack does 80 more damage.",
+          "damage": "10+"
+        },
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 40
+        }
+      ]
+    }
+  },
+  "tk-xy-su-13": {
+    "setId": "tk-xy-su",
+    "number": "13",
+    "name": "Goldeen",
+    "source": "assets/sets/tk-xy-su/013.png",
+    "expectedHp": 60,
+    "sha256": "118c9e15902c4af50dd8fa19eb34d9d7743282db461ea1e9bc571b7a1983acec",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-su-26": {
+    "setId": "tk-xy-su",
+    "number": "26",
+    "name": "Goldeen",
+    "source": "assets/sets/tk-xy-su/026.png",
+    "expectedHp": 60,
+    "sha256": "cee42df0ca1a8ff7d59cd4977a5919366a9150079a22d85be21ad68cb769ef65",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Reckless Charge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-su-16": {
+    "setId": "tk-xy-su",
+    "number": "16",
+    "name": "Piplup",
+    "source": "assets/sets/tk-xy-su/016.png",
+    "expectedHp": 60,
+    "sha256": "d278be553228a6839c9daf2cffbe543bdbe7883c724cb8b79938e83cc3884e6f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Water",
+            "Colorless"
+          ],
+          "name": "Wave Splash",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-su-18": {
+    "setId": "tk-xy-su",
+    "number": "18",
+    "name": "Swanna",
+    "source": "assets/sets/tk-xy-su/018.png",
+    "expectedHp": 80,
+    "sha256": "6238c8252a6cdff033f6f85a5d8e63c12171caabcb310b610d6c8c083174a980",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Wing Attack",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Brave Bird",
+          "effect": "This Pokémon does 20 damage to itself.",
+          "damage": 80
+        }
+      ]
+    }
+  },
+  "tk-xy-su-27": {
+    "setId": "tk-xy-su",
+    "number": "27",
+    "name": "Swanna",
+    "source": "assets/sets/tk-xy-su/027.png",
+    "expectedHp": 80,
+    "sha256": "ad611c39aecd0f1c3640226415b1534871efc06724326bef23f9be9642d3d01b",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Wing Attack",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Brave Bird",
+          "effect": "This Pokémon does 20 damage to itself.",
+          "damage": 80
+        }
+      ]
+    }
+  },
+  "tk-xy-su-21": {
+    "setId": "tk-xy-su",
+    "number": "21",
+    "name": "Frogadier",
+    "source": "assets/sets/tk-xy-su/021.png",
+    "expectedHp": 70,
+    "sha256": "92bfffff98f84a4b6d838099bcf38949f070d0546d14ccd039d280c3acd72ec9",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Cut",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-su-6": {
+    "setId": "tk-xy-su",
+    "number": "6",
+    "name": "Frogadier",
+    "source": "assets/sets/tk-xy-su/006.png",
+    "expectedHp": 70,
+    "sha256": "53a2bfe5ee14bf22974071ab739544bcd1a3a6c88e230f6b944dcf36736670b9",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Cut",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-su-24": {
+    "setId": "tk-xy-su",
+    "number": "24",
+    "name": "Ducklett",
+    "source": "assets/sets/tk-xy-su/024.png",
+    "expectedHp": 60,
+    "sha256": "d71b5b56f907e142bc1e80d8365c63267250b949022268e711fa91bda3c21d85",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Lunge",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-su-7": {
+    "setId": "tk-xy-su",
+    "number": "7",
+    "name": "Ducklett",
+    "source": "assets/sets/tk-xy-su/007.png",
+    "expectedHp": 60,
+    "sha256": "60ea8c65ef5e9118099d907099c5048a4144ec477b614c384e463961a69f4185",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Lunge",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-1": {
+    "setId": "tk-xy-sy",
+    "number": "1",
+    "name": "Fletchling",
+    "source": "assets/sets/tk-xy-sy/001.png",
+    "expectedHp": 50,
+    "sha256": "6bd84e309ae7819f819814f59d3d3edf568d0d7c59d2ddf3ee786841ef2e96fb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Razor Wind",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-19": {
+    "setId": "tk-xy-sy",
+    "number": "19",
+    "name": "Fletchling",
+    "source": "assets/sets/tk-xy-sy/019.png",
+    "expectedHp": 50,
+    "sha256": "42f926569ab6fc75a453608acfd42341d1956f250c5e1c0409860a24c4fcacbb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Razor Wind",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-11": {
+    "setId": "tk-xy-sy",
+    "number": "11",
+    "name": "Snubbull",
+    "source": "assets/sets/tk-xy-sy/011.png",
+    "expectedHp": 70,
+    "sha256": "6bff54bda3a5e94363c1641fa90d1114bcab65c8e0839bf9ea359fd51dbf9a89",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Headbutt",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-27": {
+    "setId": "tk-xy-sy",
+    "number": "27",
+    "name": "Snubbull",
+    "source": "assets/sets/tk-xy-sy/027.png",
+    "expectedHp": 70,
+    "sha256": "dda67372b9ed3b29f496847630c42e52fbefe1f09bff367078e141c176f99141",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Headbutt",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-13": {
+    "setId": "tk-xy-sy",
+    "number": "13",
+    "name": "Eevee",
+    "source": "assets/sets/tk-xy-sy/013.png",
+    "expectedHp": 60,
+    "sha256": "d91e8aa1e2e6c2baf11f465bc0ba112f857e91bd8a4b1c0c1ec2c1e5273464be",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Surprise Attack",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-21": {
+    "setId": "tk-xy-sy",
+    "number": "21",
+    "name": "Eevee",
+    "source": "assets/sets/tk-xy-sy/021.png",
+    "expectedHp": 60,
+    "sha256": "450538715e1a1ecac3b18a9048bbbc427efb748d235f572624277d389881339c",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Surprise Attack",
+          "effect": "Flip a coin. If tails, this attack does nothing.",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-14": {
+    "setId": "tk-xy-sy",
+    "number": "14",
+    "name": "Granbull",
+    "source": "assets/sets/tk-xy-sy/014.png",
+    "expectedHp": 100,
+    "sha256": "8343e253e078a9157e451a49a5db9589cf8f9020e88314582d9e6cc83d015ba4",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Headbutt",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Double Stomp",
+          "effect": "Flip 2 coins. This attack does 20 more damage for each heads.",
+          "damage": "50+"
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-29": {
+    "setId": "tk-xy-sy",
+    "number": "29",
+    "name": "Granbull",
+    "source": "assets/sets/tk-xy-sy/029.png",
+    "expectedHp": 100,
+    "sha256": "37c19c724525eeeeb8fc1d8da5c522182c0392f679bb3146b08c3fbc5f2c9f70",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Headbutt",
+          "damage": 30
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Double Stomp",
+          "effect": "Flip 2 coins. This attack does 20 more damage for each heads.",
+          "damage": "50+"
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-16": {
+    "setId": "tk-xy-sy",
+    "number": "16",
+    "name": "Furfrou",
+    "source": "assets/sets/tk-xy-sy/016.png",
+    "expectedHp": 90,
+    "sha256": "b6c320fecd4266ec2f02b59020f4cf800dae757c0c13d08a5930eab65c94efaa",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tight Jaw",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Sharp Fang",
+          "damage": 50
+        }
+      ]
+    }
+  },
+  "tk-xy-sy-22": {
+    "setId": "tk-xy-sy",
+    "number": "22",
+    "name": "Furfrou",
+    "source": "assets/sets/tk-xy-sy/022.png",
+    "expectedHp": 90,
+    "sha256": "82b802679bf80f98946f48d49489100b4972c8070fbc1545adb0063b499c6289",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tight Jaw",
+          "effect": "Flip a coin. If heads, your opponent's Active Pokémon is now Paralyzed.",
+          "damage": 20
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Sharp Fang",
+          "damage": 50
+        }
+      ]
+    }
+  },
+  "tk-xy-w-1": {
+    "setId": "tk-xy-w",
+    "number": "1",
+    "name": "Swirlix",
+    "source": "assets/sets/tk-xy-w/001.png",
+    "expectedHp": 60,
+    "sha256": "778328750d7c0ff3ab3953accf0a6b4284cb1edd11afc401939f621397042e20",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy"
+          ],
+          "name": "Draining Kiss",
+          "effect": "Heal 10 damage from this Pokémon.",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-w-18": {
+    "setId": "tk-xy-w",
+    "number": "18",
+    "name": "Swirlix",
+    "source": "assets/sets/tk-xy-w/018.png",
+    "expectedHp": 60,
+    "sha256": "9a1bd28a3f1fe2064e27dd87c578caa709b6702f4a26a59e910c0e2404afcf94",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Fairy"
+          ],
+          "name": "Draining Kiss",
+          "effect": "Heal 10 damage from this Pokémon.",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-w-11": {
+    "setId": "tk-xy-w",
+    "number": "11",
+    "name": "Pidgey",
+    "source": "assets/sets/tk-xy-w/011.png",
+    "expectedHp": 60,
+    "sha256": "981daa4ce56d5381020e9c56c50abd0811f301c47d3b976be821243a71072c6f",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Peck Off",
+          "effect": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon.",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-w-29": {
+    "setId": "tk-xy-w",
+    "number": "29",
+    "name": "Pidgey",
+    "source": "assets/sets/tk-xy-w/029.png",
+    "expectedHp": 60,
+    "sha256": "b91126f843a3221e3dbb4c7bbe91de5100d8ed63ac430430b97a91a10f9a759b",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Peck Off",
+          "effect": "Before doing damage, discard all Pokémon Tool cards attached to your opponent's Active Pokémon.",
+          "damage": 10
+        }
+      ]
+    }
+  },
+  "tk-xy-w-12": {
+    "setId": "tk-xy-w",
+    "number": "12",
+    "name": "Jigglypuff",
+    "source": "assets/sets/tk-xy-w/012.png",
+    "expectedHp": 60,
+    "sha256": "fba678414b08b3331815df995b87dccb893a525a5e879bce6d60ed6f4502cfaf",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Rollout",
+          "damage": 10
+        },
+        {
+          "cost": [
+            "Fairy"
+          ],
+          "name": "Heartfelt Song",
+          "effect": "Discard a Darkness Energy attached to your opponent's Active Pokémon."
+        }
+      ]
+    }
+  },
+  "tk-xy-w-25": {
+    "setId": "tk-xy-w",
+    "number": "25",
+    "name": "Jigglypuff",
+    "source": "assets/sets/tk-xy-w/025.png",
+    "expectedHp": 60,
+    "sha256": "fad7866209c360a519caabbd6f848cad60d752255b8cdfd6319959f0c89eef40",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Rollout",
+          "damage": 10
+        },
+        {
+          "cost": [
+            "Fairy"
+          ],
+          "name": "Heartfelt Song",
+          "effect": "Discard a Darkness Energy attached to your opponent's Active Pokémon."
+        }
+      ]
+    }
+  },
+  "tk-xy-w-13": {
+    "setId": "tk-xy-w",
+    "number": "13",
+    "name": "Clefairy",
+    "source": "assets/sets/tk-xy-w/013.png",
+    "expectedHp": 60,
+    "sha256": "4c066550787780ee89cd917eb2df2131137d75db3323257eba6cd26436c3fddb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Moonlight",
+          "effect": "Heal 30 damage from this Pokémon."
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Pound",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-w-19": {
+    "setId": "tk-xy-w",
+    "number": "19",
+    "name": "Clefairy",
+    "source": "assets/sets/tk-xy-w/019.png",
+    "expectedHp": 60,
+    "sha256": "29a14273a8079b65ede5a321582548aa0c16903b19dc1c310c13670983162b78",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Moonlight",
+          "effect": "Heal 30 damage from this Pokémon."
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Pound",
+          "damage": 20
+        }
+      ]
+    }
+  },
+  "tk-xy-w-14": {
+    "setId": "tk-xy-w",
+    "number": "14",
+    "name": "Wigglytuff",
+    "source": "assets/sets/tk-xy-w/014.png",
+    "expectedHp": 100,
+    "sha256": "8e1f9610eb379e48b1156f5593cab797ca67cce76b7c0d6d641b0ccdf4a47bcb",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Balloon Barrage",
+          "effect": "This attack does 20 damage times the amount of Energy attached to this Pokémon.",
+          "damage": "20×"
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Double-Edge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 90
+        }
+      ]
+    }
+  },
+  "tk-xy-w-30": {
+    "setId": "tk-xy-w",
+    "number": "30",
+    "name": "Wigglytuff",
+    "source": "assets/sets/tk-xy-w/030.png",
+    "expectedHp": 100,
+    "sha256": "226f226687fc7009d3e7ea04cd32d28b1ee8e88245b3a2a5526c505481186d01",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Balloon Barrage",
+          "effect": "This attack does 20 damage times the amount of Energy attached to this Pokémon.",
+          "damage": "20×"
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Double-Edge",
+          "effect": "This Pokémon does 10 damage to itself.",
+          "damage": 90
+        }
+      ]
+    }
+  },
+  "tk-xy-w-16": {
+    "setId": "tk-xy-w",
+    "number": "16",
+    "name": "Clefable",
+    "source": "assets/sets/tk-xy-w/016.png",
+    "expectedHp": 90,
+    "sha256": "4af39da2b8626c05a99dea518461be4dcff3180a244561687e36140d1705fbb2",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Follow Me",
+          "effect": "Switch 1 of your opponent's Benched Pokémon with your opponent's Active Pokémon."
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Moonblast",
+          "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 30 (before applying Weakness and Resistance).",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-w-28": {
+    "setId": "tk-xy-w",
+    "number": "28",
+    "name": "Clefable",
+    "source": "assets/sets/tk-xy-w/028.png",
+    "expectedHp": 90,
+    "sha256": "124043388a5d15ae7a76dd3ecf4d264137dc232400a8521591582c7272e82cc3",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Follow Me",
+          "effect": "Switch 1 of your opponent's Benched Pokémon with your opponent's Active Pokémon."
+        },
+        {
+          "cost": [
+            "Fairy",
+            "Colorless"
+          ],
+          "name": "Moonblast",
+          "effect": "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by 30 (before applying Weakness and Resistance).",
+          "damage": 30
+        }
+      ]
+    }
+  },
+  "tk-xy-w-2": {
+    "setId": "tk-xy-w",
+    "number": "2",
+    "name": "Pidgeotto",
+    "source": "assets/sets/tk-xy-w/002.png",
+    "expectedHp": 80,
+    "sha256": "9b52d70e50c59431db7c7874dff29415a8d9bc4773e4ec7e27397136c2efa688",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Sand-Attack",
+          "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Ambush",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+          "damage": "20+"
+        }
+      ]
+    }
+  },
+  "tk-xy-w-23": {
+    "setId": "tk-xy-w",
+    "number": "23",
+    "name": "Pidgeotto",
+    "source": "assets/sets/tk-xy-w/023.png",
+    "expectedHp": 80,
+    "sha256": "52ae990988fc9e580212a419518c3350972f156649750e060552596e7034614a",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Sand-Attack",
+          "effect": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing."
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Ambush",
+          "effect": "Flip a coin. If heads, this attack does 20 more damage.",
+          "damage": "20+"
+        }
+      ]
+    }
+  },
+  "tk-xy-w-4": {
+    "setId": "tk-xy-w",
+    "number": "4",
+    "name": "Sentret",
+    "source": "assets/sets/tk-xy-w/004.png",
+    "expectedHp": 50,
+    "sha256": "9dbab26ca503bdb5291126d04b0051c014b8de6ff2910d3b0ba582a7ba7885ff",
+    "fields": {
+      "attacks": [
+        {
+          "cost": [
+            "Colorless"
+          ],
+          "name": "Scratch",
+          "damage": 10
+        },
+        {
+          "cost": [
+            "Colorless",
+            "Colorless"
+          ],
+          "name": "Tail Smack",
+          "damage": 20
+        }
+      ]
+    }
+  }
+}
