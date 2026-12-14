@@ -18,6 +18,7 @@ class FeatureTests(unittest.TestCase):
                     continue
                 self.assertNotIn(c['id'], seen)
                 seen.add(c['id'])
+                self.assertFalse({a["name"] for a in c.get("attacks", [])} & {a["name"] for a in c.get("abilities", [])})
                 if c["id"] in ("gym2-42", "basep-52"):
                     self.assertEqual(c["attacks"][0]["damage"], 60)
                 if c['supertype'] == 'Pokemon':
@@ -35,7 +36,7 @@ class FeatureTests(unittest.TestCase):
                     self.assertTrue(a['name'] and a.get('effect'))
                     self.assertNotIn('{title}', a['name'])
         apply(ROOT, verify)
-        self.assertEqual(len(seen), 2840)
+        self.assertEqual(len(seen), 2842)
 
     def test_safeguards(self):
         cid = '2019sm-8'
