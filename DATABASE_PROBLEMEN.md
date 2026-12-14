@@ -9,3 +9,7 @@ Zie [projectstatus](PROJECT_STATUS.md) voor de bronversie en [CSV](docs/nulmetin
 - Volgens dataQuality zijn alle basisbeelden gearchiveerd. Er ontbreken 3.828 speciale beelden, waarvan 4 eerder zonder resultaat onderzocht. De 8.425 gewone reverse-overlays zijn uitgesloten.
 - De werklijst bevat 220 beelddelen en 29 gegevensdelen. Deze aantallen staan los van de 40 projectstappen.
 - De gegevens dateren van 16 november 2026. Controleer bij stap 2 of latere uitgaven ontbreken en onderzoek bij stap 38 de wekelijkse updates.
+
+## Stap 2 · 14 december 2026
+
+Onderzoek wp, jumbo, sp, rc, sm10 en mep voor import. Controleer detailmetadata van sm5 en sv07 opnieuw bij aanvulling.

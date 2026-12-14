@@ -9,7 +9,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 ## Werkplan
 
 - [x] 1. Nulmeting van de database
-- [ ] 2. Series en sets vergelijken met bronlijsten
+- [x] 2. Series en sets vergelijken met bronlijsten
 - [ ] 3. Officiële setcodes en zoekaliassen controleren
 - [ ] 4. Ontbrekende en onjuiste kaartnummers onderzoeken
 - [ ] 5. Dubbele kaarten en foutieve koppelingen onderzoeken
@@ -48,3 +48,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [ ] 38. Wekelijkse verwerking verbeteren
 - [ ] 39. Kwaliteitscontrole, waarschuwingen en herstel
 - [ ] 40. Eindcontrole database, zoekfunctie en webshop
+
+- 14 december 2026 · [Stap 2](docs/02-series.md)
