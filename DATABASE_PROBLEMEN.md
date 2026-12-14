@@ -33,3 +33,7 @@ Fase 1 afgerond. Gebruik [het rapport](docs/06-rapport.md) voor de prioriteiten.
 ## Stap 7 · 14 december 2026
 
 MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontbreken. MFB 34/48 en de individuele samenstelling van de Jumbo-bronlijst blijven onzeker. Zie [rapport](docs/07-aanvulling.md).
+
+## Stap 8 · 14 december 2026
+
+[Vergelijking](docs/08-controle.md). Controleer bij stap 13 de 52 aanvullende lettervarianten van Sun & Moon. Onderzoek de 579 None-waarden per groep en behoud de afzonderlijke aanduidingen voor druk en zeldzaamheid. Zie ook de 2.058 verschillen in classificatie. Er zijn 545 illustratorvragen na stap 7, inclusief de tien Sample-kaarten. De bestaande import vernieuwt bij elke uitvoering de archiveringstijd van 231 variantafbeeldingen. Beoordeel dit bij stap 38.
