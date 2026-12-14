@@ -1,3 +1,3 @@
-# Stap 7 in uitvoering
+# Hervatten bij stap 8
 
-Controleer de actie Update Pokemon checklist data en de publicatie van MEP 111–117 uit data/imports/mep-111-117.json. De lokale importtest ging van 112 naar 119 kaarten en een tweede import liet de set ongewijzigd. Controleer daarna wp, sp, jumbo, rc, sm10 en mfb. Zie [rapport](docs/06-rapport.md).
+Lees [stap 7](docs/07-aanvulling.md) en [status](PROJECT_STATUS.md). Vergelijk de huidige index opnieuw met de bronnen uit stap 4. De 357 signalen zijn een oude meting. Vier sm10-nummers zijn toegevoegd. Controleer per set naam, nummer en zeldzaamheid, inclusief de nieuwe Sample-records en afwijkende nummering van subsets. Bescherm de bestaande handmatig gecontroleerde afbeeldingen. Sla per deel de voortgang op. Zie voor stap 15 [beeldwerk](docs/database-werkdelen.md).

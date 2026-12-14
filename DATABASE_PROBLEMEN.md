@@ -29,3 +29,7 @@ Geen interne sleutelfouten gevonden. Externe dubbele nummers bij 30th-c, cel25cc
 ## Stap 6 · 14 december 2026
 
 Fase 1 afgerond. Gebruik [het rapport](docs/06-rapport.md) voor de prioriteiten. Open onderzoekspunten blijven staan tot verificatie.
+
+## Stap 7 · 14 december 2026
+
+MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontbreken. MFB 34/48 en de individuele samenstelling van de Jumbo-bronlijst blijven onzeker. Zie [rapport](docs/07-aanvulling.md).
