@@ -1,14 +1,14 @@
 {
   "note": "External URLs are not downloaded or verified by this audit. Missing means no URL; broken means a local reference is absent, too small or invalid.",
   "totals": {
-    "sets": 217,
-    "cards": 23930,
-    "local_cards": 23923,
-    "missing_cards": 7,
+    "sets": 218,
+    "cards": 23944,
+    "local_cards": 23927,
+    "missing_cards": 17,
     "external_cards": 0,
     "broken_cards": 0,
     "local_logos": 211,
-    "missing_logos": 6,
+    "missing_logos": 7,
     "external_logos": 0,
     "broken_logos": 0,
     "complete_sets": 210
@@ -1304,8 +1304,8 @@
       "id": "sm10",
       "name": "Unbroken Bonds",
       "logo_status": "local",
-      "total_cards": 234,
-      "local_cards": 234,
+      "total_cards": 238,
+      "local_cards": 238,
       "missing_cards": [],
       "external_unverified_cards": [],
       "broken_cards": []
@@ -1457,6 +1457,67 @@
       "total_cards": 248,
       "local_cards": 248,
       "missing_cards": [],
+      "external_unverified_cards": [],
+      "broken_cards": []
+    },
+    {
+      "id": "sp",
+      "name": "Sample",
+      "logo_status": "missing",
+      "total_cards": 10,
+      "local_cards": 0,
+      "missing_cards": [
+        {
+          "id": "sp-002",
+          "number": "002",
+          "name": "Hoppip"
+        },
+        {
+          "id": "sp-004",
+          "number": "004",
+          "name": "Koffing"
+        },
+        {
+          "id": "sp-016",
+          "number": "016",
+          "name": "Pikachu"
+        },
+        {
+          "id": "sp-019",
+          "number": "019",
+          "name": "Gastly"
+        },
+        {
+          "id": "sp-021",
+          "number": "021",
+          "name": "Machop"
+        },
+        {
+          "id": "sp-042",
+          "number": "042",
+          "name": "Machoke"
+        },
+        {
+          "id": "sp-048",
+          "number": "048",
+          "name": "Chansey"
+        },
+        {
+          "id": "sp-074",
+          "number": "074",
+          "name": "Rapidash"
+        },
+        {
+          "id": "sp-083",
+          "number": "083",
+          "name": "Pichu"
+        },
+        {
+          "id": "sp-088",
+          "number": "088",
+          "name": "Machamp"
+        }
+      ],
       "external_unverified_cards": [],
       "broken_cards": []
     },

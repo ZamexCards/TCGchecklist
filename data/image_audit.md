@@ -4,14 +4,14 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 
 ## Totaaloverzicht
 
-- sets: 217
-- cards: 23930
-- local_cards: 23923
-- missing_cards: 7
+- sets: 218
+- cards: 23944
+- local_cards: 23927
+- missing_cards: 17
 - external_cards: 0
 - broken_cards: 0
 - local_logos: 211
-- missing_logos: 6
+- missing_logos: 7
 - external_logos: 0
 - broken_logos: 0
 - complete_sets: 210
@@ -145,7 +145,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | ru1 – Pokémon Rumble | local | 16/16 | 0 | 0 | 0 |
 | si1 – Southern Islands | local | 18/18 | 0 | 0 | 0 |
 | sm1 – Sun & Moon | local | 172/172 | 0 | 0 | 0 |
-| sm10 – Unbroken Bonds | local | 234/234 | 0 | 0 | 0 |
+| sm10 – Unbroken Bonds | local | 238/238 | 0 | 0 | 0 |
 | sm11 – Unified Minds | local | 258/258 | 0 | 0 | 0 |
 | sm115 – Hidden Fates | local | 69/69 | 0 | 0 | 0 |
 | sm12 – Cosmic Eclipse | local | 271/271 | 0 | 0 | 0 |
@@ -161,6 +161,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | sm9 – Team Up | local | 196/196 | 0 | 0 | 0 |
 | sma – Hidden Fates Shiny Vault | local | 94/94 | 0 | 0 | 0 |
 | smp – SM Black Star Promos | local | 248/248 | 0 | 0 | 0 |
+| sp – Sample | missing | 0/10 | 10 | 0 | 0 |
 | sv01 – Scarlet & Violet | local | 258/258 | 0 | 0 | 0 |
 | sv02 – Paldea Evolved | local | 279/279 | 0 | 0 | 0 |
 | sv03.5 – 151 | local | 207/207 | 0 | 0 | 0 |
@@ -244,6 +245,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 - me06 – Delta Reign: missing
 - sm3.5 – Shining Legends: missing
 - sm7.5 – Dragon Majesty: missing
+- sp – Sample: missing
 - swsh12.5gg – Crown Zenith Galarian Gallery: missing
 - swsh4.5sv – Shining Fates Shiny Vault: missing
 
@@ -251,4 +253,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 
 ### mep – MEP Black Star Promos
 **Geen bronlink (7):** 111, 112, 113, 114, 115, 116, 117
+
+### sp – Sample
+**Geen bronlink (10):** 002, 004, 016, 019, 021, 042, 048, 074, 083, 088
 
