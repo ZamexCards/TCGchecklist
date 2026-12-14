@@ -21,3 +21,7 @@ Alle sets hebben een zoekingang. Gebruik bij ambigue codes alle treffers. 19 ID-
 ## Stap 4 · 14 december 2026
 
 MEP 111–117 ontbreken. Zie [nummercontrole](docs/04-nummers.md) voor de overige signalen en bronlinks.
+
+## Stap 5 · 14 december 2026
+
+Geen interne sleutelfouten gevonden. Externe dubbele nummers bij 30th-c, cel25cc en Black Bolt uitsluiten van blind overschrijven.
