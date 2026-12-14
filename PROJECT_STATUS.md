@@ -26,8 +26,8 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 16. Basisafbeeldingen aanvullen
 - [x] 17. Poké Ball en Master Ball aanvullen
 - [x] 18. Speciale holo’s aanvullen
-- [ ] 19. Promo’s, stempels en Jumbo aanvullen
-- [ ] 20. Beeldkwaliteit en koppelingen toetsen
+- [x] 19. Promo’s, stempels en Jumbo aanvullen
+- [x] 20. Beeldkwaliteit en koppelingen toetsen
 - [ ] 21. Centrale zoekindex bouwen
 - [ ] 22. Serie, setnaam en setcode doorzoekbaar maken
 - [ ] 23. Naam en nummer doorzoekbaar maken
@@ -82,3 +82,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 17](docs/17-balpatronen.md) · 4 beelden toegevoegd. Alle 303 Poké Ball- en 211 Master Ball-uitvoeringen hebben een beeld.
 
 - 14 december 2026 · [Stap 18](docs/18-holos.md) · 177 beelden in 44 sets toegevoegd. Van de 461 onderzochte vermeldingen blijven er 284 open.
+
+- 14 december 2026 · [Stap 19](docs/19-promos.md) · 25 Jumbo-beelden en 21 gestempelde beelden toegevoegd voor 37 kaarten uit 17 sets.
+
+- 14 december 2026 · [Stap 20](docs/20-beeldcontrole.md) · Umbreon hersteld, 13 onjuiste of onbevestigde koppelingen teruggezet naar referentie. Nog 3.565 open beeldvragen.

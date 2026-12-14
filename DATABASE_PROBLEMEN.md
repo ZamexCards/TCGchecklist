@@ -75,3 +75,7 @@ Alle 17 basisbeelden zijn aangevuld. De 10 Sample-detailvragen blijven open. Nog
 ## Stappen 17 en 18 · Uitvoeringen
 
 Van 3.779 naar 3.598 open variantbeelden. De [balpatronen](docs/17-balpatronen.md) zijn afgedekt voor alle geregistreerde Poké Ball- en Master Ball-uitvoeringen. De [holocontrole](docs/18-controle.csv) bevat 284 open vermeldingen. Zoek voor 85 gedeelde beelden een eigen scan, controleer 38 kandidaten visueel opnieuw en zoek aanvullend bewijs voor de 161 overige vermeldingen. De 10 Sample-detailvragen en de aparte import uit stap 14 blijven open.
+
+## Stappen 19 en 20 · Promo’s en beeldcontrole
+
+Na 46 toevoegingen en het terugzetten van 13 koppelingen blijven 3.565 beeldvragen open. De [inventaris van stap 19](docs/19-controle.csv) is een momentopname vóór stap 20. Gebruik data/research/open.json voor de actuele lijst. Zoek vervangende scans voor de [13 losgekoppelde uitvoeringen](docs/20-beeldcontrole.md). Houd de basisafbeelding herkenbaar als referentie. De 10 ontbrekende Sample-details en de aparte import van stap 14 blijven open.

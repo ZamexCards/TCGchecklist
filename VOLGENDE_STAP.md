@@ -1,5 +1,5 @@
-# Hervatten bij stap 19 · Promo’s, stempels en Jumbo aanvullen
+# Hervatten bij stap 21 · Centrale zoekindex bouwen
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 18](docs/18-holos.md). Begin met data/research/open.json en de uitvoeringssleutels per set. Controleer Engelse taal, naam, nummer, eventuele stempel en formaat. Gebruik voor Jumbo een expliciete bron voor het formaat. Houd onbevestigde beelden open.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/20-beeldcontrole.md. Controleer eerst de actuele export. Het uitgangspunt is 218 actieve sets, 23.996 kaart-ID’s en 38.045 uitvoeringen. Houd de 2.480 digitale Pocket-kaarten herkenbaar en gescheiden van fysieke kaarten. Behoud de sleutels voor kaart en uitvoering en onderscheid een referentiebeeld van een echte scan.
 
-Behoud de 23.996 basisbeelden, 455 handmatig gekoppelde variantbeelden, alle sleutels en correcties. De 284 resterende vragen uit stap 18 vallen binnen de 3.598 open variantbeelden. Houd de aparte import uit stap 14 buiten deze telling. Controleer na publicatie de openbare export. Stap 20 toetst beeldkwaliteit en koppelingen.
+Bouw een reproduceerbare index voor de latere combinatie van serie, setnaam, setcode, kaartnummer en naam. Bewaar nummers met letters en voorloopnullen. Houd rekening met gelijknamige kaarten, gedeelde codes en zoekaliassen. Controleer aantallen, dubbele sleutels en koppelingen met de openbare export. De uitwerking van zoekvelden en combinaties volgt in stappen 22–24.
