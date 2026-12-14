@@ -1,3 +1,3 @@
-# Stap 9 · publicatiecontrole
+# Hervatten bij stap 10 · kaartteksten
 
-Alle 22 delen zijn onderzocht. Controleer de importregels in data/imports/step9.json tegen de openbare export en de werklijst. Verwacht 146 aangevulde records, 396 energiekaarten zonder gedrukte vermelding en 3 open vragen. Werk na verificatie de projectstatus bij voor stap 10.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [stap 9](docs/09-illustratoren.md). Controleer de actuele card_text-werkdelen in data/research/batches.json. De laatste telling is 111 vragen in 5 delen van maximaal 25 kaarten. Begin met metadata-card_text-001. Controleer de exacte Engelse uitvoering, behoud handmatige correcties en verifieer index, exports en publicatie per deel. De 3 resterende illustratorvragen blijven apart open.

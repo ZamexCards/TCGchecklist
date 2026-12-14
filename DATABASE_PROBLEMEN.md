@@ -37,3 +37,7 @@ MEP en sm10 aangevuld. Sample heeft 10 basisrecords. 17 nieuwe basisbeelden ontb
 ## Stap 8 · 14 december 2026
 
 [Vergelijking](docs/08-controle.md). Controleer bij stap 13 de 52 aanvullende lettervarianten van Sun & Moon. Onderzoek de 579 None-waarden per groep en behoud de afzonderlijke aanduidingen voor druk en zeldzaamheid. Zie ook de 2.058 verschillen in classificatie. Er zijn 545 illustratorvragen na stap 7, inclusief de tien Sample-kaarten. De bestaande import vernieuwt bij elke uitvoering de archiveringstijd van 231 variantafbeeldingen. Beoordeel dit bij stap 38.
+
+## Stap 9 · 14 december 2026
+
+[Resultaten](docs/09-illustratoren.md). Alleen g1-63, miscp-001 en smp-SM170 blijven open voor illustratoren. Bij 396 energiekaarten ontbreekt een gedrukte vermelding. De actuele werklijst bevat 111 kaartteksten.

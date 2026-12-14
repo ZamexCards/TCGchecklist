@@ -16,7 +16,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 6. Volledigheidsrapport per set opstellen
 - [x] 7. Ontbrekende sets en kaarten aanvullen
 - [x] 8. Namen, nummers en zeldzaamheid controleren
-- [ ] 9. Illustratoren aanvullen
+- [x] 9. Illustratoren aanvullen
 - [ ] 10. Kaartteksten aanvullen
 - [ ] 11. Kaartkenmerken controleren per kaarttype
 - [ ] 12. Releasedatums, logo’s en symbolen controleren
@@ -62,3 +62,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 7](docs/07-aanvulling.md) · 21 kaarten toegevoegd, 218 sets, 23.944 kaarten online. Open onzekerheden staan in het rapport.
 
 - 14 december 2026 · [Stap 8](docs/08-controle.md) · 365 kaarten bijgewerkt, alle bestaande ID’s behouden.
+
+- 14 december 2026 · [Stap 9](docs/09-illustratoren.md) · Alle 545 vragen onderzocht, 3 open.
