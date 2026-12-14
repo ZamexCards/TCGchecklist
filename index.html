@@ -286,7 +286,19 @@
     return out;
   }
   function cardType(card){return [card.supertype,(card.subtypes||[]).join(' / '),(card.types||[]).join(' / ')].filter(Boolean).join(' — ');}
-  function render(){let q=els.search.value.trim().toLowerCase();let data=cards.filter(c=>!q||[c.name,c.number,cardType(c),c.rarity].join(' ').toLowerCase().includes(q));data.sort((a,b)=>els.sort.value==='asc'?numVal(a.number)-numVal(b.number):numVal(b.number)-numVal(a.number));els.list.className='zc-list '+(els.view.value==='grid'?'zc-grid':''); if(!data.length){els.list.innerHTML='<div class="zc-empty">Geen kaarten gevonden met deze zoekopdracht.</div>';return;} els.list.innerHTML=data.map(c=>`<article class="zc-row"><img class="zc-card-img" loading="lazy" src="${esc(c.images?.small||'./assets/geen-kaart.svg')}" alt="${esc(c.name)}"><div><div class="zc-card-no">#${esc(c.number)} / ${esc(activeSet?.printedTotal||activeSet?.total||'')}</div><div class="zc-card-title">${esc(c.name)}</div><div class="zc-small">${esc(cardType(c)||'Onbekend type')} ${c.rarity?' • '+esc(c.rarity):''}</div><div class="zc-checks">${variants(c).map(v=>`<label class="zc-check"><input type="checkbox"> ${esc(v)}</label>`).join('')}</div></div></article>`).join('');
+  function collectorNumber(card) {
+    if (card.collectorNumber) return card.collectorNumber;
+    const total = activeSet?.printedTotal || activeSet?.total;
+    return total ? card.number + '/' + total : String(card.number);
+  }
+  function matchesCard(card, query) {
+    if (!query) return true;
+    const printed = collectorNumber(card).toLowerCase();
+    const normalize = value => String(value).replace(/\s/g, '').replace(/(^|\D)0+(?=\d)/g, '$1');
+    if (/^\d+[a-z]?\s*\/\s*\d+$/.test(query)) return normalize(printed) === normalize(query);
+    return [card.name,card.number,printed,cardType(card),card.rarity].join(' ').toLowerCase().includes(query);
+  }
+  function render(){let q=els.search.value.trim().toLowerCase();let data=cards.filter(c=>matchesCard(c,q));data.sort((a,b)=>els.sort.value==='asc'?numVal(a.number)-numVal(b.number):numVal(b.number)-numVal(a.number));els.list.className='zc-list '+(els.view.value==='grid'?'zc-grid':''); if(!data.length){els.list.innerHTML='<div class="zc-empty">Geen kaarten gevonden met deze zoekopdracht.</div>';return;} els.list.innerHTML=data.map(c=>`<article class="zc-row"><img class="zc-card-img" loading="lazy" src="${esc(c.images?.small||'./assets/geen-kaart.svg')}" alt="${esc(c.name)}"><div><div class="zc-card-no">#${esc(collectorNumber(c))}</div><div class="zc-card-title">${esc(c.name)}</div><div class="zc-small">${esc(cardType(c)||'Onbekend type')} ${c.rarity?' • '+esc(c.rarity):''}</div><div class="zc-checks">${variants(c).map(v=>`<label class="zc-check"><input type="checkbox"> ${esc(v)}</label>`).join('')}</div></div></article>`).join('');
     els.list.querySelectorAll('.zc-card-img').forEach(img=>{
       img.onerror=function(){
         if(!this.dataset.fallback && /\/low\.webp(?:\?.*)?$/i.test(this.src)){
@@ -322,12 +334,12 @@
       }
     }
     if(!centralMode && !cachedCards?.cards?.length && all.length)cachePut('cards-'+id,{cards:all,set:activeSet});
-    cards=all;els.header.style.display='flex';els.setLogo.onerror=function(){this.onerror=null;this.src='./assets/geen-setlogo.svg';};els.setLogo.src=logoImageUrl(activeSet.images?.logo)||'./assets/geen-setlogo.svg';els.setName.textContent=activeSet.name;els.seriesName.textContent='Serie: '+(activeSet.series||'Onbekend');els.releaseDate.textContent='Release datum: '+(activeSet.releaseDate||'Onbekend');els.totalCards.textContent='Totaal: '+(activeSet.printedTotal||activeSet.total||cards.length)+' kaarten';render();els.png.disabled=false;els.pdf.disabled=false;status(cards.length+' kaarten geladen.');}catch(e){console.error('Checklist laden mislukt:',e);status('Kon de kaarten niet laden: '+String(e.message||e)+'. Probeer opnieuw.');}finally{els.load.disabled=false;}}
+    cards=all;els.header.style.display='flex';els.setLogo.onerror=function(){this.onerror=null;this.src='./assets/geen-setlogo.svg';};els.setLogo.src=logoImageUrl(activeSet.images?.logo)||'./assets/geen-setlogo.svg';els.setName.textContent=activeSet.name;els.seriesName.textContent='Serie: '+(activeSet.series||'Onbekend');els.releaseDate.textContent='Release datum: '+(activeSet.releaseDate||'Onbekend');els.totalCards.textContent='Totaal: '+(activeSet.total||cards.length)+' kaarten';render();els.png.disabled=false;els.pdf.disabled=false;status(cards.length+' kaarten geladen.');}catch(e){console.error('Checklist laden mislukt:',e);status('Kon de kaarten niet laden: '+String(e.message||e)+'. Probeer opnieuw.');}finally{els.load.disabled=false;}}
   function reset(){els.setSearch.value='';filterSetOptions('');els.setSelect.value='';els.search.value='';els.sort.value='asc';els.view.value='grid';cards=[];activeSet=null;els.list.innerHTML='';els.header.style.display='none';els.png.disabled=true;els.pdf.disabled=true;status('Zoek of selecteer een set en druk daarna op “Laad pagina”.');window.scrollTo({top:0,behavior:'smooth'});}
   function fileName(){return 'ZamexCards-Pokemon-TCG-Checklist-'+(activeSet?.name||'set').replace(/[^a-z0-9]+/gi,'-');}
   function currentExportData(){
     let q=els.search.value.trim().toLowerCase();
-    let data=cards.filter(c=>!q||[c.name,c.number,cardType(c),c.rarity].join(' ').toLowerCase().includes(q));
+    let data=cards.filter(c=>matchesCard(c,q));
     data.sort((a,b)=>els.sort.value==='asc'?numVal(a.number)-numVal(b.number):numVal(b.number)-numVal(a.number));
     const rows=[...els.list.querySelectorAll('.zc-row')];
     return data.map((c,i)=>{
@@ -363,10 +375,10 @@
         <div><div class="ex-title">ZamexCards Pokémon TCG Checklist</div><div class="ex-sub">ZamexCards.nl — compacte download zonder kaartafbeeldingen</div></div>
       </div>
       <div class="ex-set">
-        <div><h2>${esc(activeSet?.name||'Pokémon TCG set')}</h2><div class="ex-meta">Serie: ${esc(activeSet?.series||'Onbekend')} &nbsp; • &nbsp; Release datum: ${esc(activeSet?.releaseDate||'Onbekend')} &nbsp; • &nbsp; Totaal: ${esc(activeSet?.printedTotal||activeSet?.total||cards.length)} kaarten</div></div>
+        <div><h2>${esc(activeSet?.name||'Pokémon TCG set')}</h2><div class="ex-meta">Serie: ${esc(activeSet?.series||'Onbekend')} &nbsp; • &nbsp; Release datum: ${esc(activeSet?.releaseDate||'Onbekend')} &nbsp; • &nbsp; Totaal: ${esc(activeSet?.total||cards.length)} kaarten</div></div>
       </div>
       <div class="ex-grid">
-        ${data.map(({card,checks})=>`<div class="ex-card"><div class="ex-no">#${esc(card.number)} / ${esc(activeSet?.printedTotal||activeSet?.total||'')}</div><div class="ex-name">${esc(card.name)}</div><div class="ex-type">${esc(cardType(card)||'Onbekend type')}${card.rarity?' • '+esc(card.rarity):''}</div><div class="ex-checks">${checks.map(v=>`<span class="ex-check">${v.checked?'☑':'☐'} ${esc(v.text)}</span>`).join('')}</div></div>`).join('')}
+        ${data.map(({card,checks})=>`<div class="ex-card"><div class="ex-no">#${esc(collectorNumber(card))}</div><div class="ex-name">${esc(card.name)}</div><div class="ex-type">${esc(cardType(card)||'Onbekend type')}${card.rarity?' • '+esc(card.rarity):''}</div><div class="ex-checks">${checks.map(v=>`<span class="ex-check">${v.checked?'☑':'☐'} ${esc(v.text)}</span>`).join('')}</div></div>`).join('')}
       </div>
       <div class="ex-foot">ZamexCards.nl</div>`;
     document.body.appendChild(node);

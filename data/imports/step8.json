@@ -1,0 +1,3661 @@
+{
+  "30th-c-001": {
+    "setId": "30th-c",
+    "number": "001",
+    "name": "Charizard",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "4/102"
+    },
+    "reference": "scan"
+  },
+  "30th-c-002": {
+    "setId": "30th-c",
+    "number": "002",
+    "name": "Delcatty",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "5/109"
+    },
+    "reference": "scan"
+  },
+  "30th-c-003": {
+    "setId": "30th-c",
+    "number": "003",
+    "name": "Metagross",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "11/113"
+    },
+    "reference": "scan"
+  },
+  "30th-c-004": {
+    "setId": "30th-c",
+    "number": "004",
+    "name": "Genesect EX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "11/101"
+    },
+    "reference": "scan"
+  },
+  "30th-c-005": {
+    "setId": "30th-c",
+    "number": "005",
+    "name": "Misty",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "18/132"
+    },
+    "reference": "scan"
+  },
+  "30th-c-006": {
+    "setId": "30th-c",
+    "number": "006",
+    "name": "Dark Tyranitar",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "19/109"
+    },
+    "reference": "scan"
+  },
+  "30th-c-007": {
+    "setId": "30th-c",
+    "number": "007",
+    "name": "Sneasel",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "25/111"
+    },
+    "reference": "scan"
+  },
+  "30th-c-008": {
+    "setId": "30th-c",
+    "number": "008",
+    "name": "Pikachu & Zekrom GX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "33/181"
+    },
+    "reference": "scan"
+  },
+  "30th-c-009": {
+    "setId": "30th-c",
+    "number": "009",
+    "name": "Greninja BREAK",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "41/122"
+    },
+    "reference": "scan"
+  },
+  "30th-c-010": {
+    "setId": "30th-c",
+    "number": "010",
+    "name": "Uxie",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "43/146"
+    },
+    "reference": "scan"
+  },
+  "30th-c-011": {
+    "setId": "30th-c",
+    "number": "011",
+    "name": "Crobat G",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "47/127"
+    },
+    "reference": "scan"
+  },
+  "30th-c-012": {
+    "setId": "30th-c",
+    "number": "012",
+    "name": "Raikou",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "050/185"
+    },
+    "reference": "scan"
+  },
+  "30th-c-013": {
+    "setId": "30th-c",
+    "number": "013",
+    "name": "Buzzwole GX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "57/111"
+    },
+    "reference": "scan"
+  },
+  "30th-c-014": {
+    "setId": "30th-c",
+    "number": "014",
+    "name": "Pikachu",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "58/102"
+    },
+    "reference": "scan"
+  },
+  "30th-c-015": {
+    "setId": "30th-c",
+    "number": "015",
+    "name": "Erika's Jigglypuff",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "69/132"
+    },
+    "reference": "scan"
+  },
+  "30th-c-016": {
+    "setId": "30th-c",
+    "number": "016",
+    "name": "Rayquaza EX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "85/124"
+    },
+    "reference": "scan"
+  },
+  "30th-c-017": {
+    "setId": "30th-c",
+    "number": "017",
+    "name": "Solgaleo GX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "89/149"
+    },
+    "reference": "scan"
+  },
+  "30th-c-018": {
+    "setId": "30th-c",
+    "number": "018",
+    "name": "Gengar",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "94/102"
+    },
+    "reference": "scan"
+  },
+  "30th-c-019": {
+    "setId": "30th-c",
+    "number": "019",
+    "name": "Darkrai & Cresselia LEGEND",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "99/102"
+    },
+    "reference": "scan"
+  },
+  "30th-c-020": {
+    "setId": "30th-c",
+    "number": "020",
+    "name": "Darkrai & Cresselia LEGEND",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "100/102"
+    },
+    "reference": "scan"
+  },
+  "30th-c-021": {
+    "setId": "30th-c",
+    "number": "021",
+    "name": "N",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "101/101"
+    },
+    "reference": "scan"
+  },
+  "30th-c-022": {
+    "setId": "30th-c",
+    "number": "022",
+    "name": "Palkia",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "106/106"
+    },
+    "reference": "scan"
+  },
+  "30th-c-023": {
+    "setId": "30th-c",
+    "number": "023",
+    "name": "M Gardevoir EX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "106/160"
+    },
+    "reference": "scan"
+  },
+  "30th-c-024": {
+    "setId": "30th-c",
+    "number": "024",
+    "name": "Shining Celebi",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "106/105"
+    },
+    "reference": "scan"
+  },
+  "30th-c-025": {
+    "setId": "30th-c",
+    "number": "025",
+    "name": "Scizor ex",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "108/115"
+    },
+    "reference": "scan"
+  },
+  "30th-c-026": {
+    "setId": "30th-c",
+    "number": "026",
+    "name": "Mew VMAX",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "114/264"
+    },
+    "reference": "scan"
+  },
+  "30th-c-027": {
+    "setId": "30th-c",
+    "number": "027",
+    "name": "Arceus VSTAR",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "123/172"
+    },
+    "reference": "scan"
+  },
+  "30th-c-028": {
+    "setId": "30th-c",
+    "number": "028",
+    "name": "Zacian V",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "138/202"
+    },
+    "reference": "scan"
+  },
+  "30th-c-029": {
+    "setId": "30th-c",
+    "number": "029",
+    "name": "Lugia",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "149/147"
+    },
+    "reference": "scan"
+  },
+  "30th-c-030": {
+    "setId": "30th-c",
+    "number": "030",
+    "name": "Magikarp",
+    "rarity": "None",
+    "values": {
+      "collectorNumber": "203/193"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC001": {
+    "setId": "cel25cc",
+    "number": "CC001",
+    "name": "Blastoise",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "2/102"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC002": {
+    "setId": "cel25cc",
+    "number": "CC002",
+    "name": "Charizard",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "4/102"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC003": {
+    "setId": "cel25cc",
+    "number": "CC003",
+    "name": "Venusaur",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "15/102"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC004": {
+    "setId": "cel25cc",
+    "number": "CC004",
+    "name": "Imposter Professor Oak",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "73/102"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC005": {
+    "setId": "cel25cc",
+    "number": "CC005",
+    "name": "Dark Gyarados",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "8/82"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC006": {
+    "setId": "cel25cc",
+    "number": "CC006",
+    "name": "Here Comes Team Rocket!",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "15/82"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC007": {
+    "setId": "cel25cc",
+    "number": "CC007",
+    "name": "Rocket's Zapdos",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "15/132"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC008": {
+    "setId": "cel25cc",
+    "number": "CC008",
+    "name": "_____'s Pikachu",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "24"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC009": {
+    "setId": "cel25cc",
+    "number": "CC009",
+    "name": "Cleffa",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "20/111"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC010": {
+    "setId": "cel25cc",
+    "number": "CC010",
+    "name": "Shining Magikarp",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "66/64"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC011": {
+    "setId": "cel25cc",
+    "number": "CC011",
+    "name": "Team Magma's Groudon",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "9/95"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC012": {
+    "setId": "cel25cc",
+    "number": "CC012",
+    "name": "Rocket's Admin.",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "86/109"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC013": {
+    "setId": "cel25cc",
+    "number": "CC013",
+    "name": "Mew ex",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "88/92"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC014": {
+    "setId": "cel25cc",
+    "number": "CC014",
+    "name": "Gardevoir ex",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "93/101"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC015": {
+    "setId": "cel25cc",
+    "number": "CC015",
+    "name": "Umbreon ☆",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "17/17"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC016": {
+    "setId": "cel25cc",
+    "number": "CC016",
+    "name": "Claydol",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "15/106"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC017": {
+    "setId": "cel25cc",
+    "number": "CC017",
+    "name": "Luxray GL LV.X",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "109/111"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC018": {
+    "setId": "cel25cc",
+    "number": "CC018",
+    "name": "Garchomp C LV.X",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "145/147"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC019": {
+    "setId": "cel25cc",
+    "number": "CC019",
+    "name": "Donphan",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "107/123"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC020": {
+    "setId": "cel25cc",
+    "number": "CC020",
+    "name": "Reshiram",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "113/114"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC021": {
+    "setId": "cel25cc",
+    "number": "CC021",
+    "name": "Zekrom",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "114/114"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC022": {
+    "setId": "cel25cc",
+    "number": "CC022",
+    "name": "Mewtwo EX",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "54/99"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC023": {
+    "setId": "cel25cc",
+    "number": "CC023",
+    "name": "Xerneas EX",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "97/146"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC024": {
+    "setId": "cel25cc",
+    "number": "CC024",
+    "name": "M Rayquaza EX",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "76/108"
+    },
+    "reference": "scan"
+  },
+  "cel25cc-CC025": {
+    "setId": "cel25cc",
+    "number": "CC025",
+    "name": "Tapu Lele GX",
+    "rarity": "Classic Collection",
+    "values": {
+      "collectorNumber": "60/145"
+    },
+    "reference": "scan"
+  },
+  "swshp-SWSH025": {
+    "setId": "swshp",
+    "number": "SWSH025",
+    "name": "Garbodor",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "swshp-SWSH025"
+  },
+  "swshp-SWSH135": {
+    "setId": "swshp",
+    "number": "SWSH135",
+    "name": "Zacian",
+    "rarity": "Promo",
+    "values": {
+      "name": "Zacian LV.X"
+    },
+    "reference": "swshp-SWSH135"
+  },
+  "swshp-SWSH230": {
+    "setId": "swshp",
+    "number": "SWSH230",
+    "name": "Radiant Eevee",
+    "rarity": "Ultra Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "swshp-SWSH230"
+  },
+  "sm3-116": {
+    "setId": "sm3",
+    "number": "116",
+    "name": "Kiawe",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "sm3-116"
+  },
+  "sm2-124": {
+    "setId": "sm2",
+    "number": "124",
+    "name": "Enhanced Hammer",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "sm2-124"
+  },
+  "sm2-130": {
+    "setId": "sm2",
+    "number": "130",
+    "name": "Rescue Stretcher",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "sm2-130"
+  },
+  "xy10-111a": {
+    "setId": "xy10",
+    "number": "111a",
+    "name": "Shauna",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "xy10-111a"
+  },
+  "g1-73a": {
+    "setId": "g1",
+    "number": "73a",
+    "name": "Team Flare Grunt",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "g1-73a"
+  },
+  "xy9-98b": {
+    "setId": "xy9",
+    "number": "98b",
+    "name": "Delinquent",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "xy9-98b"
+  },
+  "xy8-146a": {
+    "setId": "xy8",
+    "number": "146a",
+    "name": "Professor's Letter",
+    "rarity": "None",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "xy8-146a"
+  },
+  "xy7-75a": {
+    "setId": "xy7",
+    "number": "75a",
+    "name": "Hex Maniac",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "xy7-75a"
+  },
+  "xy4-65a": {
+    "setId": "xy4",
+    "number": "65a",
+    "name": "Aegislash EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "xy4-65a"
+  },
+  "xy2-88a": {
+    "setId": "xy2",
+    "number": "88a",
+    "name": "Blacksmith",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Ultra Rare"
+    },
+    "reference": "xy2-88a"
+  },
+  "bwp-BW01": {
+    "setId": "bwp",
+    "number": "BW01",
+    "name": "Snivy",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW01"
+  },
+  "bwp-BW02": {
+    "setId": "bwp",
+    "number": "BW02",
+    "name": "Tepig",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW02"
+  },
+  "bwp-BW03": {
+    "setId": "bwp",
+    "number": "BW03",
+    "name": "Oshawott",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW03"
+  },
+  "bwp-BW04": {
+    "setId": "bwp",
+    "number": "BW04",
+    "name": "Reshiram",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW004"
+  },
+  "bwp-BW05": {
+    "setId": "bwp",
+    "number": "BW05",
+    "name": "Zekrom",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW005"
+  },
+  "bwp-BW06": {
+    "setId": "bwp",
+    "number": "BW06",
+    "name": "Snivy",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW06"
+  },
+  "bwp-BW07": {
+    "setId": "bwp",
+    "number": "BW07",
+    "name": "Tepig",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW07"
+  },
+  "bwp-BW08": {
+    "setId": "bwp",
+    "number": "BW08",
+    "name": "Oshawott",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW08"
+  },
+  "bwp-BW09": {
+    "setId": "bwp",
+    "number": "BW09",
+    "name": "Zoroark",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW09"
+  },
+  "bwp-BW10": {
+    "setId": "bwp",
+    "number": "BW10",
+    "name": "Axew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW10"
+  },
+  "bwp-BW100": {
+    "setId": "bwp",
+    "number": "BW100",
+    "name": "N",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW100"
+  },
+  "bwp-BW101": {
+    "setId": "bwp",
+    "number": "BW101",
+    "name": "Genesect",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW101"
+  },
+  "bwp-BW11": {
+    "setId": "bwp",
+    "number": "BW11",
+    "name": "Pansage",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW11"
+  },
+  "bwp-BW12": {
+    "setId": "bwp",
+    "number": "BW12",
+    "name": "Zorua",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW12"
+  },
+  "bwp-BW13": {
+    "setId": "bwp",
+    "number": "BW13",
+    "name": "Minccino",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW13"
+  },
+  "bwp-BW14": {
+    "setId": "bwp",
+    "number": "BW14",
+    "name": "Pansage",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW14"
+  },
+  "bwp-BW15": {
+    "setId": "bwp",
+    "number": "BW15",
+    "name": "Pidove",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW15"
+  },
+  "bwp-BW16": {
+    "setId": "bwp",
+    "number": "BW16",
+    "name": "Axew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW16"
+  },
+  "bwp-BW17": {
+    "setId": "bwp",
+    "number": "BW17",
+    "name": "Ducklett",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW17"
+  },
+  "bwp-BW18": {
+    "setId": "bwp",
+    "number": "BW18",
+    "name": "Darumaka",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW18"
+  },
+  "bwp-BW19": {
+    "setId": "bwp",
+    "number": "BW19",
+    "name": "Zoroark",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW19"
+  },
+  "bwp-BW20": {
+    "setId": "bwp",
+    "number": "BW20",
+    "name": "Serperior",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW20"
+  },
+  "bwp-BW21": {
+    "setId": "bwp",
+    "number": "BW21",
+    "name": "Emboar",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW21"
+  },
+  "bwp-BW22": {
+    "setId": "bwp",
+    "number": "BW22",
+    "name": "Samurott",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW22"
+  },
+  "bwp-BW23": {
+    "setId": "bwp",
+    "number": "BW23",
+    "name": "Reshiram",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW23"
+  },
+  "bwp-BW24": {
+    "setId": "bwp",
+    "number": "BW24",
+    "name": "Zekrom",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW24"
+  },
+  "bwp-BW25": {
+    "setId": "bwp",
+    "number": "BW25",
+    "name": "Scraggy",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW25"
+  },
+  "bwp-BW26": {
+    "setId": "bwp",
+    "number": "BW26",
+    "name": "Axew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW26"
+  },
+  "bwp-BW27": {
+    "setId": "bwp",
+    "number": "BW27",
+    "name": "Litwick",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW27"
+  },
+  "bwp-BW28": {
+    "setId": "bwp",
+    "number": "BW28",
+    "name": "Tropical Beach",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW28"
+  },
+  "bwp-BW29": {
+    "setId": "bwp",
+    "number": "BW29",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW29"
+  },
+  "bwp-BW30": {
+    "setId": "bwp",
+    "number": "BW30",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW30"
+  },
+  "bwp-BW31": {
+    "setId": "bwp",
+    "number": "BW31",
+    "name": "Victory Cup",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW31"
+  },
+  "bwp-BW32": {
+    "setId": "bwp",
+    "number": "BW32",
+    "name": "Victini",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW32"
+  },
+  "bwp-BW33": {
+    "setId": "bwp",
+    "number": "BW33",
+    "name": "Riolu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW33"
+  },
+  "bwp-BW34": {
+    "setId": "bwp",
+    "number": "BW34",
+    "name": "Luxio",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW34"
+  },
+  "bwp-BW35": {
+    "setId": "bwp",
+    "number": "BW35",
+    "name": "Meowth",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW35"
+  },
+  "bwp-BW36": {
+    "setId": "bwp",
+    "number": "BW36",
+    "name": "Reshiram-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW36"
+  },
+  "bwp-BW37": {
+    "setId": "bwp",
+    "number": "BW37",
+    "name": "Kyurem-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW37"
+  },
+  "bwp-BW38": {
+    "setId": "bwp",
+    "number": "BW38",
+    "name": "Zekrom-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW38"
+  },
+  "bwp-BW39": {
+    "setId": "bwp",
+    "number": "BW39",
+    "name": "Battle City",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW39"
+  },
+  "bwp-BW40": {
+    "setId": "bwp",
+    "number": "BW40",
+    "name": "Volcarona",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW40"
+  },
+  "bwp-BW41": {
+    "setId": "bwp",
+    "number": "BW41",
+    "name": "Thundurus",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW41"
+  },
+  "bwp-BW42": {
+    "setId": "bwp",
+    "number": "BW42",
+    "name": "Tornadus",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW42"
+  },
+  "bwp-BW43": {
+    "setId": "bwp",
+    "number": "BW43",
+    "name": "Landorus",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW43"
+  },
+  "bwp-BW44": {
+    "setId": "bwp",
+    "number": "BW44",
+    "name": "Kyurem",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW44"
+  },
+  "bwp-BW45": {
+    "setId": "bwp",
+    "number": "BW45",
+    "name": "Mewtwo-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW45"
+  },
+  "bwp-BW46": {
+    "setId": "bwp",
+    "number": "BW46",
+    "name": "Darkrai-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW46"
+  },
+  "bwp-BW47": {
+    "setId": "bwp",
+    "number": "BW47",
+    "name": "Rayquaza-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW47"
+  },
+  "bwp-BW48": {
+    "setId": "bwp",
+    "number": "BW48",
+    "name": "Altaria",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW48"
+  },
+  "bwp-BW49": {
+    "setId": "bwp",
+    "number": "BW49",
+    "name": "Lilligant",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW49"
+  },
+  "bwp-BW50": {
+    "setId": "bwp",
+    "number": "BW50",
+    "name": "Tropical Beach",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW50"
+  },
+  "bwp-BW51": {
+    "setId": "bwp",
+    "number": "BW51",
+    "name": "Crobat",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW51"
+  },
+  "bwp-BW52": {
+    "setId": "bwp",
+    "number": "BW52",
+    "name": "Lillipup",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW52"
+  },
+  "bwp-BW53": {
+    "setId": "bwp",
+    "number": "BW53",
+    "name": "Flygon",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW53"
+  },
+  "bwp-BW54": {
+    "setId": "bwp",
+    "number": "BW54",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW54"
+  },
+  "bwp-BW55": {
+    "setId": "bwp",
+    "number": "BW55",
+    "name": "Elgyem",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW55"
+  },
+  "bwp-BW56": {
+    "setId": "bwp",
+    "number": "BW56",
+    "name": "Empoleon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW56"
+  },
+  "bwp-BW57": {
+    "setId": "bwp",
+    "number": "BW57",
+    "name": "Haxorus",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW57"
+  },
+  "bwp-BW58": {
+    "setId": "bwp",
+    "number": "BW58",
+    "name": "Black Kyurem",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW58"
+  },
+  "bwp-BW59": {
+    "setId": "bwp",
+    "number": "BW59",
+    "name": "White Kyurem",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW59"
+  },
+  "bwp-BW60": {
+    "setId": "bwp",
+    "number": "BW60",
+    "name": "Keldeo",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW60"
+  },
+  "bwp-BW61": {
+    "setId": "bwp",
+    "number": "BW61",
+    "name": "Keldeo-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW61"
+  },
+  "bwp-BW62": {
+    "setId": "bwp",
+    "number": "BW62",
+    "name": "Black Kyurem-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW62"
+  },
+  "bwp-BW63": {
+    "setId": "bwp",
+    "number": "BW63",
+    "name": "White Kyurem-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW63"
+  },
+  "bwp-BW64": {
+    "setId": "bwp",
+    "number": "BW64",
+    "name": "Drifblim",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW64"
+  },
+  "bwp-BW65": {
+    "setId": "bwp",
+    "number": "BW65",
+    "name": "Jigglypuff",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW65"
+  },
+  "bwp-BW66": {
+    "setId": "bwp",
+    "number": "BW66",
+    "name": "Ninetales",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW66"
+  },
+  "bwp-BW67": {
+    "setId": "bwp",
+    "number": "BW67",
+    "name": "Ampharos",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW67"
+  },
+  "bwp-BW68": {
+    "setId": "bwp",
+    "number": "BW68",
+    "name": "Meloetta",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW68"
+  },
+  "bwp-BW69": {
+    "setId": "bwp",
+    "number": "BW69",
+    "name": "Meloetta",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW69"
+  },
+  "bwp-BW70": {
+    "setId": "bwp",
+    "number": "BW70",
+    "name": "Virizion",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW70"
+  },
+  "bwp-BW71": {
+    "setId": "bwp",
+    "number": "BW71",
+    "name": "Terrakion",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW71"
+  },
+  "bwp-BW72": {
+    "setId": "bwp",
+    "number": "BW72",
+    "name": "Cobalion",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW72"
+  },
+  "bwp-BW73": {
+    "setId": "bwp",
+    "number": "BW73",
+    "name": "Darkrai",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW73"
+  },
+  "bwp-BW74": {
+    "setId": "bwp",
+    "number": "BW74",
+    "name": "Giratina",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW74"
+  },
+  "bwp-BW75": {
+    "setId": "bwp",
+    "number": "BW75",
+    "name": "Metagross",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW75"
+  },
+  "bwp-BW76": {
+    "setId": "bwp",
+    "number": "BW76",
+    "name": "Electrode",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW76"
+  },
+  "bwp-BW77": {
+    "setId": "bwp",
+    "number": "BW77",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW77"
+  },
+  "bwp-BW78": {
+    "setId": "bwp",
+    "number": "BW78",
+    "name": "Raichu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW78"
+  },
+  "bwp-BW79": {
+    "setId": "bwp",
+    "number": "BW79",
+    "name": "Landorus",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW79"
+  },
+  "bwp-BW80": {
+    "setId": "bwp",
+    "number": "BW80",
+    "name": "Druddigon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW80"
+  },
+  "bwp-BW81": {
+    "setId": "bwp",
+    "number": "BW81",
+    "name": "Thundurus-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW81"
+  },
+  "bwp-BW82": {
+    "setId": "bwp",
+    "number": "BW82",
+    "name": "Deoxys-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW82"
+  },
+  "bwp-BW83": {
+    "setId": "bwp",
+    "number": "BW83",
+    "name": "Lugia-EX",
+    "rarity": "Rare",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW83"
+  },
+  "bwp-BW84": {
+    "setId": "bwp",
+    "number": "BW84",
+    "name": "Porygon-Z",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW84"
+  },
+  "bwp-BW85": {
+    "setId": "bwp",
+    "number": "BW85",
+    "name": "Lucario",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW85"
+  },
+  "bwp-BW86": {
+    "setId": "bwp",
+    "number": "BW86",
+    "name": "Genesect",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW86"
+  },
+  "bwp-BW87": {
+    "setId": "bwp",
+    "number": "BW87",
+    "name": "Leafeon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW87"
+  },
+  "bwp-BW88": {
+    "setId": "bwp",
+    "number": "BW88",
+    "name": "Flareon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW88"
+  },
+  "bwp-BW89": {
+    "setId": "bwp",
+    "number": "BW89",
+    "name": "Vaporeon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW89"
+  },
+  "bwp-BW90": {
+    "setId": "bwp",
+    "number": "BW90",
+    "name": "Glaceon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW90"
+  },
+  "bwp-BW91": {
+    "setId": "bwp",
+    "number": "BW91",
+    "name": "Jolteon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW91"
+  },
+  "bwp-BW92": {
+    "setId": "bwp",
+    "number": "BW92",
+    "name": "Espeon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW92"
+  },
+  "bwp-BW93": {
+    "setId": "bwp",
+    "number": "BW93",
+    "name": "Umbreon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW93"
+  },
+  "bwp-BW94": {
+    "setId": "bwp",
+    "number": "BW94",
+    "name": "Eevee",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW94"
+  },
+  "bwp-BW95": {
+    "setId": "bwp",
+    "number": "BW95",
+    "name": "Champions Festival",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW95"
+  },
+  "bwp-BW96": {
+    "setId": "bwp",
+    "number": "BW96",
+    "name": "Tornadus-EX",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW96"
+  },
+  "bwp-BW97": {
+    "setId": "bwp",
+    "number": "BW97",
+    "name": "Eevee",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW97"
+  },
+  "bwp-BW98": {
+    "setId": "bwp",
+    "number": "BW98",
+    "name": "Mew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW98"
+  },
+  "bwp-BW99": {
+    "setId": "bwp",
+    "number": "BW99",
+    "name": "Genesect",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bwp-BW99"
+  },
+  "pl4-89": {
+    "setId": "pl4",
+    "number": "89",
+    "name": "Old Amber",
+    "rarity": "Uncommon",
+    "values": {
+      "rarity": "Common"
+    },
+    "reference": "pl4-89"
+  },
+  "dp7-96": {
+    "setId": "dp7",
+    "number": "96",
+    "name": "Dusknoir",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Dusknoir LV.X"
+    },
+    "reference": "dp7-96"
+  },
+  "dp7-97": {
+    "setId": "dp7",
+    "number": "97",
+    "name": "Heatran",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Heatran LV.X"
+    },
+    "reference": "dp7-97"
+  },
+  "dp7-98": {
+    "setId": "dp7",
+    "number": "98",
+    "name": "Machamp",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Machamp LV.X"
+    },
+    "reference": "dp7-98"
+  },
+  "dp7-99": {
+    "setId": "dp7",
+    "number": "99",
+    "name": "Raichu",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Raichu LV.X"
+    },
+    "reference": "dp7-99"
+  },
+  "dp7-100": {
+    "setId": "dp7",
+    "number": "100",
+    "name": "Regigigas",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Regigigas LV.X"
+    },
+    "reference": "dp7-100"
+  },
+  "dp7-SH1": {
+    "setId": "dp7",
+    "number": "SH1",
+    "name": "Drifloon",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "rarity": "Rare"
+    },
+    "reference": "dp7-SH1"
+  },
+  "dp7-SH2": {
+    "setId": "dp7",
+    "number": "SH2",
+    "name": "Duskull",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "rarity": "Rare"
+    },
+    "reference": "dp7-SH2"
+  },
+  "dp7-SH3": {
+    "setId": "dp7",
+    "number": "SH3",
+    "name": "Voltorb",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "rarity": "Rare"
+    },
+    "reference": "dp7-SH3"
+  },
+  "dp6-140": {
+    "setId": "dp6",
+    "number": "140",
+    "name": "Azelf",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Azelf LV.X"
+    },
+    "reference": "dp6-140"
+  },
+  "dp6-141": {
+    "setId": "dp6",
+    "number": "141",
+    "name": "Gliscor",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Gliscor LV.X"
+    },
+    "reference": "dp6-141"
+  },
+  "dp6-142": {
+    "setId": "dp6",
+    "number": "142",
+    "name": "Magnezone",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Magnezone LV.X"
+    },
+    "reference": "dp6-142"
+  },
+  "dp6-143": {
+    "setId": "dp6",
+    "number": "143",
+    "name": "Mesprit",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Mesprit LV.X"
+    },
+    "reference": "dp6-143"
+  },
+  "dp6-144": {
+    "setId": "dp6",
+    "number": "144",
+    "name": "Mewtwo",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Mewtwo LV.X"
+    },
+    "reference": "dp6-144"
+  },
+  "dp6-145": {
+    "setId": "dp6",
+    "number": "145",
+    "name": "Rhyperior",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Rhyperior LV.X"
+    },
+    "reference": "dp6-145"
+  },
+  "dp6-146": {
+    "setId": "dp6",
+    "number": "146",
+    "name": "Uxie",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Uxie LV.X"
+    },
+    "reference": "dp6-146"
+  },
+  "dp5-97": {
+    "setId": "dp5",
+    "number": "97",
+    "name": "Garchomp",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Garchomp LV.X"
+    },
+    "reference": "dp5-97"
+  },
+  "dp5-98": {
+    "setId": "dp5",
+    "number": "98",
+    "name": "Glaceon",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Glaceon LV.X"
+    },
+    "reference": "dp5-98"
+  },
+  "dp5-99": {
+    "setId": "dp5",
+    "number": "99",
+    "name": "Leafeon",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Leafeon LV.X"
+    },
+    "reference": "dp5-99"
+  },
+  "dp5-100": {
+    "setId": "dp5",
+    "number": "100",
+    "name": "Porygon-Z",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Porygon-Z LV.X"
+    },
+    "reference": "dp5-100"
+  },
+  "dp4-58": {
+    "setId": "dp4",
+    "number": "58",
+    "name": "Wailmer",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "dp4-58"
+  },
+  "dp4-59": {
+    "setId": "dp4",
+    "number": "59",
+    "name": "Zangoose",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Uncommon"
+    },
+    "reference": "dp4-59"
+  },
+  "dp4-103": {
+    "setId": "dp4",
+    "number": "103",
+    "name": "Cresselia",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Cresselia LV.X"
+    },
+    "reference": "dp4-103"
+  },
+  "dp4-104": {
+    "setId": "dp4",
+    "number": "104",
+    "name": "Darkrai",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Darkrai LV.X"
+    },
+    "reference": "dp4-104"
+  },
+  "dp4-105": {
+    "setId": "dp4",
+    "number": "105",
+    "name": "Dialga",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Dialga LV.X"
+    },
+    "reference": "dp4-105"
+  },
+  "dp4-106": {
+    "setId": "dp4",
+    "number": "106",
+    "name": "Palkia",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Palkia LV.X"
+    },
+    "reference": "dp4-106"
+  },
+  "dp3-131": {
+    "setId": "dp3",
+    "number": "131",
+    "name": "Gardevoir",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Gardevoir LV.X"
+    },
+    "reference": "dp3-131"
+  },
+  "dp3-132": {
+    "setId": "dp3",
+    "number": "132",
+    "name": "Honchkrow",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Honchkrow LV.X"
+    },
+    "reference": "dp3-132"
+  },
+  "dp2-121": {
+    "setId": "dp2",
+    "number": "121",
+    "name": "Electivire",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Electivire LV.X"
+    },
+    "reference": "dp2-121"
+  },
+  "dp2-122": {
+    "setId": "dp2",
+    "number": "122",
+    "name": "Lucario",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Lucario LV.X"
+    },
+    "reference": "dp2-122"
+  },
+  "dp2-123": {
+    "setId": "dp2",
+    "number": "123",
+    "name": "Magmortar",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Magmortar LV.X"
+    },
+    "reference": "dp2-123"
+  },
+  "dp1-120": {
+    "setId": "dp1",
+    "number": "120",
+    "name": "Empoleon",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Empoleon LV.X"
+    },
+    "reference": "dp1-120"
+  },
+  "dp1-121": {
+    "setId": "dp1",
+    "number": "121",
+    "name": "Infernape",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Infernape LV.X"
+    },
+    "reference": "dp1-121"
+  },
+  "dp1-122": {
+    "setId": "dp1",
+    "number": "122",
+    "name": "Torterra",
+    "rarity": "Rare Holo LV.X",
+    "values": {
+      "name": "Torterra LV.X"
+    },
+    "reference": "dp1-122"
+  },
+  "dpp-DP01": {
+    "setId": "dpp",
+    "number": "DP01",
+    "name": "Turtwig",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP01"
+  },
+  "dpp-DP02": {
+    "setId": "dpp",
+    "number": "DP02",
+    "name": "Chimchar",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP02"
+  },
+  "dpp-DP03": {
+    "setId": "dpp",
+    "number": "DP03",
+    "name": "Piplup",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP03"
+  },
+  "dpp-DP04": {
+    "setId": "dpp",
+    "number": "DP04",
+    "name": "Pachirisu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP04"
+  },
+  "dpp-DP05": {
+    "setId": "dpp",
+    "number": "DP05",
+    "name": "Tropical Wind",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP05"
+  },
+  "dpp-DP06": {
+    "setId": "dpp",
+    "number": "DP06",
+    "name": "Buneary",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP06"
+  },
+  "dpp-DP07": {
+    "setId": "dpp",
+    "number": "DP07",
+    "name": "Cranidos",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP07"
+  },
+  "dpp-DP08": {
+    "setId": "dpp",
+    "number": "DP08",
+    "name": "Shieldon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP08"
+  },
+  "dpp-DP09": {
+    "setId": "dpp",
+    "number": "DP09",
+    "name": "Torterra",
+    "rarity": "Common",
+    "values": {
+      "name": "Torterra LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP09"
+  },
+  "dpp-DP10": {
+    "setId": "dpp",
+    "number": "DP10",
+    "name": "Infernape",
+    "rarity": "Common",
+    "values": {
+      "name": "Infernape LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP10"
+  },
+  "dpp-DP11": {
+    "setId": "dpp",
+    "number": "DP11",
+    "name": "Empoleon",
+    "rarity": "Common",
+    "values": {
+      "name": "Empoleon LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP11"
+  },
+  "dpp-DP12": {
+    "setId": "dpp",
+    "number": "DP12",
+    "name": "Lucario",
+    "rarity": "Common",
+    "values": {
+      "name": "Lucario LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP12"
+  },
+  "dpp-DP13": {
+    "setId": "dpp",
+    "number": "DP13",
+    "name": "Buizel",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP13"
+  },
+  "dpp-DP14": {
+    "setId": "dpp",
+    "number": "DP14",
+    "name": "Chatot",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP14"
+  },
+  "dpp-DP15": {
+    "setId": "dpp",
+    "number": "DP15",
+    "name": "Shinx",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP15"
+  },
+  "dpp-DP16": {
+    "setId": "dpp",
+    "number": "DP16",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP16"
+  },
+  "dpp-DP17": {
+    "setId": "dpp",
+    "number": "DP17",
+    "name": "Dialga",
+    "rarity": "Common",
+    "values": {
+      "name": "Dialga LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP17"
+  },
+  "dpp-DP18": {
+    "setId": "dpp",
+    "number": "DP18",
+    "name": "Palkia",
+    "rarity": "Common",
+    "values": {
+      "name": "Palkia LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP18"
+  },
+  "dpp-DP19": {
+    "setId": "dpp",
+    "number": "DP19",
+    "name": "Darkrai",
+    "rarity": "Common",
+    "values": {
+      "name": "Darkrai LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP19"
+  },
+  "dpp-DP20": {
+    "setId": "dpp",
+    "number": "DP20",
+    "name": "Magmortar",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP20"
+  },
+  "dpp-DP21": {
+    "setId": "dpp",
+    "number": "DP21",
+    "name": "Raichu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP21"
+  },
+  "dpp-DP22": {
+    "setId": "dpp",
+    "number": "DP22",
+    "name": "Mime Jr.",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP22"
+  },
+  "dpp-DP23": {
+    "setId": "dpp",
+    "number": "DP23",
+    "name": "Glameow",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP23"
+  },
+  "dpp-DP24": {
+    "setId": "dpp",
+    "number": "DP24",
+    "name": "Darkrai",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP24"
+  },
+  "dpp-DP25": {
+    "setId": "dpp",
+    "number": "DP25",
+    "name": "Tropical Wind",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP25"
+  },
+  "dpp-DP26": {
+    "setId": "dpp",
+    "number": "DP26",
+    "name": "Dialga",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP26"
+  },
+  "dpp-DP27": {
+    "setId": "dpp",
+    "number": "DP27",
+    "name": "Palkia",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP27"
+  },
+  "dpp-DP28": {
+    "setId": "dpp",
+    "number": "DP28",
+    "name": "Mewtwo",
+    "rarity": "Common",
+    "values": {
+      "name": "Mewtwo LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP28"
+  },
+  "dpp-DP29": {
+    "setId": "dpp",
+    "number": "DP29",
+    "name": "Rhyperior",
+    "rarity": "Common",
+    "values": {
+      "name": "Rhyperior LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP29"
+  },
+  "dpp-DP30": {
+    "setId": "dpp",
+    "number": "DP30",
+    "name": "Regigigas",
+    "rarity": "Common",
+    "values": {
+      "name": "Regigigas LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP30"
+  },
+  "dpp-DP31": {
+    "setId": "dpp",
+    "number": "DP31",
+    "name": "Heatran",
+    "rarity": "Common",
+    "values": {
+      "name": "Heatran LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP31"
+  },
+  "dpp-DP32": {
+    "setId": "dpp",
+    "number": "DP32",
+    "name": "Magnezone",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP32"
+  },
+  "dpp-DP33": {
+    "setId": "dpp",
+    "number": "DP33",
+    "name": "Dusknoir",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP33"
+  },
+  "dpp-DP34": {
+    "setId": "dpp",
+    "number": "DP34",
+    "name": "Drifblim",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP34"
+  },
+  "dpp-DP35": {
+    "setId": "dpp",
+    "number": "DP35",
+    "name": "Porygon-Z",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP35"
+  },
+  "dpp-DP36": {
+    "setId": "dpp",
+    "number": "DP36",
+    "name": "Gliscor",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP36"
+  },
+  "dpp-DP37": {
+    "setId": "dpp",
+    "number": "DP37",
+    "name": "Dialga",
+    "rarity": "Common",
+    "values": {
+      "name": "Dialga LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP37"
+  },
+  "dpp-DP38": {
+    "setId": "dpp",
+    "number": "DP38",
+    "name": "Giratina",
+    "rarity": "Common",
+    "values": {
+      "name": "Giratina LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP38"
+  },
+  "dpp-DP39": {
+    "setId": "dpp",
+    "number": "DP39",
+    "name": "Shaymin",
+    "rarity": "Common",
+    "values": {
+      "name": "Shaymin LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP39"
+  },
+  "dpp-DP40": {
+    "setId": "dpp",
+    "number": "DP40",
+    "name": "Regigigas",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP40"
+  },
+  "dpp-DP41": {
+    "setId": "dpp",
+    "number": "DP41",
+    "name": "Toxicroak G",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP41"
+  },
+  "dpp-DP42": {
+    "setId": "dpp",
+    "number": "DP42",
+    "name": "Carnivine G",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP42"
+  },
+  "dpp-DP43": {
+    "setId": "dpp",
+    "number": "DP43",
+    "name": "Probopass G",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP43"
+  },
+  "dpp-DP44": {
+    "setId": "dpp",
+    "number": "DP44",
+    "name": "Magnezone",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP44"
+  },
+  "dpp-DP45": {
+    "setId": "dpp",
+    "number": "DP45",
+    "name": "Charizard G",
+    "rarity": "Common",
+    "values": {
+      "name": "Charizard G LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP45"
+  },
+  "dpp-DP46": {
+    "setId": "dpp",
+    "number": "DP46",
+    "name": "Garchomp C",
+    "rarity": "Common",
+    "values": {
+      "name": "Garchomp C LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP46"
+  },
+  "dpp-DP47": {
+    "setId": "dpp",
+    "number": "DP47",
+    "name": "Rayquaza C",
+    "rarity": "Common",
+    "values": {
+      "name": "Rayquaza C LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP47"
+  },
+  "dpp-DP48": {
+    "setId": "dpp",
+    "number": "DP48",
+    "name": "Tropical Wind",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP48"
+  },
+  "dpp-DP49": {
+    "setId": "dpp",
+    "number": "DP49",
+    "name": "Dialga",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP49"
+  },
+  "dpp-DP50": {
+    "setId": "dpp",
+    "number": "DP50",
+    "name": "Arceus",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP50"
+  },
+  "dpp-DP51": {
+    "setId": "dpp",
+    "number": "DP51",
+    "name": "Cresselia",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP51"
+  },
+  "dpp-DP52": {
+    "setId": "dpp",
+    "number": "DP52",
+    "name": "Darkrai",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP52"
+  },
+  "dpp-DP53": {
+    "setId": "dpp",
+    "number": "DP53",
+    "name": "Arceus",
+    "rarity": "Common",
+    "values": {
+      "name": "Arceus LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP53"
+  },
+  "dpp-DP54": {
+    "setId": "dpp",
+    "number": "DP54",
+    "name": "Beginning Door",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP54"
+  },
+  "dpp-DP55": {
+    "setId": "dpp",
+    "number": "DP55",
+    "name": "Ultimate Zone",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP55"
+  },
+  "dpp-DP56": {
+    "setId": "dpp",
+    "number": "DP56",
+    "name": "Arceus",
+    "rarity": "Common",
+    "values": {
+      "name": "Arceus LV.X",
+      "rarity": "Promo"
+    },
+    "reference": "dpp-DP56"
+  },
+  "exu-%3F": {
+    "setId": "exu",
+    "number": "%3F",
+    "name": "Unown",
+    "rarity": "Rare",
+    "values": {
+      "collectorNumber": "?/28"
+    },
+    "reference": "scan"
+  },
+  "np-1": {
+    "setId": "np",
+    "number": "1",
+    "name": "Kyogre ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-1"
+  },
+  "np-2": {
+    "setId": "np",
+    "number": "2",
+    "name": "Groudon ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-2"
+  },
+  "np-3": {
+    "setId": "np",
+    "number": "3",
+    "name": "Treecko",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-3"
+  },
+  "np-4": {
+    "setId": "np",
+    "number": "4",
+    "name": "Grovyle",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-4"
+  },
+  "np-5": {
+    "setId": "np",
+    "number": "5",
+    "name": "Mudkip",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-5"
+  },
+  "np-6": {
+    "setId": "np",
+    "number": "6",
+    "name": "Torchic",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-6"
+  },
+  "np-7": {
+    "setId": "np",
+    "number": "7",
+    "name": "Treecko",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-7"
+  },
+  "np-8": {
+    "setId": "np",
+    "number": "8",
+    "name": "Torchic",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-8"
+  },
+  "np-9": {
+    "setId": "np",
+    "number": "9",
+    "name": "Combusken",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-9"
+  },
+  "np-10": {
+    "setId": "np",
+    "number": "10",
+    "name": "Mudkip",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-10"
+  },
+  "np-11": {
+    "setId": "np",
+    "number": "11",
+    "name": "Marshtomp",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-11"
+  },
+  "np-12": {
+    "setId": "np",
+    "number": "12",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-12"
+  },
+  "np-13": {
+    "setId": "np",
+    "number": "13",
+    "name": "Meowth",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-13"
+  },
+  "np-14": {
+    "setId": "np",
+    "number": "14",
+    "name": "Latias",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-14"
+  },
+  "np-15": {
+    "setId": "np",
+    "number": "15",
+    "name": "Latios",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-15"
+  },
+  "np-16": {
+    "setId": "np",
+    "number": "16",
+    "name": "Treecko",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-16"
+  },
+  "np-17": {
+    "setId": "np",
+    "number": "17",
+    "name": "Torchic",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-17"
+  },
+  "np-18": {
+    "setId": "np",
+    "number": "18",
+    "name": "Mudkip",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-18"
+  },
+  "np-19": {
+    "setId": "np",
+    "number": "19",
+    "name": "Whismur",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-19"
+  },
+  "np-20": {
+    "setId": "np",
+    "number": "20",
+    "name": "Ludicolo",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-20"
+  },
+  "np-21": {
+    "setId": "np",
+    "number": "21",
+    "name": "Jirachi",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-21"
+  },
+  "np-22": {
+    "setId": "np",
+    "number": "22",
+    "name": "Beldum",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-22"
+  },
+  "np-23": {
+    "setId": "np",
+    "number": "23",
+    "name": "Metang",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-23"
+  },
+  "np-24": {
+    "setId": "np",
+    "number": "24",
+    "name": "Chimecho",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-24"
+  },
+  "np-25": {
+    "setId": "np",
+    "number": "25",
+    "name": "Flygon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-25"
+  },
+  "np-26": {
+    "setId": "np",
+    "number": "26",
+    "name": "Tropical Wind",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-26"
+  },
+  "np-27": {
+    "setId": "np",
+    "number": "27",
+    "name": "Tropical Tidal Wave",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-27"
+  },
+  "np-28": {
+    "setId": "np",
+    "number": "28",
+    "name": "Championship Arena",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-28"
+  },
+  "np-29": {
+    "setId": "np",
+    "number": "29",
+    "name": "Celebi",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-29"
+  },
+  "np-30": {
+    "setId": "np",
+    "number": "30",
+    "name": "Suicune",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-30"
+  },
+  "np-31": {
+    "setId": "np",
+    "number": "31",
+    "name": "Moltres ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-31"
+  },
+  "np-32": {
+    "setId": "np",
+    "number": "32",
+    "name": "Articuno ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-32"
+  },
+  "np-33": {
+    "setId": "np",
+    "number": "33",
+    "name": "Zapdos ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-33"
+  },
+  "np-34": {
+    "setId": "np",
+    "number": "34",
+    "name": "Typhlosion",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-34"
+  },
+  "np-35": {
+    "setId": "np",
+    "number": "35",
+    "name": "Pikachu δ",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-35"
+  },
+  "np-36": {
+    "setId": "np",
+    "number": "36",
+    "name": "Tropical Tidal Wave",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-36"
+  },
+  "np-37": {
+    "setId": "np",
+    "number": "37",
+    "name": "Kyogre ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-37"
+  },
+  "np-38": {
+    "setId": "np",
+    "number": "38",
+    "name": "Groudon ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-38"
+  },
+  "np-39": {
+    "setId": "np",
+    "number": "39",
+    "name": "Rayquaza ex",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-39"
+  },
+  "np-40": {
+    "setId": "np",
+    "number": "40",
+    "name": "Mew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "np-40"
+  },
+  "bog-1": {
+    "setId": "bog",
+    "number": "1",
+    "name": "Electabuzz",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-1"
+  },
+  "bog-2": {
+    "setId": "bog",
+    "number": "2",
+    "name": "Hitmonchan",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-2"
+  },
+  "bog-3": {
+    "setId": "bog",
+    "number": "3",
+    "name": "Professor Elm",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-3"
+  },
+  "bog-4": {
+    "setId": "bog",
+    "number": "4",
+    "name": "Rocket’s Scizor",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-4"
+  },
+  "bog-5": {
+    "setId": "bog",
+    "number": "5",
+    "name": "Rocket’s Sneasel",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-5"
+  },
+  "bog-6": {
+    "setId": "bog",
+    "number": "6",
+    "name": "Dark Ivysaur",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-6"
+  },
+  "bog-7": {
+    "setId": "bog",
+    "number": "7",
+    "name": "Dark Venusaur",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-7"
+  },
+  "bog-8": {
+    "setId": "bog",
+    "number": "8",
+    "name": "Rocket’s Mewtwo",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-8"
+  },
+  "bog-9": {
+    "setId": "bog",
+    "number": "9",
+    "name": "Rocket’s Hitmonchan",
+    "rarity": "None",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "bp-9"
+  },
+  "basep-1": {
+    "setId": "basep",
+    "number": "1",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-1"
+  },
+  "basep-2": {
+    "setId": "basep",
+    "number": "2",
+    "name": "Electabuzz",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-2"
+  },
+  "basep-3": {
+    "setId": "basep",
+    "number": "3",
+    "name": "Mewtwo",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-3"
+  },
+  "basep-4": {
+    "setId": "basep",
+    "number": "4",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-4"
+  },
+  "basep-5": {
+    "setId": "basep",
+    "number": "5",
+    "name": "Dragonite",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-5"
+  },
+  "basep-6": {
+    "setId": "basep",
+    "number": "6",
+    "name": "Arcanine",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-6"
+  },
+  "basep-7": {
+    "setId": "basep",
+    "number": "7",
+    "name": "Jigglypuff",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-7"
+  },
+  "basep-8": {
+    "setId": "basep",
+    "number": "8",
+    "name": "Mew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-8"
+  },
+  "basep-9": {
+    "setId": "basep",
+    "number": "9",
+    "name": "Mew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-9"
+  },
+  "basep-10": {
+    "setId": "basep",
+    "number": "10",
+    "name": "Meowth",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-10"
+  },
+  "basep-11": {
+    "setId": "basep",
+    "number": "11",
+    "name": "Eevee",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-11"
+  },
+  "basep-12": {
+    "setId": "basep",
+    "number": "12",
+    "name": "Mewtwo",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-12"
+  },
+  "basep-13": {
+    "setId": "basep",
+    "number": "13",
+    "name": "Venusaur",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-13"
+  },
+  "basep-14": {
+    "setId": "basep",
+    "number": "14",
+    "name": "Mewtwo",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-14"
+  },
+  "basep-15": {
+    "setId": "basep",
+    "number": "15",
+    "name": "Cool Porygon",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-15"
+  },
+  "basep-16": {
+    "setId": "basep",
+    "number": "16",
+    "name": "Computer Error",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-16"
+  },
+  "basep-17": {
+    "setId": "basep",
+    "number": "17",
+    "name": "Dark Persian",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-17"
+  },
+  "basep-18": {
+    "setId": "basep",
+    "number": "18",
+    "name": "Team Rocket's Meowth",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-18"
+  },
+  "basep-19": {
+    "setId": "basep",
+    "number": "19",
+    "name": "Sabrina's Abra",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-19"
+  },
+  "basep-20": {
+    "setId": "basep",
+    "number": "20",
+    "name": "Psyduck",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-20"
+  },
+  "basep-21": {
+    "setId": "basep",
+    "number": "21",
+    "name": "Moltres",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-21"
+  },
+  "basep-22": {
+    "setId": "basep",
+    "number": "22",
+    "name": "Articuno",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-22"
+  },
+  "basep-23": {
+    "setId": "basep",
+    "number": "23",
+    "name": "Zapdos",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-23"
+  },
+  "basep-24": {
+    "setId": "basep",
+    "number": "24",
+    "name": "___________'s Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-24"
+  },
+  "basep-25": {
+    "setId": "basep",
+    "number": "25",
+    "name": "Flying Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-25"
+  },
+  "basep-26": {
+    "setId": "basep",
+    "number": "26",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-26"
+  },
+  "basep-27": {
+    "setId": "basep",
+    "number": "27",
+    "name": "Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-27"
+  },
+  "basep-28": {
+    "setId": "basep",
+    "number": "28",
+    "name": "Surfing Pikachu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-28"
+  },
+  "basep-29": {
+    "setId": "basep",
+    "number": "29",
+    "name": "Marill",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-29"
+  },
+  "basep-30": {
+    "setId": "basep",
+    "number": "30",
+    "name": "Togepi",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-30"
+  },
+  "basep-31": {
+    "setId": "basep",
+    "number": "31",
+    "name": "Cleffa",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-31"
+  },
+  "basep-32": {
+    "setId": "basep",
+    "number": "32",
+    "name": "Smeargle",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-32"
+  },
+  "basep-33": {
+    "setId": "basep",
+    "number": "33",
+    "name": "Scizor",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-33"
+  },
+  "basep-34": {
+    "setId": "basep",
+    "number": "34",
+    "name": "Entei",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-34"
+  },
+  "basep-35": {
+    "setId": "basep",
+    "number": "35",
+    "name": "Pichu",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-35"
+  },
+  "basep-36": {
+    "setId": "basep",
+    "number": "36",
+    "name": "Igglybuff",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-36"
+  },
+  "basep-37": {
+    "setId": "basep",
+    "number": "37",
+    "name": "Hitmontop",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-37"
+  },
+  "basep-38": {
+    "setId": "basep",
+    "number": "38",
+    "name": "Unown [J]",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-38"
+  },
+  "basep-39": {
+    "setId": "basep",
+    "number": "39",
+    "name": "Misdreavus",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-39"
+  },
+  "basep-40": {
+    "setId": "basep",
+    "number": "40",
+    "name": "Pokémon Center",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-40"
+  },
+  "basep-41": {
+    "setId": "basep",
+    "number": "41",
+    "name": "Lucky Stadium",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-41"
+  },
+  "basep-42": {
+    "setId": "basep",
+    "number": "42",
+    "name": "Pokémon Tower",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-42"
+  },
+  "basep-43": {
+    "setId": "basep",
+    "number": "43",
+    "name": "Machamp",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-43"
+  },
+  "basep-44": {
+    "setId": "basep",
+    "number": "44",
+    "name": "Magmar",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-44"
+  },
+  "basep-45": {
+    "setId": "basep",
+    "number": "45",
+    "name": "Scyther",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-45"
+  },
+  "basep-46": {
+    "setId": "basep",
+    "number": "46",
+    "name": "Electabuzz",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-46"
+  },
+  "basep-47": {
+    "setId": "basep",
+    "number": "47",
+    "name": "Mew",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-47"
+  },
+  "basep-48": {
+    "setId": "basep",
+    "number": "48",
+    "name": "Articuno",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-48"
+  },
+  "basep-49": {
+    "setId": "basep",
+    "number": "49",
+    "name": "Snorlax",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-49"
+  },
+  "basep-50": {
+    "setId": "basep",
+    "number": "50",
+    "name": "Celebi",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-50"
+  },
+  "basep-51": {
+    "setId": "basep",
+    "number": "51",
+    "name": "Rapidash",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-51"
+  },
+  "basep-52": {
+    "setId": "basep",
+    "number": "52",
+    "name": "Ho-oh",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-52"
+  },
+  "basep-53": {
+    "setId": "basep",
+    "number": "53",
+    "name": "Suicune",
+    "rarity": "Common",
+    "values": {
+      "rarity": "Promo"
+    },
+    "reference": "basep-53"
+  },
+  "A1-265": {
+    "setId": "A1",
+    "name": "Wigglytuff ex",
+    "number": "265",
+    "rarity": "None",
+    "values": {
+      "rarity": "Two Star"
+    },
+    "reference": "scan"
+  },
+  "A1-279": {
+    "setId": "A1",
+    "name": "Wigglytuff ex",
+    "number": "279",
+    "rarity": "None",
+    "values": {
+      "rarity": "Two Star"
+    },
+    "reference": "scan"
+  }
+}

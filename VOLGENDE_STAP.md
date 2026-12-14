@@ -1,3 +1,3 @@
-# Hervatten bij stap 8
+# Stap 8 in uitvoering
 
-Lees [stap 7](docs/07-aanvulling.md) en [status](PROJECT_STATUS.md). Vergelijk de huidige index opnieuw met de bronnen uit stap 4. De 357 signalen zijn een oude meting. Vier sm10-nummers zijn toegevoegd. Controleer per set naam, nummer en zeldzaamheid, inclusief de nieuwe Sample-records en afwijkende nummering van subsets. Bescherm de bestaande handmatig gecontroleerde afbeeldingen. Sla per deel de voortgang op. Zie voor stap 15 [beeldwerk](docs/database-werkdelen.md).
+Controleer de toepassing van data/imports/step8.json in de index, de setbestanden en de gzip-export. Vergelijk met 7e2d021f en sla de analyse op voor stap 9.

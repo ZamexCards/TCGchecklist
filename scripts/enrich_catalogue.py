@@ -55,8 +55,16 @@ def valid_image(path):
   with Image.open(p)as im:im.verify()
   return p.stat().st_size>500
  except (OSError,ValueError):return False
+def checked_name(old,source_name):
+ if norm(old['name']) == norm(source_name):return True
+ # Only accept a verified previous spelling for this exact card.
+ if not old['name'].endswith(' LV.X'):return False
+ path=ROOT/'data/imports/step8.json'
+ rule=read(path).get(old['id'],{}) if path.exists() else {}
+ return rule.get('values',{}).get('name')==old['name'] and rule.get('name')==source_name
+
 def identity(old,detail,sid):
- if detail.get('id')!=old['id']or detail.get('set',{}).get('id')!=sid or num(detail.get('localId'))!=num(old['number'])or norm(detail.get('name'))!=norm(old['name']):raise ValueError('identity_mismatch')
+ if detail.get('id')!=old['id']or detail.get('set',{}).get('id')!=sid or num(detail.get('localId'))!=num(old['number'])or not checked_name(old,detail.get('name')):raise ValueError('identity_mismatch')
 def label(v):
  s={'normal':'Normal','holo':'Holo','reverse':'Reverse holo','base':'Basiskaart'}.get(v.get('type'),v.get('type','Uitvoering'))
  if v.get('foil')in('pokeball','masterball'):s={'pokeball':'Poké Ball','masterball':'Master Ball'}[v['foil']]
@@ -286,6 +294,8 @@ def process_card(old,info,secondary,secondary_url,refresh=False,templates=None,i
  return card,[{'setId':sid,'cardId':card['id'],'number':card['number'],'name':card['name'],**x}for x in issues]
 
 def exports(manifest):
+ from reviewed_fields import apply
+ apply(ROOT, write)
  issues=[];allcards=[];series={};totals={'sets':0,'cards':0,'detailsArchived':0,'baseImagesArchived':0,'printings':0,'variantImagesArchived':0,'ordinaryReverseOverlays':0,'variantImagesToResearch':0,'variantDisplaysReady':0,'openResearch':0};assets={};byset=[]
  for s in manifest['sets']:
   data=read(ROOT/'data/sets'/(s['id']+'.json'));cards=data['cards'];totals['sets']+=1
@@ -311,7 +321,7 @@ def exports(manifest):
  checked=now();write(ROOT/'data/catalogue-quality.json',{'schemaVersion':SCHEMA,'checked':checked,'totals':totals,'sets':byset,'scope':'All stored English sets; digital Pocket collections remain explicitly separate.','complete':totals['openResearch']==0})
  write(ROOT/'data/research/open.json',{'checked':checked,'total':len(issues),'issues':issues})
  write(ROOT/'data/series.json',{'schemaVersion':SCHEMA,'language':'en','series':[{'id':re.sub(r'[^a-z0-9]+','-',n.casefold()).strip('-'),'name':n,'sets':ids}for n,ids in series.items()]})
- write(ROOT/'data/cards-index.json',{'schemaVersion':SCHEMA,'language':'en','cards':[{'id':c['id'],'name':c['name'],'number':c['number'],'setId':c.get('setId'),'setDataUrl':PUBLIC+'data/sets/'+c.get('setId','')+'.json','images':c.get('images',{})}for c in allcards]})
+ write(ROOT/'data/cards-index.json',{'schemaVersion':SCHEMA,'language':'en','cards':[{'id':c['id'],'name':c['name'],'number':c['number'],'setId':c.get('setId'),**({'collectorNumber':c['collectorNumber']} if c.get('collectorNumber') else {}),'setDataUrl':PUBLIC+'data/sets/'+c.get('setId','')+'.json','images':c.get('images',{})}for c in allcards]})
  write(ROOT/'data/image-assets.json',{'schemaVersion':SCHEMA,'checked':checked,'assets':assets})
  out=ROOT/'data/exports';out.mkdir(exist_ok=True)
  with gzip.GzipFile(filename=str(out/'pokemon-en.json.gz'),mode='wb',mtime=0)as f:f.write(json.dumps({'schemaVersion':SCHEMA,'language':'en','updated':checked,'sets':manifest['sets'],'cards':allcards},ensure_ascii=False,separators=(',',':')).encode())
