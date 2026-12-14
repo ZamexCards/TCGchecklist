@@ -71,3 +71,7 @@ Bij stap 21–24 de suffixen opnemen in de zoektermen. Toon alle resultaten voor
 ## Stap 16 · Basisbeelden
 
 Alle 17 basisbeelden zijn aangevuld. De 10 Sample-detailvragen blijven open. Nog 3.779 variantbeelden te onderzoeken. De losse import van stap 14 is niet inbegrepen. Voor stap 38 is een afzonderlijk probleem vastgesteld. De [eerdere automatische update](https://github.com/ZamexCards/TCGchecklist/actions/runs/49390319140) stopte op Conflicting feature bij base4-21, veld attacks. Vergelijk de nieuwe bron met de eerdere handmatige correctie voordat de wekelijkse update hervat wordt. De publicatie van stap 16 is geslaagd.
+
+## Stappen 17 en 18 · Uitvoeringen
+
+Van 3.779 naar 3.598 open variantbeelden. De [balpatronen](docs/17-balpatronen.md) zijn afgedekt voor alle geregistreerde Poké Ball- en Master Ball-uitvoeringen. De [holocontrole](docs/18-controle.csv) bevat 284 open vermeldingen. Zoek voor 85 gedeelde beelden een eigen scan, controleer 38 kandidaten visueel opnieuw en zoek aanvullend bewijs voor de 161 overige vermeldingen. De 10 Sample-detailvragen en de aparte import uit stap 14 blijven open.

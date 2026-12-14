@@ -24,8 +24,8 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 14. Hercontrole van de database
 - [x] 15. Beeldimport delen 5–7 hervatten en verifiëren
 - [x] 16. Basisafbeeldingen aanvullen
-- [ ] 17. Poké Ball en Master Ball aanvullen
-- [ ] 18. Speciale holo’s aanvullen
+- [x] 17. Poké Ball en Master Ball aanvullen
+- [x] 18. Speciale holo’s aanvullen
 - [ ] 19. Promo’s, stempels en Jumbo aanvullen
 - [ ] 20. Beeldkwaliteit en koppelingen toetsen
 - [ ] 21. Centrale zoekindex bouwen
@@ -78,3 +78,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 15](docs/15-beeldimport.md) · 43 beelden voor 40 kaarten gekoppeld. Twee niet-bevestigde Lugia-uitvoeringen blijven open.
 
 - 14 december 2026 · [Stap 16](docs/16-basisbeelden.md) · 17 basisbeelden toegevoegd. Alle 23.996 actieve kaarten hebben een basisbeeld.
+
+- 14 december 2026 · [Stap 17](docs/17-balpatronen.md) · 4 beelden toegevoegd. Alle 303 Poké Ball- en 211 Master Ball-uitvoeringen hebben een beeld.
+
+- 14 december 2026 · [Stap 18](docs/18-holos.md) · 177 beelden in 44 sets toegevoegd. Van de 461 onderzochte vermeldingen blijven er 284 open.

@@ -1,0 +1,515 @@
+Kaart,Naam,Uitvoering,Sleutel,Beeld,Controle
+me02.5-001,Erika's Oddish,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/001-variant-e4c7341b7d5140f8.webp,3f64b38877d1f99d70cdf9591a8456c4a952d001d3e41b8ae77c47f2a196cc58
+me02.5-002,Erika's Gloom,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/002-variant-e4c7341b7d5140f8.webp,737b2a40e00106c0738b7210e10b7c6c71e7fd342b06c7f63cdfbed443639002
+me02.5-004,Erika's Bellsprout,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/004-variant-e4c7341b7d5140f8.webp,6e5a515fcf2a8adc9523b620267211eb8c381aa69deef7adb90d4278ac1f71f2
+me02.5-005,Erika's Weepinbell,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/005-variant-e4c7341b7d5140f8.webp,07104af875c1efbfc4e581bb1ded24a3b0349f2544003fb607ca0d0e05736d17
+me02.5-006,Erika's Victreebel,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/006-variant-e4c7341b7d5140f8.webp,3414de77c585a1700ecb0846d1431383ad799df497e15545776f49fc59cd3856
+me02.5-007,Erika's Tangela,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/007-variant-e4c7341b7d5140f8.webp,7d7341f1a25aadab4f3bf837c9464e90b09211f3ae71cc8f7b1bf4a91ae0d30b
+me02.5-023,Ethan's Slugma,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/023-variant-e4c7341b7d5140f8.webp,f07d9215cb3883fa03a632a7431bc58bbee9eb0e85cff593eebb001c264ef32a
+me02.5-024,Ethan's Magcargo,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/024-variant-e4c7341b7d5140f8.webp,6fb124beed9aaeb1e5ba662243f170f4ee46dcf48741f0ef0af31a1ec9685e94
+me02.5-032,N's Darumaka,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/032-variant-e4c7341b7d5140f8.webp,63f14ec5a4272f3b17c38b20455f8d3623712eb576685d7434fea92cebf74f36
+me02.5-033,N's Darmanitan,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/033-variant-e4c7341b7d5140f8.webp,d81ddd60934ce6a9cc5057e96b8d5e40452175f71cba2caafcd58d72a1b691ad
+me02.5-049,N's Vanillite,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/049-variant-e4c7341b7d5140f8.webp,c01467de9994aa3c5b6a4da48bdcd654fbc7ea60e916c37a9430fd40e380d301
+me02.5-050,N's Vanillish,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/050-variant-e4c7341b7d5140f8.webp,baea6550f4903204bf116420d233a430312c5de40b004a9142955bca8f0e4a8b
+me02.5-051,N's Vanilluxe,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/051-variant-e4c7341b7d5140f8.webp,379f73c6a57ac3c27c55852d01e09a79d4cf079da545ac641ced4112f80eda63
+me02.5-069,Iono's Tadbulb,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/069-reviewed-e4c7341b7d51.webp,301d0cd04aaeae055872d8ff46505d51b6361984668c9a759c88381221babda4
+me02.5-071,Iono's Wattrel,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/071-reviewed-e4c7341b7d51.webp,21e4bba05a05ccc6779ca002932afa73ef33026439beba486d82bcaea9e5a645
+me02.5-072,Iono's Kilowattrel,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/072-reviewed-e4c7341b7d51.webp,b759c36a018f38b3c51a6d0d490c04edcf3d48ded6ee170a3eaca427b20546aa
+me02.5-095,Hop's Phantump,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/095-variant-e4c7341b7d5140f8.webp,e4470458ca314b73a914a5ed37b512685916694dfece4fa0ce6c17c5919523ac
+me02.5-096,Hop's Trevenant,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/096-variant-e4c7341b7d5140f8.webp,c1df0d8b832c10a4b1d81dfd376b78765510d9f87fb935c5d143ab79d8466629
+me02.5-109,Cynthia's Gible,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/109-variant-e4c7341b7d5140f8.webp,cac41e55e29aba4ece781d219b2367ce7b6053fb548ab715193fdceae9bc4b47
+me02.5-110,Cynthia's Gabite,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/110-variant-e4c7341b7d5140f8.webp,3bdae11db21677be5cc3f0b8986f705e1131bf8cf2c13de3d7d1ff84e40458d1
+me02.5-133,Cynthia's Spiritomb,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/133-variant-e4c7341b7d5140f8.webp,2f16ce9bb14c3cd176e02cb4b07df65c5c334be3402b519be2e10145dad2314b
+me02.5-136,N's Zorua,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/136-reviewed-e4c7341b7d51.webp,c55891bc34f639d92d469c8995a4403c7e3c79647b4c3a4d49877cf6ad31633e
+me02.5-141,Hoopa,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/141-variant-e4c7341b7d5140f8.webp,75a624e3494d7bbab0cf78efba220b20bb19675c669341bf84b1eeaf9de6c6bd
+me02.5-143,Pecharunt,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/143-variant-e4c7341b7d5140f8.webp,4efeaf0c7e0b3fa4ee2b46df59be5f27ef6ec5b6e147380f83b8c9a3024df0b2
+me02.5-154,N's Reshiram,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/154-variant-e4c7341b7d5140f8.webp,c5d8f19c9ceb4ea2b873c7cb17d5835718e9fdfa8063ed861aca22233e61dcc3
+me02.5-155,N's Zekrom,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/155-variant-e4c7341b7d5140f8.webp,12b81a2bdcaa9c70c3237d9a64b43dc4ec491bccc8948029f3ac5374d7ac72f2
+me02.5-163,Larry's Dunsparce,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/163-variant-e4c7341b7d5140f8.webp,e3f71d9efa79cf0c4bf4f18dc36e12bc82a32dc9a65544af360dd9b654ba0d79
+me02.5-168,Larry's Starly,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/168-variant-e4c7341b7d5140f8.webp,a1f47fd0a378214b480d1ccad6d573a87a2e95259dcd99b04770065061887196
+me02.5-169,Larry's Staravia,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/169-variant-e4c7341b7d5140f8.webp,eea1ab5dcefff40e83c7f801edf5a02292a081d97d4bcde76099b55ac89854b2
+me02.5-170,Larry's Staraptor,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/170-variant-e4c7341b7d5140f8.webp,7527294369ea8ddef0f123b21ff4834ef8d4cc34792d66aa31d67efacb3da4de
+me02.5-173,Larry's Rufflet,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/173-variant-e4c7341b7d5140f8.webp,ca074fb47150add3f1570338fd54b98ee2aefaf4448789681c76b0c687bbb2ff
+me02.5-174,Larry's Braviary,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/174-variant-e4c7341b7d5140f8.webp,4d43b3e8847014316f931b4f81a1d31739a27213d4799af9f69c11c5254178ec
+me02.5-175,Larry's Komala,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/175-variant-e4c7341b7d5140f8.webp,26a6019613559a1de36173e1937fa4913866a1c33e0623665a4323da1496e4c2
+me02.5-177,Hop's Cramorant,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/me02.5/177-variant-e4c7341b7d5140f8.webp,14b950b722be9232c379e14dbb57a8be3fea19a7c98fd30342f5483146965c86
+sv10.5w-001,Sewaddle,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/001-reviewed-e4c7341b7d51.webp,07365928a0b4887b2e8c4185ada30a94b8e9c69aeb7033c99daaebf53f0782b5
+sv10.5w-001,Sewaddle,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/001-reviewed-9ad4f0535d61.webp,bb295300132d44633d90736be2cfd93b704b0cd744832d9f45850d41c07a0448
+sv10.5w-002,Swadloon,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/002-reviewed-e4c7341b7d51.webp,050092084fb5bbdfe323257a777994db163b45f9a7de703c0db470d592b03d16
+sv10.5w-002,Swadloon,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/002-reviewed-9ad4f0535d61.webp,4b390a023d6fd615ed16bc32901a3da848583782482fd99b19f2eafcc3b522ea
+sv10.5w-003,Leavanny,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/003-reviewed-e4c7341b7d51.webp,2c2d3c8419b3feb3b3a701d5f37db73631e07bbb8690f921347576fb5c5de58e
+sv10.5w-003,Leavanny,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/003-reviewed-9ad4f0535d61.webp,ae8a80e226e23529246ef6fad09873903243dcdb5741dd040d41478ecbbe65c8
+sv10.5w-004,Cottonee,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/004-reviewed-e4c7341b7d51.webp,8b673f48dfbcd9f3122fee435a9962d2bd9a910be52fd0dc00b1224291385a15
+sv10.5w-004,Cottonee,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/004-reviewed-9ad4f0535d61.webp,d8b1837adecc171ec951f2bcd2fa1e0c261f21237e6da41f7539f167ffc29fd7
+sv10.5w-006,Deerling,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/006-reviewed-e4c7341b7d51.webp,f86bc725ddbd7e07047838012e0426583bdd53604e6e40e6a7cca377cae897ba
+sv10.5w-006,Deerling,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/006-reviewed-9ad4f0535d61.webp,b1243e2c41e537e829cbe0fe51ccc968bfa6ffa284dbcd050dd4261cc334063c
+sv10.5w-007,Sawsbuck,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/007-reviewed-e4c7341b7d51.webp,ad7dea24e7b55144c685432ff06b18301fb981c3f224fbce7289a62eecf66a11
+sv10.5w-007,Sawsbuck,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/007-reviewed-9ad4f0535d61.webp,a1aee81c79eae5c07da36c31a1d56fce8262a2dff507097f8ef9d09c47d292e7
+sv10.5w-008,Shelmet,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/008-reviewed-e4c7341b7d51.webp,cc472032e44dd9c1ce3ecfc0012e94a6df16dd331452381cd9d6d1a20b8c0f0e
+sv10.5w-008,Shelmet,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/008-reviewed-9ad4f0535d61.webp,3aecc432c6b60f2e501fc4185171c69d9365a68e58aa90cb1c1fef05d6060fb3
+sv10.5w-009,Accelgor,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/009-reviewed-e4c7341b7d51.webp,4d79e9a8c4328039be49a5a5e43dfadf6c4d53f9d9ee6aad5960cc4ab8cf86b1
+sv10.5w-009,Accelgor,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/009-reviewed-9ad4f0535d61.webp,a5a522ee263bac1a244892022ec2128781933aec1a35c374cf9076ebda31e8fb
+sv10.5w-010,Virizion,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/010-reviewed-e4c7341b7d51.webp,69b63d0c410fc791e290cd8330b1e13197733e8b4cbd2309d7f5d87a9c4d103a
+sv10.5w-010,Virizion,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/010-reviewed-9ad4f0535d61.webp,6a31811e913f497b0db021561a878aed9504ec7bbdb1b759be7ddca0db866b6f
+sv10.5w-011,Tepig,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/011-reviewed-e4c7341b7d51.webp,ec617d6abe62aca3c2988ef4d1e5e67bae21691406a3b871318db0e8e040e3eb
+sv10.5w-011,Tepig,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/011-reviewed-9ad4f0535d61.webp,03938437507e2a092ccf9016d04ae8d8cd49681e2fe26d5fc0b3ef40c5e24626
+sv10.5w-012,Pignite,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/012-reviewed-e4c7341b7d51.webp,235d905815c1094003be21e2cb88d6fb95641544c910f39d1e6eb53ec7a55016
+sv10.5w-012,Pignite,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/012-reviewed-9ad4f0535d61.webp,184047939ef69391ac7b836fd52bbdd150af4155dce7897a289ad07da487fb37
+sv10.5w-013,Emboar,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/013-reviewed-e4c7341b7d51.webp,a318e196b52561829729843cb5542624389905a4cd6f31c9ec2be2d2256432b4
+sv10.5w-013,Emboar,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/013-reviewed-9ad4f0535d61.webp,8bcad8ffdde79b49059b5c1c04ffe365cdcee8004213e7982e71c241a6fb3ee3
+sv10.5w-014,Pansear,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/014-reviewed-e4c7341b7d51.webp,67da20a420f134e31c2c81a28e63300135ccc66b7fd4e0a48e78db87651243c3
+sv10.5w-014,Pansear,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/014-reviewed-9ad4f0535d61.webp,8c7cf7094c0da39ecb031dc6e405d34cd08e57073b3591adf0cb9c07271fa1b2
+sv10.5w-015,Simisear,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/015-reviewed-e4c7341b7d51.webp,7d7ad8134adc1658b411849bf85eda4459b9b7e0958262bfc7849cbdfe626fad
+sv10.5w-015,Simisear,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/015-reviewed-9ad4f0535d61.webp,029d6813781da150a024ad7ffd23c25d2ea6468a3d51196ce2066adf1f32acbf
+sv10.5w-016,Litwick,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/016-reviewed-e4c7341b7d51.webp,a5be439b1135159b3df228a3c89c4da5cb3543ba87840b094e42c0c3777758ed
+sv10.5w-016,Litwick,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/016-reviewed-9ad4f0535d61.webp,83fc6ac26b90924caae918cdc885daaec5a3adf86b476cee5006566503362216
+sv10.5w-017,Lampent,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/017-reviewed-e4c7341b7d51.webp,4c085561e0c1faf724e0ee3b5af9515f6a04c014f74b6bf448e7377b36053310
+sv10.5w-017,Lampent,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/017-reviewed-9ad4f0535d61.webp,04730fb382cc916c454d08ca80a36814368776d13ec6dad67e627f45cda68c69
+sv10.5w-018,Chandelure,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/018-reviewed-e4c7341b7d51.webp,cd94edbc78662d8df64d4ae1b53779960dd8c8136054b5101300c480f80fd5ab
+sv10.5w-018,Chandelure,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/018-reviewed-9ad4f0535d61.webp,492e81f871671ad9f4e354c39776fdf65ca7d898cc0492523ada99927339b798
+sv10.5w-019,Heatmor,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/019-reviewed-e4c7341b7d51.webp,1073c7226ce1aef01ecca1166dc604b4425220d5e1e84b2a2d78138a0a964af0
+sv10.5w-019,Heatmor,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/019-reviewed-9ad4f0535d61.webp,f0ba6b2c2a43c02f2b4ab4e21358e307bcdee0bed04a11c716648b28ff6286ab
+sv10.5w-021,Oshawott,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/021-reviewed-e4c7341b7d51.webp,5ce8518465c1af48b8afaceafb2da61771182aa2a5e2f0de408d1f99f8ffd6a5
+sv10.5w-021,Oshawott,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/021-reviewed-9ad4f0535d61.webp,b9046918f55f40a5507ac970ba8aa20b90332917936fae5f7f76e30b202a9ec1
+sv10.5w-022,Dewott,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/022-reviewed-e4c7341b7d51.webp,8bb1e7f91028a81802791e40caf2d55099cf3f93e1470fdcaaeb08e3d43f7f00
+sv10.5w-022,Dewott,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/022-reviewed-9ad4f0535d61.webp,f8c950c0dc5925165df01b4b79f7ff1bf77bdef7f7bfe98ce141da2d51fa9e1c
+sv10.5w-023,Samurott,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/023-reviewed-e4c7341b7d51.webp,ac4bd649946f223490ec60676bd384c7a50b938ab68179f7fe474a2aa5758b23
+sv10.5w-023,Samurott,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/023-reviewed-9ad4f0535d61.webp,6bc57cd0a822d5dcfa38d8fbf18b034f92c2c9825cc8364eb522e1bfe374b4b2
+sv10.5w-024,Basculin,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/024-reviewed-e4c7341b7d51.webp,47608f78bb7e44cf9c1c9dfa013491dc4fa77b94bf04d2e0b9f47443056f97f1
+sv10.5w-024,Basculin,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/024-reviewed-9ad4f0535d61.webp,1f2335f02cf49bd7b2727623c419c614bf0c246f684e15fe989eefa719d489f4
+sv10.5w-025,Ducklett,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/025-reviewed-e4c7341b7d51.webp,a08dfdbb6f318b09c1758f892fa25c98a9dc46dc0e72357bbe448ebdea0fb323
+sv10.5w-025,Ducklett,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/025-reviewed-9ad4f0535d61.webp,5fea0a798ee4c5b7970f3d63646c615077fee9992adaa3600ee90a07d722b1b3
+sv10.5w-026,Swanna,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/026-reviewed-e4c7341b7d51.webp,c400c9e3c5bf146878c9b0ad5925b7e5a62622647b3a4abac56d2b2cf0503912
+sv10.5w-026,Swanna,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/026-reviewed-9ad4f0535d61.webp,b0e102c4404487572b34f444ddcb320334a4b8a177d19d3b678d9adc6d59546b
+sv10.5w-027,Vanillite,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/027-reviewed-e4c7341b7d51.webp,2214ac473a4855e7fe4c060ad67a860938a8a640b4ea1f275184a3eb22ebc046
+sv10.5w-027,Vanillite,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/027-reviewed-9ad4f0535d61.webp,c524e8391ab943beb3d9d488fa078d119647bf5c106c91e1b5ff50943d306912
+sv10.5w-028,Vanillish,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/028-reviewed-e4c7341b7d51.webp,0756f23cd18051988ac6db450099a4b73f8ad66966889081cd9f14499db89489
+sv10.5w-028,Vanillish,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/028-reviewed-9ad4f0535d61.webp,6fa0ed3285342dc847a575cc7c96fee8bd1349ee606d8bb970da857a36aa8bd9
+sv10.5w-029,Vanilluxe,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/029-reviewed-e4c7341b7d51.webp,85afbaf48ae43453f4c8323b7c72b6a8251073de9eb8132702cc95668f98cbcb
+sv10.5w-029,Vanilluxe,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/029-reviewed-9ad4f0535d61.webp,80551dd2e20e90e531258bc587afb9a82ffe525c425349cdf50e1ac3ef410d1d
+sv10.5w-031,Blitzle,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/031-reviewed-e4c7341b7d51.webp,cab6955cea1335a54f61cc87ec88cc6997f6d5fe9f7f1673af7e8e3da57b3113
+sv10.5w-031,Blitzle,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/031-reviewed-9ad4f0535d61.webp,a243fedd60a4a68e70ffcd7b7a53c23c7b5f3f36436f99e4747287e8c5815429
+sv10.5w-032,Zebstrika,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/032-reviewed-e4c7341b7d51.webp,40eda7c2cf5926f9217a7b17486dbcd7d1384f3d346d1bbc1281cb13990b3ec9
+sv10.5w-032,Zebstrika,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/032-reviewed-9ad4f0535d61.webp,323a57b804dacbb0bac4063549571824f8c56b810eba0c39885fb7e910ec60d5
+sv10.5w-033,Joltik,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/033-reviewed-e4c7341b7d51.webp,2f77abfc721cd76f7af546052312f06f088cfe036e211a8bee694266c4b9aae7
+sv10.5w-033,Joltik,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/033-reviewed-9ad4f0535d61.webp,9350abcb078543c9429a59ad3f975475076f753dd306642625b440e0d62f092c
+sv10.5w-034,Galvantula,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/034-reviewed-e4c7341b7d51.webp,acf6eed9564bc601a277066c715a5bb776f7f4a38167c670dd035269887bcf85
+sv10.5w-034,Galvantula,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/034-reviewed-9ad4f0535d61.webp,1eb39d4bc9eec413421d9437a58d6c2e693d34a54712f22ea2b54c235382614e
+sv10.5w-035,Stunfisk,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/035-reviewed-e4c7341b7d51.webp,5b15c1e9f3c48f70cf9228bd15854c7b0707a2e3bf07f0a08e8cd51c06e9b325
+sv10.5w-035,Stunfisk,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/035-reviewed-9ad4f0535d61.webp,0c655b890c22d5c43781f165976551453fadab84d767e307bf17dd39c98ac914
+sv10.5w-036,Woobat,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/036-reviewed-e4c7341b7d51.webp,5f5d70110ed4fefb7a09f015b1354cfe5e04c9acaac9c7f7bbbf13be5b6000ae
+sv10.5w-036,Woobat,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/036-reviewed-9ad4f0535d61.webp,13455ea9ee993d309178dbc7094890bb96bf9766f50eeaa00893bc034e5c0962
+sv10.5w-037,Swoobat,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/037-reviewed-e4c7341b7d51.webp,9f2a8680bee0fcb1c4cfb9c81ecd19f8caccb8c1544118f552f42dd6f9cf5bbb
+sv10.5w-037,Swoobat,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/037-reviewed-9ad4f0535d61.webp,44dd8c90dc1a5a6f3437aa966d74a5ac292e89cc36bb7acd24664c3d12ec782b
+sv10.5w-038,Sigilyph,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/038-reviewed-e4c7341b7d51.webp,40b49462aecdbcf7aaa7a51a97f102e4d48777793e965f36b010fb9f301b9279
+sv10.5w-038,Sigilyph,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/038-reviewed-9ad4f0535d61.webp,0f86db2eb45fb67ccdb17721efc5fadfaf4680507ad8f804e91e07264fcdd0c4
+sv10.5w-039,Yamask,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/039-reviewed-e4c7341b7d51.webp,c5ea359c3e46c604b1a4482e1f01a7541454a91718770994f6ed54ac1d14c66d
+sv10.5w-039,Yamask,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/039-reviewed-9ad4f0535d61.webp,de0557897edeefac6d25bdb28ff5b53d310907a337b1436fc2302e99b8a76b75
+sv10.5w-040,Cofagrigus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/040-reviewed-e4c7341b7d51.webp,76a83a11c41ea36efaa451c33b7fb2e1416b3d40f2cbe12876911d91399349fc
+sv10.5w-040,Cofagrigus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/040-reviewed-9ad4f0535d61.webp,6b6236177411de07f501000e4eee95b5972ce724a4c77f4fb995bf543d4d8164
+sv10.5w-041,Gothita,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/041-reviewed-e4c7341b7d51.webp,73842fda8e8db8ab40e6f1d5a40e9d1ba76f8a4d512fd44dffc083346a2bca6b
+sv10.5w-041,Gothita,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/041-reviewed-9ad4f0535d61.webp,5c5950b3c3e79bdb8d665e6b10d415d67b31726ad636287225f57902e97a2f1d
+sv10.5w-042,Gothorita,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/042-reviewed-e4c7341b7d51.webp,a607326ad042ef8d44b7249451dcfbc091d60bb8ee796a68a2956a8f5829bca4
+sv10.5w-042,Gothorita,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/042-reviewed-9ad4f0535d61.webp,f2e46c491c69a620a193d9be4e0713f22c6953d3a105f177e616dad7d3588adc
+sv10.5w-043,Gothitelle,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/043-reviewed-e4c7341b7d51.webp,d40dc5d3e9d86b2ec955d52ccab4ed858bc9e9799c7346b30b03888bc512d2ef
+sv10.5w-043,Gothitelle,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/043-reviewed-9ad4f0535d61.webp,c2dd5ceba3826f77b7a806ad576997dabe7b164f848d66f6baf868439239cc16
+sv10.5w-044,Frillish,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/044-reviewed-e4c7341b7d51.webp,94d7da06df67dba032c254cc1aa9e07e83b12078f7bc4acc6eca9b550531dce3
+sv10.5w-044,Frillish,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/044-reviewed-9ad4f0535d61.webp,49a3fcf07ce112fcb8d7716e9064d9124f392e66575cb1bdccf9391528e07ab8
+sv10.5w-046,Roggenrola,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/046-reviewed-e4c7341b7d51.webp,c092fb5c897eceec52e0b4240730961ea704c5bd21dfb5ab4d81cb06daac5939
+sv10.5w-046,Roggenrola,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/046-reviewed-9ad4f0535d61.webp,1304b65645a45f54a7c969e37e221b8de5bc16ea36901eaa4dc4c5a7e1fe3ab0
+sv10.5w-047,Boldore,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/047-reviewed-e4c7341b7d51.webp,1d3cb871ec476a064bec2958f76d6976d618a70ee36e60cf1f73daba9e485d6a
+sv10.5w-047,Boldore,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/047-reviewed-9ad4f0535d61.webp,1351f72bde30497503962ef63aa365dd5a24e0ff40e1e09502bcec629238cb71
+sv10.5w-048,Gigalith,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/048-reviewed-e4c7341b7d51.webp,4bbd628b8e7018950082c4cdfc92da8318bf4094b753008288f20a8d944e67e4
+sv10.5w-048,Gigalith,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/048-reviewed-9ad4f0535d61.webp,4c7a76bb6a54d4e480bd23bc49bad96143317e1b8dcd21e8b1e89fd784819c28
+sv10.5w-049,Sawk,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/049-reviewed-e4c7341b7d51.webp,b1978be682940f01adc8f9f3c884d678cb568ba587e21780d338a4d5a9e26851
+sv10.5w-049,Sawk,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/049-variant-9ad4f0535d61a221.webp,d93ecf446933ec59855096c71b26bc9785098bf4541e6907609f529543b38eea
+sv10.5w-050,Archen,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/050-reviewed-e4c7341b7d51.webp,8491a149391478487ceced45251ca6b377a4d05636a51b6a1c186cfdd493eba5
+sv10.5w-050,Archen,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/050-reviewed-9ad4f0535d61.webp,0aace08bfb76d4f53187be9ea4c44300bc8e909624c92abccfc2139fd4519131
+sv10.5w-051,Archeops,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/051-reviewed-e4c7341b7d51.webp,1a073dbca9d3b38e90056e3aa5bb5d3f996010eee336caf6cbcc42b496f76fdc
+sv10.5w-051,Archeops,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/051-reviewed-9ad4f0535d61.webp,da10b31499d637e3bfee5ccd276465f3db010dc0251d069a38121333f5655aad
+sv10.5w-052,Mienfoo,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/052-reviewed-e4c7341b7d51.webp,d5d519a1eba60f72409cbfab2f6374004264cbfb9c38c8878e6ee414c9222eb8
+sv10.5w-052,Mienfoo,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/052-reviewed-9ad4f0535d61.webp,3cb26e2051f5cc74cd24acaf3a7842c579f638164cdc1d3063209dce230c0d6c
+sv10.5w-053,Mienshao,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/053-reviewed-e4c7341b7d51.webp,77ab0024780fc421a44c00ce538e2e35d8d94852b2fb334978732a0344feed20
+sv10.5w-053,Mienshao,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/053-reviewed-9ad4f0535d61.webp,fb85ef1981f2f66c04bf8ee989299575cdbe860c57b9a93c6fe7e0680cc12f8b
+sv10.5w-054,Terrakion,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/054-variant-e4c7341b7d5140f8.webp,1b1da19c17cdfb8ab66f11bdc1d7a63b61487092382f1d5f7e33ff98b77df13f
+sv10.5w-054,Terrakion,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/054-reviewed-9ad4f0535d61.webp,bf80a4db30a17328602e2c2432d842765adec580508abcb94ae6a66d99c9f799
+sv10.5w-055,Purrloin,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/055-reviewed-e4c7341b7d51.webp,387ff222a185e2080353279723de6b35063cba7726ab130d9177da91cf17f36c
+sv10.5w-055,Purrloin,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/055-reviewed-9ad4f0535d61.webp,b2b33bf2bd285adf6053ba44cb3f6635b87df94ac09531f147d1a567a6b54270
+sv10.5w-056,Liepard,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/056-reviewed-e4c7341b7d51.webp,889c7fe0353a8055e655bed307c84679bcd21ce45afae326082f74b323ee2642
+sv10.5w-056,Liepard,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/056-reviewed-9ad4f0535d61.webp,4062afb42f4b8c605862fa9d03eb5954d060e16d686e1e0e9de43de980bdde2e
+sv10.5w-057,Scraggy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/057-reviewed-e4c7341b7d51.webp,a3df26e076db4671566db2096841ed9f5ae2516f3b7d113bc502aee1b1f66b70
+sv10.5w-057,Scraggy,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/057-reviewed-9ad4f0535d61.webp,40cf70fe1db2ee83486963cc506611c24cd832d5240a80c40407f2e15be409ed
+sv10.5w-058,Scrafty,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/058-reviewed-e4c7341b7d51.webp,720aefbf12fe0df14cf204cfe074dc11e9ceacc633f5e9f85e3e9707979f5bb7
+sv10.5w-058,Scrafty,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/058-reviewed-9ad4f0535d61.webp,a41896c75d7cb54c143f12fcfe755afda97cfee626bf649e169adc7697f14f0e
+sv10.5w-059,Trubbish,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/059-reviewed-e4c7341b7d51.webp,71151f68b70c264570c1acaf5d8f65e10f4e6b9a16442dfaaa01a45a3c7b0daf
+sv10.5w-059,Trubbish,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/059-reviewed-9ad4f0535d61.webp,addb768e8dcf246febf2eb614f3a05806411b6e086665f9d6377a71b282b1553
+sv10.5w-060,Garbodor,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/060-reviewed-e4c7341b7d51.webp,101e8d9a191b165ae62a29455c5f0a9eb5bb6107471676449abe09abd9f44cde
+sv10.5w-060,Garbodor,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/060-reviewed-9ad4f0535d61.webp,9aca4f6e87412e2be3e1cd23bc2c4df8dd64d24f90abd299f25dba986b64b804
+sv10.5w-061,Zorua,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/061-reviewed-e4c7341b7d51.webp,16e411ac5041e28c759105106336ffb6872f7b5569ad9c4cdb55b1419f5813b7
+sv10.5w-061,Zorua,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/061-reviewed-9ad4f0535d61.webp,86ca2d0c8c96d3b6c230ac2b04730a852846d5688aa7d1e14c6d68068f7f2946
+sv10.5w-062,Zoroark,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/062-reviewed-e4c7341b7d51.webp,dce38b1e382710f0d15bdb9baf754b6fff7a225553863bd4f776ff05c5f56803
+sv10.5w-062,Zoroark,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/062-reviewed-9ad4f0535d61.webp,0e725d242d688ea87bf39d58becddb9c58f7afa51f320c398226ce867220f136
+sv10.5w-063,Vullaby,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/063-reviewed-e4c7341b7d51.webp,019c953f2e1da7e4e919e589bf2b45d96b88132afa79fe63c015e84e7348f87f
+sv10.5w-063,Vullaby,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/063-reviewed-9ad4f0535d61.webp,da188a3f0df9454db40bd522fa8e1f24dbde89246182fa1ba0bfc63f14e070a6
+sv10.5w-064,Mandibuzz,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/064-reviewed-e4c7341b7d51.webp,faa7b204f4c2adabf389bfad5b37f644e8c9e56f5d406fd485b014f835f8a7a6
+sv10.5w-064,Mandibuzz,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/064-reviewed-9ad4f0535d61.webp,174844fd5754611b84dbf2406432d20bfbccff87852ede50f31909a0bf961205
+sv10.5w-065,Deino,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/065-reviewed-e4c7341b7d51.webp,a0f24479dff53c3686c1b243c11c6d45fb62c208a6f944d01de598d7a2057a9f
+sv10.5w-065,Deino,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/065-reviewed-9ad4f0535d61.webp,ac6bcf2d3d5489c35b95ae54dc60f9c2a93c115e132220f2ff44de4f2590e383
+sv10.5w-066,Zweilous,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/066-reviewed-e4c7341b7d51.webp,53b41c017e750aeafda03160855a47fdbcce33d49c52ce962180ea63773bb492
+sv10.5w-066,Zweilous,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/066-reviewed-9ad4f0535d61.webp,aa2cefdf7460785ae710aeb2e1d7ecdca98be15b6f8dcb3a61c0e00bf1393467
+sv10.5w-068,Ferroseed,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/068-reviewed-e4c7341b7d51.webp,b74c198d81532b9b48dd21f4032d9e88a0f80ce3d5fa9a21cac211d0b6290b9e
+sv10.5w-068,Ferroseed,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/068-reviewed-9ad4f0535d61.webp,5da46227a373db120c81a02dabbf094c0ceeb7e0997af496fa4981874e58d78a
+sv10.5w-069,Ferrothorn,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/069-reviewed-e4c7341b7d51.webp,fbf01ae9a9c223ca95bac768ef54941480bca89654dcc0d76b3327f35e7ead09
+sv10.5w-069,Ferrothorn,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/069-reviewed-9ad4f0535d61.webp,f25e63810a3cfe37a0a0ebb3125a5513cf1926c74ee4126d3cb1c0a1a293e234
+sv10.5w-070,Durant,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/070-reviewed-e4c7341b7d51.webp,fc137990adf6eafac928b2c755a2debe4f7351b64b3062d2dd016ddf8abe85dd
+sv10.5w-070,Durant,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/070-reviewed-9ad4f0535d61.webp,629a3324df99ed5625699f259862b15f2d413a89d4d90b2596231edd10dcac61
+sv10.5w-071,Druddigon,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/071-reviewed-e4c7341b7d51.webp,8cdb7d7539874592c25db6cb29c3e7f259449a131979226529b121c3d58566b3
+sv10.5w-071,Druddigon,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/071-reviewed-9ad4f0535d61.webp,6001c5a0366f3f801c96cd0faa160cbd3bbd56d85fd4677c4211fd750d3fc3ab
+sv10.5w-072,Patrat,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/072-reviewed-e4c7341b7d51.webp,ec0e8c84109f6215e1b7027de4bd6b56c3f35fe900c6ffba680a73c67040e64c
+sv10.5w-072,Patrat,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/072-reviewed-9ad4f0535d61.webp,441095a10487f9602d47b6ccf34e0e8cfd1d3c77db7f045886e69f874cbf27d2
+sv10.5w-073,Watchog,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/073-reviewed-e4c7341b7d51.webp,b84d111e45743c0e33c30283dd3d53ee6f76a81bfef17ccc3d524b08e5cf113f
+sv10.5w-073,Watchog,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/073-reviewed-9ad4f0535d61.webp,ab6520af5e4a81bc27ed67c2706b15cdb552ae5d7d5fe20c321d3e39d2b695b9
+sv10.5w-074,Lillipup,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/074-reviewed-e4c7341b7d51.webp,8160b47178ea1a3785bb58237869f43eee3604f0fc1f51cd76b8c945c22146bf
+sv10.5w-074,Lillipup,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/074-reviewed-9ad4f0535d61.webp,ab555ea34b1066c8f7201eefbb09215d5aeb91460f6b82283740f86c9f6083c5
+sv10.5w-075,Herdier,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/075-reviewed-e4c7341b7d51.webp,51d212e03aa7ee2ced2d5c9dc1c5b143d8ae42b6cdd2cef2d3679327361ab026
+sv10.5w-075,Herdier,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/075-reviewed-9ad4f0535d61.webp,837038af0983210b04fdd30cbf40bbcc0f8b6fa62c575ff0a95e3ef48adb1b43
+sv10.5w-076,Stoutland,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/076-reviewed-e4c7341b7d51.webp,e88ac039416b295c1a0f5cb28eb598bfb02820a8b371cd866cfa8c6405e4ee4c
+sv10.5w-076,Stoutland,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/076-reviewed-9ad4f0535d61.webp,a48130b55c4549f264d1d1f1a3adacb33e4255e43d29366c4597bf46db735d39
+sv10.5w-078,Tornadus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/078-reviewed-e4c7341b7d51.webp,35b0668166f19e31bda5676ba3ba1d6096139b37491728ec02a37e29ed4f7ad1
+sv10.5w-078,Tornadus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5w/078-variant-9ad4f0535d61a221.webp,2ef6c3954417e3f15325c6c66d23bf63307ce1115486686da3cf060da05e7d6a
+sv10.5w-079,Antique Plume Fossil,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/079-reviewed-e4c7341b7d51.webp,07b6f6b343074dfe6da762442401b2d4d3a69f57d5aded9f6a2e6ceb2c79fff2
+sv10.5w-080,Brave Bangle,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/080-reviewed-e4c7341b7d51.webp,5e139decb1e1a2c5a66fd6e81e15f81534f7824512c08d9f8344d2801c4f5259
+sv10.5w-081,Cheren,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/081-reviewed-e4c7341b7d51.webp,ca1fe5bf93526b088ce9bb6a7d5e5ff3f84591a5e1de9ae95e25fa4bb5ce5420
+sv10.5w-082,Energy Retrieval,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/082-reviewed-e4c7341b7d51.webp,71fdfede11b82fd4c31e07dd36cfb90cedcb8cb4f27d68e14cb48c355ce3a2a1
+sv10.5w-083,Harlequin,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/083-reviewed-e4c7341b7d51.webp,5ab9277fd08e87d3d2bfcbe72df19913f38500ccfd257b63d1f7f41f88df78b0
+sv10.5w-084,Hilda,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/084-reviewed-e4c7341b7d51.webp,b255e08d52a91042546a38ba8903dbd5129061b0113f2c16bcd01c273225790c
+sv10.5w-085,Tool Scrapper,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/085-reviewed-e4c7341b7d51.webp,d417f5d6ff4927e701091c5bcd2ece50d5369d41bedf28dbae9801328dca4454
+sv10.5w-086,Ignition Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5w/086-reviewed-e4c7341b7d51.webp,53832bdda285a1342731c88dd1ad94003b1de81649d75aa01b3c142c2f507925
+sv10.5b-001,Snivy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/001-variant-e4c7341b7d5140f8.webp,76b2b078d79537b0ed3620ccb2164267d4eae6ddbaaa32b3d0c644852721b8c7
+sv10.5b-001,Snivy,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/001-reviewed-9ad4f0535d61.webp,92ea296bcdbc5572619a34c23dfe948a6fcf8b2ed7b88a7a4e5d5797778934e9
+sv10.5b-002,Servine,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/002-reviewed-e4c7341b7d51.webp,26c1f488a55873b1dec1389569ac3bdbacf914ad1f6abc24be4c5d938a948d58
+sv10.5b-002,Servine,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/002-variant-9ad4f0535d61a221.webp,41763492c9e0f30d3146bf278d727baf0f8ecf644742c757f4cdbc82c91e7acb
+sv10.5b-004,Pansage,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/004-variant-e4c7341b7d5140f8.webp,b689cf88301a035062782b48585ad6e5c19da5942b3490b95b38b368cd37bf11
+sv10.5b-004,Pansage,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/004-variant-9ad4f0535d61a221.webp,f281995399a7fa74ab8d185a96599432609ba528805f68463f540cc599e68d9f
+sv10.5b-005,Simisage,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/005-reviewed-e4c7341b7d51.webp,be125e8a20fbd808d9e358b830ef7cdf1b758634fc512011b4f6d7145dd7233c
+sv10.5b-005,Simisage,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/005-reviewed-9ad4f0535d61.webp,b3d4a7c4961b02b2acec7f47caac0f8e439a486fddf2f8c09b4874830a4fa295
+sv10.5b-006,Petilil,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/006-variant-e4c7341b7d5140f8.webp,60326a610ed4a2c3721ea06e1935075b6888ebab6f3e64a12f7db6f7b770c1e2
+sv10.5b-006,Petilil,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/006-reviewed-9ad4f0535d61.webp,71b7bd10ef9d5954278bbbfd6ec32a58740937e6fe1ed7d2c2cb896a691f900f
+sv10.5b-007,Lilligant,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/007-reviewed-e4c7341b7d51.webp,80c9e0e92020e6ca58c968716caafed1fc271f37daa538fbd9abc4269e297ea3
+sv10.5b-007,Lilligant,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/007-reviewed-9ad4f0535d61.webp,9fbfca60175dffee00965d2286465ee4848c935f569ea8f7d36387aaca45aa81
+sv10.5b-008,Maractus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/008-variant-e4c7341b7d5140f8.webp,8ab6ade8813df42fa599e82d457624c84c61ec58a4afb24b97d02c3aeae62d14
+sv10.5b-008,Maractus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/008-variant-9ad4f0535d61a221.webp,820c727589bc1e0a61917da6ce85bbeb0db5ec49a419e74eabda26812b86fef5
+sv10.5b-009,Karrablast,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/009-variant-e4c7341b7d5140f8.webp,0aabae83b405ba859fd66c275aefe56892ca6bdbceda990de101f012a9163b80
+sv10.5b-009,Karrablast,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/009-reviewed-9ad4f0535d61.webp,5c122b8fa2f0ae0486eca9fb2ed16f8f45e0cc9184acf1c471604b653a4b7a8c
+sv10.5b-010,Foongus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/010-reviewed-e4c7341b7d51.webp,c74486af43e6ccd4f678335f8c0b0eb22aae5b7fe864f24ac39137e891394be1
+sv10.5b-010,Foongus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/010-reviewed-9ad4f0535d61.webp,18ce3fc8edcc874ebbb0c634396be7cf865e3b831b1b3a55c9e5768f4378f212
+sv10.5b-011,Amoonguss,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/011-variant-e4c7341b7d5140f8.webp,615c963c6a8551ce6eff8feb5b176309f8fce5af50702cc3a6c5afa0eea297e5
+sv10.5b-011,Amoonguss,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/011-variant-9ad4f0535d61a221.webp,5ae95098e1ecd6351ea2987dc5cf1ce5ff035b76f4099c9983dc99d988b8cee3
+sv10.5b-012,Victini,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/012-variant-e4c7341b7d5140f8.webp,cf57c432c4872045bbfeffa5ec123f9f01096dd80f6ecc35018e7203bd892b0b
+sv10.5b-012,Victini,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/012-reviewed-9ad4f0535d61.webp,abd461297bb67e229a925127c2655ab270ae68c5ed832b6377b80f14e54154b6
+sv10.5b-013,Darumaka,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/013-variant-e4c7341b7d5140f8.webp,924feacca87be6ad43142dca2baa2ce1aa371cddae30d284ed853b5168498ba4
+sv10.5b-013,Darumaka,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/013-variant-9ad4f0535d61a221.webp,76332f715438b0b672cdadf930dddcac3cbb9f5513da0e70bfce4f8b2f2d8a0a
+sv10.5b-014,Darmanitan,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/014-variant-e4c7341b7d5140f8.webp,c868276e4602a4b9bfa5ffcf2575273535680086a807de6a312d92775a8bf17c
+sv10.5b-014,Darmanitan,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/014-reviewed-9ad4f0535d61.webp,c5081012b3ae667aefc90a541c1ea9f13bb81afd1897209435d7d60cf09e091b
+sv10.5b-015,Larvesta,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/015-variant-e4c7341b7d5140f8.webp,1db94011ea0908320ea3cb6cef24740563a97a400bd4406c7ac6c34a77874a93
+sv10.5b-015,Larvesta,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/015-variant-9ad4f0535d61a221.webp,3bb0ef85fc62514c3c1584644248056a7bd048617d7d98ec21b2d8f28ab8025c
+sv10.5b-016,Volcarona,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/016-reviewed-e4c7341b7d51.webp,e4f119cbdeba01d63023ba3d86286520e98d5da68b7d88037f17afb7ff47bd49
+sv10.5b-016,Volcarona,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/016-reviewed-9ad4f0535d61.webp,70dc3e54ec3c6987819333b22d58f7f957638c18ea7ca54b4f81c3a7d0927358
+sv10.5b-017,Panpour,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/017-reviewed-e4c7341b7d51.webp,fd3210a68d2c5ec651ab8da365f329d4570fb4c3a55de3431cffa363bfaa4109
+sv10.5b-017,Panpour,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/017-reviewed-9ad4f0535d61.webp,7796a23a72d44321742cf3592e9ee3f44980539a124127d0b41e3f99139f5d28
+sv10.5b-018,Simipour,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/018-variant-e4c7341b7d5140f8.webp,92e5d8b83cce11a8c4076ab6bed3e2fd61d04280e5ecdbca40998638e3a4bcdb
+sv10.5b-018,Simipour,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/018-reviewed-9ad4f0535d61.webp,13adc7a2ea49763f22266dd3af0499a1d72d1944270a801e8ef33b40f2125fda
+sv10.5b-019,Tympole,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/019-variant-e4c7341b7d5140f8.webp,91b611acc31d41564d7868f317901dc5016b123f19958b19f76bc1e05340b8a5
+sv10.5b-019,Tympole,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/019-reviewed-9ad4f0535d61.webp,b0e6182aa2317d0248ed3f7fa5334c31aed86d57aa2838cf947f4e3b67fda903
+sv10.5b-020,Palpitoad,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/020-reviewed-e4c7341b7d51.webp,f8cc88bd9175a8f483b9f1ddc441408568066887f5aecfeefb2d9784ff06ece6
+sv10.5b-020,Palpitoad,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/020-reviewed-9ad4f0535d61.webp,eccac715b519b9d454fbd1e3d2394a04535b5684cea0c13178fea19ae653f968
+sv10.5b-021,Seismitoad,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/021-variant-e4c7341b7d5140f8.webp,e4027b7a991767204d490ae77f52dd99e2fde141f3112c79fd55d3dc1f503e50
+sv10.5b-021,Seismitoad,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/021-reviewed-9ad4f0535d61.webp,7f0be4f518f86349265e927467d8b8fab7cb2d49b0ba491687c569594ea1b2dd
+sv10.5b-022,Tirtouga,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/022-reviewed-e4c7341b7d51.webp,16ab0c42cfac2b51312cd4639085b4f94eb593804da01a21f669e4e3bbbd4ac2
+sv10.5b-022,Tirtouga,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/022-variant-9ad4f0535d61a221.webp,ebcd54d87c03f3725862a75ab127791ed76e1192458a050d93778b27e455756b
+sv10.5b-023,Carracosta,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/023-variant-e4c7341b7d5140f8.webp,e6fec3dcfc92b95bf0feff782b4032eb31288bb1dbec58a2f851cc540bc022ff
+sv10.5b-023,Carracosta,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/023-reviewed-9ad4f0535d61.webp,14c66c6e0ace946d0f5aa55a5d5fe9625f207b08d0e0cf6d81a109e22a333552
+sv10.5b-024,Alomomola,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/024-variant-e4c7341b7d5140f8.webp,9a9603f38f24e77fe9219daca64c3eb520a7bb2af78efd64c8d40bd83874c40d
+sv10.5b-024,Alomomola,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/024-variant-9ad4f0535d61a221.webp,c606c0322b73fac96dac2c190a402d343a51afd7329a6ed489ca5f4115908853
+sv10.5b-025,Cubchoo,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/025-reviewed-e4c7341b7d51.webp,c8b140a68cbc5c7079391d2c914eba0a98470000e4bbcb248c1baf156cd443f1
+sv10.5b-025,Cubchoo,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/025-variant-9ad4f0535d61a221.webp,626eaae85bdb262314b17059f8df0098778f733c43b495e96ec282ea8072709a
+sv10.5b-026,Beartic,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/026-variant-e4c7341b7d5140f8.webp,29a625c07ba85efe95240ef1b3d0df6b9b30f577f45e3ec101ec786a07c6e82f
+sv10.5b-026,Beartic,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/026-reviewed-9ad4f0535d61.webp,2f51eb9f0f6c537bcc69d47160b8e2af5121efce323fba6c3e0776fc96913eba
+sv10.5b-027,Cryogonal,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/027-variant-e4c7341b7d5140f8.webp,737ebad89ff45a363e7f57adad0700fd005a5b60d3020688014e513a5ba1aa2b
+sv10.5b-027,Cryogonal,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/027-reviewed-9ad4f0535d61.webp,c10e96396cc924b7bf97010761c16bacad722b2e0eb19338b634066d5e87262f
+sv10.5b-029,Emolga,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/029-variant-e4c7341b7d5140f8.webp,d3a1627697f7b47d7be34577ed34fecdc345af0f4fb0c4912a3f88fc190f75c8
+sv10.5b-029,Emolga,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/029-reviewed-9ad4f0535d61.webp,0f717581306fdb661a6002ab3b72231a5a29180f30744a41b9f3196d9761c202
+sv10.5b-030,Tynamo,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/030-reviewed-e4c7341b7d51.webp,948abda46f82f9652a3de25a4297a3a59b2f5164070d97f5a2ecdafff94505cf
+sv10.5b-030,Tynamo,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/030-variant-9ad4f0535d61a221.webp,cfa2369ac5186ec3e093713160340b265feccaebf5eb7392aff2101d28af2524
+sv10.5b-031,Eelektrik,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/031-reviewed-e4c7341b7d51.webp,a49d43fe67425c6864817ca3bae1c225916d0e1333429426037a0ee71b3eddcc
+sv10.5b-031,Eelektrik,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/031-reviewed-9ad4f0535d61.webp,a61a0b1aff4c8847065a586631ce322e8a5661c558f7b83f13189ccac27cd35b
+sv10.5b-032,Eelektross,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/032-variant-e4c7341b7d5140f8.webp,3f348df8639821efd3a4f1be57a34a2bc94cf55bc0eb5d765b4a63cdb3040086
+sv10.5b-032,Eelektross,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/032-reviewed-9ad4f0535d61.webp,1a7fead1659197ebd8f5f43a34bfccae00420639c860edcfb62ccca508b78712
+sv10.5b-033,Thundurus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/033-variant-e4c7341b7d5140f8.webp,67c4b9a3177f8fa8b73029ddf89efe8d0abfb1ea4b149c5b0e0f089b2823a9c4
+sv10.5b-033,Thundurus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/033-reviewed-9ad4f0535d61.webp,b3d701ace275a6727c43d3644d588fccf3302b59f71e8eda71d313d864c70347
+sv10.5b-035,Munna,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/035-variant-e4c7341b7d5140f8.webp,122042eabb1c62ddadc3a543f2766b322a0fd5a7a2b5d967c8cbd35b6fce3cba
+sv10.5b-035,Munna,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/035-reviewed-9ad4f0535d61.webp,042be58853b584982f3667c1f97186f2a856a0a55dfbf3d3a93093cc942a528a
+sv10.5b-036,Musharna,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/036-variant-e4c7341b7d5140f8.webp,5400b2d9084c9e6292286f8b9498bcd4699d8cfd4bd13f9724587b625e14df94
+sv10.5b-036,Musharna,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/036-reviewed-9ad4f0535d61.webp,a6e4fd32fa55c54e02c12c3039d8fdaa3328d99c2b73e08c0bc2817c8bbddfc5
+sv10.5b-037,Solosis,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/037-variant-e4c7341b7d5140f8.webp,b209cf2f54a3f6a2e7c6af0568cdd4e7e95870dcc8fa3856fecbaa335f70e268
+sv10.5b-037,Solosis,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/037-reviewed-9ad4f0535d61.webp,270072768bd027cfe6021f02a4fb33e4f31bb3720689176953ce1843fc7e2667
+sv10.5b-038,Duosion,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/038-variant-e4c7341b7d5140f8.webp,41c68ee64a069d56888adad6e1fd7394fa1fb4699be0379b7823a854715ad4ab
+sv10.5b-038,Duosion,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/038-reviewed-9ad4f0535d61.webp,a912aa7e287e5da3200aea5b85f2fdd61284ed1106129645e30cf1ffcd8d6922
+sv10.5b-039,Reuniclus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/039-variant-e4c7341b7d5140f8.webp,4b88a0f70365d08805a3a8456d002c819ff2a8f17b327ffe487dd1f5c6da724a
+sv10.5b-039,Reuniclus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/039-reviewed-9ad4f0535d61.webp,fbee8d069fcc3c86d085cba11f952b7c5f4561248c9935a0d32768e7c8dbe8d8
+sv10.5b-040,Elgyem,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/040-variant-e4c7341b7d5140f8.webp,c6de5f36394471d85dd6e19cfcb95b94d3df81e6655217d91d44d37e0920347d
+sv10.5b-040,Elgyem,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/040-variant-9ad4f0535d61a221.webp,8fb8e5b51623d53b812d41d09d026d66444f48836c2f8672a431539793fb276f
+sv10.5b-041,Beheeyem,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/041-variant-e4c7341b7d5140f8.webp,71b408c196cc35c3b9876e80c1a6a655404190581711197675192abf012e4472
+sv10.5b-041,Beheeyem,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/041-reviewed-9ad4f0535d61.webp,f14811d04b12e1a2a5024b6c47f0fdcef3dbe33a310a17ac3f115a758f9f5be6
+sv10.5b-042,Golett,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/042-variant-e4c7341b7d5140f8.webp,d70267bff8d98b735502fa6eb892dd0c1bd99f0d9e02cc75ed15019d97b55adc
+sv10.5b-042,Golett,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/042-reviewed-9ad4f0535d61.webp,81b2fce293df63ec11b111bf05fcddf2a26e91e5d1c7585d3c30bc95758b90d8
+sv10.5b-043,Golurk,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/043-variant-e4c7341b7d5140f8.webp,b6eb4e2bc626f9ee52d99f87344f6114f86a8286db229299f3f5437f63f1e0fa
+sv10.5b-043,Golurk,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/043-reviewed-9ad4f0535d61.webp,73fc1a6392ac53b88eb870a69d2592e12c277c205641d9cf8bc13fee3e7dacca
+sv10.5b-045,Drilbur,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/045-variant-e4c7341b7d5140f8.webp,5c3c8f2bc4cd4aa55cac166f684bed35eff424811025074f02d99da20dd65683
+sv10.5b-045,Drilbur,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/045-reviewed-9ad4f0535d61.webp,53019fe770784912aec0583234a97b6d064f673647b0acd78a0ce409e4197373
+sv10.5b-047,Timburr,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/047-variant-e4c7341b7d5140f8.webp,d52ce99bd1b15511c2abb374fa480f63ad4132c27449d194223d364ccafea2f2
+sv10.5b-047,Timburr,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/047-variant-9ad4f0535d61a221.webp,232ceb560f0efa7437388b29fd45280edbdc0f87f796c920212746d677455fe3
+sv10.5b-048,Gurdurr,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/048-reviewed-e4c7341b7d51.webp,1724e6f91ba405acb9b90d320a3a3aa31eb5845c675ad922ddcf0ab39f65ab37
+sv10.5b-048,Gurdurr,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/048-reviewed-9ad4f0535d61.webp,4e8e9482102ae915759825ef55250ee3e6bf53210d6d0892d43ee75c3daaa039
+sv10.5b-049,Conkeldurr,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/049-variant-e4c7341b7d5140f8.webp,089fb45c604b4b62baf0615a4404029ee90adfef96c2812aad56f03baa441162
+sv10.5b-049,Conkeldurr,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/049-reviewed-9ad4f0535d61.webp,04ec19666b3d89fb5a568f604f8fac4ead8ca725a2633115753e0c35f47497f9
+sv10.5b-050,Throh,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/050-variant-e4c7341b7d5140f8.webp,ddd8227ad439215e97944bb468c5916b397e5b9e2bfc60479e46c11ead8b7279
+sv10.5b-050,Throh,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/050-reviewed-9ad4f0535d61.webp,2311b61deedfd8c41d5b5f2b176792ffef44441971ba5dbaef98aa72c95b8a92
+sv10.5b-051,Dwebble,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/051-variant-e4c7341b7d5140f8.webp,97effd39ba469a94b189862be46ce3f9d885cb6ee53c449d3561692cac1088c9
+sv10.5b-051,Dwebble,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/051-reviewed-9ad4f0535d61.webp,3251a661913f5080e0d0ba5d039ba20912e2f998a5a81f56307dd29fb5e5e37b
+sv10.5b-052,Crustle,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/052-reviewed-e4c7341b7d51.webp,287476a18e262bd19755d6eed7fe70880339c3bc05712c4e0cff4a7d21cc63bb
+sv10.5b-052,Crustle,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/052-reviewed-9ad4f0535d61.webp,7bdd3f7819558b79383261e11480449eb3fc01f46f1607cd03f4bad410b02c38
+sv10.5b-053,Landorus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/053-reviewed-e4c7341b7d51.webp,37dcdccabf4727eee5a5048f6fa5e64708d8011e1cc865657525266e65e548bf
+sv10.5b-053,Landorus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/053-reviewed-9ad4f0535d61.webp,c1d0b54781d63509e6114f84fe79ca9791dc64c795e124c1c40bcc24e5142fc0
+sv10.5b-054,Venipede,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/054-variant-e4c7341b7d5140f8.webp,9a43bc382d702c7579684884d63e1c1d08436793f25c88ede0f989b29b5cbfd8
+sv10.5b-054,Venipede,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/054-reviewed-9ad4f0535d61.webp,c2e3d6d7e8299b5c6f5ee29d041d2f0cdd19631b8edbb6ee2198d198f836c3f2
+sv10.5b-055,Whirlipede,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/055-reviewed-e4c7341b7d51.webp,8778bce66c9f06b2ccc62086d2433bf5495e5eb6705cef6d1fd7f8ed9d8f6823
+sv10.5b-055,Whirlipede,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/055-variant-9ad4f0535d61a221.webp,1f06238b14c94cd10ecab8b6ef19c572ff97b80e8c1161b69ca4aaabf60db9a4
+sv10.5b-056,Scolipede,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/056-variant-e4c7341b7d5140f8.webp,0bc76fb3e470f6417a47099d0099762b75b2fa78b4581e53c2cc35e6414f76d7
+sv10.5b-056,Scolipede,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/056-reviewed-9ad4f0535d61.webp,ed85586fda8916a678d1274bd15aea06bdbbd92ae2de7b474efe6159795a1f39
+sv10.5b-057,Sandile,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/057-reviewed-e4c7341b7d51.webp,2cefc6aa3860e0e81e384b58e89968fc679c6700459e1345f04bc5b41096eef4
+sv10.5b-057,Sandile,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/057-variant-9ad4f0535d61a221.webp,f979f4a32ba3e462cd9ef1eefae897bebcd7d1cc2d53e4ee9dce5ce0e5d6ca3d
+sv10.5b-058,Krokorok,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/058-variant-e4c7341b7d5140f8.webp,3870290d06507981b6abb58ebdd098c741cc8c2d243790883ecc27494ab6d356
+sv10.5b-058,Krokorok,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/058-reviewed-9ad4f0535d61.webp,dabc0be5788fb42283d143c8a8959f5b5e4f698e943b714a87346a61ec03d7f6
+sv10.5b-059,Krookodile,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/059-variant-e4c7341b7d5140f8.webp,58c45fdac16c06f76cb38d3dc4e109e00207bedd9426ebff10e99c11b4075417
+sv10.5b-059,Krookodile,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/059-reviewed-9ad4f0535d61.webp,9b56fde01d51d4c5f4a9e2a6deeeecfce0c068ec59722fccc8ef856065dd7b00
+sv10.5b-060,Escavalier,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/060-variant-e4c7341b7d5140f8.webp,e1fa20ea372d612c39a405f8127862e8db2317f31a80581c3a5d977151debe53
+sv10.5b-060,Escavalier,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/060-reviewed-9ad4f0535d61.webp,ac65f52fbee4c8bd816f8cbbab6ed1cd3362b51a84247ddd79eee4175ce5d5e6
+sv10.5b-061,Klink,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/061-variant-e4c7341b7d5140f8.webp,66b38e1ad74457f18e26b4d9c1ddb4b3574badf7146c1b099a67f1e5e625502d
+sv10.5b-061,Klink,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/061-reviewed-9ad4f0535d61.webp,e7ecf3f630ce2475792192610bf29e987a0848aabfeabe845c691877498d5bae
+sv10.5b-062,Klang,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/062-variant-e4c7341b7d5140f8.webp,4a692b520192884819b4719adcd6fce91adde1a22467a6ba8456aca78d936b18
+sv10.5b-062,Klang,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/062-reviewed-9ad4f0535d61.webp,72a0fb4264543591c8fc5a0633728aa255277e873c24fcba233256cd31fb1a54
+sv10.5b-063,Klinklang,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/063-variant-e4c7341b7d5140f8.webp,65aa65d7e031cb8a241772f64e545809a3f492c2bc2bc1b7aaf479eb64554ef4
+sv10.5b-063,Klinklang,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/063-reviewed-9ad4f0535d61.webp,9edfeb9cb7b2f405eb6c2a8d77c8fcbcad4806847a52f83f9022c57162628e4c
+sv10.5b-064,Pawniard,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/064-variant-e4c7341b7d5140f8.webp,59ad0333fdc4aa9b18e21d402636b4adfcbfb708d0c67f5aecf0512221af58ee
+sv10.5b-064,Pawniard,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/064-reviewed-9ad4f0535d61.webp,7e875b8c8cc38a5af5aaf70ebdd547f5ed75b583fc7a520437b9ce99a9694f0c
+sv10.5b-065,Bisharp,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/065-variant-e4c7341b7d5140f8.webp,bcdfed2685615003ebc9242582034f99c1242777b3832a4439039adb08df9cd7
+sv10.5b-065,Bisharp,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/065-reviewed-9ad4f0535d61.webp,15351305d8a62abacf5408c4c57a89e09925168858a3569370a934899fb3342d
+sv10.5b-066,Cobalion,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/066-variant-e4c7341b7d5140f8.webp,3a61ad125cbfa8192c3a818a381fac9f35f7250f63221e19f24966a3f73b72c1
+sv10.5b-066,Cobalion,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/066-reviewed-9ad4f0535d61.webp,5b54968c5df1d766eb8a4fddd4d054088fb4c0e370ca767f94ba4505c7529882
+sv10.5b-068,Axew,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/068-variant-e4c7341b7d5140f8.webp,3fc1f8714b9ae5672534dcf7657616551da349deb5d3cd0a76dd3ac4f4ffb064
+sv10.5b-068,Axew,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/068-reviewed-9ad4f0535d61.webp,8edbfa71f1290acbc6882bee97a90d9b1870c054016a5c1fb92d6ffac3a86b62
+sv10.5b-069,Fraxure,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/069-reviewed-e4c7341b7d51.webp,48e8a433a50c61509ed2e7138497e3b512783ffc1c566eb67c0e9dc69fb404da
+sv10.5b-069,Fraxure,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/069-reviewed-9ad4f0535d61.webp,16b6d704eaa32edc0d0d5cc4c67381c6baa248b5cca8a358466851454a4a29d3
+sv10.5b-070,Haxorus,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/070-reviewed-e4c7341b7d51.webp,60da305bbbfc88153fdc1b837129d37a93ad3550bcd05f42e51a146aa9c877b4
+sv10.5b-070,Haxorus,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/070-reviewed-9ad4f0535d61.webp,8c611faaa6c02d4904aec3dbbb0f446e9d696e2d7818b1046e504cd6d0b96b7f
+sv10.5b-071,Pidove,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/071-variant-e4c7341b7d5140f8.webp,3232d699adca9e8ced4e7e3d85efb041586a87af05312ff7be5e198aceec5500
+sv10.5b-071,Pidove,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/071-variant-9ad4f0535d61a221.webp,530772c44cbf0637022c7f559b53336748da37171050e720e75fa38188e596f8
+sv10.5b-072,Tranquill,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/072-variant-e4c7341b7d5140f8.webp,ac5c51d44d7f0b2081ba4dcebce0a412520b0698fb8c3881430473f7e574ed3b
+sv10.5b-072,Tranquill,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/072-reviewed-9ad4f0535d61.webp,b55e30f15ec3984049ea985fc72d4d333d33b7f8a933edb23d28eaee7be61685
+sv10.5b-073,Unfezant,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/073-reviewed-e4c7341b7d51.webp,a098a318e4051b0b76195d12169cad310911d5557d11fa0f4f8a55a9b028f9c6
+sv10.5b-073,Unfezant,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/073-variant-9ad4f0535d61a221.webp,b39179c69149ac69c7365664faee56f348c62a22afedf08365488a947488ab50
+sv10.5b-074,Audino,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/074-variant-e4c7341b7d5140f8.webp,6fae63dc4f1098b67796f0356deaa45f417fdd4f9b64b20cdd8e25cece90cf66
+sv10.5b-074,Audino,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/074-variant-9ad4f0535d61a221.webp,29270e462ca0e91d9c6850d2986531870e059489789878c459effde721c5184b
+sv10.5b-075,Minccino,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/075-variant-e4c7341b7d5140f8.webp,12f9df0ba7d64fc933640275e91dcaddf8bd280d0217a4ac07bfe3a8fda05f55
+sv10.5b-075,Minccino,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/075-reviewed-9ad4f0535d61.webp,f526f4e887bb5e9e8bac9b91200467e789e9d8cbd44324eaab507549eba2525d
+sv10.5b-076,Cinccino,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/076-reviewed-e4c7341b7d51.webp,9056d2fa563e55687e6c6d04a98685c54f6262e36d52a747d74f6014a2460502
+sv10.5b-076,Cinccino,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/076-variant-9ad4f0535d61a221.webp,7a4a2f37bfa8f8b423c5f7dfcf86f99ecf31a317b898040b4672b6c8b7687238
+sv10.5b-077,Rufflet,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/077-variant-e4c7341b7d5140f8.webp,944833aae22ed6fe9f24fe99c7cbc531a8fc60b6bb8202821f9c90a2e55387f2
+sv10.5b-077,Rufflet,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/077-reviewed-9ad4f0535d61.webp,ca20feec5295996d4113dd85316f0c8aba4b2f0e8f7980545fb939dee0b6ef03
+sv10.5b-078,Braviary,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/078-variant-e4c7341b7d5140f8.webp,b08989381a8feba15c8c5e877c87c5b157e864bb82d3c59459f8d4f6a0510535
+sv10.5b-078,Braviary,Master Ball,2asus05yghmpd1ud1sdmlq3as4e,./assets/sets/sv10.5b/078-reviewed-9ad4f0535d61.webp,bf37342b306bab2162bb5e8b292e260cda6ed50e767dde636874e2c16fbbdbf6
+sv10.5b-079,Air Balloon,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/079-reviewed-e4c7341b7d51.webp,f0b55ef6a7cfa45e8f5b5822716eca04fd111876deb941f1402872e5f8af84bb
+sv10.5b-080,Antique Cover Fossil,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/080-reviewed-e4c7341b7d51.webp,824d2055bcfb45065827de0a61be7a59d885207d746ddb3f68ce454f4dda5d1a
+sv10.5b-081,Energy Coin,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/081-variant-e4c7341b7d5140f8.webp,b8eb8571f0b4d1153d01333fec9a371ab8d5632aca781144f0afeb059ec0d732
+sv10.5b-082,Fennel,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/082-reviewed-e4c7341b7d51.webp,f26be5c80629de882bd4f32bee34ed56d170dc9e536fef46ead29bf28ced9d9d
+sv10.5b-083,N's Plan,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/083-variant-e4c7341b7d5140f8.webp,b85ebe13d7edc08ae0eb5b5d20001f238a2929852500843dc1e79d1c570b8b1d
+sv10.5b-084,Pokégear 3.0,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/084-variant-e4c7341b7d5140f8.webp,4acd386b7a3613e3124eaf10e9a58b12ab3ffb07ee34cac16a30d9dfcf641d63
+sv10.5b-085,Professor's Research,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/085-variant-e4c7341b7d5140f8.webp,e21bf1745aa83ab21d07c9892c399ba85cf6b2804bab8ccde1d5f0e22caa10e4
+sv10.5b-085,Professor's Research,Poké Ball · professor-program,7st1jchcebpvugqzu4g1v71ixynh30tyj88y52n8xd,./assets/sets/sv10.5b/085-variant-d204f6c9c310291d.webp,dadbe6ab72dc224fdd7da865b322b0c4d3d0a85b62dd2cc50637518c1eacf22e
+sv10.5b-086,Prism Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sv10.5b/086-variant-e4c7341b7d5140f8.webp,21fe0383b9e0f22db5cd510ca88e716925b78dd71212d1a9dc24c06dc1a0c877
+sv08.5-001,Exeggcute,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/001-pokeball.jpg,4c6f054861b53bf1a46aeefd9b258f29892edb06c7af66f3c73d7c45596ace06
+sv08.5-001,Exeggcute,Master Ball,reverse-masterball,./assets/sets/sv08.5/001-masterball.jpg,25c05a5345e3529cc85f0c41d675c808ce5abb374c8bddf11e2a18f62018d9a0
+sv08.5-002,Exeggutor,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/002-pokeball.jpg,71d814771fc1ecc5590ddd151a89af35b03688e93237b11121cd4a6ba249d14f
+sv08.5-002,Exeggutor,Master Ball,reverse-masterball,./assets/sets/sv08.5/002-masterball.jpg,cc746360adcdd4ceaaf746b132d51fd5edf675f5b178057c7a20432ea023cf9e
+sv08.5-003,Pinsir,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/003-pokeball.jpg,a498878ecee4781a2a9a7745fe3f21486eb2b36bb8bc08c4728a3baf53993e0c
+sv08.5-003,Pinsir,Master Ball,reverse-masterball,./assets/sets/sv08.5/003-masterball.jpg,b9446766b2685c5a67e612c34e05ff476de7de7709e085d7a1c95e0efa810fa3
+sv08.5-004,Budew,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/004-pokeball.jpg,b8a735294e391e875b25c315c70aaf2f3c9d794b5a1c69d981d3860d2f6f9b49
+sv08.5-004,Budew,Master Ball,reverse-masterball,./assets/sets/sv08.5/004-masterball.jpg,0b41b412997aca79ad34f98861865a6cf191e0afe2dde6e8666db3706f21b67b
+sv08.5-005,Leafeon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/005-pokeball.jpg,37b92234e84606d513a87153a72b968b95768bbf374f861579d99b5cf5cd43b7
+sv08.5-005,Leafeon,Master Ball,reverse-masterball,./assets/sets/sv08.5/005-masterball.jpg,bb8f8a104735993a54e1e6b451b838f44429ccf31a4f80d52d0b13f784ce505d
+sv08.5-007,Cottonee,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/007-pokeball.jpg,a9b617322ec1209a7a67eb60fc10b23db8f86a242387b2a4cf36dc4ba5bf2427
+sv08.5-007,Cottonee,Master Ball,reverse-masterball,./assets/sets/sv08.5/007-masterball.jpg,15c4b1bf6278a6c26f51bfe870933247146214fa030c8bdbf622a0653ece28de
+sv08.5-008,Whimsicott,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/008-pokeball.jpg,782ea6787e6766318d38bcfec8f9d49a84d294182d690cba5b996e254c9157a5
+sv08.5-008,Whimsicott,Master Ball,reverse-masterball,./assets/sets/sv08.5/008-masterball.jpg,06ae3b5ffbb66f524e94e6adb0eb0a05895e520579a458fb93a672f428adb8a0
+sv08.5-009,Applin,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/009-pokeball.jpg,07214d23f38fb4dbe770593ec7287ef4fcec4687e39c4d4e8baeec40f4863f4c
+sv08.5-009,Applin,Master Ball,reverse-masterball,./assets/sets/sv08.5/009-masterball.jpg,9a487030854eca8f845f2d167235c4139a5cc9218784f06294ff09edf9f04208
+sv08.5-010,Dipplin,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/010-pokeball.jpg,726b594202ea5eae7b0d0c5ce7a3e1a3ebc7c910b25ecfa80a0e21763c2e9ada
+sv08.5-010,Dipplin,Master Ball,reverse-masterball,./assets/sets/sv08.5/010-masterball.jpg,a42a6041af2f9c732bf4f4f531c17756e3b1dbf552a968007a4f95a0413175ad
+sv08.5-013,Flareon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/013-pokeball.jpg,7b0e5d2bb43a8b838f327c348c52ca81c8db2387a1c8c2d118821d6318d63380
+sv08.5-013,Flareon,Master Ball,reverse-masterball,./assets/sets/sv08.5/013-masterball.jpg,d10a048d54a1f4627ac9e926ad152be32a375f3d5c3fe93043ea2df492372a91
+sv08.5-015,Litleo,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/015-pokeball.jpg,9f030c1804d4967bde6f09c69a90cfa9693a85d05ea2a384962f4eb7f0dfcc28
+sv08.5-015,Litleo,Master Ball,reverse-masterball,./assets/sets/sv08.5/015-masterball.jpg,8cf3fa5dda7dbeee7f5818e746ac839c75ad0ae71668a29643b6d93ae0277245
+sv08.5-016,Pyroar,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/016-pokeball.jpg,ae9be07a2135835a9602c7fd4ead1a23d8d7678946fd7a3b941e7ad635facc16
+sv08.5-016,Pyroar,Master Ball,reverse-masterball,./assets/sets/sv08.5/016-masterball.jpg,000fe32127b8ed443c7d6b4e6b4ba958b2766da545c25f8064489023a9df96ac
+sv08.5-018,Slowpoke,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/018-pokeball.jpg,3bb128a71411ddbce831b227457aa577d076f591f4f46c59fedfd5850a7c42d2
+sv08.5-018,Slowpoke,Master Ball,reverse-masterball,./assets/sets/sv08.5/018-masterball.jpg,5142983328200ec65a288d3b2522cd0ae0d7458867ba3af6ff38dfb18b373100
+sv08.5-019,Slowking,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/019-pokeball.jpg,422ab197ef04b348dd13703420512cb313503f8c969615acc5387c6ac3e3efbd
+sv08.5-019,Slowking,Master Ball,reverse-masterball,./assets/sets/sv08.5/019-masterball.jpg,fe4c3af56cb7a54b4b2d8de6c3609cb09490cf79d4975ff43d0384ab39a5652c
+sv08.5-020,Goldeen,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/020-pokeball.jpg,f30f30f1190f5eca463ae091fad63a0cd2997649400b83a23f718fcbce4987e2
+sv08.5-020,Goldeen,Master Ball,reverse-masterball,./assets/sets/sv08.5/020-masterball.jpg,7d08ce149d6dbb86fbd2168cce8de4b5bb6ec6d3ba1892d20cc652896c3adfba
+sv08.5-021,Seaking,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/021-pokeball.jpg,364f30d9194386e4defa245e7bde2555cd6785a3af305ea8ad70e3462cf66ac8
+sv08.5-021,Seaking,Master Ball,reverse-masterball,./assets/sets/sv08.5/021-masterball.jpg,588f0a6a05309bb3ac5ba28f0e1e011f256539b7036930fa299b562b21e6656c
+sv08.5-022,Vaporeon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/022-pokeball.jpg,0b9aef219f13c7b59eb97cb3630d14e2c0d159024756c6f24e514172b574922a
+sv08.5-022,Vaporeon,Master Ball,reverse-masterball,./assets/sets/sv08.5/022-masterball.jpg,373c288c6c161ab952645ca2d27e125136970d3410c66ad411f806247a60641c
+sv08.5-024,Suicune,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/024-pokeball.jpg,3b8594a180879615841247884814b36d1db9cedaf4b661a1478cb6cccbd428f5
+sv08.5-024,Suicune,Master Ball,reverse-masterball,./assets/sets/sv08.5/024-masterball.jpg,017bb7e555123b1f8d1d15f36fd0faefaa6f86d4aefa8b2ed795b3a459626878
+sv08.5-025,Glaceon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/025-pokeball.jpg,891a518fdec2c70ae413325cbf8ef7a124412cfafad166b695ae098656b31d56
+sv08.5-025,Glaceon,Master Ball,reverse-masterball,./assets/sets/sv08.5/025-masterball.jpg,52dcb6383283d6d2a4366ff40ef15ca7314b54ce89e089bfbe53867a672e7220
+sv08.5-029,Jolteon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/029-pokeball.jpg,058ba439f4375b6ab3c7e04c36dfd61b2cbc431cdb2bb0d550ad6eee3d921789
+sv08.5-029,Jolteon,Master Ball,reverse-masterball,./assets/sets/sv08.5/029-masterball.jpg,2d833a5235d032a0a1dcc4dd622e9f44109fc3fe3ae3b8b1cb352b5e7e1f5de2
+sv08.5-033,Espeon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/033-pokeball.jpg,23bbebd38a92c2f279f00402a7353efd9da10d2199bca6d7843405be812c3d30
+sv08.5-033,Espeon,Master Ball,reverse-masterball,./assets/sets/sv08.5/033-masterball.jpg,825ce9f5586c0e3e588a07fc01b839230325f7afb51c034c0efa68142b5c12ac
+sv08.5-035,Duskull,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/035-pokeball.jpg,066925dd765b351f9386d6074e6268973765a22b4b42468dd49c275b2dc2e290
+sv08.5-035,Duskull,Master Ball,reverse-masterball,./assets/sets/sv08.5/035-masterball.jpg,65e184424aa66ea9fdd731d1721070c3b9e4b69ebcf61d70b2f8a3e69cda58c9
+sv08.5-036,Dusclops,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/036-pokeball.jpg,6a18292d59754e3ce37ca2ecc37f16feea241ec0e2012ee44e64cd710b39923c
+sv08.5-036,Dusclops,Master Ball,reverse-masterball,./assets/sets/sv08.5/036-masterball.jpg,7c6a6949526a1b6b4c30ecccf4c777c9da9ffc52b220732379cf5595c1d78cc0
+sv08.5-037,Dusknoir,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/037-pokeball.jpg,b1e411c7a1f7209921ff745e380a4c3f2d8d1cd13b115abb6aae45b36af71593
+sv08.5-037,Dusknoir,Master Ball,reverse-masterball,./assets/sets/sv08.5/037-masterball.jpg,ed8428230d64f44619354599da91cc253a7bd92d2b15aee436461ae067bf5fca
+sv08.5-038,Spritzee,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/038-pokeball.jpg,9ee183e26c290587036e62642f8afa2dbb1a33a31a28853cb2b29aa086c03549
+sv08.5-038,Spritzee,Master Ball,reverse-masterball,./assets/sets/sv08.5/038-masterball.jpg,56b08f4269cdd271da36f79594dc5fc11d0ca2baf6cb406d28e3ded3ca2b5ed4
+sv08.5-039,Aromatisse,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/039-pokeball.jpg,7c5d23878d15a8c80cfbdb0b12d5ca3fecd24e026e8e72ddf20265c88ffb8276
+sv08.5-039,Aromatisse,Master Ball,reverse-masterball,./assets/sets/sv08.5/039-masterball.jpg,70753642ca58313a28936a6f4ed3d12a4ee52a7e0150dc75865bc9f3d7949b7d
+sv08.5-040,Sylveon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/040-pokeball.jpg,06b2693ed8c8af8312f94e8bd2d459d752051fe56dfb6b171f54141d2b3f2dbf
+sv08.5-040,Sylveon,Master Ball,reverse-masterball,./assets/sets/sv08.5/040-masterball.jpg,c8e8838590be80176b3e84258d89a22d076a96cc8522721b3b79d3afcef3724f
+sv08.5-042,Scream Tail,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/042-pokeball.jpg,ab1f6888b8c35b4f4f78b91b8d23ee9ecd4f413e0036fbbda855fc135c258416
+sv08.5-042,Scream Tail,Master Ball,reverse-masterball,./assets/sets/sv08.5/042-masterball.jpg,e6c48cd40c6b5cf28da55c5ce883d52b2927b64f810d7772182c1e3cc2714087
+sv08.5-043,Flutter Mane,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/043-pokeball.jpg,207ff40f554a0a11f7c4a74b2ac4b0c87a6e818c45ecbb6a7ed1bbbd77b6b024
+sv08.5-043,Flutter Mane,Master Ball,reverse-masterball,./assets/sets/sv08.5/043-masterball.jpg,f886d2ed164727e1ba8174bedef82fbdcdb2023ad89fe0e7649ffb89f25992dc
+sv08.5-044,Munkidori,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/044-pokeball.jpg,1276c0b23deadb4d4edd663c83436607ec5eea5946662db816f115e21307f19e
+sv08.5-044,Munkidori,Master Ball,reverse-masterball,./assets/sets/sv08.5/044-masterball.jpg,0e02dd4b7b02b36f5aa0075f4afdb510e27606e0864c8d45d8fe0af0d831c7c7
+sv08.5-045,Fezandipiti,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/045-pokeball.jpg,9266e067f11da04e1474653f602b9b6401ca4dbed605f759b65db65070f21d65
+sv08.5-045,Fezandipiti,Master Ball,reverse-masterball,./assets/sets/sv08.5/045-masterball.jpg,653ce8ed707155ecfbe2659c4bc37ff6c4fbe9d6f1ee086bb1cded72885d69f2
+sv08.5-046,Iron Boulder,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/046-pokeball.jpg,3eb654a59ca80aac6f0a342537719127ac8d3c82e4e98ee75469c9bacc8b82f8
+sv08.5-046,Iron Boulder,Master Ball,reverse-masterball,./assets/sets/sv08.5/046-masterball.jpg,80370db164a50f23423c41c348ecfacb8438fb8defdecbd81a6e5231057bcf8a
+sv08.5-047,Larvitar,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/047-pokeball.jpg,38054940f5d34c48c4201203ca0a1fc5f1b7bc57f213feb98ecc3191816c01ab
+sv08.5-047,Larvitar,Master Ball,reverse-masterball,./assets/sets/sv08.5/047-masterball.jpg,5a13cb34c54780871e38b8a5262a7baf17d429db3ea4a08981a677d36b01ccd6
+sv08.5-048,Pupitar,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/048-pokeball.jpg,d2984854c39b3b94f32186c53724be5d4a011d94fcdaba9532fa961f96a83cd8
+sv08.5-048,Pupitar,Master Ball,reverse-masterball,./assets/sets/sv08.5/048-masterball.jpg,0ab72ccedf46f45fbae4b45bc2269c8563c3309823470a53881096ced1dfce88
+sv08.5-049,Groudon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/049-pokeball.jpg,25eadb54cdca6c920e283a1f4fb34db0e3df0879709c963510c8c2fbb8caa270
+sv08.5-049,Groudon,Master Ball,reverse-masterball,./assets/sets/sv08.5/049-masterball.jpg,a0a564693992ba7abf71747e2043f1d04f23b1e0d85a89f5ef8244551fdf5253
+sv08.5-050,Riolu,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/050-pokeball.jpg,9459a4a03691698cf19da7614a5165bc7f0f95cfe1b196b90b54d40bb8ac5262
+sv08.5-050,Riolu,Master Ball,reverse-masterball,./assets/sets/sv08.5/050-masterball.jpg,7c0e7c59832192be586bbb40f160127faf5d4d358ea25fb0b78c8e9ae431b73a
+sv08.5-052,Hippopotas,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/052-pokeball.jpg,aac57f0e6bd8f21ecaeac5ab72abf2e2789809eba90664a126f2465847c49202
+sv08.5-052,Hippopotas,Master Ball,reverse-masterball,./assets/sets/sv08.5/052-masterball.jpg,b642f0edf04f60feefd0a4f8e710eccb5c2421fa6788c8dac93951e0ef687414
+sv08.5-053,Hippowdon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/053-pokeball.jpg,d604562bee39eace3eca441df57800ec14b739736cc0aaf8b2d5c283526ea441
+sv08.5-053,Hippowdon,Master Ball,reverse-masterball,./assets/sets/sv08.5/053-masterball.jpg,a6a6edb0f6336f4e37e85695370c3b6f1c858bd4f3cf11016d59964ef44e9f75
+sv08.5-054,Bloodmoon Ursaluna,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/054-pokeball.jpg,218c918e74051e2e76e2cd8eb2c5cf9b67a2c2849bd454e0cbba6b70f6515083
+sv08.5-054,Bloodmoon Ursaluna,Master Ball,reverse-masterball,./assets/sets/sv08.5/054-masterball.jpg,777fc8e78cdfec53ed11776fcd6b99c6e37c1702c306c79ab581ae90135ace98
+sv08.5-055,Great Tusk,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/055-pokeball.jpg,1011b30025db24a64f6e415aa4144612921d1d4c13e5ef2d28165036fc39321a
+sv08.5-055,Great Tusk,Master Ball,reverse-masterball,./assets/sets/sv08.5/055-masterball.jpg,b6405a38a7faaad5c13c9e20b213aae10edac61bfe10e87d0b5ad5d49162f427
+sv08.5-057,Okidogi,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/057-pokeball.jpg,844b661980044139ac8b1cc32f692dc5acba368da67c8eb06e23aeceec2a975a
+sv08.5-057,Okidogi,Master Ball,reverse-masterball,./assets/sets/sv08.5/057-masterball.jpg,f71678152339e44fd151132f2d0dfdc5d407f0e574f44fb557a5fb5ec81894be
+sv08.5-059,Umbreon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/059-pokeball.jpg,3d9320ae16440dc7f30add397211410f8231eaccef57f832b514ceca2d813fbe
+sv08.5-059,Umbreon,Master Ball,reverse-masterball,./assets/sets/sv08.5/059-masterball.jpg,7c1e8c789a32d346bd9cf04040583a5569e74701e674628db3c3cbbb6eb6f731
+sv08.5-061,Sneasel,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/061-pokeball.jpg,bb778840d08e5e0fafb975bf6628f17643e3f646ef08bcf8a8963cc08367a546
+sv08.5-061,Sneasel,Master Ball,reverse-masterball,./assets/sets/sv08.5/061-masterball.jpg,ea3878c58f3f94246119ff605d61aa17e45fccdb3b9328461beeaedd79234abc
+sv08.5-062,Houndour,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/062-pokeball.jpg,ec155d2da26d6e9bce7c6c061839be1502c9b237ec06306c36bd0d441a9d00d3
+sv08.5-062,Houndour,Master Ball,reverse-masterball,./assets/sets/sv08.5/062-masterball.jpg,fb10030482f95349e91839e04c3ae5c50485bdbdb1a0bf0ca427ebe9dfba6aa7
+sv08.5-063,Houndoom,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/063-pokeball.jpg,605124fd2dfbf4d2a632764f33624501476e426ef0e398e92ddd4413a85ce0f3
+sv08.5-063,Houndoom,Master Ball,reverse-masterball,./assets/sets/sv08.5/063-masterball.jpg,a07278f2d2cefd5fd43efd2a0241a504602100d3579626794d0d41fd579b7559
+sv08.5-065,Roaring Moon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/065-pokeball.jpg,7db34f69ffd71ce6fb901b9a2edf1a3989c8002bd75b071dfc5ac6301a093841
+sv08.5-065,Roaring Moon,Master Ball,reverse-masterball,./assets/sets/sv08.5/065-masterball.jpg,388321c7f98fd40dc407ec2d44783129085db62cf14ea5564cc30b98106e01ad
+sv08.5-066,Bronzor,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/066-pokeball.jpg,0d9aac1275e3260414112cf6bc2a1100f99baf11f24751f052c4931ae5fe5a1d
+sv08.5-066,Bronzor,Master Ball,reverse-masterball,./assets/sets/sv08.5/066-masterball.jpg,bfab584fca8acab89b3d32829000bc2ddc8db221d06a69f1480f055e2a3b5977
+sv08.5-067,Bronzong,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/067-pokeball.jpg,0d95973464ac41400e8d981498479164003290be0b35b6018b07285e13e5361d
+sv08.5-067,Bronzong,Master Ball,reverse-masterball,./assets/sets/sv08.5/067-masterball.jpg,925f90caabd79428a4b627cecb57ff8336625029ead921f60dedd014f6dab08a
+sv08.5-068,Heatran,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/068-pokeball.jpg,0576475d2b36671c10d9b03276eba68e6ee2fc2b00584ab7714e8a9ee5262ae4
+sv08.5-068,Heatran,Master Ball,reverse-masterball,./assets/sets/sv08.5/068-masterball.jpg,91102ccd9446d21335c4daa0a64b2322718e5b53a23f6d4cd5a57279715f39b0
+sv08.5-069,Duraludon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/069-pokeball.jpg,4659743b183818023bdced192992f424ee58a0acf83aa2277c3f3590554f21a1
+sv08.5-069,Duraludon,Master Ball,reverse-masterball,./assets/sets/sv08.5/069-masterball.jpg,fc383b17f13c05253aa74e853fcbccd0f5aabde07401c29a7b4e5f0262894af5
+sv08.5-070,Archaludon,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/070-pokeball.jpg,431029a86ea96282507133b2a14c80fdec321dde0e685d848ad6561b0e97edf6
+sv08.5-070,Archaludon,Master Ball,reverse-masterball,./assets/sets/sv08.5/070-masterball.jpg,e2d7ba577103f99ffd2de87862711508dc43e308d64ef36cd1db462647e54289
+sv08.5-071,Dreepy,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/071-pokeball.jpg,62038cf193ef0143497ef9a083111e549e7728c9c7b8e2545269606866069961
+sv08.5-071,Dreepy,Master Ball,reverse-masterball,./assets/sets/sv08.5/071-masterball.jpg,0ba3a478511df0e955869760ee78a6a8b3310e2f7a4d4300bb81af2111e90ab4
+sv08.5-072,Drakloak,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/072-pokeball.jpg,869efbdd821e8782749df5db446a32f21ce41614b3ac917acaeb357c665b58ae
+sv08.5-072,Drakloak,Master Ball,reverse-masterball,./assets/sets/sv08.5/072-masterball.jpg,d07d7884ba4e52c39ca8dde78c1a10a357411af954288511e1e88f335e1dec28
+sv08.5-074,Eevee,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/074-pokeball.jpg,83187b1cd00ebe0990da5afe131bab5972c29f47ba7dc6222de38313d790dd46
+sv08.5-074,Eevee,Master Ball,reverse-masterball,./assets/sets/sv08.5/074-masterball.jpg,9362bd926f257b533d2bd64fe2678a787c3184464de1f3cf5c7c5a849f2b7e25
+sv08.5-077,Hoothoot,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/077-pokeball.jpg,d5973088fbdd75fbbdfea85cf0d5ff0fb2de0b358697331298dc0e4234afe79e
+sv08.5-077,Hoothoot,Master Ball,reverse-masterball,./assets/sets/sv08.5/077-masterball.jpg,3be1d5d69e2a7b21d86e86e10369ca3474481ba1cdc6a69508173bb51049bfdc
+sv08.5-078,Noctowl,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/078-pokeball.jpg,dd07344fef11e92f09c7fa521347034e2ff399e4c2db7a61aa132046d11c1907
+sv08.5-078,Noctowl,Master Ball,reverse-masterball,./assets/sets/sv08.5/078-masterball.jpg,34975933cffa0cddc4e351a6672982efd64339d07e26d4148cdc919c8d77a6e9
+sv08.5-079,Dunsparce,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/079-pokeball.jpg,c6b950254fa4ab3a7d89d5019498e5316d4f94daca7ef6c9390b3d8711c14d5f
+sv08.5-079,Dunsparce,Master Ball,reverse-masterball,./assets/sets/sv08.5/079-masterball.jpg,46abdc904872571b9280978f09e4153b8a1a7a2dd36cc49f34411f50092e7a1a
+sv08.5-080,Dudunsparce,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/080-pokeball.jpg,a438674ce5d3733e14661e1e756518c772075c6d02b17178f66cd0a427c2b341
+sv08.5-080,Dudunsparce,Master Ball,reverse-masterball,./assets/sets/sv08.5/080-masterball.jpg,4d55dee44d75a57a9dbdcdd7306497e2fe0358070137fabeca50c26d3f5c896a
+sv08.5-081,Miltank,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/081-pokeball.jpg,5df6b1d1691b1d67868798995d5c4315d53ae6b7ecdfc5843ba271d2347d0958
+sv08.5-081,Miltank,Master Ball,reverse-masterball,./assets/sets/sv08.5/081-masterball.jpg,374054466e49d79a7b61a9479717b66f2816c640ff806776e5a500c255e28456
+sv08.5-083,Buneary,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/083-pokeball.jpg,1be7ae28817d89878e1fa0e9850586627368e4540417b76782b18235d60e09ed
+sv08.5-083,Buneary,Master Ball,reverse-masterball,./assets/sets/sv08.5/083-masterball.jpg,37df7401cb3a8085f5b6cad8d41949e1f522b86c34051e97434bb1c32356d7d7
+sv08.5-084,Lopunny,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/084-pokeball.jpg,d3cec1bcc55e8197ba724b8900d0bf7b508b7dc6ad9564395db8b1fc617605d7
+sv08.5-084,Lopunny,Master Ball,reverse-masterball,./assets/sets/sv08.5/084-masterball.jpg,a40d6e1a908ef824312ca238b485a55aa117e150283533eb790452c20774eb4c
+sv08.5-085,Fan Rotom,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/085-pokeball.jpg,78d802d989ae7844bad3409fdad30facf77984553716d6a8b4864449dda22c96
+sv08.5-085,Fan Rotom,Master Ball,reverse-masterball,./assets/sets/sv08.5/085-masterball.jpg,66b8de4efb9db3de2ac36152215bc4e04b0e0a88249f50f3a3efa91a6abb3eac
+sv08.5-086,Regigigas,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/086-pokeball.jpg,64493f396fae4b48ea35c0430dc0b12d3b60765f2274dd8a0173164eac4f5a8b
+sv08.5-086,Regigigas,Master Ball,reverse-masterball,./assets/sets/sv08.5/086-masterball.jpg,225714aac1c4ebb1c99365b30e4f18af95544f590a6c0045cce4ba896cabf8d1
+sv08.5-087,Shaymin,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/087-pokeball.jpg,f5472e74df7e982afe5bc574df226cc6c9089cecaca345adfa2b8861f84a21a8
+sv08.5-087,Shaymin,Master Ball,reverse-masterball,./assets/sets/sv08.5/087-masterball.jpg,5ff4a93d662e79fcf197912a5c7a38632c381cdfaa73300cde0cca9a8ddf3ca2
+sv08.5-088,Furfrou,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/088-pokeball.jpg,28b71eea30e710b0f156490d6ca379840a433d774ec281246e7eb571b6df3ad0
+sv08.5-088,Furfrou,Master Ball,reverse-masterball,./assets/sets/sv08.5/088-masterball.jpg,6eb4e1ac49eb50950ad1e6262121aaa64a2c5ffb1866cb9555f6b242c6fa0240
+sv08.5-089,Hawlucha,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/089-pokeball.jpg,e67bb6d32c3fdf4d145a699b3b490546c2895d56d10c6d5a56fc0e86858ec4ca
+sv08.5-089,Hawlucha,Master Ball,reverse-masterball,./assets/sets/sv08.5/089-masterball.jpg,20e955048af020149820901996c8ba08657f30087278c9aa535bd49d25a12d5f
+sv08.5-090,Noibat,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/090-pokeball.jpg,aecd87111dca7fdb992018c5f122d8a93a27b2999e9326848e233f136393b9e3
+sv08.5-090,Noibat,Master Ball,reverse-masterball,./assets/sets/sv08.5/090-masterball.jpg,29a204aa5203064f8173c47e70e9f54e4c25d494fb28f1e24df151fc21e9d779
+sv08.5-093,Amarys,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/093-pokeball.jpg,e40bb1f54c07d4c41d79cd6bdd851fd74a635f594dae67d4f5e30b04f0bac2e9
+sv08.5-094,Area Zero Underdepths,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/094-pokeball.jpg,6ea80b768859958a8ea0283b019c6ccf08bfab6f2e4bf54430ccdda76ccace57
+sv08.5-095,Binding Mochi,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/095-pokeball.jpg,799956c56f341f259985582a741b9d797982dfd2d0ba602ef41374cd586ba66f
+sv08.5-096,Black Belt's Training,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/096-pokeball.jpg,e7d487b85f9d6d5e5d0e371320c47f65f4c2f7a9cdc7d9831d733aec0372bcbc
+sv08.5-097,Black Belt's Training,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/097-pokeball.jpg,8476af480da1197f10503c6e6035ad8b624f228f88fddbb77d1810255a5453e5
+sv08.5-098,Black Belt's Training,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/098-pokeball.jpg,66f727c4aaddf9257c77edb3d2ec5a4e7a63bd694c90dc88bbabc945fd3a97c8
+sv08.5-099,Black Belt's Training,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/099-pokeball.jpg,3fe5aa3767e3fcd433cc56b708fa152ceaa83a2a61284a77f76eb53b1e655e95
+sv08.5-100,Briar,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/100-pokeball.jpg,d87d8ba21978b573674f6d6d5b0ceabfb4413ab63afd38dc1a865e2afcd6e47e
+sv08.5-101,Buddy-Buddy Poffin,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/101-pokeball.jpg,abe3b43806d19ded58bced79a35ef13521c23edfa0f23ac81c79935d41b29b87
+sv08.5-102,Bug Catching Set,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/102-pokeball.jpg,1bb57dc7f0fce9b677f09206149805647c3873ac794cda16c9a269a6a8579426
+sv08.5-103,Carmine,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/103-pokeball.jpg,e11478998e74c65d7b436cd2aee75a2474941566ca77ab4814e23d18c901860c
+sv08.5-104,Ciphermaniac's Codebreaking,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/104-pokeball.jpg,beb22212a53b9f690c0b79fdebaeb93bec856a05e2752f1a4ee502c6e545f539
+sv08.5-105,Crispin,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/105-pokeball.jpg,b0e571390ac96bf647623fe0f30065cea3f89661c73fe47990429ae15c51b986
+sv08.5-106,Earthen Vessel,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/106-pokeball.jpg,3df6f7ffb45f8b32e31a3e38dfde9976a6fa04b37855e5f37b65ee03b6613711
+sv08.5-107,Explorer's Guidance,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/107-pokeball.jpg,e2090b721b9f5ef99ec71609a622a55901c54485a228d548a0d514c692acf1ad
+sv08.5-108,Festival Grounds,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/108-pokeball.jpg,615331e26c220f767fd2d3e41c1e151b5d5f5b9c6448cd43f618aed0b0be8c62
+sv08.5-109,Friends in Paldea,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/109-pokeball.jpg,6dafccf396383177efab6e0b8bb87a58b6ff114d3c0e88d80b7c32c21154a79e
+sv08.5-110,Glass Trumpet,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/110-pokeball.jpg,f5e509a790d3cd7b040c533b75de279bbd5c18b7579616e8054c9dee2d18dde7
+sv08.5-111,Haban Berry,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/111-pokeball.jpg,9347812682201970d2a7e46b3a634b9a7ea8dacc29d81829e0ebc7e8e0fde60f
+sv08.5-112,Janine's Secret Art,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/112-pokeball.jpg,8d76c030481dd9413b80543b176465948f5f0712b2e488b7b2f85f1d72e3254a
+sv08.5-113,Kieran,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/113-pokeball.jpg,2116b5096b761b4f37ef46168fb7d57357b7d2048d3eaa5a53405a928cb9c121
+sv08.5-114,Lacey,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/114-pokeball.jpg,73eab1655881d16a25a365b64df9f499e86708030168c01c91ecbb63d07cc4bc
+sv08.5-115,Larry's Skill,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/115-pokeball.jpg,5860981f5a87b73cd04d00b49f8d3264ebf1cd7c25e68ae6a055cdf7a9d1ab4c
+sv08.5-118,Ogre's Mask,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/118-pokeball.jpg,d16e1dcd07406e0e3f89a121d96882c73e19302d38dd3e4c797ec90f4597f400
+sv08.5-120,Professor Sada's Vitality,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/120-pokeball.jpg,45590f1e4087b553abc81c3da4d29ee3c2ddf8f5d4591c1e893c6007a14e0325
+sv08.5-121,Professor Turo's Scenario,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/121-pokeball.jpg,cddd9bbb99ad98b4dc791738bf2b4c74c6c51c1993d79b9f44cc827d09d0f5a8
+sv08.5-122,Professor's Research,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/122-pokeball.jpg,0702ba239f68f5d23c01174c50fe7dc045f82baaa1f92033315137de2750bfae
+sv08.5-123,Professor's Research,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/123-pokeball.jpg,f7b27175f6e0b2afe81f9187edbf45f42e0b6e647a66ebf6eeffc1fc1ea1f5a4
+sv08.5-124,Professor's Research,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/124-pokeball.jpg,e16b9aac2a591d0a48f8d79d69f81e3cd8be72b2c30d40b6d9f5254bcb0e6f78
+sv08.5-125,Professor's Research,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/125-pokeball.jpg,1631a43772c07051a22c4ee81750e3f0f97e9b31904f73ed9f6dec9ff06720c1
+sv08.5-126,Rescue Board,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/126-pokeball.jpg,99ffeb36e9e772de5b124cfd13a7abe32813665f115673488bb550e4b463332d
+sv08.5-127,Roto-Stick,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/127-pokeball.jpg,310b38a129c5e954a51b42bc400e4d8ec3ce99ec8f6e0e7ce88adadecf1d77a5
+sv08.5-130,Techno Radar,Poké Ball,reverse-pokeball,./assets/sets/sv08.5/130-pokeball.jpg,e5a80736dc04574377ee4b8750ea6035a3a19f07506252bacdc0527c125f29e3
+sve-001,Grass Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/001-pokeball.webp,49b3d3a3c61e52ca8b2592d37e7fa7695e9323a95061973981377185985eef81
+sve-002,Fire Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/002-pokeball.webp,586b02820639d8fe4be833e450251203136d47a0fa59fb4879cb91511fd048b2
+sve-003,Water Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/003-pokeball.webp,e3963ba72b7d3c84462f2d0d032d0ac9edbb2ff412b4f4c22043ee790bde02ec
+sve-004,Lightning Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/004-pokeball.webp,935cca95ca63ce90dde2595239997aa44d20b8ba10b0c9b240697143b87d4e61
+sve-005,Psychic Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/005-pokeball.webp,69bd02e558812b1d154a1ed7dc4163b90eddac2b26a2261145119dfe1a1b78c4
+sve-006,Fighting Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/006-pokeball.webp,14ff84e67dd3d4afaf96bcd6aea89dc825c180e18eec94f182d73106b416e135
+sve-007,Darkness Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/007-pokeball.webp,9999062e594b0ee5e621f9b83b2f4f7687c5307f8c3cbf110b411267c96cd079
+sve-008,Metal Energy,Poké Ball,3739bbtj3i910y5ynn9xc6ryf,./assets/sets/sve/008-pokeball.webp,566de0485080df62c3d3c280e2908fd2edec58da6e5cb2590d00964199f3794b
