@@ -36,8 +36,8 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 26. Zoekkwaliteit en snelheid testen
 - [x] 27. Webshop koppelen
 - [x] 28. Zoekscherm voor verkopers bouwen
-- [ ] 29. Kaart en uitvoering selecteren
-- [ ] 30. Productinformatie automatisch invullen
+- [x] 29. Kaart en uitvoering selecteren
+- [x] 30. Productinformatie automatisch invullen
 - [ ] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
 - [ ] 32. Publicatie op de lossekaartenpagina
 - [ ] 33. Filters, SEO en meerdere verkopers
@@ -94,3 +94,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stappen 25 en 26](docs/25-26-kaartzoeker.md) · [Kaartzoeker](https://zamexcards.github.io/TCGchecklist/zoeken.html) met uitvoering per kaart. Zoekkwaliteit en snelheid gecontroleerd met de actieve catalogus.
 
 - 15 december 2026 · [Stappen 27 en 28](docs/27-28-webshop.md) · De Engelse catalogus is gekoppeld aan [de webshoppreview](https://zamexcards.zameykat.chatgpt.site). Verkoper en beheerder kunnen fysieke kaarten zoeken in artikelbeheer.
+
+- 15 december 2026 · [Stappen 29 en 30](docs/29-30-kaartkeuze.md) · In versie 31 van de webshoppreview kunnen verkopers en beheerders een uitvoering kiezen en de kaartinformatie laten invullen.
