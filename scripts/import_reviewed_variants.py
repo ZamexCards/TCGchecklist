@@ -51,5 +51,7 @@ def main():
  from reject_image_links import apply
  apply(ROOT)
  m.exports(m.read(ROOT/'data/sets.json'))
+ from build_search_index import publish
+ publish(ROOT)
  print('Reviewed English variant images applied:',count,flush=True)
 if __name__=='__main__':main()
