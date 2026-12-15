@@ -35,3 +35,11 @@ python -m unittest discover -s tests -p test_quality_gate.py
 ```
 
 In de herstelkopie gebruikt de eerste stap `python scripts/quality_gate.py --start --repair --baseline /tmp/quality-start.json`. Na verwerking van de actuele exports en de beeldaudit volgt `python scripts/quality_gate.py --repair --baseline /tmp/quality-start.json`. Laat daarna ook `python scripts/validate_catalogue.py` en de volledige tests draaien.
+
+## Herstelproef van 15 december 2026
+
+In een aparte kopie zijn de Engelse zoekindex en het lokale kaartbeeld swsh9-017 bewust beschadigd. Het script herbouwde de index en herstelde de afbeelding uit Git. Beide bestanden kwamen byte voor byte overeen met de intacte versie. De tests controleren ook dat het script een verkeerde hash, verdwenen kaart of uitvoering, dubbel nummer, ongeldige koppeling en Pocket-kaart in een fysieke taalgroep weigert.
+
+In de intacte database was geen automatisch herstel nodig. Van de 56 naam- of nummerverschillen waren er 49 Engels en 7 Koreaans. Ze blijven ter controle staan, omdat ook handmatige verbeteringen zo’n verschil kunnen verklaren. Bij de overige 14 gegevensvragen gaat het om 10 kaartdetails voor Sample, 3 illustratoren en 1 telling voor My First Battle. Er ontbreekt een logo voor Sample (sp). De 2.614 ontbrekende beeldpaden zijn verdeeld over 2.566 traditioneel Chinese en 48 vereenvoudigd Chinese kaarten.
+
+[Uitvoering 49564450966](https://github.com/ZamexCards/TCGchecklist/actions/runs/49564450966) is geslaagd, inclusief 59 tests en de publicatie op GitHub Pages. Het gepubliceerde kwaliteitsrapport kwam overeen met de lokale controle.

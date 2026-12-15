@@ -46,7 +46,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 36. Chinees toevoegen aan de preview (gedeeltelijke dekking)
 - [x] 37. Taalversies koppelen (gedeeltelijke dekking)
 - [x] 38. Wekelijkse verwerking verbeteren
-- [ ] 39. Kwaliteitscontrole, waarschuwingen en herstel
+- [x] 39. Kwaliteitscontrole, waarschuwingen en herstel
 - [ ] 40. Eindcontrole database, zoekfunctie en webshop
 
 - 14 december 2026 · [Stap 2](docs/02-series.md)
@@ -108,3 +108,4 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stap 35](docs/35-koreaans.md) · 290 Koreaanse kaarten in drie sets. Nog 92 setvermeldingen zonder kaartregels.
 - 15 december 2026 · [Stap 37](docs/37-taalversies.md) · 4.216 groepen met 10.587 gekoppelde kaartrecords in de preview.
 - 15 december 2026 · [Stap 38](docs/38-weekupdate.md) · Wekelijkse bronvergelijking voor vijf talen, gecontroleerde Engelse aanvullingen en behoud van handmatige correcties.
+- 15 december 2026 · [Stap 39](docs/39-kwaliteit.md) · Controles vóór en na de weekupdate, waarschuwingen in Actions en herstelproef met zoekindex en beeldbestand.
