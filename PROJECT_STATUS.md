@@ -31,7 +31,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 21. Centrale zoekindex bouwen
 - [x] 22. Serie, setnaam en setcode doorzoekbaar maken
 - [x] 23. Naam en nummer doorzoekbaar maken
-- [ ] 24. Alle zeven combinaties en schrijfwijzen ondersteunen
+- [x] 24. Alle zeven combinaties en schrijfwijzen ondersteunen
 - [ ] 25. Zoekresultaten en uitvoeringen tonen
 - [ ] 26. Zoekkwaliteit en snelheid testen
 - [ ] 27. Webshop koppelen
@@ -88,3 +88,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 20](docs/20-beeldcontrole.md) · Umbreon hersteld, 13 onjuiste of onbevestigde koppelingen teruggezet naar referentie. Nog 3.565 open beeldvragen.
 
 - 15 december 2026 · [Stappen 21–23](docs/21-23-zoeken.md) · Centrale zoekindex met 23.996 kaarten en 38.045 uitvoeringen. Zoeken op serie, setnaam, setcode, kaartnaam en nummer beschikbaar in de zoekmodule.
+
+- 15 december 2026 · [Stap 24](docs/24-combinaties.md) · Zeven combinaties en vrije invoer. Vier gecombineerde schrijfwijzen per actieve kaart gecontroleerd.
