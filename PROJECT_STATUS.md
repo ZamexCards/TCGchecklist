@@ -38,8 +38,8 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 28. Zoekscherm voor verkopers bouwen
 - [x] 29. Kaart en uitvoering selecteren
 - [x] 30. Productinformatie automatisch invullen
-- [ ] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
-- [ ] 32. Publicatie op de lossekaartenpagina
+- [x] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
+- [x] 32. Publicatie op de lossekaartenpagina
 - [ ] 33. Filters, SEO en meerdere verkopers
 - [ ] 34. Japans toevoegen
 - [ ] 35. Koreaans toevoegen
@@ -96,3 +96,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stappen 27 en 28](docs/27-28-webshop.md) · De Engelse catalogus is gekoppeld aan [de webshoppreview](https://zamexcards.zameykat.chatgpt.site). Verkoper en beheerder kunnen fysieke kaarten zoeken in artikelbeheer.
 
 - 15 december 2026 · [Stappen 29 en 30](docs/29-30-kaartkeuze.md) · In versie 31 van de webshoppreview kunnen verkopers en beheerders een uitvoering kiezen en de kaartinformatie laten invullen.
+
+- 15 december 2026 · [Stappen 31 en 32](docs/31-32-verkoop.md) · Verkoopgegevens, eigen foto’s en lokale publicatie op [Losse kaarten](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) in de webshoppreview.

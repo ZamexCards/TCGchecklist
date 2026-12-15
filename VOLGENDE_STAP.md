@@ -1,5 +1,5 @@
-# Hervatten bij stap 31 · Verkoopgegevens verwerken
+# Hervatten bij stap 33 · Filters, SEO en meerdere verkopers
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/29-30-kaartkeuze.md. Gebruik de bestaande ZamexCards-webshoppreview met project-ID appgprj_6aeb296b6acc8191958e3e3c2fa7e1c1. De geselecteerde kaart staat in pokemonCard. Behoud de sleutels en handmatige invoer.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/31-32-verkoop.md. De bestaande ZamexCards-webshoppreview heeft project-ID appgprj_6aeb296b6acc8191958e3e3c2fa7e1c1. De gegevens staan in pokemonCard en cardSale. Controleer ook de huidige verkopersfilters en winkelweergave in dist/assets/shop-ui.js en dist/cards/listings.js.
 
-Controleer de verwerking van prijs, voorraad, conditie, grading en eigen foto’s in verkopers- en beheerdersformulieren. Houd catalogusvoorbeelden apart van verkoopfoto’s. Test ook wijzigen, annuleren en lokaal opnieuw openen. Stap 32 betreft de lossekaartenpagina.
+Houd rekening met de beperking van lokale browseropslag. Een lokaal testartikel heeft geen publiek indexeerbare productpagina. Voorkom koppeling met productie zonder duidelijk afgesproken migratie.
