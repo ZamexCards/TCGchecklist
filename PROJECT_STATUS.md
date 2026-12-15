@@ -40,7 +40,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 30. Productinformatie automatisch invullen
 - [x] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
 - [x] 32. Publicatie op de lossekaartenpagina
-- [ ] 33. Filters, SEO en meerdere verkopers
+- [x] 33. Filters, SEO en meerdere verkopers
 - [ ] 34. Japans toevoegen
 - [ ] 35. Koreaans toevoegen
 - [ ] 36. Chinees toevoegen
@@ -100,3 +100,6 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stappen 31 en 32](docs/31-32-verkoop.md) · Verkoopgegevens, eigen foto’s en lokale publicatie op [Losse kaarten](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) in de webshoppreview.
 
 - 15 december 2026 · Aanvulling op stappen 31–32 · Standaardconditie Near Mint, 16 gradingbedrijven, grade 10–1 en een eigen pagina voor [Graded kaarten](https://zamexcards.zameykat.chatgpt.site/#graded-kaarten).
+
+- 15 december 2026 · [Stap 33](docs/33-filters.md) · Filters, aanbieders vergelijken en SEO-voorbereiding in de webshoppreview.
+- 15 december 2026 · [Stap 34 gestart](docs/34-japans.md) · 31 Japanse sets met 3.552 kaarten in een aparte proefindex. Nog niet voor verkoop.
