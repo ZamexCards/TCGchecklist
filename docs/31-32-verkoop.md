@@ -9,3 +9,7 @@ Nieuwe kaarten beginnen als concept. Kies ‘Publiceren op Losse kaarten’ en b
 Versie 32 van de preview bewaart de gegevens met localStorage. De pagina zelf is openbaar, maar de eigen testartikelen verschijnen alleen in dezelfde browser op hetzelfde apparaat. Foto’s worden verkleind. Als de opslagruimte op is, wordt de wijziging niet opgeslagen. Er is geen externe verkoop, gedeelde voorraad of automatische synchronisatie.
 
 Getest met verkoper en beheerder, onder meer wijzigen en annuleren, twee foto’s, wisselen van hoofdfoto, herladen, voorraadlimiet, uitverkocht en terug naar concept.
+
+## Aanvulling in versie 33
+
+Nieuwe kaarten beginnen met Niet graded en Near Mint. De conditiekeuzes zijn Mint, Near Mint, Excellent, Good, Light Played, Played en Poor. Bij Graded kies je uit 16 bedrijven en de grades 10 tot en met 1. PSA en 10 zijn de standaardwaarden. Reeds opgeslagen afwijkende bedrijfsnamen en grades blijven bij het betreffende artikel beschikbaar. De eerdere publicatie-instructie voor Losse kaarten geldt voor ongegradeerde kaarten. Graded artikelen verschijnen apart op [Graded kaarten](https://zamexcards.zameykat.chatgpt.site/#graded-kaarten). Ze blijven voor de verzending losse kaarten.

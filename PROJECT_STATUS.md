@@ -98,3 +98,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stappen 29 en 30](docs/29-30-kaartkeuze.md) · In versie 31 van de webshoppreview kunnen verkopers en beheerders een uitvoering kiezen en de kaartinformatie laten invullen.
 
 - 15 december 2026 · [Stappen 31 en 32](docs/31-32-verkoop.md) · Verkoopgegevens, eigen foto’s en lokale publicatie op [Losse kaarten](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) in de webshoppreview.
+
+- 15 december 2026 · Aanvulling op stappen 31–32 · Standaardconditie Near Mint, 16 gradingbedrijven, grade 10–1 en een eigen pagina voor [Graded kaarten](https://zamexcards.zameykat.chatgpt.site/#graded-kaarten).
