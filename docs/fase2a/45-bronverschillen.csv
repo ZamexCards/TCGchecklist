@@ -1,0 +1,123 @@
+set,bron ID,nummer,naam,status,lokaal op nummer
+neo4,neo4-96,96,Thought Wave Machine,andere naam,Thought Wave Machine (Rocket's Secret Machine)
+ecard2,ecard2-50,50,Golduck,ander nummer,
+ecard2,ecard2-74,74,Drowzee,ander nummer,
+ecard2,ecard2-95,95,Mr. Mime,ander nummer,
+ecard2,ecard2-103,103,Porygon,ander nummer,
+ex10,ex10-A,A,Unown,geen directe match,
+ex10,ex10-B,B,Unown,geen directe match,
+ex10,ex10-C,C,Unown,geen directe match,
+ex10,ex10-D,D,Unown,geen directe match,
+ex10,ex10-E,E,Unown,geen directe match,
+ex10,ex10-F,F,Unown,geen directe match,
+ex10,ex10-G,G,Unown,geen directe match,
+ex10,ex10-H,H,Unown,geen directe match,
+ex10,ex10-I,I,Unown,geen directe match,
+ex10,ex10-J,J,Unown,geen directe match,
+ex10,ex10-K,K,Unown,geen directe match,
+ex10,ex10-L,L,Unown,geen directe match,
+ex10,ex10-M,M,Unown,geen directe match,
+ex10,ex10-N,N,Unown,geen directe match,
+ex10,ex10-O,O,Unown,geen directe match,
+ex10,ex10-P,P,Unown,geen directe match,
+ex10,ex10-Q,Q,Unown,geen directe match,
+ex10,ex10-R,R,Unown,geen directe match,
+ex10,ex10-S,S,Unown,geen directe match,
+ex10,ex10-T,T,Unown,geen directe match,
+ex10,ex10-U,U,Unown,geen directe match,
+ex10,ex10-V,V,Unown,geen directe match,
+ex10,ex10-W,W,Unown,geen directe match,
+ex10,ex10-X,X,Unown,geen directe match,
+ex10,ex10-Y,Y,Unown,geen directe match,
+ex10,ex10-Z,Z,Unown,geen directe match,
+ex10,ex10-!,!,Unown,geen directe match,
+ex10,ex10-?,?,Unown,geen directe match,
+ex11,ex11-111,111,Groudon ★,andere naam,Groudon Star
+ex11,ex11-112,112,Kyogre ★,andere naam,Kyogre Star
+ex11,ex11-113,113,Metagross ★,andere naam,Metagross Star
+ex13,ex13-103,103,Mewtwo ★,andere naam,Mewtwo Star
+ex13,ex13-104,104,Pikachu ★,andere naam,Pikachu Star
+swsh2,swsh2-154,154,Boss's Orders,andere naam,Boss's Orders (Giovanni)
+swsh2,swsh2-189,189,Boss's Orders,andere naam,Boss's Orders (Giovanni)
+swsh2,swsh2-200,200,Boss's Orders,andere naam,Boss's Orders (Giovanni)
+swsh4.5,swsh45-58,58,Boss's Orders,andere naam,Boss's Orders (Lysandre)
+swsh4.5,swsh45-60,60,Professor's Research,andere naam,Professor's Research (Professor Juniper)
+cel25cc,cel25c-2_A,2,Blastoise,ander nummer,
+cel25cc,cel25c-4_A,4,Charizard,ander nummer,
+cel25cc,cel25c-15_A1,15,Venusaur,ander nummer,
+cel25cc,cel25c-15_A2,15,Here Comes Team Rocket!,ander nummer,
+cel25cc,cel25c-15_A3,15,Rocket's Zapdos,ander nummer,
+cel25cc,cel25c-15_A4,15,Claydol,ander nummer,
+cel25cc,cel25c-73_A,73,Imposter Professor Oak,ander nummer,
+cel25cc,cel25c-8_A,8,Dark Gyarados,ander nummer,
+cel25cc,cel25c-24_A,24,_____'s Pikachu,ander nummer,
+cel25cc,cel25c-20_A,20,Cleffa,ander nummer,
+cel25cc,cel25c-66_A,66,Shining Magikarp,ander nummer,
+cel25cc,cel25c-9_A,9,Team Magma's Groudon,ander nummer,
+cel25cc,cel25c-86_A,86,Rocket's Admin.,ander nummer,
+cel25cc,cel25c-88_A,88,Mew ex,ander nummer,
+cel25cc,cel25c-93_A,93,Gardevoir ex δ,ander nummer,
+cel25cc,cel25c-17_A,17,Umbreon ★,ander nummer,
+cel25cc,cel25c-109_A,109,Luxray GL LV.X,ander nummer,
+cel25cc,cel25c-145_A,145,Garchomp C LV.X,ander nummer,
+cel25cc,cel25c-107_A,107,Donphan,ander nummer,
+cel25cc,cel25c-113_A,113,Reshiram,ander nummer,
+cel25cc,cel25c-114_A,114,Zekrom,ander nummer,
+cel25cc,cel25c-54_A,54,Mewtwo-EX,ander nummer,
+cel25cc,cel25c-97_A,97,Xerneas-EX,ander nummer,
+cel25cc,cel25c-76_A,76,M Rayquaza-EX,ander nummer,
+cel25cc,cel25c-60_A,60,Tapu Lele-GX,ander nummer,
+sve,sve-1,1,Basic Grass Energy,andere naam,Grass Energy
+sve,sve-2,2,Basic Fire Energy,andere naam,Fire Energy
+sve,sve-3,3,Basic Water Energy,andere naam,Water Energy
+sve,sve-4,4,Basic Lightning Energy,andere naam,Lightning Energy
+sve,sve-5,5,Basic Psychic Energy,andere naam,Psychic Energy
+sve,sve-6,6,Basic Fighting Energy,andere naam,Fighting Energy
+sve,sve-7,7,Basic Darkness Energy,andere naam,Darkness Energy
+sve,sve-8,8,Basic Metal Energy,andere naam,Metal Energy
+sve,sve-9,9,Basic Grass Energy,andere naam,Grass Energy
+sve,sve-10,10,Basic Fire Energy,andere naam,Fire Energy
+sve,sve-11,11,Basic Water Energy,andere naam,Water Energy
+sve,sve-12,12,Basic Lightning Energy,andere naam,Lightning Energy
+sve,sve-13,13,Basic Psychic Energy,andere naam,Psychic Energy
+sve,sve-14,14,Basic Fighting Energy,andere naam,Fighting Energy
+sve,sve-15,15,Basic Darkness Energy,andere naam,Darkness Energy
+sve,sve-16,16,Basic Metal Energy,andere naam,Metal Energy
+sv01,sv1-189,189,Professor's Research (Professor Sada),andere naam,Professor's Research
+sv01,sv1-190,190,Professor's Research (Professor Turo),andere naam,Professor's Research
+sv01,sv1-240,240,Professor's Research (Professor Sada),andere naam,Professor's Research
+sv01,sv1-241,241,Professor's Research (Professor Turo),andere naam,Professor's Research
+sv02,sv2-172,172,Boss's Orders (Ghetsis),andere naam,Boss's Orders
+sv02,sv2-248,248,Boss's Orders (Ghetsis),andere naam,Boss's Orders
+sv02,sv2-265,265,Boss's Orders (Ghetsis),andere naam,Boss's Orders
+sv10.5b,zsv10pt5-80,60,Antique Cover Fossil,andere naam,Escavalier
+30th-c,me55c-58,58,Pikachu,ander nummer,
+30th-c,me55c-4,4,Charizard,andere naam,Genesect EX
+30th-c,me55c-18,18,Misty,andere naam,Gengar
+30th-c,me55c-69,69,Erika's Jigglypuff,ander nummer,
+30th-c,me55c-25,25,Sneasel,andere naam,Scizor ex
+30th-c,me55c-106,106,Shining Celebi,ander nummer,
+30th-c,me55c-149,149,Lugia,ander nummer,
+30th-c,me55c-5,5,Delcatty,andere naam,Misty
+30th-c,me55c-19,19,Dark Tyranitar,andere naam,Darkrai & Cresselia LEGEND
+30th-c,me55c-108,108,Scizor ex,ander nummer,
+30th-c,me55c-11,11,Metagross,andere naam,Crobat G
+30th-c,me55c-106p,106,Palkia LV.X,geen directe match,
+30th-c,me55c-43,43,Uxie,ander nummer,
+30th-c,me55c-47,47,Crobat G,ander nummer,
+30th-c,me55c-94,94,Gengar,ander nummer,
+30th-c,me55c-99,99,Darkrai & Cresselia LEGEND,ander nummer,
+30th-c,me55c-100,100,Darkrai & Cresselia LEGEND,ander nummer,
+30th-c,me55c-101,101,N,ander nummer,
+30th-c,me55c-85,85,Rayquaza-EX,ander nummer,
+30th-c,me55c-11g,11,Genesect-EX,andere naam,Crobat G
+30th-c,me55c-106m,106,M Gardevoir-EX,ander nummer,
+30th-c,me55c-41,41,Greninja BREAK,ander nummer,
+30th-c,me55c-89,89,Solgaleo-GX,ander nummer,
+30th-c,me55c-57,57,Buzzwole-GX,ander nummer,
+30th-c,me55c-33,33,Pikachu & Zekrom-GX,ander nummer,
+30th-c,me55c-138,138,Zacian V,ander nummer,
+30th-c,me55c-50,50,Raikou,ander nummer,
+30th-c,me55c-114,114,Mew VMAX,ander nummer,
+30th-c,me55c-123,123,Arceus VSTAR,ander nummer,
+30th-c,me55c-203,203,Magikarp,ander nummer,

@@ -1,0 +1,2042 @@
+set,bron ID,naam,status
+base5,base5-83,Dark Raichu,naam en nummer
+neo3,neo3-65,Shining Gyarados,naam en nummer
+neo3,neo3-66,Shining Magikarp,naam en nummer
+neo4,neo4-106,Shining Celebi,naam en nummer
+neo4,neo4-107,Shining Charizard,naam en nummer
+neo4,neo4-108,Shining Kabutops,naam en nummer
+neo4,neo4-109,Shining Mewtwo,naam en nummer
+neo4,neo4-110,Shining Noctowl,naam en nummer
+neo4,neo4-111,Shining Raichu,naam en nummer
+neo4,neo4-112,Shining Steelix,naam en nummer
+neo4,neo4-113,Shining Tyranitar,naam en nummer
+ecard2,ecard2-148,Kingdra,naam en nummer
+ecard2,ecard2-149,Lugia,naam en nummer
+ecard2,ecard2-150,Nidoking,naam en nummer
+ecard3,ecard3-145,Celebi,naam en nummer
+ecard3,ecard3-146,Charizard,naam en nummer
+ecard3,ecard3-147,Crobat,naam en nummer
+ecard3,ecard3-148,Golem,naam en nummer
+ecard3,ecard3-149,Ho-oh,naam en nummer
+ecard3,ecard3-150,Kabutops,naam en nummer
+ex3,ex3-98,Charmander,naam en nummer
+ex3,ex3-99,Charmeleon,naam en nummer
+ex3,ex3-100,Charizard,naam en nummer
+ex4,ex4-96,Absol,naam en nummer
+ex4,ex4-97,Jirachi,naam en nummer
+ex5,ex5-102,Groudon,naam en nummer
+ex6,ex6-113,Charmander,naam en nummer
+ex6,ex6-114,Articuno ex,naam en nummer
+ex6,ex6-115,Moltres ex,naam en nummer
+ex6,ex6-116,Zapdos ex,naam en nummer
+ex7,ex7-110,Charmeleon,naam en nummer
+ex7,ex7-111,Here Comes Team Rocket!,naam en nummer
+ex8,ex8-108,Rocket's Raikou ex,naam en nummer
+ex9,ex9-107,Farfetch'd,naam en nummer
+ex10,ex10-116,Rocket's Persian ex,naam en nummer
+ex10,ex10-117,Celebi ex,naam en nummer
+ex11,ex11-114,Azumarill,naam en nummer
+ex12,ex12-93,Pikachu δ,naam en nummer
+ex13,ex13-111,Mew,naam en nummer
+dp2,dp2-124,Time-Space Distortion,naam en nummer
+dp7,dp7-101,Charmander,naam en nummer
+dp7,dp7-102,Charmeleon,naam en nummer
+dp7,dp7-103,Charizard,naam en nummer
+pl1,pl1-128,Electabuzz,naam en nummer
+pl1,pl1-129,Hitmonchan,naam en nummer
+pl1,pl1-130,Scyther,naam en nummer
+pl2,pl2-112,Pikachu,naam en nummer
+pl2,pl2-113,Flying Pikachu,naam en nummer
+pl2,pl2-114,Surfing Pikachu,naam en nummer
+pl3,pl3-148,Articuno,naam en nummer
+pl3,pl3-149,Moltres,naam en nummer
+pl3,pl3-150,Zapdos,naam en nummer
+bw1,bw1-115,Pikachu,naam en nummer
+bw3,bw3-102,Meowth,naam en nummer
+bw4,bw4-100,Emboar,naam en nummer
+bw4,bw4-101,Chandelure,naam en nummer
+bw4,bw4-102,Zoroark,naam en nummer
+bw4,bw4-103,Hydreigon,naam en nummer
+bw5,bw5-109,Gardevoir,naam en nummer
+bw5,bw5-110,Archeops,naam en nummer
+bw5,bw5-111,Pokémon Catcher,naam en nummer
+bw6,bw6-125,Serperior,naam en nummer
+bw6,bw6-126,Reuniclus,naam en nummer
+bw6,bw6-127,Krookodile,naam en nummer
+bw6,bw6-128,Rayquaza,naam en nummer
+dv1,dv1-21,Kyurem,naam en nummer
+bw7,bw7-150,Golurk,naam en nummer
+bw7,bw7-151,Terrakion,naam en nummer
+bw7,bw7-152,Altaria,naam en nummer
+bw7,bw7-153,Rocky Helmet,naam en nummer
+bw8,bw8-136,Charizard,naam en nummer
+bw8,bw8-137,Blastoise,naam en nummer
+bw8,bw8-138,Random Receiver,naam en nummer
+bw9,bw9-117,Empoleon,naam en nummer
+bw9,bw9-118,Sigilyph,naam en nummer
+bw9,bw9-119,Garbodor,naam en nummer
+bw9,bw9-120,Garchomp,naam en nummer
+bw9,bw9-121,Max Potion,naam en nummer
+bw9,bw9-122,Ultra Ball,naam en nummer
+bw10,bw10-102,Exeggcute,naam en nummer
+bw10,bw10-103,Virizion,naam en nummer
+bw10,bw10-104,Dusknoir,naam en nummer
+bw10,bw10-105,Rare Candy,naam en nummer
+bw11,bw11-114,Reshiram,naam en nummer
+bw11,bw11-115,Zekrom,naam en nummer
+xy2,xy2-107,M Charizard-EX,naam en nummer
+xy2,xy2-108,M Charizard-EX,naam en nummer
+xy2,xy2-109,M Kangaskhan-EX,naam en nummer
+xy3,xy3-112,M Heracross-EX,naam en nummer
+xy3,xy3-113,M Lucario-EX,naam en nummer
+xy4,xy4-120,M Manectric-EX,naam en nummer
+xy4,xy4-121,M Gengar-EX,naam en nummer
+xy4,xy4-122,Dialga-EX,naam en nummer
+xy5,xy5-161,Dive Ball,naam en nummer
+xy5,xy5-162,Enhanced Hammer,naam en nummer
+xy5,xy5-163,Switch,naam en nummer
+xy5,xy5-164,Weakness Policy,naam en nummer
+xy6,xy6-109,Energy Switch,naam en nummer
+xy6,xy6-110,VS Seeker,naam en nummer
+xy7,xy7-99,Energy Retrieval,naam en nummer
+xy7,xy7-100,Trainers' Mail,naam en nummer
+xy8,xy8-163,Mewtwo-EX,naam en nummer
+xy8,xy8-164,Mewtwo-EX,naam en nummer
+xy9,xy9-123,Gyarados-EX,naam en nummer
+xy10,xy10-125,Alakazam-EX,naam en nummer
+xy11,xy11-115,Volcanion-EX,naam en nummer
+xy11,xy11-116,Gardevoir-EX,naam en nummer
+xy12,xy12-109,ナッシー[Exeggutor],naam en nummer
+xy12,xy12-110,Flying Pikachu,naam en nummer
+xy12,xy12-111,Surfing Pikachu,naam en nummer
+xy12,xy12-112,Imakuni?'s Doduo,naam en nummer
+xy12,xy12-113,Here Comes Team Rocket!,naam en nummer
+sm1,sm1-150,Lurantis-GX,naam en nummer
+sm1,sm1-151,Lapras-GX,naam en nummer
+sm1,sm1-152,Espeon-GX,naam en nummer
+sm1,sm1-153,Lunala-GX,naam en nummer
+sm1,sm1-154,Umbreon-GX,naam en nummer
+sm1,sm1-155,Solgaleo-GX,naam en nummer
+sm1,sm1-156,Tauros-GX,naam en nummer
+sm1,sm1-157,Gumshoos-GX,naam en nummer
+sm1,sm1-158,Nest Ball,naam en nummer
+sm1,sm1-159,Rotom Dex,naam en nummer
+sm1,sm1-160,Switch,naam en nummer
+sm1,sm1-161,Ultra Ball,naam en nummer
+sm1,sm1-162,Psychic Energy,naam en nummer
+sm1,sm1-163,Metal Energy,naam en nummer
+sm1,sm1-164,Grass Energy,naam en nummer
+sm1,sm1-165,Fire Energy,naam en nummer
+sm1,sm1-166,Water Energy,naam en nummer
+sm1,sm1-167,Lightning Energy,naam en nummer
+sm1,sm1-168,Psychic Energy,naam en nummer
+sm1,sm1-169,Fighting Energy,naam en nummer
+sm1,sm1-170,Darkness Energy,naam en nummer
+sm1,sm1-171,Metal Energy,naam en nummer
+sm1,sm1-172,Fairy Energy,naam en nummer
+sm2,sm2-146,Decidueye-GX,naam en nummer
+sm2,sm2-147,Incineroar-GX,naam en nummer
+sm2,sm2-148,Turtonator-GX,naam en nummer
+sm2,sm2-149,Primarina-GX,naam en nummer
+sm2,sm2-150,Alolan Ninetales-GX,naam en nummer
+sm2,sm2-151,Wishiwashi-GX,naam en nummer
+sm2,sm2-152,Vikavolt-GX,naam en nummer
+sm2,sm2-153,Tapu Koko-GX,naam en nummer
+sm2,sm2-154,Toxapex-GX,naam en nummer
+sm2,sm2-155,Tapu Lele-GX,naam en nummer
+sm2,sm2-156,Lycanroc-GX,naam en nummer
+sm2,sm2-157,Metagross-GX,naam en nummer
+sm2,sm2-158,Sylveon-GX,naam en nummer
+sm2,sm2-159,Kommo-o-GX,naam en nummer
+sm2,sm2-160,Drampa-GX,naam en nummer
+sm2,sm2-161,Aqua Patch,naam en nummer
+sm2,sm2-162,Enhanced Hammer,naam en nummer
+sm2,sm2-163,Field Blower,naam en nummer
+sm2,sm2-164,Max Potion,naam en nummer
+sm2,sm2-165,Rare Candy,naam en nummer
+sm2,sm2-166,Double Colorless Energy,naam en nummer
+sm2,sm2-167,Grass Energy,naam en nummer
+sm2,sm2-168,Lightning Energy,naam en nummer
+sm2,sm2-169,Fighting Energy,naam en nummer
+sm3,sm3-148,Golisopod-GX,naam en nummer
+sm3,sm3-149,Tapu Bulu-GX,naam en nummer
+sm3,sm3-150,Charizard-GX,naam en nummer
+sm3,sm3-151,Salazzle-GX,naam en nummer
+sm3,sm3-152,Tapu Fini-GX,naam en nummer
+sm3,sm3-153,Necrozma-GX,naam en nummer
+sm3,sm3-154,Machamp-GX,naam en nummer
+sm3,sm3-155,Lycanroc-GX,naam en nummer
+sm3,sm3-156,Marshadow-GX,naam en nummer
+sm3,sm3-157,Alolan Muk-GX,naam en nummer
+sm3,sm3-158,Darkrai-GX,naam en nummer
+sm3,sm3-159,Gardevoir-GX,naam en nummer
+sm3,sm3-160,Noivern-GX,naam en nummer
+sm3,sm3-161,Bodybuilding Dumbbells,naam en nummer
+sm3,sm3-162,Choice Band,naam en nummer
+sm3,sm3-163,Escape Rope,naam en nummer
+sm3,sm3-164,Multi Switch,naam en nummer
+sm3,sm3-165,Rescue Stretcher,naam en nummer
+sm3,sm3-166,Super Scoop Up,naam en nummer
+sm3,sm3-167,Fire Energy,naam en nummer
+sm3,sm3-168,Darkness Energy,naam en nummer
+sm3,sm3-169,Fairy Energy,naam en nummer
+sm3.5,sm35-74,Entei-GX,naam en nummer
+sm3.5,sm35-75,Raichu-GX,naam en nummer
+sm3.5,sm35-76,Mewtwo-GX,naam en nummer
+sm3.5,sm35-77,Zoroark-GX,naam en nummer
+sm3.5,sm35-78,Mewtwo-GX,naam en nummer
+sm4,sm4-112,Gyarados-GX,naam en nummer
+sm4,sm4-113,Alolan Golem-GX,naam en nummer
+sm4,sm4-114,Nihilego-GX,naam en nummer
+sm4,sm4-115,Buzzwole-GX,naam en nummer
+sm4,sm4-116,Guzzlord-GX,naam en nummer
+sm4,sm4-117,Kartana-GX,naam en nummer
+sm4,sm4-118,Alolan Exeggutor-GX,naam en nummer
+sm4,sm4-119,Silvally-GX,naam en nummer
+sm4,sm4-120,Counter Catcher,naam en nummer
+sm4,sm4-121,Wishful Baton,naam en nummer
+sm4,sm4-122,Counter Energy,naam en nummer
+sm4,sm4-123,Warp Energy,naam en nummer
+sm4,sm4-124,Water Energy,naam en nummer
+sm5,sm5-157,Leafeon-GX,naam en nummer
+sm5,sm5-158,Pheromosa-GX,naam en nummer
+sm5,sm5-159,Glaceon-GX,naam en nummer
+sm5,sm5-160,Xurkitree-GX,naam en nummer
+sm5,sm5-161,Dawn Wings Necrozma-GX,naam en nummer
+sm5,sm5-162,Celesteela-GX,naam en nummer
+sm5,sm5-163,Dusk Mane Necrozma-GX,naam en nummer
+sm5,sm5-164,Dialga-GX,naam en nummer
+sm5,sm5-165,Palkia-GX,naam en nummer
+sm5,sm5-166,Crushing Hammer,naam en nummer
+sm5,sm5-167,Escape Board,naam en nummer
+sm5,sm5-168,Missing Clover,naam en nummer
+sm5,sm5-169,Peeking Red Card,naam en nummer
+sm5,sm5-170,Unit Energy GrassFireWater,naam en nummer
+sm5,sm5-171,Unit Energy LightningPsychicMetal,naam en nummer
+sm5,sm5-172,Lunala-GX,naam en nummer
+sm5,sm5-173,Solgaleo-GX,naam en nummer
+sm6,sm6-132,Palkia-GX,naam en nummer
+sm6,sm6-133,Greninja-GX,naam en nummer
+sm6,sm6-134,Naganadel-GX,naam en nummer
+sm6,sm6-135,Lucario-GX,naam en nummer
+sm6,sm6-136,Zygarde-GX,naam en nummer
+sm6,sm6-137,Yveltal-GX,naam en nummer
+sm6,sm6-138,Dialga-GX,naam en nummer
+sm6,sm6-139,Xerneas-GX,naam en nummer
+sm6,sm6-140,Ultra Necrozma-GX,naam en nummer
+sm6,sm6-141,Beast Ring,naam en nummer
+sm6,sm6-142,Eneporter,naam en nummer
+sm6,sm6-143,Energy Recycler,naam en nummer
+sm6,sm6-144,Metal Frying Pan,naam en nummer
+sm6,sm6-145,Mysterious Treasure,naam en nummer
+sm6,sm6-146,Unit Energy FightingDarknessFairy,naam en nummer
+sm7,sm7-169,Shiftry-GX,naam en nummer
+sm7,sm7-170,Blaziken-GX,naam en nummer
+sm7,sm7-171,Articuno-GX,naam en nummer
+sm7,sm7-172,Electrode-GX,naam en nummer
+sm7,sm7-173,Mr. Mime-GX,naam en nummer
+sm7,sm7-174,Banette-GX,naam en nummer
+sm7,sm7-175,Scizor-GX,naam en nummer
+sm7,sm7-176,Stakataka-GX,naam en nummer
+sm7,sm7-177,Rayquaza-GX,naam en nummer
+sm7,sm7-178,Acro Bike,naam en nummer
+sm7,sm7-179,Hustle Belt,naam en nummer
+sm7,sm7-180,Life Herb,naam en nummer
+sm7,sm7-181,PokéNav,naam en nummer
+sm7,sm7-182,Rainbow Brush,naam en nummer
+sm7,sm7-183,Rainbow Energy,naam en nummer
+sm7.5,sm75-71,Reshiram-GX,naam en nummer
+sm7.5,sm75-72,Altaria-GX,naam en nummer
+sm7.5,sm75-73,Salamence-GX,naam en nummer
+sm7.5,sm75-74,White Kyurem-GX,naam en nummer
+sm7.5,sm75-75,Dragon Talon,naam en nummer
+sm7.5,sm75-76,Fiery Flint,naam en nummer
+sm7.5,sm75-77,Switch Raft,naam en nummer
+sm7.5,sm75-78,Ultra Necrozma-GX,naam en nummer
+sm8,sm8-215,Shuckle-GX,naam en nummer
+sm8,sm8-216,Sceptile-GX,naam en nummer
+sm8,sm8-217,Virizion-GX,naam en nummer
+sm8,sm8-218,Magcargo-GX,naam en nummer
+sm8,sm8-219,Blacephalon-GX,naam en nummer
+sm8,sm8-220,Suicune-GX,naam en nummer
+sm8,sm8-221,Zeraora-GX,naam en nummer
+sm8,sm8-222,Sigilyph-GX,naam en nummer
+sm8,sm8-223,Tyranitar-GX,naam en nummer
+sm8,sm8-224,Genesect-GX,naam en nummer
+sm8,sm8-225,Alolan Ninetales-GX,naam en nummer
+sm8,sm8-226,Mimikyu-GX,naam en nummer
+sm8,sm8-227,Lugia-GX,naam en nummer
+sm8,sm8-228,Adventure Bag,naam en nummer
+sm8,sm8-229,Choice Helmet,naam en nummer
+sm8,sm8-230,Counter Gain,naam en nummer
+sm8,sm8-231,Custom Catcher,naam en nummer
+sm8,sm8-232,Electropower,naam en nummer
+sm8,sm8-233,Lost Blender,naam en nummer
+sm8,sm8-234,Net Ball,naam en nummer
+sm8,sm8-235,Spell Tag,naam en nummer
+sm8,sm8-236,Wait and See Hammer,naam en nummer
+sm9,sm9-182,Celebi & Venusaur-GX,naam en nummer
+sm9,sm9-183,Magikarp & Wailord-GX,naam en nummer
+sm9,sm9-184,Pikachu & Zekrom-GX,naam en nummer
+sm9,sm9-185,Ampharos-GX,naam en nummer
+sm9,sm9-186,Gengar & Mimikyu-GX,naam en nummer
+sm9,sm9-187,Hoopa-GX,naam en nummer
+sm9,sm9-188,Incineroar-GX,naam en nummer
+sm9,sm9-189,Cobalion-GX,naam en nummer
+sm9,sm9-190,Latias & Latios-GX,naam en nummer
+sm9,sm9-191,Eevee & Snorlax-GX,naam en nummer
+sm9,sm9-192,Dangerous Drill,naam en nummer
+sm9,sm9-193,Electrocharger,naam en nummer
+sm9,sm9-194,Judge Whistle,naam en nummer
+sm9,sm9-195,Metal Goggles,naam en nummer
+sm9,sm9-196,Pokémon Communication,naam en nummer
+sm10,sm10-215,Pheromosa & Buzzwole-GX,naam en nummer
+sm10,sm10-216,Venomoth-GX,naam en nummer
+sm10,sm10-217,Reshiram & Charizard-GX,naam en nummer
+sm10,sm10-218,Blastoise-GX,naam en nummer
+sm10,sm10-219,Dedenne-GX,naam en nummer
+sm10,sm10-220,Muk & Alolan Muk-GX,naam en nummer
+sm10,sm10-221,Marshadow & Machamp-GX,naam en nummer
+sm10,sm10-222,Greninja & Zoroark-GX,naam en nummer
+sm10,sm10-223,Honchkrow-GX,naam en nummer
+sm10,sm10-224,Lucario & Melmetal-GX,naam en nummer
+sm10,sm10-225,Gardevoir & Sylveon-GX,naam en nummer
+sm10,sm10-226,Whimsicott-GX,naam en nummer
+sm10,sm10-227,Persian-GX,naam en nummer
+sm10,sm10-228,Celesteela-GX,naam en nummer
+sm10,sm10-229,Beast Bringer,naam en nummer
+sm10,sm10-230,Electromagnetic Radar,naam en nummer
+sm10,sm10-231,Fire Crystal,naam en nummer
+sm10,sm10-232,Metal Core Barrier,naam en nummer
+sm10,sm10-233,Pokégear 3.0,naam en nummer
+sm10,sm10-234,Triple Acceleration Energy,naam en nummer
+sm11,sm11-237,Rowlet & Alolan Exeggutor-GX,naam en nummer
+sm11,sm11-238,Heatran-GX,naam en nummer
+sm11,sm11-239,Slowpoke & Psyduck-GX,naam en nummer
+sm11,sm11-240,Keldeo-GX,naam en nummer
+sm11,sm11-241,Raichu & Alolan Raichu-GX,naam en nummer
+sm11,sm11-242,Mewtwo & Mew-GX,naam en nummer
+sm11,sm11-243,Latios-GX,naam en nummer
+sm11,sm11-244,Aerodactyl-GX,naam en nummer
+sm11,sm11-245,Mega Sableye & Tyranitar-GX,naam en nummer
+sm11,sm11-246,Mawile-GX,naam en nummer
+sm11,sm11-247,Garchomp & Giratina-GX,naam en nummer
+sm11,sm11-248,Dragonite-GX,naam en nummer
+sm11,sm11-249,Naganadel-GX,naam en nummer
+sm11,sm11-250,Cherish Ball,naam en nummer
+sm11,sm11-251,Giant Bomb,naam en nummer
+sm11,sm11-252,Karate Belt,naam en nummer
+sm11,sm11-253,Reset Stamp,naam en nummer
+sm11,sm11-254,Tag Switch,naam en nummer
+sm11,sm11-255,U-Turn Board,naam en nummer
+sm11,sm11-256,Viridian Forest,naam en nummer
+sm11,sm11-257,Recycle Energy,naam en nummer
+sm11,sm11-258,Weakness Guard Energy,naam en nummer
+sm115,sm115-69,Moltres & Zapdos & Articuno-GX,naam en nummer
+sm12,sm12-237,Torkoal,naam en nummer
+sm12,sm12-238,Weavile,naam en nummer
+sm12,sm12-239,Piplup,naam en nummer
+sm12,sm12-240,Wishiwashi,naam en nummer
+sm12,sm12-241,Pikachu,naam en nummer
+sm12,sm12-242,Magnemite,naam en nummer
+sm12,sm12-243,Koffing,naam en nummer
+sm12,sm12-244,Gallade,naam en nummer
+sm12,sm12-245,Mimikyu,naam en nummer
+sm12,sm12-246,Excadrill,naam en nummer
+sm12,sm12-247,Steelix,naam en nummer
+sm12,sm12-248,Stoutland,naam en nummer
+sm12,sm12-249,Venusaur & Snivy-GX,naam en nummer
+sm12,sm12-250,Vileplume-GX,naam en nummer
+sm12,sm12-251,Charizard & Braixen-GX,naam en nummer
+sm12,sm12-252,Volcarona-GX,naam en nummer
+sm12,sm12-253,Blastoise & Piplup-GX,naam en nummer
+sm12,sm12-254,Solgaleo & Lunala-GX,naam en nummer
+sm12,sm12-255,Oricorio-GX,naam en nummer
+sm12,sm12-256,Flygon-GX,naam en nummer
+sm12,sm12-257,Alolan Persian-GX,naam en nummer
+sm12,sm12-258,Arceus & Dialga & Palkia-GX,naam en nummer
+sm12,sm12-259,Reshiram & Zekrom-GX,naam en nummer
+sm12,sm12-260,Naganadel & Guzzlord-GX,naam en nummer
+sm12,sm12-261,Mega Lopunny & Jigglypuff-GX,naam en nummer
+sm12,sm12-262,Silvally-GX,naam en nummer
+sm12,sm12-263,Giant Hearth,naam en nummer
+sm12,sm12-264,Great Catcher,naam en nummer
+sm12,sm12-265,Island Challenge Amulet,naam en nummer
+sm12,sm12-266,Lana's Fishing Rod,naam en nummer
+sm12,sm12-267,Lillie's Poké Doll,naam en nummer
+sm12,sm12-268,Martial Arts Dojo,naam en nummer
+sm12,sm12-269,Power Plant,naam en nummer
+sm12,sm12-270,Tag Call,naam en nummer
+sm12,sm12-271,Draw Energy,naam en nummer
+swsh1,swsh1-203,Lapras VMAX,naam en nummer
+swsh1,swsh1-204,Morpeko VMAX,naam en nummer
+swsh1,swsh1-205,Stonjourner VMAX,naam en nummer
+swsh1,swsh1-206,Snorlax VMAX,naam en nummer
+swsh1,swsh1-207,Bede,naam en nummer
+swsh1,swsh1-208,Marnie,naam en nummer
+swsh1,swsh1-209,Professor's Research (Professor Magnolia),naam en nummer
+swsh1,swsh1-210,Team Yell Grunt,naam en nummer
+swsh1,swsh1-211,Zacian V,naam en nummer
+swsh1,swsh1-212,Zamazenta V,naam en nummer
+swsh1,swsh1-213,Air Balloon,naam en nummer
+swsh1,swsh1-214,Metal Saucer,naam en nummer
+swsh1,swsh1-215,Ordinary Rod,naam en nummer
+swsh1,swsh1-216,Quick Ball,naam en nummer
+swsh2,swsh2-193,Rillaboom VMAX,naam en nummer
+swsh2,swsh2-194,Cinderace VMAX,naam en nummer
+swsh2,swsh2-195,Inteleon VMAX,naam en nummer
+swsh2,swsh2-196,Toxtricity VMAX,naam en nummer
+swsh2,swsh2-197,Dragapult VMAX,naam en nummer
+swsh2,swsh2-198,Malamar VMAX,naam en nummer
+swsh2,swsh2-199,Copperajah VMAX,naam en nummer
+swsh2,swsh2-200,Boss's Orders,andere naam
+swsh2,swsh2-201,Milo,naam en nummer
+swsh2,swsh2-202,Oleana,naam en nummer
+swsh2,swsh2-203,Sonia,naam en nummer
+swsh2,swsh2-204,Frosmoth,naam en nummer
+swsh2,swsh2-205,Galarian Perrserker,naam en nummer
+swsh2,swsh2-206,Big Charm,naam en nummer
+swsh2,swsh2-207,Scoop Up Net,naam en nummer
+swsh2,swsh2-208,Tool Scrapper,naam en nummer
+swsh2,swsh2-209,Twin Energy,naam en nummer
+swsh3,swsh3-190,Butterfree VMAX,naam en nummer
+swsh3,swsh3-191,Centiskorch VMAX,naam en nummer
+swsh3,swsh3-192,Eternatus VMAX,naam en nummer
+swsh3,swsh3-193,Scizor VMAX,naam en nummer
+swsh3,swsh3-194,Salamence VMAX,naam en nummer
+swsh3,swsh3-195,Pokémon Breeder's Nurturing,naam en nummer
+swsh3,swsh3-196,Rose,naam en nummer
+swsh3,swsh3-197,Rillaboom,naam en nummer
+swsh3,swsh3-198,Coalossal,naam en nummer
+swsh3,swsh3-199,Big Parasol,naam en nummer
+swsh3,swsh3-200,Turbo Patch,naam en nummer
+swsh3,swsh3-201,Capture Energy,naam en nummer
+swsh3.5,swsh35-74,Charizard VMAX,naam en nummer
+swsh3.5,swsh35-75,Drednaw VMAX,naam en nummer
+swsh3.5,swsh35-76,Gardevoir VMAX,naam en nummer
+swsh3.5,swsh35-77,Kabu,naam en nummer
+swsh3.5,swsh35-78,Piers,naam en nummer
+swsh3.5,swsh35-79,Charizard V,naam en nummer
+swsh3.5,swsh35-80,Suspicious Food Tin,naam en nummer
+swsh4,swsh4-186,Orbeetle VMAX,naam en nummer
+swsh4,swsh4-187,Galarian Darmanitan VMAX,naam en nummer
+swsh4,swsh4-188,Pikachu VMAX,naam en nummer
+swsh4,swsh4-189,Coalossal VMAX,naam en nummer
+swsh4,swsh4-190,Aegislash VMAX,naam en nummer
+swsh4,swsh4-191,Togekiss VMAX,naam en nummer
+swsh4,swsh4-192,Allister,naam en nummer
+swsh4,swsh4-193,Bea,naam en nummer
+swsh4,swsh4-194,Beauty,naam en nummer
+swsh4,swsh4-195,Leon,naam en nummer
+swsh4,swsh4-196,Nessa,naam en nummer
+swsh4,swsh4-197,Opal,naam en nummer
+swsh4,swsh4-198,Galarian Obstagoon,naam en nummer
+swsh4,swsh4-199,Oranguru,naam en nummer
+swsh4,swsh4-200,Cape of Toughness,naam en nummer
+swsh4,swsh4-201,Hero's Medal,naam en nummer
+swsh4,swsh4-202,Memory Capsule,naam en nummer
+swsh4,swsh4-203,Telescopic Sight,naam en nummer
+swsh4.5,swsh45-73,Alcremie VMAX,naam en nummer
+swsh5,swsh5-164,Flapple VMAX,naam en nummer
+swsh5,swsh5-165,Victini VMAX,naam en nummer
+swsh5,swsh5-166,Tapu Koko VMAX,naam en nummer
+swsh5,swsh5-167,Single Strike Urshifu VMAX,naam en nummer
+swsh5,swsh5-168,Single Strike Urshifu VMAX,naam en nummer
+swsh5,swsh5-169,Rapid Strike Urshifu VMAX,naam en nummer
+swsh5,swsh5-170,Rapid Strike Urshifu VMAX,naam en nummer
+swsh5,swsh5-171,Corviknight VMAX,naam en nummer
+swsh5,swsh5-172,Bruno,naam en nummer
+swsh5,swsh5-173,Cheryl,naam en nummer
+swsh5,swsh5-174,Korrina's Focus,naam en nummer
+swsh5,swsh5-175,Phoebe,naam en nummer
+swsh5,swsh5-176,Rapid Strike Style Mustard,naam en nummer
+swsh5,swsh5-177,Single Strike Style Mustard,naam en nummer
+swsh5,swsh5-178,Octillery,naam en nummer
+swsh5,swsh5-179,Houndoom,naam en nummer
+swsh5,swsh5-180,Exp. Share,naam en nummer
+swsh5,swsh5-181,Level Ball,naam en nummer
+swsh5,swsh5-182,Rapid Strike Energy,naam en nummer
+swsh5,swsh5-183,Single Strike Energy,naam en nummer
+swsh6,swsh6-199,Celebi VMAX,naam en nummer
+swsh6,swsh6-200,Blaziken VMAX,naam en nummer
+swsh6,swsh6-201,Blaziken VMAX,naam en nummer
+swsh6,swsh6-202,Ice Rider Calyrex VMAX,naam en nummer
+swsh6,swsh6-203,Ice Rider Calyrex VMAX,naam en nummer
+swsh6,swsh6-204,Shadow Rider Calyrex VMAX,naam en nummer
+swsh6,swsh6-205,Shadow Rider Calyrex VMAX,naam en nummer
+swsh6,swsh6-206,Sandaconda VMAX,naam en nummer
+swsh6,swsh6-207,Galarian Slowking VMAX,naam en nummer
+swsh6,swsh6-208,Metagross VMAX,naam en nummer
+swsh6,swsh6-209,Tornadus VMAX,naam en nummer
+swsh6,swsh6-210,Agatha,naam en nummer
+swsh6,swsh6-211,Avery,naam en nummer
+swsh6,swsh6-212,Brawly,naam en nummer
+swsh6,swsh6-213,Caitlin,naam en nummer
+swsh6,swsh6-214,Doctor,naam en nummer
+swsh6,swsh6-215,Flannery,naam en nummer
+swsh6,swsh6-216,Karen's Conviction,naam en nummer
+swsh6,swsh6-217,Klara,naam en nummer
+swsh6,swsh6-218,Melony,naam en nummer
+swsh6,swsh6-219,Peonia,naam en nummer
+swsh6,swsh6-220,Peony,naam en nummer
+swsh6,swsh6-221,Siebold,naam en nummer
+swsh6,swsh6-222,Electrode,naam en nummer
+swsh6,swsh6-223,Bronzong,naam en nummer
+swsh6,swsh6-224,Snorlax,naam en nummer
+swsh6,swsh6-225,Echoing Horn,naam en nummer
+swsh6,swsh6-226,Fan of Waves,naam en nummer
+swsh6,swsh6-227,Fog Crystal,naam en nummer
+swsh6,swsh6-228,Rugged Helmet,naam en nummer
+swsh6,swsh6-229,Urn of Vitality,naam en nummer
+swsh6,swsh6-230,Welcoming Lantern,naam en nummer
+swsh6,swsh6-231,Water Energy,naam en nummer
+swsh6,swsh6-232,Psychic Energy,naam en nummer
+swsh6,swsh6-233,Fighting Energy,naam en nummer
+swsh7,swsh7-204,Leafeon VMAX,naam en nummer
+swsh7,swsh7-205,Leafeon VMAX,naam en nummer
+swsh7,swsh7-206,Trevenant VMAX,naam en nummer
+swsh7,swsh7-207,Gyarados VMAX,naam en nummer
+swsh7,swsh7-208,Glaceon VMAX,naam en nummer
+swsh7,swsh7-209,Glaceon VMAX,naam en nummer
+swsh7,swsh7-210,Dracozolt VMAX,naam en nummer
+swsh7,swsh7-211,Sylveon VMAX,naam en nummer
+swsh7,swsh7-212,Sylveon VMAX,naam en nummer
+swsh7,swsh7-213,Lycanroc VMAX,naam en nummer
+swsh7,swsh7-214,Umbreon VMAX,naam en nummer
+swsh7,swsh7-215,Umbreon VMAX,naam en nummer
+swsh7,swsh7-216,Garbodor VMAX,naam en nummer
+swsh7,swsh7-217,Rayquaza VMAX,naam en nummer
+swsh7,swsh7-218,Rayquaza VMAX,naam en nummer
+swsh7,swsh7-219,Duraludon VMAX,naam en nummer
+swsh7,swsh7-220,Duraludon VMAX,naam en nummer
+swsh7,swsh7-221,Aroma Lady,naam en nummer
+swsh7,swsh7-222,Copycat,naam en nummer
+swsh7,swsh7-223,Gordie,naam en nummer
+swsh7,swsh7-224,Raihan,naam en nummer
+swsh7,swsh7-225,Zinnia's Resolve,naam en nummer
+swsh7,swsh7-226,Froslass,naam en nummer
+swsh7,swsh7-227,Inteleon,naam en nummer
+swsh7,swsh7-228,Cresselia,naam en nummer
+swsh7,swsh7-229,Boost Shake,naam en nummer
+swsh7,swsh7-230,Crystal Cave,naam en nummer
+swsh7,swsh7-231,Full Face Guard,naam en nummer
+swsh7,swsh7-232,Stormy Mountains,naam en nummer
+swsh7,swsh7-233,Toy Catcher,naam en nummer
+swsh7,swsh7-234,Turffield Stadium,naam en nummer
+swsh7,swsh7-235,Lightning Energy,naam en nummer
+swsh7,swsh7-236,Darkness Energy,naam en nummer
+swsh7,swsh7-237,Metal Energy,naam en nummer
+cel25cc,cel25c-73_A,Imposter Professor Oak,ander nummer
+cel25cc,cel25c-66_A,Shining Magikarp,ander nummer
+cel25cc,cel25c-86_A,Rocket's Admin.,ander nummer
+cel25cc,cel25c-88_A,Mew ex,ander nummer
+cel25cc,cel25c-93_A,Gardevoir ex δ,ander nummer
+cel25cc,cel25c-109_A,Luxray GL LV.X,ander nummer
+cel25cc,cel25c-145_A,Garchomp C LV.X,ander nummer
+cel25cc,cel25c-107_A,Donphan,ander nummer
+cel25cc,cel25c-113_A,Reshiram,ander nummer
+cel25cc,cel25c-114_A,Zekrom,ander nummer
+cel25cc,cel25c-54_A,Mewtwo-EX,ander nummer
+cel25cc,cel25c-97_A,Xerneas-EX,ander nummer
+cel25cc,cel25c-76_A,M Rayquaza-EX,ander nummer
+cel25cc,cel25c-60_A,Tapu Lele-GX,ander nummer
+swsh8,swsh8-265,Chandelure VMAX,naam en nummer
+swsh8,swsh8-266,Inteleon VMAX,naam en nummer
+swsh8,swsh8-267,Boltund VMAX,naam en nummer
+swsh8,swsh8-268,Mew VMAX,naam en nummer
+swsh8,swsh8-269,Mew VMAX,naam en nummer
+swsh8,swsh8-270,Espeon VMAX,naam en nummer
+swsh8,swsh8-271,Gengar VMAX,naam en nummer
+swsh8,swsh8-272,Greedent VMAX,naam en nummer
+swsh8,swsh8-273,Chili & Cilan & Cress,naam en nummer
+swsh8,swsh8-274,Dancer,naam en nummer
+swsh8,swsh8-275,Elesa's Sparkle,naam en nummer
+swsh8,swsh8-276,Schoolboy,naam en nummer
+swsh8,swsh8-277,Schoolgirl,naam en nummer
+swsh8,swsh8-278,Shauna,naam en nummer
+swsh8,swsh8-279,Sidney,naam en nummer
+swsh8,swsh8-280,Flaaffy,naam en nummer
+swsh8,swsh8-281,Power Tablet,naam en nummer
+swsh8,swsh8-282,Training Court,naam en nummer
+swsh8,swsh8-283,Grass Energy,naam en nummer
+swsh8,swsh8-284,Fire Energy,naam en nummer
+swsh9,swsh9-173,Shaymin VSTAR,naam en nummer
+swsh9,swsh9-174,Charizard VSTAR,naam en nummer
+swsh9,swsh9-175,Whimsicott VSTAR,naam en nummer
+swsh9,swsh9-176,Arceus VSTAR,naam en nummer
+swsh9,swsh9-177,Cheren's Care,naam en nummer
+swsh9,swsh9-178,Cynthia's Ambition,naam en nummer
+swsh9,swsh9-179,Kindler,naam en nummer
+swsh9,swsh9-180,Roseanne's Backup,naam en nummer
+swsh9,swsh9-181,Galarian Articuno V,naam en nummer
+swsh9,swsh9-182,Galarian Zapdos V,naam en nummer
+swsh9,swsh9-183,Galarian Moltres V,naam en nummer
+swsh9,swsh9-184,Arceus VSTAR,naam en nummer
+swsh9,swsh9-185,Magma Basin,naam en nummer
+swsh9,swsh9-186,Ultra Ball,naam en nummer
+swsh10,swsh10-190,Hisuian Lilligant VSTAR,naam en nummer
+swsh10,swsh10-191,Heatran VMAX,naam en nummer
+swsh10,swsh10-192,Origin Forme Palkia VSTAR,naam en nummer
+swsh10,swsh10-193,Hisuian Typhlosion VSTAR,naam en nummer
+swsh10,swsh10-194,Machamp VMAX,naam en nummer
+swsh10,swsh10-195,Hisuian Decidueye VSTAR,naam en nummer
+swsh10,swsh10-196,Kleavor VSTAR,naam en nummer
+swsh10,swsh10-197,Hisuian Samurott VSTAR,naam en nummer
+swsh10,swsh10-198,Origin Forme Dialga VSTAR,naam en nummer
+swsh10,swsh10-199,Adaman,naam en nummer
+swsh10,swsh10-200,Choy,naam en nummer
+swsh10,swsh10-201,Cyllene,naam en nummer
+swsh10,swsh10-202,Gardenia's Vigor,naam en nummer
+swsh10,swsh10-203,Grant,naam en nummer
+swsh10,swsh10-204,Irida,naam en nummer
+swsh10,swsh10-205,Kamado,naam en nummer
+swsh10,swsh10-206,Roxanne,naam en nummer
+swsh10,swsh10-207,Zisu,naam en nummer
+swsh10,swsh10-208,Origin Forme Palkia VSTAR,naam en nummer
+swsh10,swsh10-209,Hisuian Samurott VSTAR,naam en nummer
+swsh10,swsh10-210,Origin Forme Dialga VSTAR,naam en nummer
+swsh10,swsh10-211,Choice Belt,naam en nummer
+swsh10,swsh10-212,Jubilife Village,naam en nummer
+swsh10,swsh10-213,Path to the Peak,naam en nummer
+swsh10,swsh10-214,Temple of Sinnoh,naam en nummer
+swsh10,swsh10-215,Trekking Shoes,naam en nummer
+swsh10,swsh10-216,Double Turbo Energy,naam en nummer
+swsh10.5,pgo-79,Mewtwo VSTAR,naam en nummer
+swsh10.5,pgo-80,Melmetal VMAX,naam en nummer
+swsh10.5,pgo-81,Dragonite VSTAR,naam en nummer
+swsh10.5,pgo-82,Blanche,naam en nummer
+swsh10.5,pgo-83,Candela,naam en nummer
+swsh10.5,pgo-84,Professor's Research,naam en nummer
+swsh10.5,pgo-85,Spark,naam en nummer
+swsh10.5,pgo-86,Mewtwo VSTAR,naam en nummer
+swsh10.5,pgo-87,Egg Incubator,naam en nummer
+swsh10.5,pgo-88,Lure Module,naam en nummer
+swsh11,swsh11-197,Kyurem VMAX,naam en nummer
+swsh11,swsh11-198,Magnezone VSTAR,naam en nummer
+swsh11,swsh11-199,Aerodactyl VSTAR,naam en nummer
+swsh11,swsh11-200,Drapion VSTAR,naam en nummer
+swsh11,swsh11-201,Giratina VSTAR,naam en nummer
+swsh11,swsh11-202,Hisuian Goodra VSTAR,naam en nummer
+swsh11,swsh11-203,Hisuian Zoroark VSTAR,naam en nummer
+swsh11,swsh11-204,Arezu,naam en nummer
+swsh11,swsh11-205,Colress's Experiment,naam en nummer
+swsh11,swsh11-206,Fantina,naam en nummer
+swsh11,swsh11-207,Iscan,naam en nummer
+swsh11,swsh11-208,Lady,naam en nummer
+swsh11,swsh11-209,Miss Fortune Sisters,naam en nummer
+swsh11,swsh11-210,Thorton,naam en nummer
+swsh11,swsh11-211,Volo,naam en nummer
+swsh11,swsh11-212,Giratina VSTAR,naam en nummer
+swsh11,swsh11-213,Hisuian Zoroark VSTAR,naam en nummer
+swsh11,swsh11-214,Box of Disaster,naam en nummer
+swsh11,swsh11-215,Collapsed Stadium,naam en nummer
+swsh11,swsh11-216,Dark Patch,naam en nummer
+swsh11,swsh11-217,Lost Vacuum,naam en nummer
+swsh12,swsh12-196,Serperior VSTAR,naam en nummer
+swsh12,swsh12-197,Alolan Vulpix VSTAR,naam en nummer
+swsh12,swsh12-198,Regieleki VMAX,naam en nummer
+swsh12,swsh12-199,Unown VSTAR,naam en nummer
+swsh12,swsh12-200,Mawile VSTAR,naam en nummer
+swsh12,swsh12-201,Regidrago VSTAR,naam en nummer
+swsh12,swsh12-202,Lugia VSTAR,naam en nummer
+swsh12,swsh12-203,Brandon,naam en nummer
+swsh12,swsh12-204,Candice,naam en nummer
+swsh12,swsh12-205,Furisode Girl,naam en nummer
+swsh12,swsh12-206,Lance,naam en nummer
+swsh12,swsh12-207,Serena,naam en nummer
+swsh12,swsh12-208,Wallace,naam en nummer
+swsh12,swsh12-209,Worker,naam en nummer
+swsh12,swsh12-210,Serperior VSTAR,naam en nummer
+swsh12,swsh12-211,Lugia VSTAR,naam en nummer
+swsh12,swsh12-212,Energy Switch,naam en nummer
+swsh12,swsh12-213,Gapejaw Bog,naam en nummer
+swsh12,swsh12-214,Leafy Camo Poncho,naam en nummer
+swsh12,swsh12-215,V Guard Energy,naam en nummer
+swsh12.5,swsh12pt5-160,Pikachu,naam en nummer
+sv01,sv1-199,Tarountula,naam en nummer
+sv01,sv1-200,Dolliv,naam en nummer
+sv01,sv1-201,Toedscool,naam en nummer
+sv01,sv1-202,Scovillain,naam en nummer
+sv01,sv1-203,Armarouge,naam en nummer
+sv01,sv1-204,Slowpoke,naam en nummer
+sv01,sv1-205,Clauncher,naam en nummer
+sv01,sv1-206,Wiglett,naam en nummer
+sv01,sv1-207,Dondozo,naam en nummer
+sv01,sv1-208,Pachirisu,naam en nummer
+sv01,sv1-209,Pawmot,naam en nummer
+sv01,sv1-210,Drowzee,naam en nummer
+sv01,sv1-211,Ralts,naam en nummer
+sv01,sv1-212,Kirlia,naam en nummer
+sv01,sv1-213,Fidough,naam en nummer
+sv01,sv1-214,Greavard,naam en nummer
+sv01,sv1-215,Riolu,naam en nummer
+sv01,sv1-216,Sandile,naam en nummer
+sv01,sv1-217,Klawf,naam en nummer
+sv01,sv1-218,Mabosstiff,naam en nummer
+sv01,sv1-219,Bombirdier,naam en nummer
+sv01,sv1-220,Kingambit,naam en nummer
+sv01,sv1-221,Starly,naam en nummer
+sv01,sv1-222,Skwovet,naam en nummer
+sv01,sv1-223,Spidops ex,naam en nummer
+sv01,sv1-224,Arcanine ex,naam en nummer
+sv01,sv1-225,Gyarados ex,naam en nummer
+sv01,sv1-226,Magnezone ex,naam en nummer
+sv01,sv1-227,Miraidon ex,naam en nummer
+sv01,sv1-228,Gardevoir ex,naam en nummer
+sv01,sv1-229,Banette ex,naam en nummer
+sv01,sv1-230,Great Tusk ex,naam en nummer
+sv01,sv1-231,Koraidon ex,naam en nummer
+sv01,sv1-232,Toxicroak ex,naam en nummer
+sv01,sv1-233,Iron Treads ex,naam en nummer
+sv01,sv1-234,Oinkologne ex,naam en nummer
+sv01,sv1-235,Arven,naam en nummer
+sv01,sv1-236,Jacq,naam en nummer
+sv01,sv1-237,Katy,naam en nummer
+sv01,sv1-238,Miriam,naam en nummer
+sv01,sv1-239,Penny,naam en nummer
+sv01,sv1-240,Professor's Research (Professor Sada),andere naam
+sv01,sv1-241,Professor's Research (Professor Turo),andere naam
+sv01,sv1-242,Team Star Grunt,naam en nummer
+sv01,sv1-243,Spidops ex,naam en nummer
+sv01,sv1-244,Miraidon ex,naam en nummer
+sv01,sv1-245,Gardevoir ex,naam en nummer
+sv01,sv1-246,Great Tusk ex,naam en nummer
+sv01,sv1-247,Koraidon ex,naam en nummer
+sv01,sv1-248,Iron Treads ex,naam en nummer
+sv01,sv1-249,Arven,naam en nummer
+sv01,sv1-250,Jacq,naam en nummer
+sv01,sv1-251,Miriam,naam en nummer
+sv01,sv1-252,Penny,naam en nummer
+sv01,sv1-253,Miraidon ex,naam en nummer
+sv01,sv1-254,Koraidon ex,naam en nummer
+sv01,sv1-255,Nest Ball,naam en nummer
+sv01,sv1-256,Rare Candy,naam en nummer
+sv01,sv1-257,Basic Lightning Energy,naam en nummer
+sv01,sv1-258,Basic Fighting Energy,naam en nummer
+sv02,sv2-194,Heracross,naam en nummer
+sv02,sv2-195,Tropius,naam en nummer
+sv02,sv2-196,Sprigatito,naam en nummer
+sv02,sv2-197,Floragato,naam en nummer
+sv02,sv2-198,Bramblin,naam en nummer
+sv02,sv2-199,Fletchinder,naam en nummer
+sv02,sv2-200,Pyroar,naam en nummer
+sv02,sv2-201,Fuecoco,naam en nummer
+sv02,sv2-202,Crocalor,naam en nummer
+sv02,sv2-203,Magikarp,naam en nummer
+sv02,sv2-204,Marill,naam en nummer
+sv02,sv2-205,Eiscue,naam en nummer
+sv02,sv2-206,Quaxly,naam en nummer
+sv02,sv2-207,Quaxwell,naam en nummer
+sv02,sv2-208,Frigibax,naam en nummer
+sv02,sv2-209,Arctibax,naam en nummer
+sv02,sv2-210,Baxcalibur,naam en nummer
+sv02,sv2-211,Raichu,naam en nummer
+sv02,sv2-212,Mismagius,naam en nummer
+sv02,sv2-213,Gothorita,naam en nummer
+sv02,sv2-214,Sandygast,naam en nummer
+sv02,sv2-215,Rabsca,naam en nummer
+sv02,sv2-216,Tinkatink,naam en nummer
+sv02,sv2-217,Tinkatuff,naam en nummer
+sv02,sv2-218,Paldean Tauros,naam en nummer
+sv02,sv2-219,Sudowoodo,naam en nummer
+sv02,sv2-220,Nacli,naam en nummer
+sv02,sv2-221,Paldean Wooper,naam en nummer
+sv02,sv2-222,Tyranitar,naam en nummer
+sv02,sv2-223,Grafaiai,naam en nummer
+sv02,sv2-224,Orthworm,naam en nummer
+sv02,sv2-225,Rookidee,naam en nummer
+sv02,sv2-226,Maushold,naam en nummer
+sv02,sv2-227,Flamigo,naam en nummer
+sv02,sv2-228,Farigiraf,naam en nummer
+sv02,sv2-229,Dudunsparce,naam en nummer
+sv02,sv2-230,Forretress ex,naam en nummer
+sv02,sv2-231,Meowscarada ex,naam en nummer
+sv02,sv2-232,Wo-Chien ex,naam en nummer
+sv02,sv2-233,Skeledirge ex,naam en nummer
+sv02,sv2-234,Chi-Yu ex,naam en nummer
+sv02,sv2-235,Quaquaval ex,naam en nummer
+sv02,sv2-236,Chien-Pao ex,naam en nummer
+sv02,sv2-237,Bellibolt ex,naam en nummer
+sv02,sv2-238,Slowking ex,naam en nummer
+sv02,sv2-239,Dedenne ex,naam en nummer
+sv02,sv2-240,Tinkaton ex,naam en nummer
+sv02,sv2-241,Lycanroc ex,naam en nummer
+sv02,sv2-242,Annihilape ex,naam en nummer
+sv02,sv2-243,Ting-Lu ex,naam en nummer
+sv02,sv2-244,Paldean Clodsire ex,naam en nummer
+sv02,sv2-245,Copperajah ex,naam en nummer
+sv02,sv2-246,Noivern ex,naam en nummer
+sv02,sv2-247,Squawkabilly ex,naam en nummer
+sv02,sv2-248,Boss's Orders (Ghetsis),andere naam
+sv02,sv2-249,Clavell,naam en nummer
+sv02,sv2-250,Dendra,naam en nummer
+sv02,sv2-251,Falkner,naam en nummer
+sv02,sv2-252,Giacomo,naam en nummer
+sv02,sv2-253,Grusha,naam en nummer
+sv02,sv2-254,Iono,naam en nummer
+sv02,sv2-255,Saguaro,naam en nummer
+sv02,sv2-256,Meowscarada ex,naam en nummer
+sv02,sv2-257,Wo-Chien ex,naam en nummer
+sv02,sv2-258,Skeledirge ex,naam en nummer
+sv02,sv2-259,Chi-Yu ex,naam en nummer
+sv02,sv2-260,Quaquaval ex,naam en nummer
+sv02,sv2-261,Chien-Pao ex,naam en nummer
+sv02,sv2-262,Tinkaton ex,naam en nummer
+sv02,sv2-263,Ting-Lu ex,naam en nummer
+sv02,sv2-264,Squawkabilly ex,naam en nummer
+sv02,sv2-265,Boss's Orders (Ghetsis),andere naam
+sv02,sv2-266,Dendra,naam en nummer
+sv02,sv2-267,Giacomo,naam en nummer
+sv02,sv2-268,Grusha,naam en nummer
+sv02,sv2-269,Iono,naam en nummer
+sv02,sv2-270,Saguaro,naam en nummer
+sv02,sv2-271,Meowscarada ex,naam en nummer
+sv02,sv2-272,Skeledirge ex,naam en nummer
+sv02,sv2-273,Quaquaval ex,naam en nummer
+sv02,sv2-274,Chien-Pao ex,naam en nummer
+sv02,sv2-275,Ting-Lu ex,naam en nummer
+sv02,sv2-276,Super Rod,naam en nummer
+sv02,sv2-277,Superior Energy Retrieval,naam en nummer
+sv02,sv2-278,Basic Grass Energy,naam en nummer
+sv02,sv2-279,Basic Water Energy,naam en nummer
+sv03,sv3-198,Gloom,naam en nummer
+sv03,sv3-199,Ninetales,naam en nummer
+sv03,sv3-200,Palafin,naam en nummer
+sv03,sv3-201,Bellibolt,naam en nummer
+sv03,sv3-202,Cleffa,naam en nummer
+sv03,sv3-203,Larvitar,naam en nummer
+sv03,sv3-204,Houndour,naam en nummer
+sv03,sv3-205,Scizor,naam en nummer
+sv03,sv3-206,Varoom,naam en nummer
+sv03,sv3-207,Pidgey,naam en nummer
+sv03,sv3-208,Pidgeotto,naam en nummer
+sv03,sv3-209,Lechonk,naam en nummer
+sv03,sv3-210,Eiscue ex,naam en nummer
+sv03,sv3-211,Tyranitar ex,naam en nummer
+sv03,sv3-212,Vespiquen ex,naam en nummer
+sv03,sv3-213,Glimmora ex,naam en nummer
+sv03,sv3-214,Absol ex,naam en nummer
+sv03,sv3-215,Charizard ex,naam en nummer
+sv03,sv3-216,Revavroom ex,naam en nummer
+sv03,sv3-217,Pidgeot ex,naam en nummer
+sv03,sv3-218,Geeta,naam en nummer
+sv03,sv3-219,Ortega,naam en nummer
+sv03,sv3-220,Poppy,naam en nummer
+sv03,sv3-221,Ryme,naam en nummer
+sv03,sv3-222,Eiscue ex,naam en nummer
+sv03,sv3-223,Charizard ex,naam en nummer
+sv03,sv3-224,Revavroom ex,naam en nummer
+sv03,sv3-225,Pidgeot ex,naam en nummer
+sv03,sv3-226,Geeta,naam en nummer
+sv03,sv3-227,Poppy,naam en nummer
+sv03,sv3-228,Charizard ex,naam en nummer
+sv03,sv3-229,Artazon,naam en nummer
+sv03,sv3-230,Basic Fire Energy,naam en nummer
+sv03.5,sv3pt5-166,Bulbasaur,naam en nummer
+sv03.5,sv3pt5-167,Ivysaur,naam en nummer
+sv03.5,sv3pt5-168,Charmander,naam en nummer
+sv03.5,sv3pt5-169,Charmeleon,naam en nummer
+sv03.5,sv3pt5-170,Squirtle,naam en nummer
+sv03.5,sv3pt5-171,Wartortle,naam en nummer
+sv03.5,sv3pt5-172,Caterpie,naam en nummer
+sv03.5,sv3pt5-173,Pikachu,naam en nummer
+sv03.5,sv3pt5-174,Nidoking,naam en nummer
+sv03.5,sv3pt5-175,Psyduck,naam en nummer
+sv03.5,sv3pt5-176,Poliwhirl,naam en nummer
+sv03.5,sv3pt5-177,Machoke,naam en nummer
+sv03.5,sv3pt5-178,Tangela,naam en nummer
+sv03.5,sv3pt5-179,Mr. Mime,naam en nummer
+sv03.5,sv3pt5-180,Omanyte,naam en nummer
+sv03.5,sv3pt5-181,Dragonair,naam en nummer
+sv03.5,sv3pt5-182,Venusaur ex,naam en nummer
+sv03.5,sv3pt5-183,Charizard ex,naam en nummer
+sv03.5,sv3pt5-184,Blastoise ex,naam en nummer
+sv03.5,sv3pt5-185,Arbok ex,naam en nummer
+sv03.5,sv3pt5-186,Ninetales ex,naam en nummer
+sv03.5,sv3pt5-187,Wigglytuff ex,naam en nummer
+sv03.5,sv3pt5-188,Alakazam ex,naam en nummer
+sv03.5,sv3pt5-189,Golem ex,naam en nummer
+sv03.5,sv3pt5-190,Kangaskhan ex,naam en nummer
+sv03.5,sv3pt5-191,Jynx ex,naam en nummer
+sv03.5,sv3pt5-192,Zapdos ex,naam en nummer
+sv03.5,sv3pt5-193,Mew ex,naam en nummer
+sv03.5,sv3pt5-194,Bill's Transfer,naam en nummer
+sv03.5,sv3pt5-195,Daisy's Help,naam en nummer
+sv03.5,sv3pt5-196,Erika's Invitation,naam en nummer
+sv03.5,sv3pt5-197,Giovanni's Charisma,naam en nummer
+sv03.5,sv3pt5-198,Venusaur ex,naam en nummer
+sv03.5,sv3pt5-199,Charizard ex,naam en nummer
+sv03.5,sv3pt5-200,Blastoise ex,naam en nummer
+sv03.5,sv3pt5-201,Alakazam ex,naam en nummer
+sv03.5,sv3pt5-202,Zapdos ex,naam en nummer
+sv03.5,sv3pt5-203,Erika's Invitation,naam en nummer
+sv03.5,sv3pt5-204,Giovanni's Charisma,naam en nummer
+sv03.5,sv3pt5-205,Mew ex,naam en nummer
+sv03.5,sv3pt5-206,Switch,naam en nummer
+sv03.5,sv3pt5-207,Basic Psychic Energy,naam en nummer
+sv04,sv4-183,Crustle,naam en nummer
+sv04,sv4-184,Dottler,naam en nummer
+sv04,sv4-185,Toedscruel,naam en nummer
+sv04,sv4-186,Magby,naam en nummer
+sv04,sv4-187,Iron Moth,naam en nummer
+sv04,sv4-188,Snorunt,naam en nummer
+sv04,sv4-189,Mantyke,naam en nummer
+sv04,sv4-190,Vanillish,naam en nummer
+sv04,sv4-191,Wimpod,naam en nummer
+sv04,sv4-192,Veluza,naam en nummer
+sv04,sv4-193,Plusle,naam en nummer
+sv04,sv4-194,Minun,naam en nummer
+sv04,sv4-195,Blitzle,naam en nummer
+sv04,sv4-196,Joltik,naam en nummer
+sv04,sv4-197,Espathra,naam en nummer
+sv04,sv4-198,Gimmighoul,naam en nummer
+sv04,sv4-199,Groudon,naam en nummer
+sv04,sv4-200,Mienshao,naam en nummer
+sv04,sv4-201,Minior,naam en nummer
+sv04,sv4-202,Garganacl,naam en nummer
+sv04,sv4-203,Slither Wing,naam en nummer
+sv04,sv4-204,Garbodor,naam en nummer
+sv04,sv4-205,Yveltal,naam en nummer
+sv04,sv4-206,Morpeko,naam en nummer
+sv04,sv4-207,Brute Bonnet,naam en nummer
+sv04,sv4-208,Steelix,naam en nummer
+sv04,sv4-209,Ferrothorn,naam en nummer
+sv04,sv4-210,Aegislash,naam en nummer
+sv04,sv4-211,Aipom,naam en nummer
+sv04,sv4-212,Loudred,naam en nummer
+sv04,sv4-213,Swablu,naam en nummer
+sv04,sv4-214,Porygon-Z,naam en nummer
+sv04,sv4-215,Cyclizar,naam en nummer
+sv04,sv4-216,Iron Jugulis,naam en nummer
+sv04,sv4-217,Froslass ex,naam en nummer
+sv04,sv4-218,Armarouge ex,naam en nummer
+sv04,sv4-219,Garchomp ex,naam en nummer
+sv04,sv4-220,Tsareena ex,naam en nummer
+sv04,sv4-221,Golisopod ex,naam en nummer
+sv04,sv4-222,Tapu Koko ex,naam en nummer
+sv04,sv4-223,Iron Hands ex,naam en nummer
+sv04,sv4-224,Cofagrigus ex,naam en nummer
+sv04,sv4-225,Iron Valiant ex,naam en nummer
+sv04,sv4-226,Hoopa ex,naam en nummer
+sv04,sv4-227,Toxtricity ex,naam en nummer
+sv04,sv4-228,Sandy Shocks ex,naam en nummer
+sv04,sv4-229,Roaring Moon ex,naam en nummer
+sv04,sv4-230,Aegislash ex,naam en nummer
+sv04,sv4-231,Gholdengo ex,naam en nummer
+sv04,sv4-232,Altaria ex,naam en nummer
+sv04,sv4-233,Maushold ex,naam en nummer
+sv04,sv4-234,Bombirdier ex,naam en nummer
+sv04,sv4-235,Larry,naam en nummer
+sv04,sv4-236,Mela,naam en nummer
+sv04,sv4-237,Norman,naam en nummer
+sv04,sv4-238,Parasol Lady,naam en nummer
+sv04,sv4-239,Professor Sada's Vitality,naam en nummer
+sv04,sv4-240,Professor Turo's Scenario,naam en nummer
+sv04,sv4-241,Rika,naam en nummer
+sv04,sv4-242,Roark,naam en nummer
+sv04,sv4-243,Shauntal,naam en nummer
+sv04,sv4-244,Tulip,naam en nummer
+sv04,sv4-245,Garchomp ex,naam en nummer
+sv04,sv4-246,Golisopod ex,naam en nummer
+sv04,sv4-247,Tapu Koko ex,naam en nummer
+sv04,sv4-248,Iron Hands ex,naam en nummer
+sv04,sv4-249,Iron Valiant ex,naam en nummer
+sv04,sv4-250,Sandy Shocks ex,naam en nummer
+sv04,sv4-251,Roaring Moon ex,naam en nummer
+sv04,sv4-252,Gholdengo ex,naam en nummer
+sv04,sv4-253,Altaria ex,naam en nummer
+sv04,sv4-254,Mela,naam en nummer
+sv04,sv4-255,Parasol Lady,naam en nummer
+sv04,sv4-256,Professor Sada's Vitality,naam en nummer
+sv04,sv4-257,Professor Turo's Scenario,naam en nummer
+sv04,sv4-258,Rika,naam en nummer
+sv04,sv4-259,Tulip,naam en nummer
+sv04,sv4-260,Garchomp ex,naam en nummer
+sv04,sv4-261,Iron Valiant ex,naam en nummer
+sv04,sv4-262,Roaring Moon ex,naam en nummer
+sv04,sv4-263,Beach Court,naam en nummer
+sv04,sv4-264,Counter Catcher,naam en nummer
+sv04,sv4-265,Luxurious Cape,naam en nummer
+sv04,sv4-266,Reversal Energy,naam en nummer
+sv04.5,sv4pt5-92,Oddish,naam en nummer
+sv04.5,sv4pt5-93,Gloom,naam en nummer
+sv04.5,sv4pt5-94,Vileplume,naam en nummer
+sv04.5,sv4pt5-95,Scyther,naam en nummer
+sv04.5,sv4pt5-96,Hoppip,naam en nummer
+sv04.5,sv4pt5-97,Skiploom,naam en nummer
+sv04.5,sv4pt5-98,Jumpluff,naam en nummer
+sv04.5,sv4pt5-99,Pineco,naam en nummer
+sv04.5,sv4pt5-100,Snover,naam en nummer
+sv04.5,sv4pt5-101,Abomasnow,naam en nummer
+sv04.5,sv4pt5-102,Smoliv,naam en nummer
+sv04.5,sv4pt5-103,Dolliv,naam en nummer
+sv04.5,sv4pt5-104,Arboliva,naam en nummer
+sv04.5,sv4pt5-105,Toedscool,naam en nummer
+sv04.5,sv4pt5-106,Capsakid,naam en nummer
+sv04.5,sv4pt5-107,Scovillain,naam en nummer
+sv04.5,sv4pt5-108,Rellor,naam en nummer
+sv04.5,sv4pt5-109,Charmander,naam en nummer
+sv04.5,sv4pt5-110,Charmeleon,naam en nummer
+sv04.5,sv4pt5-111,Paldean Tauros,naam en nummer
+sv04.5,sv4pt5-112,Entei,naam en nummer
+sv04.5,sv4pt5-113,Oricorio,naam en nummer
+sv04.5,sv4pt5-114,Charcadet,naam en nummer
+sv04.5,sv4pt5-115,Armarouge,naam en nummer
+sv04.5,sv4pt5-116,Slowpoke,naam en nummer
+sv04.5,sv4pt5-117,Slowbro,naam en nummer
+sv04.5,sv4pt5-118,Staryu,naam en nummer
+sv04.5,sv4pt5-119,Starmie,naam en nummer
+sv04.5,sv4pt5-120,Paldean Tauros,naam en nummer
+sv04.5,sv4pt5-121,Wiglett,naam en nummer
+sv04.5,sv4pt5-122,Wugtrio,naam en nummer
+sv04.5,sv4pt5-123,Finizen,naam en nummer
+sv04.5,sv4pt5-124,Palafin,naam en nummer
+sv04.5,sv4pt5-125,Veluza,naam en nummer
+sv04.5,sv4pt5-126,Dondozo,naam en nummer
+sv04.5,sv4pt5-127,Tatsugiri,naam en nummer
+sv04.5,sv4pt5-128,Frigibax,naam en nummer
+sv04.5,sv4pt5-129,Arctibax,naam en nummer
+sv04.5,sv4pt5-130,Baxcalibur,naam en nummer
+sv04.5,sv4pt5-131,Pikachu,naam en nummer
+sv04.5,sv4pt5-132,Raichu,naam en nummer
+sv04.5,sv4pt5-133,Voltorb,naam en nummer
+sv04.5,sv4pt5-134,Electrode,naam en nummer
+sv04.5,sv4pt5-135,Shinx,naam en nummer
+sv04.5,sv4pt5-136,Luxio,naam en nummer
+sv04.5,sv4pt5-137,Luxray,naam en nummer
+sv04.5,sv4pt5-138,Pachirisu,naam en nummer
+sv04.5,sv4pt5-139,Thundurus,naam en nummer
+sv04.5,sv4pt5-140,Toxel,naam en nummer
+sv04.5,sv4pt5-141,Toxtricity,naam en nummer
+sv04.5,sv4pt5-142,Pawmi,naam en nummer
+sv04.5,sv4pt5-143,Pawmo,naam en nummer
+sv04.5,sv4pt5-144,Pawmot,naam en nummer
+sv04.5,sv4pt5-145,Wattrel,naam en nummer
+sv04.5,sv4pt5-146,Kilowattrel,naam en nummer
+sv04.5,sv4pt5-147,Wigglytuff,naam en nummer
+sv04.5,sv4pt5-148,Abra,naam en nummer
+sv04.5,sv4pt5-149,Kadabra,naam en nummer
+sv04.5,sv4pt5-150,Cleffa,naam en nummer
+sv04.5,sv4pt5-151,Natu,naam en nummer
+sv04.5,sv4pt5-152,Xatu,naam en nummer
+sv04.5,sv4pt5-153,Ralts,naam en nummer
+sv04.5,sv4pt5-154,Kirlia,naam en nummer
+sv04.5,sv4pt5-155,Drifloon,naam en nummer
+sv04.5,sv4pt5-156,Drifblim,naam en nummer
+sv04.5,sv4pt5-157,Mime Jr.,naam en nummer
+sv04.5,sv4pt5-158,Spiritomb,naam en nummer
+sv04.5,sv4pt5-159,Klefki,naam en nummer
+sv04.5,sv4pt5-160,Mimikyu,naam en nummer
+sv04.5,sv4pt5-161,Dachsbun,naam en nummer
+sv04.5,sv4pt5-162,Ceruledge,naam en nummer
+sv04.5,sv4pt5-163,Rabsca,naam en nummer
+sv04.5,sv4pt5-164,Flittle,naam en nummer
+sv04.5,sv4pt5-165,Tinkatink,naam en nummer
+sv04.5,sv4pt5-166,Tinkatuff,naam en nummer
+sv04.5,sv4pt5-167,Tinkaton,naam en nummer
+sv04.5,sv4pt5-168,Houndstone,naam en nummer
+sv04.5,sv4pt5-169,Mankey,naam en nummer
+sv04.5,sv4pt5-170,Primeape,naam en nummer
+sv04.5,sv4pt5-171,Annihilape,naam en nummer
+sv04.5,sv4pt5-172,Paldean Tauros,naam en nummer
+sv04.5,sv4pt5-173,Riolu,naam en nummer
+sv04.5,sv4pt5-174,Lucario,naam en nummer
+sv04.5,sv4pt5-175,Hawlucha,naam en nummer
+sv04.5,sv4pt5-176,Nacli,naam en nummer
+sv04.5,sv4pt5-177,Naclstack,naam en nummer
+sv04.5,sv4pt5-178,Garganacl,naam en nummer
+sv04.5,sv4pt5-179,Glimmet,naam en nummer
+sv04.5,sv4pt5-180,Paldean Wooper,naam en nummer
+sv04.5,sv4pt5-181,Murkrow,naam en nummer
+sv04.5,sv4pt5-182,Sneasel,naam en nummer
+sv04.5,sv4pt5-183,Weavile,naam en nummer
+sv04.5,sv4pt5-184,Sableye,naam en nummer
+sv04.5,sv4pt5-185,Pawniard,naam en nummer
+sv04.5,sv4pt5-186,Bisharp,naam en nummer
+sv04.5,sv4pt5-187,Kingambit,naam en nummer
+sv04.5,sv4pt5-188,Mabosstiff,naam en nummer
+sv04.5,sv4pt5-189,Shroodle,naam en nummer
+sv04.5,sv4pt5-190,Grafaiai,naam en nummer
+sv04.5,sv4pt5-191,Scizor,naam en nummer
+sv04.5,sv4pt5-192,Varoom,naam en nummer
+sv04.5,sv4pt5-193,Revavroom,naam en nummer
+sv04.5,sv4pt5-194,Noibat,naam en nummer
+sv04.5,sv4pt5-195,Cyclizar,naam en nummer
+sv04.5,sv4pt5-196,Pidgey,naam en nummer
+sv04.5,sv4pt5-197,Pidgeotto,naam en nummer
+sv04.5,sv4pt5-198,Jigglypuff,naam en nummer
+sv04.5,sv4pt5-199,Doduo,naam en nummer
+sv04.5,sv4pt5-200,Dodrio,naam en nummer
+sv04.5,sv4pt5-201,Ditto,naam en nummer
+sv04.5,sv4pt5-202,Snorlax,naam en nummer
+sv04.5,sv4pt5-203,Wingull,naam en nummer
+sv04.5,sv4pt5-204,Pelipper,naam en nummer
+sv04.5,sv4pt5-205,Skwovet,naam en nummer
+sv04.5,sv4pt5-206,Greedent,naam en nummer
+sv04.5,sv4pt5-207,Lechonk,naam en nummer
+sv04.5,sv4pt5-208,Oinkologne,naam en nummer
+sv04.5,sv4pt5-209,Tandemaus,naam en nummer
+sv04.5,sv4pt5-210,Maushold,naam en nummer
+sv04.5,sv4pt5-211,Flamigo,naam en nummer
+sv04.5,sv4pt5-212,Forretress ex,naam en nummer
+sv04.5,sv4pt5-213,Toedscruel ex,naam en nummer
+sv04.5,sv4pt5-214,Espathra ex,naam en nummer
+sv04.5,sv4pt5-215,Alakazam ex,naam en nummer
+sv04.5,sv4pt5-216,Mew ex,naam en nummer
+sv04.5,sv4pt5-217,Gardevoir ex,naam en nummer
+sv04.5,sv4pt5-218,Glimmora ex,naam en nummer
+sv04.5,sv4pt5-219,Paldean Clodsire ex,naam en nummer
+sv04.5,sv4pt5-220,Noivern ex,naam en nummer
+sv04.5,sv4pt5-221,Pidgeot ex,naam en nummer
+sv04.5,sv4pt5-222,Wigglytuff ex,naam en nummer
+sv04.5,sv4pt5-223,Squawkabilly ex,naam en nummer
+sv04.5,sv4pt5-224,Wugtrio,naam en nummer
+sv04.5,sv4pt5-225,Palafin,naam en nummer
+sv04.5,sv4pt5-226,Pawmi,naam en nummer
+sv04.5,sv4pt5-227,Clive,naam en nummer
+sv04.5,sv4pt5-228,Judge,naam en nummer
+sv04.5,sv4pt5-229,Nemona,naam en nummer
+sv04.5,sv4pt5-230,Paldean Student,naam en nummer
+sv04.5,sv4pt5-231,Paldean Student,naam en nummer
+sv04.5,sv4pt5-232,Mew ex,naam en nummer
+sv04.5,sv4pt5-233,Gardevoir ex,naam en nummer
+sv04.5,sv4pt5-234,Charizard ex,naam en nummer
+sv04.5,sv4pt5-235,Arven,naam en nummer
+sv04.5,sv4pt5-236,Clive,naam en nummer
+sv04.5,sv4pt5-237,Iono,naam en nummer
+sv04.5,sv4pt5-238,Nemona,naam en nummer
+sv04.5,sv4pt5-239,Penny,naam en nummer
+sv04.5,sv4pt5-240,Wo-Chien ex,naam en nummer
+sv04.5,sv4pt5-241,Chi-Yu ex,naam en nummer
+sv04.5,sv4pt5-242,Chien-Pao ex,naam en nummer
+sv04.5,sv4pt5-243,Miraidon ex,naam en nummer
+sv04.5,sv4pt5-244,Ting-Lu ex,naam en nummer
+sv04.5,sv4pt5-245,Koraidon ex,naam en nummer
+sv05,sv5-163,Shiftry,naam en nummer
+sv05,sv5-164,Grotle,naam en nummer
+sv05,sv5-165,Deerling,naam en nummer
+sv05,sv5-166,Sawsbuck,naam en nummer
+sv05,sv5-167,Litten,naam en nummer
+sv05,sv5-168,Snom,naam en nummer
+sv05,sv5-169,Charjabug,naam en nummer
+sv05,sv5-170,Bronzor,naam en nummer
+sv05,sv5-171,Reuniclus,naam en nummer
+sv05,sv5-172,Cutiefly,naam en nummer
+sv05,sv5-173,Relicanth,naam en nummer
+sv05,sv5-174,Excadrill,naam en nummer
+sv05,sv5-175,Mudsdale,naam en nummer
+sv05,sv5-176,Arbok,naam en nummer
+sv05,sv5-177,Gastly,naam en nummer
+sv05,sv5-178,Metagross,naam en nummer
+sv05,sv5-179,Meltan,naam en nummer
+sv05,sv5-180,Lickitung,naam en nummer
+sv05,sv5-181,Chatot,naam en nummer
+sv05,sv5-182,Minccino,naam en nummer
+sv05,sv5-183,Cinccino,naam en nummer
+sv05,sv5-184,Drampa,naam en nummer
+sv05,sv5-185,Torterra ex,naam en nummer
+sv05,sv5-186,Iron Leaves ex,naam en nummer
+sv05,sv5-187,Incineroar ex,naam en nummer
+sv05,sv5-188,Gouging Fire ex,naam en nummer
+sv05,sv5-189,Walking Wake ex,naam en nummer
+sv05,sv5-190,Wugtrio ex,naam en nummer
+sv05,sv5-191,Iron Crown ex,naam en nummer
+sv05,sv5-192,Iron Boulder ex,naam en nummer
+sv05,sv5-193,Gengar ex,naam en nummer
+sv05,sv5-194,Farigiraf ex,naam en nummer
+sv05,sv5-195,Scizor ex,naam en nummer
+sv05,sv5-196,Raging Bolt ex,naam en nummer
+sv05,sv5-197,Bianca's Devotion,naam en nummer
+sv05,sv5-198,Ciphermaniac's Codebreaking,naam en nummer
+sv05,sv5-199,Eri,naam en nummer
+sv05,sv5-200,Explorer's Guidance,naam en nummer
+sv05,sv5-201,Morty's Conviction,naam en nummer
+sv05,sv5-202,Salvatore,naam en nummer
+sv05,sv5-203,Iron Leaves ex,naam en nummer
+sv05,sv5-204,Gouging Fire ex,naam en nummer
+sv05,sv5-205,Walking Wake ex,naam en nummer
+sv05,sv5-206,Iron Crown ex,naam en nummer
+sv05,sv5-207,Iron Boulder ex,naam en nummer
+sv05,sv5-208,Raging Bolt ex,naam en nummer
+sv05,sv5-209,Bianca's Devotion,naam en nummer
+sv05,sv5-210,Eri,naam en nummer
+sv05,sv5-211,Morty's Conviction,naam en nummer
+sv05,sv5-212,Salvatore,naam en nummer
+sv05,sv5-213,Iron Leaves ex,naam en nummer
+sv05,sv5-214,Gouging Fire ex,naam en nummer
+sv05,sv5-215,Walking Wake ex,naam en nummer
+sv05,sv5-216,Iron Crown ex,naam en nummer
+sv05,sv5-217,Iron Boulder ex,naam en nummer
+sv05,sv5-218,Raging Bolt ex,naam en nummer
+sv06,sv6-168,Pinsir,naam en nummer
+sv06,sv6-169,Sunflora,naam en nummer
+sv06,sv6-170,Dipplin,naam en nummer
+sv06,sv6-171,Poltchageist,naam en nummer
+sv06,sv6-172,Torkoal,naam en nummer
+sv06,sv6-173,Infernape,naam en nummer
+sv06,sv6-174,Froslass,naam en nummer
+sv06,sv6-175,Phione,naam en nummer
+sv06,sv6-176,Cramorant,naam en nummer
+sv06,sv6-177,Heliolisk,naam en nummer
+sv06,sv6-178,Wattrel,naam en nummer
+sv06,sv6-179,Chimecho,naam en nummer
+sv06,sv6-180,Enamorus,naam en nummer
+sv06,sv6-181,Hisuian Growlithe,naam en nummer
+sv06,sv6-182,Probopass,naam en nummer
+sv06,sv6-183,Timburr,naam en nummer
+sv06,sv6-184,Lairon,naam en nummer
+sv06,sv6-185,Applin,naam en nummer
+sv06,sv6-186,Tatsugiri,naam en nummer
+sv06,sv6-187,Chansey,naam en nummer
+sv06,sv6-188,Eevee,naam en nummer
+sv06,sv6-189,Sinistcha ex,naam en nummer
+sv06,sv6-190,Teal Mask Ogerpon ex,naam en nummer
+sv06,sv6-191,Magcargo ex,naam en nummer
+sv06,sv6-192,Hearthflame Mask Ogerpon ex,naam en nummer
+sv06,sv6-193,Palafin ex,naam en nummer
+sv06,sv6-194,Wellspring Mask Ogerpon ex,naam en nummer
+sv06,sv6-195,Luxray ex,naam en nummer
+sv06,sv6-196,Iron Thorns ex,naam en nummer
+sv06,sv6-197,Scream Tail ex,naam en nummer
+sv06,sv6-198,Greninja ex,naam en nummer
+sv06,sv6-199,Cornerstone Mask Ogerpon ex,naam en nummer
+sv06,sv6-200,Dragapult ex,naam en nummer
+sv06,sv6-201,Blissey ex,naam en nummer
+sv06,sv6-202,Bloodmoon Ursaluna ex,naam en nummer
+sv06,sv6-203,Caretaker,naam en nummer
+sv06,sv6-204,Carmine,naam en nummer
+sv06,sv6-205,Hassel,naam en nummer
+sv06,sv6-206,Kieran,naam en nummer
+sv06,sv6-207,Lana's Aid,naam en nummer
+sv06,sv6-208,Lucian,naam en nummer
+sv06,sv6-209,Perrin,naam en nummer
+sv06,sv6-210,Sinistcha ex,naam en nummer
+sv06,sv6-211,Teal Mask Ogerpon ex,naam en nummer
+sv06,sv6-212,Hearthflame Mask Ogerpon ex,naam en nummer
+sv06,sv6-213,Wellspring Mask Ogerpon ex,naam en nummer
+sv06,sv6-214,Greninja ex,naam en nummer
+sv06,sv6-215,Cornerstone Mask Ogerpon ex,naam en nummer
+sv06,sv6-216,Bloodmoon Ursaluna ex,naam en nummer
+sv06,sv6-217,Carmine,naam en nummer
+sv06,sv6-218,Kieran,naam en nummer
+sv06,sv6-219,Lana's Aid,naam en nummer
+sv06,sv6-220,Perrin,naam en nummer
+sv06,sv6-221,Teal Mask Ogerpon ex,naam en nummer
+sv06,sv6-222,Bloodmoon Ursaluna ex,naam en nummer
+sv06,sv6-223,Buddy-Buddy Poffin,naam en nummer
+sv06,sv6-224,Enhanced Hammer,naam en nummer
+sv06,sv6-225,Rescue Board,naam en nummer
+sv06,sv6-226,Luminous Energy,naam en nummer
+sv06.5,sv6pt5-65,Tapu Bulu,naam en nummer
+sv06.5,sv6pt5-66,Houndoom,naam en nummer
+sv06.5,sv6pt5-67,Horsea,naam en nummer
+sv06.5,sv6pt5-68,Duskull,naam en nummer
+sv06.5,sv6pt5-69,Dusclops,naam en nummer
+sv06.5,sv6pt5-70,Dusknoir,naam en nummer
+sv06.5,sv6pt5-71,Cresselia,naam en nummer
+sv06.5,sv6pt5-72,Munkidori,naam en nummer
+sv06.5,sv6pt5-73,Fezandipiti,naam en nummer
+sv06.5,sv6pt5-74,Okidogi,naam en nummer
+sv06.5,sv6pt5-75,Zorua,naam en nummer
+sv06.5,sv6pt5-76,Cufant,naam en nummer
+sv06.5,sv6pt5-77,Fraxure,naam en nummer
+sv06.5,sv6pt5-78,Persian,naam en nummer
+sv06.5,sv6pt5-79,Bewear,naam en nummer
+sv06.5,sv6pt5-80,Kingdra ex,naam en nummer
+sv06.5,sv6pt5-81,Revavroom ex,naam en nummer
+sv06.5,sv6pt5-82,Okidogi ex,naam en nummer
+sv06.5,sv6pt5-83,Munkidori ex,naam en nummer
+sv06.5,sv6pt5-84,Fezandipiti ex,naam en nummer
+sv06.5,sv6pt5-85,Pecharunt ex,naam en nummer
+sv06.5,sv6pt5-86,Cassiopeia,naam en nummer
+sv06.5,sv6pt5-87,Colress's Tenacity,naam en nummer
+sv06.5,sv6pt5-88,Janine's Secret Art,naam en nummer
+sv06.5,sv6pt5-89,Xerosic's Machinations,naam en nummer
+sv06.5,sv6pt5-90,Okidogi ex,naam en nummer
+sv06.5,sv6pt5-91,Munkidori ex,naam en nummer
+sv06.5,sv6pt5-92,Fezandipiti ex,naam en nummer
+sv06.5,sv6pt5-93,Pecharunt ex,naam en nummer
+sv06.5,sv6pt5-94,Cassiopeia,naam en nummer
+sv06.5,sv6pt5-95,Pecharunt ex,naam en nummer
+sv06.5,sv6pt5-96,Earthen Vessel,naam en nummer
+sv06.5,sv6pt5-97,Powerglass,naam en nummer
+sv06.5,sv6pt5-98,Basic Darkness Energy,naam en nummer
+sv06.5,sv6pt5-99,Basic Metal Energy,naam en nummer
+sv07,sv7-143,Bulbasaur,naam en nummer
+sv07,sv7-144,Ledian,naam en nummer
+sv07,sv7-145,Lileep,naam en nummer
+sv07,sv7-146,Turtonator,naam en nummer
+sv07,sv7-147,Raboot,naam en nummer
+sv07,sv7-148,Squirtle,naam en nummer
+sv07,sv7-149,Crabominable,naam en nummer
+sv07,sv7-150,Joltik,naam en nummer
+sv07,sv7-151,Zeraora,naam en nummer
+sv07,sv7-152,Milcery,naam en nummer
+sv07,sv7-153,Meditite,naam en nummer
+sv07,sv7-154,Gulpin,naam en nummer
+sv07,sv7-155,Archaludon,naam en nummer
+sv07,sv7-156,Hydrapple ex,naam en nummer
+sv07,sv7-157,Cinderace ex,naam en nummer
+sv07,sv7-158,Lapras ex,naam en nummer
+sv07,sv7-159,Galvantula ex,naam en nummer
+sv07,sv7-160,Dachsbun ex,naam en nummer
+sv07,sv7-161,Medicham ex,naam en nummer
+sv07,sv7-162,Orthworm ex,naam en nummer
+sv07,sv7-163,Briar,naam en nummer
+sv07,sv7-164,Crispin,naam en nummer
+sv07,sv7-165,Kofu,naam en nummer
+sv07,sv7-166,Lacey,naam en nummer
+sv07,sv7-167,Hydrapple ex,naam en nummer
+sv07,sv7-168,Galvantula ex,naam en nummer
+sv07,sv7-169,Dachsbun ex,naam en nummer
+sv07,sv7-170,Terapagos ex,naam en nummer
+sv07,sv7-171,Briar,naam en nummer
+sv07,sv7-172,Lacey,naam en nummer
+sv07,sv7-173,Terapagos ex,naam en nummer
+sv07,sv7-174,Area Zero Underdepths,naam en nummer
+sv07,sv7-175,Bravery Charm,naam en nummer
+sv08,sv8-192,Exeggcute,naam en nummer
+sv08,sv8-193,Vivillon,naam en nummer
+sv08,sv8-194,Shiinotic,naam en nummer
+sv08,sv8-195,Castform Sunny Form,naam en nummer
+sv08,sv8-196,Larvesta,naam en nummer
+sv08,sv8-197,Ceruledge,naam en nummer
+sv08,sv8-198,Feebas,naam en nummer
+sv08,sv8-199,Spheal,naam en nummer
+sv08,sv8-200,Bruxish,naam en nummer
+sv08,sv8-201,Cetitan,naam en nummer
+sv08,sv8-202,Stunfisk,naam en nummer
+sv08,sv8-203,Latios,naam en nummer
+sv08,sv8-204,Mesprit,naam en nummer
+sv08,sv8-205,Phanpy,naam en nummer
+sv08,sv8-206,Vibrava,naam en nummer
+sv08,sv8-207,Clobbopus,naam en nummer
+sv08,sv8-208,Alolan Dugtrio,naam en nummer
+sv08,sv8-209,Skarmory,naam en nummer
+sv08,sv8-210,Flapple,naam en nummer
+sv08,sv8-211,Appletun,naam en nummer
+sv08,sv8-212,Slakoth,naam en nummer
+sv08,sv8-213,Kecleon,naam en nummer
+sv08,sv8-214,Braviary,naam en nummer
+sv08,sv8-215,Durant ex,naam en nummer
+sv08,sv8-216,Scovillain ex,naam en nummer
+sv08,sv8-217,Milotic ex,naam en nummer
+sv08,sv8-218,Black Kyurem ex,naam en nummer
+sv08,sv8-219,Pikachu ex,naam en nummer
+sv08,sv8-220,Latias ex,naam en nummer
+sv08,sv8-221,Palossand ex,naam en nummer
+sv08,sv8-222,Flygon ex,naam en nummer
+sv08,sv8-223,Hydreigon ex,naam en nummer
+sv08,sv8-224,Archaludon ex,naam en nummer
+sv08,sv8-225,Alolan Exeggutor ex,naam en nummer
+sv08,sv8-226,Tatsugiri ex,naam en nummer
+sv08,sv8-227,Slaking ex,naam en nummer
+sv08,sv8-228,Cyclizar ex,naam en nummer
+sv08,sv8-229,Clemont's Quick Wit,naam en nummer
+sv08,sv8-230,Cyrano,naam en nummer
+sv08,sv8-231,Drasna,naam en nummer
+sv08,sv8-232,Drayton,naam en nummer
+sv08,sv8-233,Jasmine's Gaze,naam en nummer
+sv08,sv8-234,Lisia's Appeal,naam en nummer
+sv08,sv8-235,Surfer,naam en nummer
+sv08,sv8-236,Durant ex,naam en nummer
+sv08,sv8-237,Milotic ex,naam en nummer
+sv08,sv8-238,Pikachu ex,naam en nummer
+sv08,sv8-239,Latias ex,naam en nummer
+sv08,sv8-240,Hydreigon ex,naam en nummer
+sv08,sv8-241,Archaludon ex,naam en nummer
+sv08,sv8-242,Alolan Exeggutor ex,naam en nummer
+sv08,sv8-243,Clemont's Quick Wit,naam en nummer
+sv08,sv8-244,Drayton,naam en nummer
+sv08,sv8-245,Jasmine's Gaze,naam en nummer
+sv08,sv8-246,Lisia's Appeal,naam en nummer
+sv08,sv8-247,Pikachu ex,naam en nummer
+sv08,sv8-248,Alolan Exeggutor ex,naam en nummer
+sv08,sv8-249,Counter Gain,naam en nummer
+sv08,sv8-250,Gravity Mountain,naam en nummer
+sv08,sv8-251,Night Stretcher,naam en nummer
+sv08,sv8-252,Jet Energy,naam en nummer
+sv08.5,sv8pt5-132,Amarys,naam en nummer
+sv08.5,sv8pt5-133,Atticus,naam en nummer
+sv08.5,sv8pt5-134,Atticus,naam en nummer
+sv08.5,sv8pt5-135,Brassius,naam en nummer
+sv08.5,sv8pt5-136,Eri,naam en nummer
+sv08.5,sv8pt5-137,Friends in Paldea,naam en nummer
+sv08.5,sv8pt5-138,Giacomo,naam en nummer
+sv08.5,sv8pt5-139,Larry's Skill,naam en nummer
+sv08.5,sv8pt5-140,Mela,naam en nummer
+sv08.5,sv8pt5-141,Ortega,naam en nummer
+sv08.5,sv8pt5-142,Raifort,naam en nummer
+sv08.5,sv8pt5-143,Tyme,naam en nummer
+sv08.5,sv8pt5-144,Leafeon ex,naam en nummer
+sv08.5,sv8pt5-145,Teal Mask Ogerpon ex,naam en nummer
+sv08.5,sv8pt5-146,Flareon ex,naam en nummer
+sv08.5,sv8pt5-147,Ceruledge ex,naam en nummer
+sv08.5,sv8pt5-148,Hearthflame Mask Ogerpon ex,naam en nummer
+sv08.5,sv8pt5-149,Vaporeon ex,naam en nummer
+sv08.5,sv8pt5-150,Glaceon ex,naam en nummer
+sv08.5,sv8pt5-151,Palafin ex,naam en nummer
+sv08.5,sv8pt5-152,Wellspring Mask Ogerpon ex,naam en nummer
+sv08.5,sv8pt5-153,Jolteon ex,naam en nummer
+sv08.5,sv8pt5-154,Iron Hands ex,naam en nummer
+sv08.5,sv8pt5-155,Espeon ex,naam en nummer
+sv08.5,sv8pt5-156,Sylveon ex,naam en nummer
+sv08.5,sv8pt5-157,Iron Valiant ex,naam en nummer
+sv08.5,sv8pt5-158,Iron Crown ex,naam en nummer
+sv08.5,sv8pt5-159,Sandy Shocks ex,naam en nummer
+sv08.5,sv8pt5-160,Cornerstone Mask Ogerpon ex,naam en nummer
+sv08.5,sv8pt5-161,Umbreon ex,naam en nummer
+sv08.5,sv8pt5-162,Roaring Moon ex,naam en nummer
+sv08.5,sv8pt5-163,Pecharunt ex,naam en nummer
+sv08.5,sv8pt5-164,Gholdengo ex,naam en nummer
+sv08.5,sv8pt5-165,Dragapult ex,naam en nummer
+sv08.5,sv8pt5-166,Raging Bolt ex,naam en nummer
+sv08.5,sv8pt5-167,Eevee ex,naam en nummer
+sv08.5,sv8pt5-168,Bloodmoon Ursaluna ex,naam en nummer
+sv08.5,sv8pt5-169,Terapagos ex,naam en nummer
+sv08.5,sv8pt5-170,Amarys,naam en nummer
+sv08.5,sv8pt5-171,Crispin,naam en nummer
+sv08.5,sv8pt5-172,Drayton,naam en nummer
+sv08.5,sv8pt5-173,Janine's Secret Art,naam en nummer
+sv08.5,sv8pt5-174,Kieran,naam en nummer
+sv08.5,sv8pt5-175,Lacey,naam en nummer
+sv08.5,sv8pt5-176,Iron Leaves ex,naam en nummer
+sv08.5,sv8pt5-177,Teal Mask Ogerpon ex,naam en nummer
+sv08.5,sv8pt5-178,Walking Wake ex,naam en nummer
+sv08.5,sv8pt5-179,Pikachu ex,naam en nummer
+sv08.5,sv8pt5-180,Terapagos ex,naam en nummer
+sv09,sv9-160,Maractus,naam en nummer
+sv09,sv9-161,Articuno,naam en nummer
+sv09,sv9-162,Wailord,naam en nummer
+sv09,sv9-163,Iono's Kilowattrel,naam en nummer
+sv09,sv9-164,Lillie's Ribombee,naam en nummer
+sv09,sv9-165,Swinub,naam en nummer
+sv09,sv9-166,Lycanroc,naam en nummer
+sv09,sv9-167,N's Reshiram,naam en nummer
+sv09,sv9-168,Furret,naam en nummer
+sv09,sv9-169,Noibat,naam en nummer
+sv09,sv9-170,Hop's Wooloo,naam en nummer
+sv09,sv9-171,Volcanion ex,naam en nummer
+sv09,sv9-172,Iono's Bellibolt ex,naam en nummer
+sv09,sv9-173,Lillie's Clefairy ex,naam en nummer
+sv09,sv9-174,Mamoswine ex,naam en nummer
+sv09,sv9-175,N's Zoroark ex,naam en nummer
+sv09,sv9-176,Hop's Zacian ex,naam en nummer
+sv09,sv9-177,Salamence ex,naam en nummer
+sv09,sv9-178,Dudunsparce ex,naam en nummer
+sv09,sv9-179,Brock's Scouting,naam en nummer
+sv09,sv9-180,Iris's Fighting Spirit,naam en nummer
+sv09,sv9-181,Ruffian,naam en nummer
+sv09,sv9-182,Volcanion ex,naam en nummer
+sv09,sv9-183,Iono's Bellibolt ex,naam en nummer
+sv09,sv9-184,Lillie's Clefairy ex,naam en nummer
+sv09,sv9-185,N's Zoroark ex,naam en nummer
+sv09,sv9-186,Hop's Zacian ex,naam en nummer
+sv09,sv9-187,Salamence ex,naam en nummer
+sv09,sv9-188,Iono's Bellibolt ex,naam en nummer
+sv09,sv9-189,N's Zoroark ex,naam en nummer
+sv09,sv9-190,Spiky Energy,naam en nummer
+sv10,sv10-183,Yanma,naam en nummer
+sv10,sv10-184,Cynthia's Roserade,naam en nummer
+sv10,sv10-185,Shaymin,naam en nummer
+sv10,sv10-186,Crustle,naam en nummer
+sv10,sv10-187,Team Rocket's Spidops,naam en nummer
+sv10,sv10-188,Hydrapple,naam en nummer
+sv10,sv10-189,Rapidash,naam en nummer
+sv10,sv10-190,Ethan's Typhlosion,naam en nummer
+sv10,sv10-191,Team Rocket's Houndoom,naam en nummer
+sv10,sv10-192,Blaziken,naam en nummer
+sv10,sv10-193,Misty's Psyduck,naam en nummer
+sv10,sv10-194,Misty's Lapras,naam en nummer
+sv10,sv10-195,Clamperl,naam en nummer
+sv10,sv10-196,Electrike,naam en nummer
+sv10,sv10-197,Rotom,naam en nummer
+sv10,sv10-198,Team Rocket's Orbeetle,naam en nummer
+sv10,sv10-199,Team Rocket's Weezing,naam en nummer
+sv10,sv10-200,Team Rocket's Murkrow,naam en nummer
+sv10,sv10-201,Zamazenta,naam en nummer
+sv10,sv10-202,Team Rocket's Raticate,naam en nummer
+sv10,sv10-203,Team Rocket's Meowth,naam en nummer
+sv10,sv10-204,Kangaskhan,naam en nummer
+sv10,sv10-205,Arven's Greedent,naam en nummer
+sv10,sv10-206,Yanmega ex,naam en nummer
+sv10,sv10-207,Arboliva ex,naam en nummer
+sv10,sv10-208,Team Rocket's Moltres ex,naam en nummer
+sv10,sv10-209,Ethan's Ho-Oh ex,naam en nummer
+sv10,sv10-210,Cetitan ex,naam en nummer
+sv10,sv10-211,Dondozo ex,naam en nummer
+sv10,sv10-212,Electivire ex,naam en nummer
+sv10,sv10-213,Team Rocket's Mewtwo ex,naam en nummer
+sv10,sv10-214,Regirock ex,naam en nummer
+sv10,sv10-215,Cynthia's Garchomp ex,naam en nummer
+sv10,sv10-216,Team Rocket's Nidoking ex,naam en nummer
+sv10,sv10-217,Team Rocket's Crobat ex,naam en nummer
+sv10,sv10-218,Arven's Mabosstiff ex,naam en nummer
+sv10,sv10-219,Team Rocket's Persian ex,naam en nummer
+sv10,sv10-220,Emcee's Hype,naam en nummer
+sv10,sv10-221,Ethan's Adventure,naam en nummer
+sv10,sv10-222,Judge,naam en nummer
+sv10,sv10-223,Team Rocket's Archer,naam en nummer
+sv10,sv10-224,Team Rocket's Ariana,naam en nummer
+sv10,sv10-225,Team Rocket's Giovanni,naam en nummer
+sv10,sv10-226,Team Rocket's Petrel,naam en nummer
+sv10,sv10-227,Team Rocket's Proton,naam en nummer
+sv10,sv10-228,Yanmega ex,naam en nummer
+sv10,sv10-229,Team Rocket's Moltres ex,naam en nummer
+sv10,sv10-230,Ethan's Ho-Oh ex,naam en nummer
+sv10,sv10-231,Team Rocket's Mewtwo ex,naam en nummer
+sv10,sv10-232,Cynthia's Garchomp ex,naam en nummer
+sv10,sv10-233,Team Rocket's Nidoking ex,naam en nummer
+sv10,sv10-234,Team Rocket's Crobat ex,naam en nummer
+sv10,sv10-235,Arven's Mabosstiff ex,naam en nummer
+sv10,sv10-236,Ethan's Adventure,naam en nummer
+sv10,sv10-237,Team Rocket's Ariana,naam en nummer
+sv10,sv10-238,Team Rocket's Giovanni,naam en nummer
+sv10,sv10-239,Ethan's Ho-Oh ex,naam en nummer
+sv10,sv10-240,Team Rocket's Mewtwo ex,naam en nummer
+sv10,sv10-241,Cynthia's Garchomp ex,naam en nummer
+sv10,sv10-242,Team Rocket's Crobat ex,naam en nummer
+sv10,sv10-243,Jamming Tower,naam en nummer
+sv10,sv10-244,Levincia,naam en nummer
+sv10.5b,zsv10pt5-87,Snivy,naam en nummer
+sv10.5b,zsv10pt5-88,Servine,naam en nummer
+sv10.5b,zsv10pt5-89,Pansage,naam en nummer
+sv10.5b,zsv10pt5-90,Simisage,naam en nummer
+sv10.5b,zsv10pt5-91,Petilil,naam en nummer
+sv10.5b,zsv10pt5-92,Lilligant,naam en nummer
+sv10.5b,zsv10pt5-93,Maractus,naam en nummer
+sv10.5b,zsv10pt5-94,Karrablast,naam en nummer
+sv10.5b,zsv10pt5-95,Foongus,naam en nummer
+sv10.5b,zsv10pt5-96,Amoonguss,naam en nummer
+sv10.5b,zsv10pt5-97,Darumaka,naam en nummer
+sv10.5b,zsv10pt5-98,Darmanitan,naam en nummer
+sv10.5b,zsv10pt5-99,Larvesta,naam en nummer
+sv10.5b,zsv10pt5-100,Volcarona,naam en nummer
+sv10.5b,zsv10pt5-101,Panpour,naam en nummer
+sv10.5b,zsv10pt5-102,Simipour,naam en nummer
+sv10.5b,zsv10pt5-103,Tympole,naam en nummer
+sv10.5b,zsv10pt5-104,Palpitoad,naam en nummer
+sv10.5b,zsv10pt5-105,Seismitoad,naam en nummer
+sv10.5b,zsv10pt5-106,Tirtouga,naam en nummer
+sv10.5b,zsv10pt5-107,Carracosta,naam en nummer
+sv10.5b,zsv10pt5-108,Alomomola,naam en nummer
+sv10.5b,zsv10pt5-109,Cubchoo,naam en nummer
+sv10.5b,zsv10pt5-110,Beartic,naam en nummer
+sv10.5b,zsv10pt5-111,Cryogonal,naam en nummer
+sv10.5b,zsv10pt5-112,Emolga,naam en nummer
+sv10.5b,zsv10pt5-113,Tynamo,naam en nummer
+sv10.5b,zsv10pt5-114,Eelektrik,naam en nummer
+sv10.5b,zsv10pt5-115,Eelektross,naam en nummer
+sv10.5b,zsv10pt5-116,Munna,naam en nummer
+sv10.5b,zsv10pt5-117,Musharna,naam en nummer
+sv10.5b,zsv10pt5-118,Solosis,naam en nummer
+sv10.5b,zsv10pt5-119,Duosion,naam en nummer
+sv10.5b,zsv10pt5-120,Elgyem,naam en nummer
+sv10.5b,zsv10pt5-121,Beheeyem,naam en nummer
+sv10.5b,zsv10pt5-122,Golett,naam en nummer
+sv10.5b,zsv10pt5-123,Golurk,naam en nummer
+sv10.5b,zsv10pt5-124,Drilbur,naam en nummer
+sv10.5b,zsv10pt5-125,Timburr,naam en nummer
+sv10.5b,zsv10pt5-126,Gurdurr,naam en nummer
+sv10.5b,zsv10pt5-127,Conkeldurr,naam en nummer
+sv10.5b,zsv10pt5-128,Throh,naam en nummer
+sv10.5b,zsv10pt5-129,Dwebble,naam en nummer
+sv10.5b,zsv10pt5-130,Crustle,naam en nummer
+sv10.5b,zsv10pt5-131,Landorus,naam en nummer
+sv10.5b,zsv10pt5-132,Venipede,naam en nummer
+sv10.5b,zsv10pt5-133,Whirlipede,naam en nummer
+sv10.5b,zsv10pt5-134,Scolipede,naam en nummer
+sv10.5b,zsv10pt5-135,Sandile,naam en nummer
+sv10.5b,zsv10pt5-136,Krokorok,naam en nummer
+sv10.5b,zsv10pt5-137,Krookodile,naam en nummer
+sv10.5b,zsv10pt5-138,Escavalier,naam en nummer
+sv10.5b,zsv10pt5-139,Klink,naam en nummer
+sv10.5b,zsv10pt5-140,Klang,naam en nummer
+sv10.5b,zsv10pt5-141,Klinklang,naam en nummer
+sv10.5b,zsv10pt5-142,Pawniard,naam en nummer
+sv10.5b,zsv10pt5-143,Bisharp,naam en nummer
+sv10.5b,zsv10pt5-144,Cobalion,naam en nummer
+sv10.5b,zsv10pt5-145,Axew,naam en nummer
+sv10.5b,zsv10pt5-146,Fraxure,naam en nummer
+sv10.5b,zsv10pt5-147,Haxorus,naam en nummer
+sv10.5b,zsv10pt5-148,Pidove,naam en nummer
+sv10.5b,zsv10pt5-149,Tranquill,naam en nummer
+sv10.5b,zsv10pt5-150,Unfezant,naam en nummer
+sv10.5b,zsv10pt5-151,Audino,naam en nummer
+sv10.5b,zsv10pt5-152,Minccino,naam en nummer
+sv10.5b,zsv10pt5-153,Cinccino,naam en nummer
+sv10.5b,zsv10pt5-154,Rufflet,naam en nummer
+sv10.5b,zsv10pt5-155,Braviary,naam en nummer
+sv10.5b,zsv10pt5-156,Serperior ex,naam en nummer
+sv10.5b,zsv10pt5-157,Kyurem ex,naam en nummer
+sv10.5b,zsv10pt5-158,Zekrom ex,naam en nummer
+sv10.5b,zsv10pt5-159,Meloetta ex,naam en nummer
+sv10.5b,zsv10pt5-160,Excadrill ex,naam en nummer
+sv10.5b,zsv10pt5-161,Genesect ex,naam en nummer
+sv10.5b,zsv10pt5-162,Fennel,naam en nummer
+sv10.5b,zsv10pt5-163,N's Plan,naam en nummer
+sv10.5b,zsv10pt5-164,Serperior ex,naam en nummer
+sv10.5b,zsv10pt5-165,Kyurem ex,naam en nummer
+sv10.5b,zsv10pt5-166,Zekrom ex,naam en nummer
+sv10.5b,zsv10pt5-167,Meloetta ex,naam en nummer
+sv10.5b,zsv10pt5-168,Excadrill ex,naam en nummer
+sv10.5b,zsv10pt5-169,Genesect ex,naam en nummer
+sv10.5b,zsv10pt5-170,N's Plan,naam en nummer
+sv10.5b,zsv10pt5-171,Victini,naam en nummer
+sv10.5b,zsv10pt5-172,Zekrom ex,naam en nummer
+sv10.5w,rsv10pt5-87,Sewaddle,naam en nummer
+sv10.5w,rsv10pt5-88,Swadloon,naam en nummer
+sv10.5w,rsv10pt5-89,Leavanny,naam en nummer
+sv10.5w,rsv10pt5-90,Cottonee,naam en nummer
+sv10.5w,rsv10pt5-91,Deerling,naam en nummer
+sv10.5w,rsv10pt5-92,Sawsbuck,naam en nummer
+sv10.5w,rsv10pt5-93,Shelmet,naam en nummer
+sv10.5w,rsv10pt5-94,Accelgor,naam en nummer
+sv10.5w,rsv10pt5-95,Virizion,naam en nummer
+sv10.5w,rsv10pt5-96,Tepig,naam en nummer
+sv10.5w,rsv10pt5-97,Pignite,naam en nummer
+sv10.5w,rsv10pt5-98,Emboar,naam en nummer
+sv10.5w,rsv10pt5-99,Pansear,naam en nummer
+sv10.5w,rsv10pt5-100,Simisear,naam en nummer
+sv10.5w,rsv10pt5-101,Litwick,naam en nummer
+sv10.5w,rsv10pt5-102,Lampent,naam en nummer
+sv10.5w,rsv10pt5-103,Chandelure,naam en nummer
+sv10.5w,rsv10pt5-104,Heatmor,naam en nummer
+sv10.5w,rsv10pt5-105,Oshawott,naam en nummer
+sv10.5w,rsv10pt5-106,Dewott,naam en nummer
+sv10.5w,rsv10pt5-107,Samurott,naam en nummer
+sv10.5w,rsv10pt5-108,Basculin,naam en nummer
+sv10.5w,rsv10pt5-109,Ducklett,naam en nummer
+sv10.5w,rsv10pt5-110,Swanna,naam en nummer
+sv10.5w,rsv10pt5-111,Vanillite,naam en nummer
+sv10.5w,rsv10pt5-112,Vanillish,naam en nummer
+sv10.5w,rsv10pt5-113,Vanilluxe,naam en nummer
+sv10.5w,rsv10pt5-114,Blitzle,naam en nummer
+sv10.5w,rsv10pt5-115,Zebstrika,naam en nummer
+sv10.5w,rsv10pt5-116,Joltik,naam en nummer
+sv10.5w,rsv10pt5-117,Galvantula,naam en nummer
+sv10.5w,rsv10pt5-118,Stunfisk,naam en nummer
+sv10.5w,rsv10pt5-119,Woobat,naam en nummer
+sv10.5w,rsv10pt5-120,Swoobat,naam en nummer
+sv10.5w,rsv10pt5-121,Sigilyph,naam en nummer
+sv10.5w,rsv10pt5-122,Yamask,naam en nummer
+sv10.5w,rsv10pt5-123,Cofagrigus,naam en nummer
+sv10.5w,rsv10pt5-124,Gothita,naam en nummer
+sv10.5w,rsv10pt5-125,Gothorita,naam en nummer
+sv10.5w,rsv10pt5-126,Frillish,naam en nummer
+sv10.5w,rsv10pt5-127,Roggenrola,naam en nummer
+sv10.5w,rsv10pt5-128,Boldore,naam en nummer
+sv10.5w,rsv10pt5-129,Gigalith,naam en nummer
+sv10.5w,rsv10pt5-130,Sawk,naam en nummer
+sv10.5w,rsv10pt5-131,Archen,naam en nummer
+sv10.5w,rsv10pt5-132,Archeops,naam en nummer
+sv10.5w,rsv10pt5-133,Mienfoo,naam en nummer
+sv10.5w,rsv10pt5-134,Mienshao,naam en nummer
+sv10.5w,rsv10pt5-135,Terrakion,naam en nummer
+sv10.5w,rsv10pt5-136,Purrloin,naam en nummer
+sv10.5w,rsv10pt5-137,Liepard,naam en nummer
+sv10.5w,rsv10pt5-138,Scraggy,naam en nummer
+sv10.5w,rsv10pt5-139,Scrafty,naam en nummer
+sv10.5w,rsv10pt5-140,Trubbish,naam en nummer
+sv10.5w,rsv10pt5-141,Garbodor,naam en nummer
+sv10.5w,rsv10pt5-142,Zorua,naam en nummer
+sv10.5w,rsv10pt5-143,Zoroark,naam en nummer
+sv10.5w,rsv10pt5-144,Vullaby,naam en nummer
+sv10.5w,rsv10pt5-145,Mandibuzz,naam en nummer
+sv10.5w,rsv10pt5-146,Deino,naam en nummer
+sv10.5w,rsv10pt5-147,Zweilous,naam en nummer
+sv10.5w,rsv10pt5-148,Ferroseed,naam en nummer
+sv10.5w,rsv10pt5-149,Ferrothorn,naam en nummer
+sv10.5w,rsv10pt5-150,Durant,naam en nummer
+sv10.5w,rsv10pt5-151,Druddigon,naam en nummer
+sv10.5w,rsv10pt5-152,Patrat,naam en nummer
+sv10.5w,rsv10pt5-153,Watchog,naam en nummer
+sv10.5w,rsv10pt5-154,Lillipup,naam en nummer
+sv10.5w,rsv10pt5-155,Herdier,naam en nummer
+sv10.5w,rsv10pt5-156,Stoutland,naam en nummer
+sv10.5w,rsv10pt5-157,Whimsicott ex,naam en nummer
+sv10.5w,rsv10pt5-158,Reshiram ex,naam en nummer
+sv10.5w,rsv10pt5-159,Keldeo ex,naam en nummer
+sv10.5w,rsv10pt5-160,Jellicent ex,naam en nummer
+sv10.5w,rsv10pt5-161,Hydreigon ex,naam en nummer
+sv10.5w,rsv10pt5-162,Bouffalant ex,naam en nummer
+sv10.5w,rsv10pt5-163,Harlequin,naam en nummer
+sv10.5w,rsv10pt5-164,Hilda,naam en nummer
+sv10.5w,rsv10pt5-165,Whimsicott ex,naam en nummer
+sv10.5w,rsv10pt5-166,Reshiram ex,naam en nummer
+sv10.5w,rsv10pt5-167,Keldeo ex,naam en nummer
+sv10.5w,rsv10pt5-168,Jellicent ex,naam en nummer
+sv10.5w,rsv10pt5-169,Hydreigon ex,naam en nummer
+sv10.5w,rsv10pt5-170,Bouffalant ex,naam en nummer
+sv10.5w,rsv10pt5-171,Hilda,naam en nummer
+sv10.5w,rsv10pt5-172,Victini,naam en nummer
+sv10.5w,rsv10pt5-173,Reshiram ex,naam en nummer
+me01,me1-133,Bulbasaur,naam en nummer
+me01,me1-134,Ivysaur,naam en nummer
+me01,me1-135,Exeggutor,naam en nummer
+me01,me1-136,Shuckle,naam en nummer
+me01,me1-137,Ninjask,naam en nummer
+me01,me1-138,Vulpix,naam en nummer
+me01,me1-139,Litleo,naam en nummer
+me01,me1-140,Snover,naam en nummer
+me01,me1-141,Clawitzer,naam en nummer
+me01,me1-142,Inteleon,naam en nummer
+me01,me1-143,Helioptile,naam en nummer
+me01,me1-144,Shedinja,naam en nummer
+me01,me1-145,Houndstone,naam en nummer
+me01,me1-146,Marshadow,naam en nummer
+me01,me1-147,Garganacl,naam en nummer
+me01,me1-148,Spiritomb,naam en nummer
+me01,me1-149,Shroodle,naam en nummer
+me01,me1-150,Steelix,naam en nummer
+me01,me1-151,Spearow,naam en nummer
+me01,me1-152,Delibird,naam en nummer
+me01,me1-153,Gumshoos,naam en nummer
+me01,me1-154,Stufful,naam en nummer
+me01,me1-155,Mega Venusaur ex,naam en nummer
+me01,me1-156,Mega Camerupt ex,naam en nummer
+me01,me1-157,Mega Abomasnow ex,naam en nummer
+me01,me1-158,Mega Manectric ex,naam en nummer
+me01,me1-159,Mega Gardevoir ex,naam en nummer
+me01,me1-160,Mega Lucario ex,naam en nummer
+me01,me1-161,Mega Absol ex,naam en nummer
+me01,me1-162,Mega Mawile ex,naam en nummer
+me01,me1-163,Mega Latias ex,naam en nummer
+me01,me1-164,Mega Kangaskhan ex,naam en nummer
+me01,me1-165,Acerola's Mischief,naam en nummer
+me01,me1-166,Air Balloon,naam en nummer
+me01,me1-167,Buddy-Buddy Poffin,naam en nummer
+me01,me1-168,Fighting Gong,naam en nummer
+me01,me1-169,Lillie's Determination,naam en nummer
+me01,me1-170,Lt. Surge's Bargain,naam en nummer
+me01,me1-171,Mega Signal,naam en nummer
+me01,me1-172,Mystery Garden,naam en nummer
+me01,me1-173,Night Stretcher,naam en nummer
+me01,me1-174,Premium Power Pro,naam en nummer
+me01,me1-175,Rare Candy,naam en nummer
+me01,me1-176,Wally's Compassion,naam en nummer
+me01,me1-177,Mega Venusaur ex,naam en nummer
+me01,me1-178,Mega Gardevoir ex,naam en nummer
+me01,me1-179,Mega Lucario ex,naam en nummer
+me01,me1-180,Mega Absol ex,naam en nummer
+me01,me1-181,Mega Latias ex,naam en nummer
+me01,me1-182,Mega Kangaskhan ex,naam en nummer
+me01,me1-183,Acerola's Mischief,naam en nummer
+me01,me1-184,Lillie's Determination,naam en nummer
+me01,me1-185,Lt. Surge's Bargain,naam en nummer
+me01,me1-186,Wally's Compassion,naam en nummer
+me01,me1-187,Mega Gardevoir ex,naam en nummer
+me01,me1-188,Mega Lucario ex,naam en nummer
+me02,me2-95,Ludicolo,naam en nummer
+me02,me2-96,Nymble,naam en nummer
+me02,me2-97,Dewgong,naam en nummer
+me02,me2-98,Piplup,naam en nummer
+me02,me2-99,Yamper,naam en nummer
+me02,me2-100,Zacian,naam en nummer
+me02,me2-101,Flygon,naam en nummer
+me02,me2-102,Paldean Wooper,naam en nummer
+me02,me2-103,Toxtricity,naam en nummer
+me02,me2-104,Togedemaru,naam en nummer
+me02,me2-105,Wigglytuff,naam en nummer
+me02,me2-106,Meowth,naam en nummer
+me02,me2-107,Ambipom,naam en nummer
+me02,me2-108,Mega Heracross ex,naam en nummer
+me02,me2-109,Mega Charizard X ex,naam en nummer
+me02,me2-110,Oricorio ex,naam en nummer
+me02,me2-111,Rotom ex,naam en nummer
+me02,me2-112,Mismagius ex,naam en nummer
+me02,me2-113,Mega Sharpedo ex,naam en nummer
+me02,me2-114,Empoleon ex,naam en nummer
+me02,me2-115,Mega Lopunny ex,naam en nummer
+me02,me2-116,Battle Cage,naam en nummer
+me02,me2-117,Blowtorch,naam en nummer
+me02,me2-118,Dawn,naam en nummer
+me02,me2-119,Firebreather,naam en nummer
+me02,me2-120,Grimsley's Move,naam en nummer
+me02,me2-121,Punk Helmet,naam en nummer
+me02,me2-122,Sacred Charm,naam en nummer
+me02,me2-123,Switch,naam en nummer
+me02,me2-124,Ignition Energy,naam en nummer
+me02,me2-125,Mega Charizard X ex,naam en nummer
+me02,me2-126,Rotom ex,naam en nummer
+me02,me2-127,Mega Sharpedo ex,naam en nummer
+me02,me2-128,Mega Lopunny ex,naam en nummer
+me02,me2-129,Dawn,naam en nummer
+me02,me2-130,Mega Charizard X ex,naam en nummer
+me02.5,me2pt5-218,Erika's Tangela,naam en nummer
+me02.5,me2pt5-219,Beautifly,naam en nummer
+me02.5,me2pt5-220,Dustox,naam en nummer
+me02.5,me2pt5-221,Budew,naam en nummer
+me02.5,me2pt5-222,Ethan's Magcargo,naam en nummer
+me02.5,me2pt5-223,Numel,naam en nummer
+me02.5,me2pt5-224,Salazzle,naam en nummer
+me02.5,me2pt5-225,Scorbunny,naam en nummer
+me02.5,me2pt5-226,Psyduck,naam en nummer
+me02.5,me2pt5-227,Snorunt,naam en nummer
+me02.5,me2pt5-228,Weavile,naam en nummer
+me02.5,me2pt5-229,Heliolisk,naam en nummer
+me02.5,me2pt5-230,Vikavolt,naam en nummer
+me02.5,me2pt5-231,Iono's Wattrel,naam en nummer
+me02.5,me2pt5-232,Marill,naam en nummer
+me02.5,me2pt5-233,Misdreavus,naam en nummer
+me02.5,me2pt5-234,Banette,naam en nummer
+me02.5,me2pt5-235,Togekiss,naam en nummer
+me02.5,me2pt5-236,Slurpuff,naam en nummer
+me02.5,me2pt5-237,Hop's Trevenant,naam en nummer
+me02.5,me2pt5-238,Team Rocket's Mimikyu,naam en nummer
+me02.5,me2pt5-239,Team Rocket's Dugtrio,naam en nummer
+me02.5,me2pt5-240,Hitmontop,naam en nummer
+me02.5,me2pt5-241,Medicham,naam en nummer
+me02.5,me2pt5-242,Carbink,naam en nummer
+me02.5,me2pt5-243,Mightyena,naam en nummer
+me02.5,me2pt5-244,Cynthia's Spiritomb,naam en nummer
+me02.5,me2pt5-245,Galarian Obstagoon,naam en nummer
+me02.5,me2pt5-246,Mawile,naam en nummer
+me02.5,me2pt5-247,Dreepy,naam en nummer
+me02.5,me2pt5-248,Drakloak,naam en nummer
+me02.5,me2pt5-249,Larry's Staraptor,naam en nummer
+me02.5,me2pt5-250,Fan Rotom,naam en nummer
+me02.5,me2pt5-251,Sprigatito ex,naam en nummer
+me02.5,me2pt5-252,Stunfisk ex,naam en nummer
+me02.5,me2pt5-253,Mega Audino ex,naam en nummer
+me02.5,me2pt5-254,Anthea & Concordia,naam en nummer
+me02.5,me2pt5-255,Black Belt's Training,naam en nummer
+me02.5,me2pt5-256,Boss's Orders,naam en nummer
+me02.5,me2pt5-257,Canari,naam en nummer
+me02.5,me2pt5-258,Cheren,naam en nummer
+me02.5,me2pt5-259,Counter Gain,naam en nummer
+me02.5,me2pt5-260,Glass Trumpet,naam en nummer
+me02.5,me2pt5-261,Jamming Tower,naam en nummer
+me02.5,me2pt5-262,N's PP Up,naam en nummer
+me02.5,me2pt5-263,Team Rocket's Transceiver,naam en nummer
+me02.5,me2pt5-264,Ultra Ball,naam en nummer
+me02.5,me2pt5-265,Mega Froslass ex,naam en nummer
+me02.5,me2pt5-266,Mega Eelektross ex,naam en nummer
+me02.5,me2pt5-267,Mega Diancie ex,naam en nummer
+me02.5,me2pt5-268,Mega Hawlucha ex,naam en nummer
+me02.5,me2pt5-269,Mega Gengar ex,naam en nummer
+me02.5,me2pt5-270,Mega Scrafty ex,naam en nummer
+me02.5,me2pt5-271,Mega Dragonite ex,naam en nummer
+me02.5,me2pt5-272,Mega Meganium ex,naam en nummer
+me02.5,me2pt5-273,Mega Emboar ex,naam en nummer
+me02.5,me2pt5-274,Mega Feraligatr ex,naam en nummer
+me02.5,me2pt5-275,Mega Froslass ex,naam en nummer
+me02.5,me2pt5-276,Pikachu ex,naam en nummer
+me02.5,me2pt5-277,Pikachu ex,naam en nummer
+me02.5,me2pt5-278,Mega Eelektross ex,naam en nummer
+me02.5,me2pt5-279,Iono's Bellibolt ex,naam en nummer
+me02.5,me2pt5-280,Lillie's Clefairy ex,naam en nummer
+me02.5,me2pt5-281,Team Rocket's Mewtwo ex,naam en nummer
+me02.5,me2pt5-282,Mega Diancie ex,naam en nummer
+me02.5,me2pt5-283,Mega Hawlucha ex,naam en nummer
+me02.5,me2pt5-284,Mega Gengar ex,naam en nummer
+me02.5,me2pt5-285,Mega Scrafty ex,naam en nummer
+me02.5,me2pt5-286,N's Zoroark ex,naam en nummer
+me02.5,me2pt5-287,Marnie's Grimmsnarl ex,naam en nummer
+me02.5,me2pt5-288,Fezandipiti ex,naam en nummer
+me02.5,me2pt5-289,Steven's Metagross ex,naam en nummer
+me02.5,me2pt5-290,Mega Dragonite ex,naam en nummer
+me02.5,me2pt5-291,Canari,naam en nummer
+me02.5,me2pt5-292,Iris's Fighting Spirit,naam en nummer
+me02.5,me2pt5-293,Surfer,naam en nummer
+me02.5,me2pt5-294,Mega Charizard Y ex,naam en nummer
+me02.5,me2pt5-295,Mega Dragonite ex,naam en nummer
+me03,me3-89,Spewpa,naam en nummer
+me03,me3-90,Rowlet,naam en nummer
+me03,me3-91,Talonflame,naam en nummer
+me03,me3-92,Aurorus,naam en nummer
+me03,me3-93,Dedenne,naam en nummer
+me03,me3-94,Clefairy,naam en nummer
+me03,me3-95,Espurr,naam en nummer
+me03,me3-96,Probopass,naam en nummer
+me03,me3-97,Drapion,naam en nummer
+me03,me3-98,Doublade,naam en nummer
+me03,me3-99,Raticate,naam en nummer
+me03,me3-100,Decidueye ex,naam en nummer
+me03,me3-101,Salazzle ex,naam en nummer
+me03,me3-102,Mega Starmie ex,naam en nummer
+me03,me3-103,Mega Clefable ex,naam en nummer
+me03,me3-104,Mega Zygarde ex,naam en nummer
+me03,me3-105,Yveltal ex,naam en nummer
+me03,me3-106,Mega Skarmory ex,naam en nummer
+me03,me3-107,Meowth ex,naam en nummer
+me03,me3-108,Energy Recycler,naam en nummer
+me03,me3-109,Forest of Vitality,naam en nummer
+me03,me3-110,Jacinthe,naam en nummer
+me03,me3-111,Lumiose City,naam en nummer
+me03,me3-112,Naveen,naam en nummer
+me03,me3-113,Poké Pad,naam en nummer
+me03,me3-114,Rosa's Encouragement,naam en nummer
+me03,me3-115,Sacred Ash,naam en nummer
+me03,me3-116,Tarragon,naam en nummer
+me03,me3-117,Wondrous Patch,naam en nummer
+me03,me3-118,Mega Starmie ex,naam en nummer
+me03,me3-119,Mega Clefable ex,naam en nummer
+me03,me3-120,Mega Zygarde ex,naam en nummer
+me03,me3-121,Meowth ex,naam en nummer
+me03,me3-122,Jacinthe,naam en nummer
+me03,me3-123,Rosa's Encouragement,naam en nummer
+me03,me3-124,Mega Zygarde ex,naam en nummer
+me04,me4-87,Chespin,naam en nummer
+me04,me4-88,Froakie,naam en nummer
+me04,me4-89,Frogadier,naam en nummer
+me04,me4-90,Ampharos,naam en nummer
+me04,me4-91,Xerneas,naam en nummer
+me04,me4-92,Claydol,naam en nummer
+me04,me4-93,Crobat,naam en nummer
+me04,me4-94,Metang,naam en nummer
+me04,me4-95,Sliggoo,naam en nummer
+me04,me4-96,Tauros,naam en nummer
+me04,me4-97,Watchog,naam en nummer
+me04,me4-98,Beedrill ex,naam en nummer
+me04,me4-99,Mega Pyroar ex,naam en nummer
+me04,me4-100,Mega Greninja ex,naam en nummer
+me04,me4-101,Mega Floette ex,naam en nummer
+me04,me4-102,Gourgeist ex,naam en nummer
+me04,me4-103,Cobalion ex,naam en nummer
+me04,me4-104,Mega Dragalge ex,naam en nummer
+me04,me4-105,Cinccino ex,naam en nummer
+me04,me4-106,AZ's Tranquility,naam en nummer
+me04,me4-107,Emma,naam en nummer
+me04,me4-108,Energy Retrieval,naam en nummer
+me04,me4-109,Jumbo Ice Cream,naam en nummer
+me04,me4-110,Philippe,naam en nummer
+me04,me4-111,Prism Tower,naam en nummer
+me04,me4-112,Roxie's Performance,naam en nummer
+me04,me4-113,Special Red Card,naam en nummer
+me04,me4-114,Surfing Beach,naam en nummer
+me04,me4-115,Tool Scrapper,naam en nummer
+me04,me4-116,Mega Greninja ex,naam en nummer
+me04,me4-117,Mega Floette ex,naam en nummer
+me04,me4-118,Mega Dragalge ex,naam en nummer
+me04,me4-119,Cinccino ex,naam en nummer
+me04,me4-120,AZ's Tranquility,naam en nummer
+me04,me4-121,Roxie's Performance,naam en nummer
+me04,me4-122,Mega Greninja ex,naam en nummer
+me05,me5-85,Fomantis,naam en nummer
+me05,me5-86,Armarouge,naam en nummer
+me05,me5-87,Goldeen,naam en nummer
+me05,me5-88,Primarina,naam en nummer
+me05,me5-89,Manectric,naam en nummer
+me05,me5-90,Slowbro,naam en nummer
+me05,me5-91,Dhelmise,naam en nummer
+me05,me5-92,Thievul,naam en nummer
+me05,me5-93,Bastiodon,naam en nummer
+me05,me5-94,Toucannon,naam en nummer
+me05,me5-95,Silvally,naam en nummer
+me05,me5-96,Lurantis ex,naam en nummer
+me05,me5-97,Wailord ex,naam en nummer
+me05,me5-98,Mega Zeraora ex,naam en nummer
+me05,me5-99,Mega Chandelure ex,naam en nummer
+me05,me5-100,Rampardos ex,naam en nummer
+me05,me5-101,Mega Darkrai ex,naam en nummer
+me05,me5-102,Morpeko ex,naam en nummer
+me05,me5-103,Mega Excadrill ex,naam en nummer
+me05,me5-104,Brave Bangle,naam en nummer
+me05,me5-105,Crushing Hammer,naam en nummer
+me05,me5-106,Dark Bell,naam en nummer
+me05,me5-107,Energy Switch,naam en nummer
+me05,me5-108,Gladion's Final Battle,naam en nummer
+me05,me5-109,Gwynn,naam en nummer
+me05,me5-110,Iron Defender,naam en nummer
+me05,me5-111,Misty's Vitality,naam en nummer
+me05,me5-112,Rust Syndicate Grunt,naam en nummer
+me05,me5-113,Tremendous Bomb,naam en nummer
+me05,me5-114,Mega Zeraora ex,naam en nummer
+me05,me5-115,Mega Chandelure ex,naam en nummer
+me05,me5-116,Mega Darkrai ex,naam en nummer
+me05,me5-117,Morpeko ex,naam en nummer
+me05,me5-118,Gladion's Final Battle,naam en nummer
+me05,me5-119,Gwynn,naam en nummer
+me05,me5-120,Mega Darkrai ex,naam en nummer
+30th,me55-129,Alolan Exeggutor,naam en nummer
+30th,me55-130,Moltres,naam en nummer
+30th,me55-131,Lapras,naam en nummer
+30th,me55-132,Articuno,naam en nummer
+30th,me55-133,Zapdos,naam en nummer
+30th,me55-134,Toxtricity,naam en nummer
+30th,me55-135,Morpeko,naam en nummer
+30th,me55-136,Drifloon,naam en nummer
+30th,me55-137,Chandelure,naam en nummer
+30th,me55-138,Lycanroc,naam en nummer
+30th,me55-139,Alolan Meowth,naam en nummer
+30th,me55-140,Scraggy,naam en nummer
+30th,me55-141,Galarian Meowth,naam en nummer
+30th,me55-142,Gholdengo,naam en nummer
+30th,me55-143,Kommo-o,naam en nummer
+30th,me55-144,Meowth,naam en nummer
+30th,me55-145,Hisuian Zorua,naam en nummer
+30th,me55-146,Maushold,naam en nummer
+30th,me55-147,Fuecoco ex,naam en nummer
+30th,me55-148,Greninja ex,naam en nummer
+30th,me55-149,Pikachu ex,naam en nummer
+30th,me55-150,Pikachu ex,naam en nummer
+30th,me55-151,Mewtwo ex,naam en nummer
+30th,me55-152,Mew ex,naam en nummer
+30th,me55-153,Sylveon ex,naam en nummer
+30th,me55-154,Gengar ex,naam en nummer
+30th,me55-155,Jirachi ex,naam en nummer
+30th,me55-156,Salamence ex,naam en nummer
+30th,me55-157,Mewtwo ex,naam en nummer
+30th,me55-158,Mew ex,naam en nummer
+30th-c,me55c-58,Pikachu,ander nummer
+30th-c,me55c-69,Erika's Jigglypuff,ander nummer
+30th-c,me55c-106,Shining Celebi,ander nummer
+30th-c,me55c-149,Lugia,ander nummer
+30th-c,me55c-108,Scizor ex,ander nummer
+30th-c,me55c-106p,Palkia LV.X,geen directe match
+30th-c,me55c-43,Uxie,ander nummer
+30th-c,me55c-47,Crobat G,ander nummer
+30th-c,me55c-94,Gengar,ander nummer
+30th-c,me55c-99,Darkrai & Cresselia LEGEND,ander nummer
+30th-c,me55c-100,Darkrai & Cresselia LEGEND,ander nummer
+30th-c,me55c-101,N,ander nummer
+30th-c,me55c-85,Rayquaza-EX,ander nummer
+30th-c,me55c-106m,M Gardevoir-EX,ander nummer
+30th-c,me55c-41,Greninja BREAK,ander nummer
+30th-c,me55c-89,Solgaleo-GX,ander nummer
+30th-c,me55c-57,Buzzwole-GX,ander nummer
+30th-c,me55c-33,Pikachu & Zekrom-GX,ander nummer
+30th-c,me55c-138,Zacian V,ander nummer
+30th-c,me55c-50,Raikou,ander nummer
+30th-c,me55c-114,Mew VMAX,ander nummer
+30th-c,me55c-123,Arceus VSTAR,ander nummer
+30th-c,me55c-203,Magikarp,ander nummer
+me06,me6-104,Masquerain,naam en nummer
+me06,me6-105,Sprigatito,naam en nummer
+me06,me6-106,Growlithe,naam en nummer
+me06,me6-107,Magmortar,naam en nummer
+me06,me6-108,Electivire,naam en nummer
+me06,me6-109,Pincurchin,naam en nummer
+me06,me6-110,Enamorus,naam en nummer
+me06,me6-111,Groudon,naam en nummer
+me06,me6-112,Zorua,naam en nummer
+me06,me6-113,Inkay,naam en nummer
+me06,me6-114,Eevee,naam en nummer
+me06,me6-115,Azurill,naam en nummer
+me06,me6-116,Altaria,naam en nummer
+me06,me6-117,Kecleon,naam en nummer
+me06,me6-118,Mega Golisopod ex,naam en nummer
+me06,me6-119,Heat Rotom ex,naam en nummer
+me06,me6-120,Wishiwashi ex,naam en nummer
+me06,me6-121,Raikou ex,naam en nummer
+me06,me6-122,Mega Golurk ex,naam en nummer
+me06,me6-123,Mega Malamar ex,naam en nummer
+me06,me6-124,Talonflame ex,naam en nummer
+me06,me6-125,Aarune,naam en nummer
+me06,me6-126,Adventure Lantern,naam en nummer
+me06,me6-127,Custom Vest,naam en nummer
+me06,me6-128,Emcee's Hype,naam en nummer
+me06,me6-129,Pokémon Catcher,naam en nummer
+me06,me6-130,Tate & Liza's Training,naam en nummer
+me06,me6-131,Zinnia's Trust,naam en nummer
+me06,me6-132,Bubbly Water Energy,naam en nummer
+me06,me6-133,Growing Grass Energy,naam en nummer
+me06,me6-134,Nitro Fire Energy,naam en nummer
+me06,me6-135,Mega Golisopod ex,naam en nummer
+me06,me6-136,Raikou ex,naam en nummer
+me06,me6-137,Mega Golurk ex,naam en nummer
+me06,me6-138,Mega Rayquaza ex,naam en nummer
+me06,me6-139,Aarune,naam en nummer
+me06,me6-140,Zinnia's Trust,naam en nummer
+me06,me6-141,Mega Rayquaza ex,naam en nummer

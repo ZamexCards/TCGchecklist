@@ -1,0 +1,20 @@
+set,naam,spel,datum volgens bron,actief,wacht op controle,logo,bron
+me06,Delta Reign,pokemon-tcg,2026-11-06,141,0,./assets/sets/me06/logo-reviewed.png,https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3
+M26,McDonald's Collection 2026,pokemon-tcg,2026-11-03,0,15,./assets/sets/M26/logo-reviewed.avif,https://pennysleeve.app/sets/english/mcdonald-s-collection-2026
+SP1,First Partners,pokemon-tcg-pocket,2026-10-31,0,30,./assets/sets/SP1/logo-reviewed.png,https://www.serebii.net/tcgpocket/firstpartners/
+C1,Dual Fusion,pokemon-tcg-pocket,2026-10-29,0,217,./assets/sets/C1/logo-reviewed.png,https://www.serebii.net/tcgpocket/dualfusion/
+P-C,Promo C,pokemon-tcg-pocket,2026-10-29,0,13,./assets/sets/P-C/logo-reviewed.png,https://www.serebii.net/tcgpocket/promo-c/
+B4b,Deluxe Pack: Mega,pokemon-tcg-pocket,2026-09-30,0,429,./assets/sets/B4b/logo-reviewed.png,https://www.serebii.net/tcgpocket/deluxepackmega/
+30th-c,30th Classic Collection,pokemon-tcg,2026-09-16,30,0,./assets/sets/30th-c/logo.png,https://api.tcgdex.net/v2/en/sets/30th-c
+30th,30th Celebration,pokemon-tcg,2026-09-16,161,0,./assets/sets/30th/logo.png,https://press.pokemon.com/en/Items/Schedule/Pokemon-Trading-Card-Game?types=3
+B4a,Team Rocket’s Ambition,pokemon-tcg-pocket,2026-08-27,0,110,./assets/sets/B4a/logo-reviewed.png,https://www.serebii.net/tcgpocket/teamrocket'sambition/
+B4,Ruler of the Skies,pokemon-tcg-pocket,2026-07-30,0,233,./assets/sets/B4/logo-reviewed.png,https://www.serebii.net/tcgpocket/ruleroftheskies/
+B3b,Everyday Wonders,pokemon-tcg-pocket,2026-06-30,0,106,./assets/sets/B3b/logo-reviewed.png,https://www.serebii.net/tcgpocket/everydaywonders/
+B3a,Paradox Drive,pokemon-tcg-pocket,2026-05-28,0,109,./assets/sets/B3a/logo-reviewed.png,https://www.serebii.net/tcgpocket/paradoxdrive/
+B3,Pulsing Aura,pokemon-tcg-pocket,2026-04-28,0,234,./assets/sets/B3/logo-reviewed.png,https://www.serebii.net/tcgpocket/pulsingaura/
+B2b,Mega Shine,pokemon-tcg-pocket,2026-03-26,0,117,./assets/sets/B2b/logo-reviewed.png,https://www.serebii.net/tcgpocket/megashine/
+P-B,Promo B,pokemon-tcg-pocket,2025-10-30,0,103,./assets/sets/P-B/logo-reviewed.png,https://www.serebii.net/tcgpocket/promo-b/
+A4b,Deluxe Pack: ex,pokemon-tcg-pocket,2025-09-30,0,379,./assets/sets/A4b/logo-reviewed.png,https://www.serebii.net/tcgpocket/deluxepackex/
+P-A,Promos-A,pokemon-tcg-pocket,2024-10-30,100,17,./assets/sets/P-A/logo.webp,https://www.serebii.net/tcgpocket/promo-a/
+announced-ocean,Legend of the Silver Ocean,pokemon-tcg-pocket,2026-12-16,0,0,./assets/announced/ocean.png,https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-
+announced-flow,Flowing Fists,pokemon-tcg,2027-02-06,0,0,./assets/announced/flow.png,https://press.pokemon.com/en/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C

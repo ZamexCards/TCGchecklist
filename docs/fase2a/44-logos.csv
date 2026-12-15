@@ -1,0 +1,232 @@
+id,naam,soort,pad,pixels,ook bij,sha256
+me06,Delta Reign,logo,./assets/sets/me06/logo-reviewed.png,273x140,,9440f8a7e0965bf257dc2f3b9ef41baf56c2bfcf8aa5ac316265623f537b404d
+M26,McDonald's Collection 2026,logo,./assets/sets/M26/logo-reviewed.avif,480x377,,7f792f0311a032957de1a5ab664cba0746792c10495ead7ab2b6d61b123ea8aa
+SP1,First Partners,logo,./assets/sets/SP1/logo-reviewed.png,166x97,,b656a198af3c2f1f7df5a9e6922f4d00dc462aaf2998dd68fff04a63fa4f80eb
+C1,Dual Fusion,logo,./assets/sets/C1/logo-reviewed.png,300x57,,3194b56d516d1837118ccd411310c60187409fc56eb2e28298d212c7280b22ad
+P-C,Promo C,logo,./assets/sets/P-C/logo-reviewed.png,196x105,,b61995288ed0aa751eef15479b05f6d09698813d26b9ad21fa9edb92373575c8
+B4b,Deluxe Pack: Mega,logo,./assets/sets/B4b/logo-reviewed.png,300x137,,bdad61c9ef5dc4bc4e89709d762d7d4ba409e2ed02aee343fb14e725cdd0a227
+30th-c,30th Classic Collection,parent,./assets/sets/30th-c/logo.png,1024x571,,c58b015dd93acc90949f4b1875202ff2358d982192e677e93e1bd07f7ccd7b91
+30th,30th Celebration,logo,./assets/sets/30th/logo.png,1024x571,30th-c,c58b015dd93acc90949f4b1875202ff2358d982192e677e93e1bd07f7ccd7b91
+B4a,Team Rocket’s Ambition,logo,./assets/sets/B4a/logo-reviewed.png,300x88,,a43b7ef301c91f6d697faa6124651be57bce242bb6ce84adc23e80ff27e55381
+B4,Ruler of the Skies,logo,./assets/sets/B4/logo-reviewed.png,241x100,,7da25d43bb40ea0a6f843ccd1764f393af223781891771b33ca30fe09804e163
+me05,Pitch Black,logo,./assets/sets/me05/logo.webp,732x210,,77cbaae65da48d823a677c7486c01709b0628ecd26fd137f314bb63511572732
+B3b,Everyday Wonders,logo,./assets/sets/B3b/logo-reviewed.png,238x100,,ad09c844c0d9f9aedf49e3a9d3793ef6df8020efc78564554fb4e76fb06ebdf8
+B3a,Paradox Drive,logo,./assets/sets/B3a/logo-reviewed.png,300x135,,73bad80e0e23291373ae64addba332e63fd1224af1a650af6b742023b3a57fd5
+me04,Chaos Rising,logo,./assets/sets/me04/logo.webp,732x210,,9e381439f043a7c6c498c558bc5ee5441797d5dac30ba5d4e5d78ec28ef06d55
+B3,Pulsing Aura,logo,./assets/sets/B3/logo-reviewed.png,300x55,,45aa2417a698d3b42ddcf899f1ef2b36c88aad42893f908f03cb16788644a5ee
+me03,Perfect Order,logo,./assets/sets/me03/logo.webp,604x242,,b00b747a5e0318e6cfc46ebd02fa01a0bbad5b1a276e71563489f651f7da4629
+B2b,Mega Shine,logo,./assets/sets/B2b/logo-reviewed.png,300x88,,7fe2b5f1aac22f53e7bbfddfd9bc65932da4446f145a8187e5e5692e91a64d66
+B2a,Paldean Wonders,logo,./assets/sets/B2a/logo-reviewed.png,300x136,,ff6932816ea238190e140a18787b63edb8fd3509dc0ea529514e86c435780fba
+me02.5,Ascended Heroes,logo,./assets/sets/me02.5/logo-archived.webp,490x250,,e4e199ee198392ebcfc4709851b70d6bb03e8d3e50ad55374ccc0be12ff32c3b
+B2,Fantastical Parade,logo,./assets/sets/B2/logo.webp,1000x440,,6a490600e75ac414643e9ab413922bba18145010567475e0bc693930fd58c607
+B1a,Crimson Blaze,logo,./assets/sets/B1a/logo-reviewed.png,300x74,,24800f86b897bd30726af7787fc93ab52951584c36e21ec46c1136123ef3900c
+me02,Phantasmal Flames,logo,./assets/sets/me02/logo.webp,1920x833,,63c0074f5922ffe6d1386426cfc8f228c1a770466f276363666f7fe735eabb93
+B1,Mega Rising,logo,./assets/sets/B1/logo.webp,440x86,,202d4b35cd1173030b487df95bbaa1e3baa489ad2218da96264f9d16d7e379aa
+P-B,Promo B,logo,./assets/sets/P-B/logo-reviewed.png,197x113,,e808e556d35fa7a044370a45d2c23de31538ff659248f46509d481608c52d807
+A4b,Deluxe Pack: ex,logo,./assets/sets/A4b/logo-reviewed.png,300x154,,810a4c977aa518e5fff0ddbc727a6260519889cd99acb7937dcf438d46e81105
+me01,Mega Evolution,logo,./assets/sets/me01/logo.webp,684x158,,7715a2ff7a79371ba40611a900e5b666beafc5e6ae9122e2b9b53bf5b6dbdf02
+mep,MEP Black Star Promos,logo,./assets/sets/mep/logo.webp,512x512,,4d4e25e8953f7836707ad10e9427c620219ee32add00f99165fbe8d07d588774
+mee,Mega Evolution Energy,logo,./assets/sets/mee/logo.webp,607x207,,c086b014a0fd08d4c4f41c9774035cff0439a1488c7972e279dbf035f8a32847
+A4a,Secluded Springs,logo,./assets/sets/A4a/logo.webp,665x268,,21a1490ebc426ad3110dbb6e16b79e035519258a4d10c00a937dee14187c80cb
+A4,Wisdom of Sea and Sky,logo,./assets/sets/A4/logo.webp,300x103,,8fb14bfd068d97d03e32956815b74ecbaca201c20e678e4feb97394a2ddaf71e
+sv10.5w,White Flare,logo,./assets/sets/sv10.5w/logo-archived.webp,448x274,,349b7e18ac462b727bd20e68dc58fcfd820f661baf0c060687f63a7d972a8794
+sv10.5b,Black Bolt,logo,./assets/sets/sv10.5b/logo-archived.webp,448x274,,bcaa29f5686c8fa6ed0a2a89744e357af09b25a2e9a630be8d78b68f9b718441
+A3b,Eevee Grove,logo,./assets/sets/A3b/logo-reviewed.png,300x81,,b156735e09ae759c879673ceef502358dfca35f579bd74fdd07319f1ebf9321b
+sv10,Destined Rivals,logo,./assets/sets/sv10/logo.webp,445x178,,13e68162c2c55b3f766952a0051546c28e4a896f0a875ac31d35ee2fdb61e8bc
+A3a,Extradimensional Crisis,logo,./assets/sets/A3a/logo-reviewed.png,300x112,,413857c2d8b55615da670d7d2b9db6e341c220def0c10aeb95c12336ee00ba30
+A3,Celestial Guardians,logo,./assets/sets/A3/logo.webp,749x267,,defc067aa6375ba3949632369191abb5c6ab8e0f29b783ccb64f2f99b55179ab
+sv09,Journey Together,logo,./assets/sets/sv09/logo.webp,445x180,,bdf42c07f1dc3f1ab733be7ecc2868f56912f0ff0c7819699bccb1f3b8418ea4
+A2b,Shining Revelry,logo,./assets/sets/A2b/logo.webp,330x145,,935d4e1f3796ec78afb1035ce027c5c41068ee80d6d5d3e487fb63e29f858d5a
+A2a,Triumphant Light,logo,./assets/sets/A2a/logo.webp,330x102,,ac71eb2202e027052c9498c172401e15af5d8d2182255fcdcbced701fd2fc2b8
+A2,Space-Time Smackdown,logo,./assets/sets/A2/logo.webp,818x268,,7bd41561fa71627fb8b221fbd612a829a04f5b52923db941a5636804845fffa1
+sv08.5,Prismatic Evolutions,logo,./assets/sets/sv08.5/logo.webp,410x189,,63d652419ebfe7bc58065709b3c83e4c53c4226b8e6cbaebe7ad72cdd828ebcb
+A1a,Mythical Island,logo,./assets/sets/A1a/logo.webp,1000x440,,7bd3643de21fea4016c8c67d0b2582245c1beb4d99227e961a98d5a896772dfb
+2024sv,McDonald's Collection 2024,logo,./assets/sets/2024sv/logo-reviewed.avif,480x377,,ee445bc9470c00e7db667e6e79f24935efcaff7a4872eeea74ae803d88013489
+sv08,Surging Sparks,logo,./assets/sets/sv08/logo.webp,896x360,,1edcc184bc5e02d7bd92be06ec8257fb8325f7773255b99b1b08d61bdd07805d
+P-A,Promos-A,logo,./assets/sets/P-A/logo.webp,330x177,,cef792dfb6c70c1e618fe8ed7a6c0739b237447e850dd380226506e969bb321f
+A1,Genetic Apex,logo,./assets/sets/A1/logo.webp,291x133,,f2ac9cab90e0eb2cfc462f2946dfed8771a112f510b495e0f96a188ce1f6cd44
+sv07,Stellar Crown,logo,./assets/sets/sv07/logo.webp,448x180,,b1d1530856f300b6455c2e0f027b7a10d5d09be85e3617c4af16dbf19f7520ff
+sv06.5,Shrouded Fable,logo,./assets/sets/sv06.5/logo-archived.webp,915x430,,ee90b95a9c32458b2edbd4f49a199d05ffc9240ed2f985eec1e1e71b842a9933
+sv06,Twilight Masquerade,logo,./assets/sets/sv06/logo.webp,613x262,,cb6f07d13eb1d80816c1bbc240fe6c837900caf92636b880b57e3539065233cf
+sv05,Temporal Forces,logo,./assets/sets/sv05/logo.png,575x228,,0f041da49af5793f0d9efc17c4b9ba741bb5cd9064d5bc89d67aac8d7d0d7c82
+sv04.5,Paldean Fates,logo,./assets/sets/sv04.5/logo-archived.webp,438x240,,efe8d1a296944e05bdc93e840ca2797ecc2afe768bce98c167420acca22004e8
+sv04,Paradox Rift,logo,./assets/sets/sv04/logo.webp,451x167,,3da90bc53a65c7928f50ea7dc4d376e9b2658298f0ce86b121da1f269dec3fbb
+mfb,My First Battle,logo,./assets/sets/mfb/logo.png,570x199,,dac26301cc13d7b5d858a5d77f691a1d1d0e91fd03ef071981ca2cac4fb0a0c4
+sv03.5,151,logo,./assets/sets/sv03.5/logo-archived.webp,220x167,,ec3b74ad655a39f486528ba08c85e68ed1f68db00a587f3cfeca33d7b1a8590d
+sv03,Obsidian Flames,logo,./assets/sets/sv03/logo.webp,451x167,,6c96f65b04a2833364f86da536d985df95b4f45afaff71663f7931d9fa242c54
+2023sv,McDonald's Collection 2023,logo,./assets/sets/2023sv/logo-reviewed.avif,480x156,,f1fdbd2e37adc5fa10fa4e789a6158dae8cc98db68e4e9a4b6aa7c8c62d4fd52
+sv02,Paldea Evolved,logo,./assets/sets/sv02/logo.webp,451x147,,b76bd4dcfd93872cb8bf7ddbfa2268b30cc5ebfd8e65c6d33c18efb9ee1c11b0
+sve,Scarlet & Violet Energy,logo,./assets/sets/sve/logo.webp,512x512,,c2770222a53b479dba1568a37b73cb8668c6d6110759f5672f23a2336f6196b6
+sv01,Scarlet & Violet,logo,./assets/sets/sv01/logo.webp,620x177,,d9bf2f5769032eac3a453896897fe5d94ccc0f5081124f736bb023719d38347b
+svp,SVP Black Star Promos,logo,./assets/sets/svp/logo.png,200x181,,feedeb0bba7952ce90f70115df5ece0399be0d4b8ea8d3fa7e2f96401fe4da69
+swsh12.5gg,Crown Zenith Galarian Gallery,parent,./assets/sets/swsh12.5gg/logo-reviewed.png,370x140,,8c6ed0f91469fa8367275749e314f62caf5d057a7b62819db5db12941a2874a3
+swsh12.5,Crown Zenith,logo,./assets/sets/swsh12.5/logo-archived.webp,400x152,,187509a5899b2e0972e275051cf2396e274199b686a741d19a452fb92adc5397
+swsh12tg,Silver Tempest Trainer Gallery,parent,./assets/sets/swsh12tg/logo.png,900x422,,bfb84d5e77835d5d7327da26a8dfdbe3ca3bf8ab4e8c3c6a59862e3ad1c752ed
+swsh12,Silver Tempest,logo,./assets/sets/swsh12/logo.webp,450x211,,e6ab3c30617d22cfae282d1f97a586fedaf17fe0d29c2e34d528c0baf3116484
+swsh11tg,Lost Origin Trainer Gallery,parent,./assets/sets/swsh11tg/logo.png,565x218,,33139f89cf0dd8d804822ba999c0bdc5ae91ffefafcfb92773751dd1c43a88f5
+swsh11,Lost Origin,logo,./assets/sets/swsh11/logo.webp,450x174,,10d3112b53a4c23119139e018dfba2af1827e65a35e9f2309bc51c316a5ce183
+2022swsh,McDonald's Collection 2022,logo,./assets/sets/2022swsh/logo.png,1138x390,,81b6e524618435100745629ad4d57441d163bc6a955f1af109392c31b6324590
+swsh10.5,Pokémon GO,logo,./assets/sets/swsh10.5/logo-archived.webp,220x137,,0bd285339a27f2554d7656248f2e54f6853c1fefba353a5439e3578af83047cb
+swsh10tg,Astral Radiance Trainer Gallery,parent,./assets/sets/swsh10tg/logo.png,902x334,,f89463d3739578f998922a78a5a09b8f7544ebf7e0238033f0c3078d2df52f3d
+swsh10,Astral Radiance,logo,./assets/sets/swsh10/logo.webp,451x167,,a8c60e08d83dc582d6877cf530b117ee02513ca56d85e7a48470b37f3ff4e144
+swsh9tg,Brilliant Stars Trainer Gallery,parent,./assets/sets/swsh9tg/logo.png,578x239,,bb8a6c45a9b6cab8ed9d22c6599f129b6649fd907dda9c217a79bffa8e5f40ac
+swsh9,Brilliant Stars,logo,./assets/sets/swsh9/logo.webp,786x421,,97f8442344985e3041bca55ac11b8023c3d561ec07e672a857f9d0bfd1b98497
+swsh8,Fusion Strike,logo,./assets/sets/swsh8/logo.webp,834x340,,3ecb1ff34e0be3fca038658e220fbb0e3066bd04720c47c75bbab680fb8d16f1
+cel25cc,Celebrations Classic Collection,parent,./assets/sets/cel25cc/logo.png,1368x330,,2ed5ef5b3fc742830dca5ae52a87b87528c4599373a9a54511a6424658a9df25
+cel25,Celebrations,logo,./assets/sets/cel25/logo.webp,1368x330,,79500e3429e54090ab05e1ed2881cca7f4abbcf8c91dd8bf52dbe74f8dbb33ba
+swsh7,Evolving Skies,logo,./assets/sets/swsh7/logo.webp,365x146,,8497f5f73837fe3e19725127929521beffb132399cbf3a7019284000efa2f41d
+swsh6,Chilling Reign,logo,./assets/sets/swsh6/logo.webp,604x321,,b26a9d7af09d1dcae7cf34bdd1800fbc43d424cad4e6b773a8b4d8cc09deea7f
+swsh5,Battle Styles,logo,./assets/sets/swsh5/logo.webp,684x226,,8be4b16c93f9498e9ecb0ab8babd15bff084b1cf10e70858e119658e158491b3
+swsh4.5sv,Shining Fates Shiny Vault,parent,./assets/sets/swsh4.5sv/logo-reviewed.png,282x140,,377d838ebc18c35e8eb3e5a10be2871d29f4fd4411ea0884805713abdf45533e
+swsh4.5,Shining Fates,logo,./assets/sets/swsh4.5/logo-archived.webp,357x177,,b4831c717111b8068d17cbd746d20db918dc103a73ff437fd33a3650f12b92df
+2021swsh,McDonald's Collection 2021,logo,./assets/sets/2021swsh/logo.png,1047x1024,,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+swsh4,Vivid Voltage,logo,./assets/sets/swsh4/logo.webp,250x104,,2446a3d070a7dbb53a4e8be3a4c3153f87e36c94a045673cbcf642196ca6afa1
+swsh3.5,Champion's Path,logo,./assets/sets/swsh3.5/logo-archived.webp,360x131,,72512873cb14ad207751323ea348fd5a7fc876e6202bd2a482ed889f995ca970
+fut2020,Pokémon Futsal 2020,logo,./assets/sets/fut2020/logo.webp,420x530,,887d8b9e566e2730c00b084e457ac844769818200a598be0b0a447d5f757d4ff
+swsh3,Darkness Ablaze,logo,./assets/sets/swsh3/logo.webp,360x98,,22bea6a734d58ecdb78572dbeb17d049492f3b2852eca08975ecba236573655e
+swsh2,Rebel Clash,logo,./assets/sets/swsh2/logo.webp,800x287,,c290db08d26c90b0388325ed0d9cc0b02daae8c809b6ce951fe6113d8bc1f7fc
+swsh1,Sword & Shield,logo,./assets/sets/swsh1/logo.webp,572x112,,1252ce31b0befdaddd916476e2228ed1cb3fb76ca080337d8899e0ec85b58b82
+swshp,SWSH Black Star Promos,logo,./assets/sets/swshp/logo.webp,200x181,,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+sm12,Cosmic Eclipse,logo,./assets/sets/sm12/logo.webp,578x277,,fbe3b185b44cde53ccb9c43bebc821da26c650a9dcaeeada0f2aecf656c2c7f8
+2019sm,McDonald's Collection 2019,logo,./assets/sets/2019sm/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+sma,Hidden Fates Shiny Vault,logo,./assets/sets/sma/logo.png,365x167,,d1c49ff42f097de0f7650705863b881f21aac9997cf78d04633a82bd2f446beb
+sm115,Hidden Fates,logo,./assets/sets/sm115/logo.webp,554x253,,2646f820b44300d7d443ba03abd109e23a6357e8262985dbd8908b6e0daa78be
+sm11,Unified Minds,logo,./assets/sets/sm11/logo.webp,578x269,,1b8b5ad422622ff268c8c1a7f913f6e8372018d23d42d467655038d05f07fa3f
+sm10,Unbroken Bonds,logo,./assets/sets/sm10/logo.webp,575x242,,07435131d15ab97215ac4f9055f67961ccee6cc41d287aecf83c52d19370124b
+det1,Detective Pikachu,logo,./assets/sets/det1/logo.webp,430x212,,90ab01b0d78a23b332350ae06486aedca6368601f2060b66339ded95f828e823
+sm9,Team Up,logo,./assets/sets/sm9/logo.webp,1200x443,,ec026765fedc19c3c23125bdb4af97a5331f949d09c59c7c26f01fd881f9183e
+sm8,Lost Thunder,logo,./assets/sets/sm8/logo.webp,567x183,,5f2b43b3384a1c65c29ac54776b32933043eafbb90f948a88cd437a27a0498f6
+2018sm,McDonald's Collection 2018,logo,./assets/sets/2018sm/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+sm7.5,Dragon Majesty,logo,./assets/sets/sm7.5/logo-reviewed.png,142x80,,803d4a23d60e027298be3ed55b8a1d3c75dfa1eb4a93c824da1459ce0ecb869f
+sm7,Celestial Storm,logo,./assets/sets/sm7/logo.webp,578x327,,ad8c6428b7526c0a36af9d435560a4524d60e2f4fd177fb04dba26453e49236b
+sm6,Forbidden Light,logo,./assets/sets/sm6/logo.webp,578x327,,267b4ea8bdff1c3368422e987fd65d70f0ba4795e4348f0e7a35f9d26e658e5a
+sm5,Ultra Prism,logo,./assets/sets/sm5/logo.webp,577x242,,3aa3c7e09cbc71b1c7ce8a92ad5f3b6e1dbf0a98e63679bc38bd49aa9d983dc4
+sm4,Crimson Invasion,logo,./assets/sets/sm4/logo.webp,578x226,,9c0ef723d75bd7c411fc75fd1663b9515de4388b010d9bc668d9228b154b6f8f
+sm3.5,Shining Legends,logo,./assets/sets/sm3.5/logo-reviewed.png,202x80,,c073b09c5924b457491891ecc66d87b3d873c0c537df4d2e7b7bbd1584033107
+sm3,Burning Shadows,logo,./assets/sets/sm3/logo.webp,578x201,,49a35b5727f801f5b36acb17f3a0043450e227f4620f52d876116ec480f10890
+2017sm,McDonald's Collection 2017,logo,./assets/sets/2017sm/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+sm2,Guardians Rising,logo,./assets/sets/sm2/logo.webp,577x203,,5b769883323e021944c6ed34644dee697172c1393beb00a48c992ba6aed91ad3
+tk-sm-l,SM trainer Kit (Lycanroc),logo,./assets/sets/tk-sm-l/logo.webp,384x256,,c1fa81f80d45c5d74d418b7463e287ad92f608f700284da5e437b503f90e2555
+tk-sm-r,SM trainer Kit (Alolan Raichu),logo,./assets/sets/tk-sm-r/logo.webp,384x256,,4fca5341a2c4080c9439532fd73da282da8ad33c4c2a73bff869264481e8a8f6
+sm1,Sun & Moon,logo,./assets/sets/sm1/logo.webp,567x130,,9f42adbb3438896d2ee71cb3c10d063ec547071a2d8a8130e390e3344b747055
+smp,SM Black Star Promos,logo,./assets/sets/smp/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+xy12,Evolutions,logo,./assets/sets/xy12/logo.webp,573x139,,b50cfe159dc7699889c35ab5bf7a33ebc835030db60750c07cc1c2ff77e9a313
+2016xy,McDonald's Collection 2016,logo,./assets/sets/2016xy/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+xy11,Steam Siege,logo,./assets/sets/xy11/logo.webp,578x192,,43315f3502bb07d24d0a6b507fe2994c2255b2e9aa9de4d2d663c535ab78849d
+xy10,Fates Collide,logo,./assets/sets/xy10/logo.webp,570x167,,a78ca4326b811485b54b93d4a997a0b912ea20608046fc4673c694b916fbe77b
+tk-xy-su,XY trainer Kit (Suicune),logo,./assets/sets/tk-xy-su/logo.webp,384x256,,afd5aa2e6c3bd645170f71d080f2debcef8dd85ef9618b244948ceac524f450a
+tk-xy-p,XY trainer Kit (Pikachu Libre),logo,./assets/sets/tk-xy-p/logo.webp,384x256,,9e0abeb62e3d506c05d9d9b9dca2bfbd49f1593aafd30598cf3d095eef502048
+g1,Generations,logo,./assets/sets/g1/logo.webp,578x125,,ae0320c2407f5c82a7ac0be629116f89138d9810a74659854b151ffbe34bc862
+xy9,BREAKpoint,logo,./assets/sets/xy9/logo.webp,578x122,,e8e3d5c125801636a7cf34d98b1dbc3e98469384ea3869ff7dfaac4fd3e74412
+2015xy,McDonald's Collection 2015,logo,./assets/sets/2015xy/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+xy8,BREAKthrough,logo,./assets/sets/xy8/logo.webp,570x197,,1e9f65649ddde1c5d076f7ec13fd9e05594508d95ca671c442a5528b7e6a81b2
+xy7,Ancient Origins,logo,./assets/sets/xy7/logo.webp,575x243,,3003a0004893fbb6b85cb27b7d4d403a40011c1b24a3b889ba0c2c334dc12933
+xy6,Roaring Skies,logo,./assets/sets/xy6/logo.webp,573x260,,5fb45aed3be91afe59d78720c605f368193691673f83a12c71d71a9b6d25a8c9
+tk-xy-latio,XY trainer Kit (Latios),logo,./assets/sets/tk-xy-latio/logo.webp,384x256,,08755f77a9089054631c45a6dacf69c0d24e7c4416d692e02c0db1a80aa0b13c
+tk-xy-latia,XY trainer Kit (Latias),logo,./assets/sets/tk-xy-latia/logo.webp,384x256,,6be3874528f647e18548369b1ffd16ed6b9f575ffb60f243d7cb57b85e516ed2
+dc1,Double Crisis,logo,./assets/sets/dc1/logo.webp,574x254,,cca1fd2ea401eb5a98e665288e1ab25fce111076a86952f066d4838fabf4e0b4
+xy5,Primal Clash,logo,./assets/sets/xy5/logo.webp,575x192,,95b405112bc1237f04d5f6d4ffba63cd67371317a4607ceef0bb51808cff99cd
+xy4,Phantom Forces,logo,./assets/sets/xy4/logo.webp,557x267,,7aa82680239b6954c74b2d5e004c11414748fbd9c6f46ad6c6304edeb9177366
+tk-xy-w,XY trainer Kit (Wigglytuff),logo,./assets/sets/tk-xy-w/logo.webp,384x256,,bc1d6c39fceedbc7250db936d919e4245abb86e4612128467d52e3b084674371
+tk-xy-b,XY trainer Kit (Bisharp),logo,./assets/sets/tk-xy-b/logo.webp,384x256,,bca9724c05403aadbd1e2e5a0de3945a23de289f9b9ed6fdbb6728d6f3e4e6a5
+xy3,Furious Fists,logo,./assets/sets/xy3/logo.png,573x226,,e042c4d519cf30182b01398d8d79b7806884dd1d2d4bdca91600af000e8fb28a
+2014xy,McDonald's Collection 2014,logo,./assets/sets/2014xy/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+xy2,Flashfire,logo,./assets/sets/xy2/logo.webp,573x236,,59be84ce5d8238d047114542e8db1ed23fd4f95d575867179079432b76facb21
+tk-xy-sy,XY trainer Kit (Sylveon),logo,./assets/sets/tk-xy-sy/logo.webp,384x256,,5924fda820fe6461bc5d6dc25301c673c4d84e0ffe9f3610dbf3b6001b71388c
+tk-xy-n,XY trainer Kit (Noivern),logo,./assets/sets/tk-xy-n/logo.webp,384x256,,2069e861ad8afa5bded678b25c1e106890d52cdac95172f078a7ad87aff9c0eb
+xya,Yellow A Alternate,logo,./assets/sets/xya/logo.webp,512x512,,e02f7ba88251d5a485526eee60761a48155e22964f9eeb81b35cf261e9e00dea
+xy1,XY,logo,./assets/sets/xy1/logo.webp,582x145,,2fd5a6227f02b57ccb8ceb25a563bdc4b2a5fd128884279a1ce49841b49e123c
+xy0,Kalos Starter Set,logo,./assets/sets/xy0/logo.webp,578x197,,0b039f473ca8b8226f1b0e634abad7cce01aadb9a1f251e99238f40429bad3ba
+bw11,Legendary Treasures,logo,./assets/sets/bw11/logo.webp,586x166,,6592324e831aac4e28247af467f0b26bfcf0708101d18a365a34cdffcaddca6f
+xyp,XY Black Star Promos,logo,./assets/sets/xyp/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+bw10,Plasma Blast,logo,./assets/sets/bw10/logo.webp,581x154,,6ecbf75842d8b78909c1730d6f32d3dbfed2a4f00c8e7d1a15a85d5bbb4d14ca
+bw9,Plasma Freeze,logo,./assets/sets/bw9/logo.webp,588x147,,c47c65047f5dfe4713af9a3e94abb86ae4d2f974855ecd613762254bc45f71d7
+bw8,Plasma Storm,logo,./assets/sets/bw8/logo.webp,588x134,,36bc65aff8d0a6c841ebd8ec59d642894268ca8e47c344b933ec0db4e8a6db8d
+bw7,Boundaries Crossed,logo,./assets/sets/bw7/logo.webp,588x220,,15960b2af195989468fc093bb0aa7871fa7f4c0278664f8231f33b4f947f1019
+dv1,Dragon Vault,logo,./assets/sets/dv1/logo.webp,325x82,,8be93d0368ff0890597efd350e745b111e3ef1e892d6c029b31385397f82d652
+bw6,Dragons Exalted,logo,./assets/sets/bw6/logo.webp,554x169,,ab0de0bdd345afd3b424960b3959785a513d18e69553ab1a3ff466ab24c1710b
+2012bw,McDonald's Collection 2012,logo,./assets/sets/2012bw/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+bw5,Dark Explorers,logo,./assets/sets/bw5/logo.webp,586x167,,f03356f60e3c323becaf441bc2a1aa95d801774ddc1f7eb1a57f70b8ebd9fa3d
+bw4,Next Destinies,logo,./assets/sets/bw4/logo.webp,588x197,,6d30222ecbf567e853615a369d7a418400675ce2cd833fe2ba346006c35145c4
+bw3,Noble Victories,logo,./assets/sets/bw3/logo.webp,586x140,,ff2703177bdf1ca4598f1f6fca3589f31d57d04f713cead0c685f48738f0a381
+tk-bw-z,BW trainer Kit (Zoroark),logo,./assets/sets/tk-bw-z/logo.webp,384x256,,da2e117675c382b96bbfdc0e92d972c11ea208118cc7d7a66888d4c5b3eabb42
+tk-bw-e,BW trainer Kit (Excadrill),logo,./assets/sets/tk-bw-e/logo.webp,384x256,,b21949d9d0ac141b763d69b0384745f2872ba1db4f67cd88fc609f3c6dd53a62
+bw2,Emerging Powers,logo,./assets/sets/bw2/logo.webp,586x140,,4b9a43cc3793d73748ce358fa40cefa8da130667f721fc4b33855cfffc63ba93
+2011bw,McDonald's Collection 2011,logo,./assets/sets/2011bw/logo.png,1047x1024,2021swsh,f23fc8a48cd132c076618723b8c4080c867903eb97705b88eca8ebda4cc2c57c
+bwp,BW Black Star Promos,logo,./assets/sets/bwp/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+bw1,Black & White,logo,./assets/sets/bw1/logo.webp,588x62,,a557c2940f0102d0df41b0aabc0e80437fcf64d44859d5882812be3a840f6f74
+col1,Call of Legends,logo,./assets/sets/col1/logo.webp,586x138,,cf3a93ae3a21df468bfe46f03ad352dbe50741b426f376f952600c756e33c242
+hgss4,Triumphant,logo,./assets/sets/hgss4/logo.webp,587x153,,9e04666bdf21229bb8755e0cd399dc4909110fec599876c4696a199eb7cd59e0
+hgss3,Undaunted,logo,./assets/sets/hgss3/logo.png,588x141,,2279e95e8ee94cbe05d5b4d28712f5558026a6223bb55a4325dabc110e8196db
+hgss2,Unleashed,logo,./assets/sets/hgss2/logo.webp,588x133,,f87ead3f56799394c1562884cdd4a3ed0c4d65498016fe1181ef89d9ae14c0c2
+tk-hs-r,HS trainer Kit (Raichu),logo,./assets/sets/tk-hs-r/logo.webp,384x256,,12ad4025637aa72c94d185f2d86fc958dbf0deae2f9bb84955548238180efb77
+tk-hs-g,HS trainer Kit (Gyarados),logo,./assets/sets/tk-hs-g/logo.webp,384x256,,d123d214903f2285a2ea0b9cfe844b8f5a41f43b43a15acd7f044cae4f863433
+hgssp,HGSS Black Star Promos,logo,./assets/sets/hgssp/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+hgss1,HeartGold SoulSilver,logo,./assets/sets/hgss1/logo.webp,586x246,,0ee1b38b0688705e27264b57075074bf76aaa8423bb1c245d8dc93a3df1f41ff
+ru1,Pokémon Rumble,logo,./assets/sets/ru1/logo.webp,1200x758,,d68283cc60c99d2fc05f905a58496fd38b691aec54618685496760f228726595
+pl4,Arceus,logo,./assets/sets/pl4/logo.webp,576x168,,1f4aa57f878faf5c76e6520abfb2d6cd2a49326faef4359c184ca05cc05ded89
+pl3,Supreme Victors,logo,./assets/sets/pl3/logo.webp,580x164,,4b3913d343d0517638c5df6bb91375076ef73f1423d2abcccc4e066e61ba71f5
+pl2,Rising Rivals,logo,./assets/sets/pl2/logo.webp,575x170,,7baa8867637398d0ce5e14ce46bb2ee0365e89d3c9ed105b7a24c5fdb9019b99
+pop9,POP Series 9,logo,./assets/sets/pop9/logo.webp,300x367,,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+pl1,Platinum,logo,./assets/sets/pl1/logo.webp,581x113,,950ac095fb9eb21193e4fdeb3ce48f388df9466f87bb500947afcd7745de07b3
+dp7,Stormfront,logo,./assets/sets/dp7/logo.webp,571x172,,ce9523b2367c0d3c56fbc4fb0f249cf0ce1055bf9a15d83bce09a717649bd850
+pop8,POP Series 8,logo,./assets/sets/pop8/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+dp6,Legends Awakened,logo,./assets/sets/dp6/logo.webp,571x142,,e0609b61d1c9f1a1a723045f49971113cf7cefdc6b785f26a2ce8bd63171e673
+dp5,Majestic Dawn,logo,./assets/sets/dp5/logo.webp,575x147,,d3acde6fc88429ddcd26872756db1d058bc6d365dd202d6470c1a28af1d1e944
+pop7,POP Series 7,logo,./assets/sets/pop7/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+dp4,Great Encounters,logo,./assets/sets/dp4/logo.webp,580x130,,d3997ff8140862adfcef3673f4b6af5d1896d3afef20f8e114d0028136e8ac36
+dp3,Secret Wonders,logo,./assets/sets/dp3/logo.webp,573x159,,741eb81a8129066ffa38182767b535a8496640dcd12a59eaa1d82cd12d855041
+pop6,POP Series 6,logo,./assets/sets/pop6/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+tk-dp-m,DP trainer Kit (Manaphy),logo,./assets/sets/tk-dp-m/logo.webp,384x256,,36c52520125412456f6a6a0d7932c399940041d3e7165e96d2c2950ee38c2fd0
+tk-dp-l,DP trainer Kit (Lucario),logo,./assets/sets/tk-dp-l/logo.webp,384x256,,969a17989b5cca54cfe47bb1afdec2445450bccf5ad94851715d386688a20a3b
+dp2,Mysterious Treasures,logo,./assets/sets/dp2/logo.webp,581x150,,41887320eba9cb58b18a84b3b5196e0a04133b8ff524e4c7a08b5239b3ec8578
+dp1,Diamond & Pearl,logo,./assets/sets/dp1/logo.webp,579x89,,9757a6bc4461c067e573ebf068b50f68b57f037ea8ec1eed8c1c022dab93c97a
+dpp,DP Black Star Promos,logo,./assets/sets/dpp/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+pop5,POP Series 5,logo,./assets/sets/pop5/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+ex16,Power Keepers,logo,./assets/sets/ex16/logo.webp,206x92,,405e7784b701968de6202b8cad650416a08d530b092c29de3f43ca0c77dc58fb
+ex15,Dragon Frontiers,logo,./assets/sets/ex15/logo.webp,572x148,,c651ac480431972fabac70fd3393763c92a6c427f488c9b4ab7b701af9e72f69
+ex14,Crystal Guardians,logo,./assets/sets/ex14/logo.webp,203x97,,310b296ef643496b7226db53b56b6eaf2ad618a0763782d338a981cdc330c3aa
+pop4,POP Series 4,logo,./assets/sets/pop4/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+ex13,Holon Phantoms,logo,./assets/sets/ex13/logo.webp,195x98,,ba98d9627214a9feb47d7883cce69eab243c87d5fe2380610a7c1c869cec2532
+pop3,POP Series 3,logo,./assets/sets/pop3/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+tk-ex-p,EX trainer Kit 2 (Plusle),logo,./assets/sets/tk-ex-p/logo.png,2323x208,,2ad8e4de7556abd5515845b6de132ceb75bd1dce014053e218899999c07f1a91
+tk-ex-m,EX trainer Kit 2 (Minun),logo,./assets/sets/tk-ex-m/logo.png,2323x208,tk-ex-p,2ad8e4de7556abd5515845b6de132ceb75bd1dce014053e218899999c07f1a91
+ex12,Legend Maker,logo,./assets/sets/ex12/logo.webp,578x208,,5c2c02a8c7933e584a0c224ab2f54138e51a21fb9fc9d205e496f6ad3fbc71f0
+ex11,Delta Species,logo,./assets/sets/ex11/logo.webp,568x144,,8489b4ae4c9982449dce5b5403591f3af2988c88d5544e6d21e9d993ce5071e0
+exu,Unseen Forces Unown Collection,logo,./assets/sets/exu/logo.webp,210x210,,e4a22f82ebeb5712048b566b7ddab26abe6b9c241e873c00cfda136cad36d1cb
+ex10,Unseen Forces,logo,./assets/sets/ex10/logo.webp,571x214,,c0f8e156329a1b98e8e46bad6d515290bea3d6e4be3dfa7d1508f49e21223f85
+pop2,POP Series 2,logo,./assets/sets/pop2/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+ex9,Emerald,logo,./assets/sets/ex9/logo.webp,210x33,,6cd082f210a91ddaebda98b8a8c8dcf5700e0f2d704cd7cb14fecc3fe996e642
+ex8,Deoxys,logo,./assets/sets/ex8/logo.webp,573x111,,382f7b39c164efa44fe5fdaacf84adc7e4a3454dc9c96a5c6a370d358deb6981
+ex7,Team Rocket Returns,logo,./assets/sets/ex7/logo.webp,192x80,,22c2f9b66f65a7fbed23bb6398570cc79dcfa383c23418660a3444ca76c3b750
+pop1,POP Series 1,logo,./assets/sets/pop1/logo.webp,300x367,pop9,2da7af58e28101e4863d9c242c656564002f4eeae8d4d05c2d0ac1897de3f3eb
+ex6,FireRed & LeafGreen,logo,./assets/sets/ex6/logo.webp,186x108,,0cd3aa4ac6f3deea6f20b192b208ec286705439288f1540dea779b365954b403
+ex5.5,Poké Card Creator Pack,set-mark,./assets/sets/ex5.5/symbol-reviewed.png,270x194,,537899489b8fb59acaa2e5b4ba4c8e1a9527c360b2e6c0cb62f10e6604816baf
+ex5,Hidden Legends,logo,./assets/sets/ex5/logo.webp,574x303,,b818dd4451aacaf06faedda561b765db2ceee937f6545f2ff5c245f2ad9f6b3f
+tk-ex-latio,EX trainer Kit (Latios),logo,./assets/sets/tk-ex-latio/logo.png,2323x208,tk-ex-p,2ad8e4de7556abd5515845b6de132ceb75bd1dce014053e218899999c07f1a91
+tk-ex-latia,EX trainer Kit (Latias),logo,./assets/sets/tk-ex-latia/logo.png,2323x208,tk-ex-p,2ad8e4de7556abd5515845b6de132ceb75bd1dce014053e218899999c07f1a91
+ex4,Team Magma vs Team Aqua,logo,./assets/sets/ex4/logo.webp,578x145,,1300f0188c32a7fca9901f5c71486e4d7a53559c9b2a8f3a3b18ad6dbf4c5608
+ex3,Dragon,logo,./assets/sets/ex3/logo.webp,562x84,,67ec9d2cfd7c0ff2db4f5bce9579c844718e6beffa01635ed5fca8b8e0c58693
+np,Nintendo Black Star Promos,logo,./assets/sets/np/logo.webp,200x181,swshp,9249f3d71e2a092b56b66fd229622edb83a562cd7bb786a7f5434cca206d541c
+ex2,Sandstorm,logo,./assets/sets/ex2/logo.webp,572x76,,afa1668cfe5a2a4f4d6a8ea616e71702450a09b3070f8ba5534c64e02d61c829
+ex1,Ruby & Sapphire,logo,./assets/sets/ex1/logo.webp,574x72,,ed070112c00076077d6b0b8dbfb3aa328493008b5698d18d3984facd85e08226
+ecard3,Skyridge,logo,./assets/sets/ecard3/logo.webp,210x65,,893319f4521f7c9a52da69acd6e40911e881a85c5a3f9d260b9a6aedf7436170
+ecard2,Aquapolis,logo,./assets/sets/ecard2/logo.webp,182x38,,c01120990ef935c7aaf551e398b7bc3aff40af520db465d7ba63897cb9f6795d
+bog,Best of game,logo,./assets/sets/bog/logo.png,1200x615,,424de0cac677a9cfc26df49e888a8cc1b30189a4e42dcd7f9b4b6c5d4bddc59f
+ecard1,Expedition Base Set,logo,./assets/sets/ecard1/logo.webp,1080x247,,4c165ee6c585408154144923f828874d1a3db3f628e61573afd7f6133aa913bb
+sp,Sample,no-separate-logo,,,,
+lc,Legendary Collection,logo,./assets/sets/lc/logo.webp,198x74,,c704774d97a64202ef38dace7331c44d54e7b8d6137550081040ca01302be1b5
+neo4,Neo Destiny,logo,./assets/sets/neo4/logo.webp,200x95,,ffebf24ef1f8fd983e9a1533232cc2feb66eb704dbdc420336e9873248b6cfd6
+neo3,Neo Revelation,logo,./assets/sets/neo3/logo.webp,308x230,,331f5edb45849d5c38a8bba1fa04e2b4198d98b6e94d2a7094fb72e7ece576b4
+si1,Southern Islands,logo,./assets/sets/si1/logo.webp,1200x479,,0504142c3460a4f320235ebb1814111852c1853ac6da4ba29af0e286b1f0665e
+neo2,Neo Discovery,logo,./assets/sets/neo2/logo.webp,200x90,,c592f8ac417e10d5718b3d5d0b0bcb835278177461ee80e2868904f57ea07d5d
+neo1,Neo Genesis,logo,./assets/sets/neo1/logo.webp,1280x422,,c59ece092e45059f0b566ed6767286c9227a9d207c2df058a0625ca35fa98b17
+gym2,Gym Challenge,logo,./assets/sets/gym2/logo.webp,200x92,,0d5372327c3aa3ea9154aa34770e0ed38e17c47e5dae575c5de882787e2a8937
+gym1,Gym Heroes,logo,./assets/sets/gym1/logo.webp,250x110,,5e88019b479c2427e42578451919e9445b2e12668e70948a8a31a1a8bc3219da
+base5,Team Rocket,logo,./assets/sets/base5/logo.webp,400x137,,273f3b3ad125979b7eb0cd0b396d8782cf36db13ba0fae84a916e3ae09f633a5
+base4,Base Set 2,logo,./assets/sets/base4/logo.webp,180x134,,51ccf16091290fe157bc2714a85c770868f4583171c287b7bf5d227e5800ce3b
+base3,Fossil,logo,./assets/sets/base3/logo.webp,200x174,,cd8ea94a0fadb14a7eca74d2a99e04ce92de1f86792d482888067c1bc9cc8228
+basep,Wizards Black Star Promos,logo,./assets/sets/basep/logo.png,200x181,,1d511dae9f4cd79a8c779daba83e72c4b28067a2f2a717935c3d685d183d7bf7
+base2,Jungle,logo,./assets/sets/base2/logo.webp,160x111,,a0ea5f50b22af9461a38dee5e1ef623d6836026db40c9aa4eb1a79c5f6b43c1f
+base1,Base Set,logo,./assets/sets/base1/logo.webp,2500x1281,,a3ff12f700a2649b1b3aaf6246338287fad6676adb4d4c287114e2a0b7c9529e
+miscp,Miscellaneous Promos,logo,./assets/sets/miscp/logo.webp,512x512,,fd97b2b601210a067987aa6b7ed28d18e708f4872851c43df31de21d2f6dc3a3

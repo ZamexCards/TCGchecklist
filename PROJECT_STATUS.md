@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**15 december 2026 · [Fase 2A, stappen 41–48](docs/fase2a/README.md)** is gecontroleerd. De weekcontrole onderscheidt beoordeelde namen van nieuwe verschillen. Twee aangekondigde sets met logo zijn toegevoegd aan de setpagina. Openstaande bronvragen en de importwachtrij staan in het rapport. [Vervolg vanaf stap 49](VOLGENDE_STAP.md).
+
 Nulmeting op 13 december 2026 van [9bf0de2](https://github.com/ZamexCards/TCGchecklist/commit/9bf0de2041879d143f6904b5856613c2629cefab). De setlijst is van 16 november 2026. Zie [bevindingen](DATABASE_PROBLEMEN.md), [meetgegevens per set](docs/nulmeting-2026-12-13.csv) en [vervolg](VOLGENDE_STAP.md).
 
 Alle 217 setbestanden vergeleken met data/cards-index.json en de set- en serielijsten. 21 series, 23.923 Engelse kaarten en 37.977 uitvoeringen. 15 digitale Pocket-sets met 2.480 kaarten. De overige 202 sets bevatten 21.443 kaarten.
