@@ -34,8 +34,8 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 24. Alle zeven combinaties en schrijfwijzen ondersteunen
 - [x] 25. Zoekresultaten en uitvoeringen tonen
 - [x] 26. Zoekkwaliteit en snelheid testen
-- [ ] 27. Webshop koppelen
-- [ ] 28. Zoekscherm voor verkopers bouwen
+- [x] 27. Webshop koppelen
+- [x] 28. Zoekscherm voor verkopers bouwen
 - [ ] 29. Kaart en uitvoering selecteren
 - [ ] 30. Productinformatie automatisch invullen
 - [ ] 31. Prijs, voorraad, conditie, grading en eigen foto’s verwerken
@@ -92,3 +92,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stap 24](docs/24-combinaties.md) · Zeven combinaties en vrije invoer. Vier gecombineerde schrijfwijzen per actieve kaart gecontroleerd.
 
 - 15 december 2026 · [Stappen 25 en 26](docs/25-26-kaartzoeker.md) · [Kaartzoeker](https://zamexcards.github.io/TCGchecklist/zoeken.html) met uitvoering per kaart. Zoekkwaliteit en snelheid gecontroleerd met de actieve catalogus.
+
+- 15 december 2026 · [Stappen 27 en 28](docs/27-28-webshop.md) · De Engelse catalogus is gekoppeld aan [de webshoppreview](https://zamexcards.zameykat.chatgpt.site). Verkoper en beheerder kunnen fysieke kaarten zoeken in artikelbeheer.

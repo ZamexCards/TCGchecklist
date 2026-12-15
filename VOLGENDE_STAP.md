@@ -1,5 +1,5 @@
-# Hervatten bij stap 27 · Webshop koppelen
+# Hervatten bij stap 29 · Kaart en uitvoering selecteren
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/25-26-kaartzoeker.md. Inventariseer het actuele webshopproject en de testomgeving. De openbare kaartzoeker is een catalogus. De koppeling met producten, prijzen, eigen foto’s en voorraad moet nog worden gebouwd.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/27-28-webshop.md. Open de bestaande ZamexCards-webshoppreview met project-ID appgprj_6aeb296b6acc8191958e3e3c2fa7e1c1. Het zoekvenster staat in dist/cards/seller.js. Gebruik dist/cards/connector.js voor fysieke zoekresultaten.
 
-Gebruik search/catalogue.mjs, de kaart-ID en de bijbehorende uitvoeringssleutel. Gebruik setId voor een vastgelegde set en set voor vrije invoer. Toon alleen fysieke kaarten voor verkoop. Houd referentiebeelden en gesimuleerde glans herkenbaar. Controleer de beschikbaarheid van de catalogus vanuit de webshop. Stap 28 betreft het zoekscherm voor verkopers.
+Maak de keuze van een kaart en één uitvoering expliciet. Bewaar kaart-ID, set-ID en uitvoeringssleutel samen in het artikelconcept en laat de verkoper de keuze wijzigen of wissen. Behoud eigen formuliergegevens. Behandel referentiebeelden en glanseffecten als voorbeelden. Stap 30 vult productinformatie in.
