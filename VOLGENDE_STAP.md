@@ -1,3 +1,3 @@
-# Hervatten bij stap 34 · Japans toevoegen
+# Na stap 34 · Japans in preview 35
 
-Lees docs/34-japans.md en docs/34-controle.csv. De proefindex onder data/ja/review is alleen voor controle. Onderzoek de 173 overige vermeldingen, waaronder vermoedelijke dubbele codes en onbetrouwbare namen. Verifieer de Japanse gegevens waar mogelijk met een onafhankelijke bron. Controleer beeldbestanden, kaartdetails en uitvoeringen. Voeg daarna een expliciete taalkeuze toe en test dat Japanse en Engelse sleutels gescheiden blijven. Stap 35 is Koreaans.
+De taalkeuze, verkoop en filters werken met data/ja/catalogue. Zie docs/34-japans.md en docs/34-dekking.csv voor de resterende Japanse datacontroles. Houd 165 uitgesloten vermeldingen en SV8-095 apart tot de ontbrekende gegevens zijn gecontroleerd. De volgende geplande taal is Koreaans in stap 35. Laat de Engelse index en Pocket gescheiden.
