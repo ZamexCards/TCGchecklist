@@ -1,5 +1,5 @@
-# Na stap 35 en 36 · Taalversies koppelen
+# Na stap 37 · Wekelijkse verwerking verbeteren
 
-Stap 37 gaat over het koppelen van taalversies. Houd de bestaande taalsleutels en losse verkoopartikelen intact. Controleer naam, illustratie en uitvoering per markt. Bij Koreaanse trainers wijkt de nummering geregeld af. Houd Pocket gescheiden van fysieke kaarten.
+Stap 38 is de wekelijkse verwerking. Controleer bij updates ook de taalversies. Zie docs/37-taalversies.md voor de opbouw en de beperkingen. Behoud afzonderlijke marktgegevens, verkoopuitvoeringen en handmatige nummercorrecties.
 
 De resterende controles staan in docs/34-japans.md, docs/35-koreaans.md en docs/36-chinees.md met de bijbehorende dekkingslijsten.
