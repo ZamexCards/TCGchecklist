@@ -1,5 +1,5 @@
-# Na stap 37 · Wekelijkse verwerking verbeteren
+# Na stap 38 · Kwaliteitscontrole, waarschuwingen en herstel
 
-Stap 38 is de wekelijkse verwerking. Controleer bij updates ook de taalversies. Zie docs/37-taalversies.md voor de opbouw en de beperkingen. Behoud afzonderlijke marktgegevens, verkoopuitvoeringen en handmatige nummercorrecties.
+Stap 39 volgt op de [wekelijkse verwerking](docs/38-weekupdate.md). Begin met de laatste GitHub Actions-run en data/weekly-review.json. Controleer uitgestelde sets, wijzigingen aan bestaande kaarten, ontbrekende bronnen, logo’s en uitvoeringen. Houd fysieke kaarten, Pocket en marktgebonden nummers gescheiden.
 
-De resterende controles staan in docs/34-japans.md, docs/35-koreaans.md en docs/36-chinees.md met de bijbehorende dekkingslijsten.
+De resterende taalcontroles staan in docs/34-japans.md, docs/35-koreaans.md, docs/36-chinees.md en docs/37-taalversies.md.

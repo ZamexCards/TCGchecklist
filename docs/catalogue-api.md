@@ -52,7 +52,7 @@ Een lege variantafbeelding betekent dat voor die specifieke uitvoering nog geen 
 
 ## Actualiseren
 
-De workflow **Archive full English Pokemon catalogue** vult de hele bestaande database aan en publiceert de bestanden. De bestaande maandagupdate voert dezelfde verrijking uit na het bijwerken van sets. Identiteitscontrole gebruikt kaart-ID, set-ID, kaartnummer én kaartnaam. Een historische tweede dataset wordt alleen gebruikt bij één unieke setmatch op naam en officieel kaartaantal en daarna op kaartnaam en nummer. Bestaande kaartrecords worden niet verwijderd wanneer een bron tijdelijk minder kaarten teruggeeft.
+De [maandagupdate](38-weekupdate.md) vergelijkt vijf taalbestanden, verwerkt nieuwe Engelse kaarten en behoudt bestaande handmatige correcties. De workflow **Archive full English Pokemon catalogue** is een aparte handmatige herverwerking. Identiteitscontrole gebruikt kaart-ID, set-ID, kaartnummer en kaartnaam. Het ontbreken van een bestaand record in een bronlijst is geen reden voor verwijdering.
 
 Marktprijzen blijven gedateerde bronmomentopnamen en worden niet als actuele ZamexCards-verkoopprijzen, Near Mint-prijzen of landgebonden prijzen gepresenteerd. De gegevens zijn voor hergebruik beschikbaar; rechten op Pokémon-illustraties blijven bij de rechthebbenden.
 

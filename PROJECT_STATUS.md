@@ -45,7 +45,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 35. Koreaans toevoegen aan de preview (gedeeltelijke dekking)
 - [x] 36. Chinees toevoegen aan de preview (gedeeltelijke dekking)
 - [x] 37. Taalversies koppelen (gedeeltelijke dekking)
-- [ ] 38. Wekelijkse verwerking verbeteren
+- [x] 38. Wekelijkse verwerking verbeteren
 - [ ] 39. Kwaliteitscontrole, waarschuwingen en herstel
 - [ ] 40. Eindcontrole database, zoekfunctie en webshop
 
@@ -107,3 +107,4 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stap 36](docs/36-chinees.md) · 4.062 Chinese kaarten en 5.048 uitvoeringen in twee taalkeuzes.
 - 15 december 2026 · [Stap 35](docs/35-koreaans.md) · 290 Koreaanse kaarten in drie sets. Nog 92 setvermeldingen zonder kaartregels.
 - 15 december 2026 · [Stap 37](docs/37-taalversies.md) · 4.216 groepen met 10.587 gekoppelde kaartrecords in de preview.
+- 15 december 2026 · [Stap 38](docs/38-weekupdate.md) · Wekelijkse bronvergelijking voor vijf talen, gecontroleerde Engelse aanvullingen en behoud van handmatige correcties.
