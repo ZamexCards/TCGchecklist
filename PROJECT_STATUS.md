@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**15 december 2026 · [Fase 2B, stappen 49–58](docs/fase2b/README.md)** heeft 1.905 beelden toegevoegd voor 1.672 Engelse kaarten in 36 sets. Er blijven 1.660 beeldvragen over. [Vervolg vanaf stap 59](VOLGENDE_STAP.md).
+
 **15 december 2026 · [Fase 2A, stappen 41–48](docs/fase2a/README.md)** is gecontroleerd. De weekcontrole onderscheidt beoordeelde namen van nieuwe verschillen. Twee aangekondigde sets met logo zijn toegevoegd aan de setpagina. Openstaande bronvragen en de importwachtrij staan in het rapport. [Vervolg vanaf stap 49](VOLGENDE_STAP.md).
 
 Nulmeting op 13 december 2026 van [9bf0de2](https://github.com/ZamexCards/TCGchecklist/commit/9bf0de2041879d143f6904b5856613c2629cefab). De setlijst is van 16 november 2026. Zie [bevindingen](DATABASE_PROBLEMEN.md), [meetgegevens per set](docs/nulmeting-2026-12-13.csv) en [vervolg](VOLGENDE_STAP.md).
