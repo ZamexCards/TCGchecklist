@@ -46,3 +46,12 @@ class Weekly(unittest.TestCase):
                 self.assertEqual(result['cards'][0],self.old)
                 self.assertEqual(len(result['cards']),2)
                 self.assertFalse(w.candidates('base4',[self.new],result['cards'],set()))
+
+class NameReview(unittest.TestCase):
+    def test_exact_pair_only(self):
+        a = dict(id='base4-102',name='Impostor Professor Oak',localId='102')
+        b = dict(id=a['id'],name='Imposter Professor Oak',number='102')
+        self.assertEqual(w.compare([a],[b],'en')['reviewedDifferences'],[a['id']])
+        for x,y in [(dict(a,name='New'),b),(a,dict(b,name='New')),
+                    (dict(a,localId='103'),b),(a,dict(b,number='103'))]:
+            self.assertEqual(w.compare([x],[y],'en')['changed'],[a['id']])

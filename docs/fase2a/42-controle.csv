@@ -1,0 +1,57 @@
+taal,id,bronnaam,bronnummer,kaartnaam,kaartnummer,bewijs
+en,base4-102,Impostor Professor Oak,102,Imposter Professor Oak,102,data/imports/step8.json
+en,dp1-120,Empoleon,120,Empoleon LV.X,120,data/imports/step8.json
+en,dp1-121,Infernape,121,Infernape LV.X,121,data/imports/step8.json
+en,dp1-122,Torterra,122,Torterra LV.X,122,data/imports/step8.json
+en,dp2-121,Electivire,121,Electivire LV.X,121,data/imports/step8.json
+en,dp2-122,Lucario,122,Lucario LV.X,122,data/imports/step8.json
+en,dp2-123,Magmortar,123,Magmortar LV.X,123,data/imports/step8.json
+en,dp3-131,Gardevoir,131,Gardevoir LV.X,131,data/imports/step8.json
+en,dp3-132,Honchkrow,132,Honchkrow LV.X,132,data/imports/step8.json
+en,dp4-103,Cresselia,103,Cresselia LV.X,103,data/imports/step8.json
+en,dp4-104,Darkrai,104,Darkrai LV.X,104,data/imports/step8.json
+en,dp4-105,Dialga,105,Dialga LV.X,105,data/imports/step8.json
+en,dp4-106,Palkia,106,Palkia LV.X,106,data/imports/step8.json
+en,dp5-100,Porygon-Z,100,Porygon-Z LV.X,100,data/imports/step8.json
+en,dp5-97,Garchomp,97,Garchomp LV.X,97,data/imports/step8.json
+en,dp5-98,Glaceon,98,Glaceon LV.X,98,data/imports/step8.json
+en,dp5-99,Leafeon,99,Leafeon LV.X,99,data/imports/step8.json
+en,dp6-140,Azelf,140,Azelf LV.X,140,data/imports/step8.json
+en,dp6-141,Gliscor,141,Gliscor LV.X,141,data/imports/step8.json
+en,dp6-142,Magnezone,142,Magnezone LV.X,142,data/imports/step8.json
+en,dp6-143,Mesprit,143,Mesprit LV.X,143,data/imports/step8.json
+en,dp6-144,Mewtwo,144,Mewtwo LV.X,144,data/imports/step8.json
+en,dp6-145,Rhyperior,145,Rhyperior LV.X,145,data/imports/step8.json
+en,dp6-146,Uxie,146,Uxie LV.X,146,data/imports/step8.json
+en,dp7-100,Regigigas,100,Regigigas LV.X,100,data/imports/step8.json
+en,dp7-96,Dusknoir,96,Dusknoir LV.X,96,data/imports/step8.json
+en,dp7-97,Heatran,97,Heatran LV.X,97,data/imports/step8.json
+en,dp7-98,Machamp,98,Machamp LV.X,98,data/imports/step8.json
+en,dp7-99,Raichu,99,Raichu LV.X,99,data/imports/step8.json
+en,dpp-DP09,Torterra,DP09,Torterra LV.X,DP09,data/imports/step8.json
+en,dpp-DP10,Infernape,DP10,Infernape LV.X,DP10,data/imports/step8.json
+en,dpp-DP11,Empoleon,DP11,Empoleon LV.X,DP11,data/imports/step8.json
+en,dpp-DP12,Lucario,DP12,Lucario LV.X,DP12,data/imports/step8.json
+en,dpp-DP17,Dialga,DP17,Dialga LV.X,DP17,data/imports/step8.json
+en,dpp-DP18,Palkia,DP18,Palkia LV.X,DP18,data/imports/step8.json
+en,dpp-DP19,Darkrai,DP19,Darkrai LV.X,DP19,data/imports/step8.json
+en,dpp-DP28,Mewtwo,DP28,Mewtwo LV.X,DP28,data/imports/step8.json
+en,dpp-DP29,Rhyperior,DP29,Rhyperior LV.X,DP29,data/imports/step8.json
+en,dpp-DP30,Regigigas,DP30,Regigigas LV.X,DP30,data/imports/step8.json
+en,dpp-DP31,Heatran,DP31,Heatran LV.X,DP31,data/imports/step8.json
+en,dpp-DP37,Dialga,DP37,Dialga LV.X,DP37,data/imports/step8.json
+en,dpp-DP38,Giratina,DP38,Giratina LV.X,DP38,data/imports/step8.json
+en,dpp-DP39,Shaymin,DP39,Shaymin LV.X,DP39,data/imports/step8.json
+en,dpp-DP45,Charizard G,DP45,Charizard G LV.X,DP45,data/imports/step8.json
+en,dpp-DP46,Garchomp C,DP46,Garchomp C LV.X,DP46,data/imports/step8.json
+en,dpp-DP47,Rayquaza C,DP47,Rayquaza C LV.X,DP47,data/imports/step8.json
+en,dpp-DP53,Arceus,DP53,Arceus LV.X,DP53,data/imports/step8.json
+en,dpp-DP56,Arceus,DP56,Arceus LV.X,DP56,data/imports/step8.json
+en,swshp-SWSH135,Zacian,SWSH135,Zacian LV.X,SWSH135,data/imports/step8.json
+ko,SV4K-091,올림박사의 기백,091,멜로코,091,pokemoncard.co.kr scan 35
+ko,SV4K-092,멜로코,092,올림박사의 기백,092,pokemoncard.co.kr scan 35
+ko,SV4M-091,투로박사의 시나리오,091,리파,091,pokemoncard.co.kr scan 35
+ko,SV4M-092,리파,092,투로박사의 시나리오,092,pokemoncard.co.kr scan 35
+ko,SV5K-090,탐험가의 선도,090,비파,090,pokemoncard.co.kr scan 35
+ko,SV5K-091,비파,091,유빈의 확신,091,pokemoncard.co.kr scan 35
+ko,SV5K-092,유빈의 확신,092,탐험가의 선도,092,pokemoncard.co.kr scan 35

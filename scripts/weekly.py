@@ -5,6 +5,7 @@ from urllib.parse import quote
 import concurrent.futures
 import urllib.error
 import os
+import csv
 
 import enrich_catalogue as archive
 import update_data as api
@@ -23,16 +24,27 @@ def source(lang, kind):
     return items
 
 
-def compare(rows, existing):
+def compare(rows, existing, lang=None):
     counts = Counter(c['id'] for c in rows)
     local = {c['id'].split(':', 1)[-1]: c for c in existing}
-    return dict(sourceCount=len(rows), localCount=len(local),
+    report = dict(sourceCount=len(rows), localCount=len(local),
                 duplicates=sorted(k for k, n in counts.items() if n > 1),
                 unmatched=sorted(counts.keys() - local.keys()),
                 localOnly=sorted(local.keys() - counts.keys()),
                 changed=sorted(c['id'] for c in rows if c['id'] in local and
                                (c['name'] != local[c['id']]['name'] or
                                 str(c['localId']) != str(local[c['id']]['number']))))
+    report['reviewedDifferences'] = []
+    if lang in ('en','ko') and report['changed']:
+        with (ROOT/'docs/fase2a/42-controle.csv').open(encoding='utf8') as f:
+            approved = {tuple(r[:6]) for r in csv.reader(f) if len(r)==7 and r[-1]}
+        reviewed = sorted(c['id'] for c in rows if c['id'] in report['changed']
+                          and counts[c['id']] == 1 and
+                          (lang,c['id'],c['name'],str(c['localId']),local[c['id']]['name'],
+                           str(local[c['id']]['number'])) in approved)
+        report['reviewedDifferences'] = reviewed
+        report['changed'] = sorted(set(report['changed']) - set(reviewed))
+    return report
 
 
 def check_snapshot(rows, known):
@@ -127,7 +139,7 @@ def run(fetch=source):
             folder = DATA/lang/'catalogue'
             local = archive.read(folder/'index.json')
             local['cards'] = [c for f in local['files'] for c in archive.read(folder/f)]
-        diff = compare(rows,local['cards'])
+        diff = compare(rows,local["cards"],lang)
         report['languages'][lang] = diff
         diff['sourceSets'] = len(listing)
         diff['unmatchedSets'] = sorted({s['id'] for s in listing} -
@@ -173,10 +185,10 @@ def run(fetch=source):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:
             print('added=' + str(len(report['added']) + len(report['logos'])), file=f)
     lines = ['## Weekcontrole',f"Nieuwe Engelse kaarten toegevoegd: {len(report['added'])}",
-             'Taal | Bronkaarten | Lokaal vóór verwerking | Alleen in bron | Naam of nummer afwijkend',
-             '---|---:|---:|---:|---:']
+             'Taal | Bronkaarten | Lokaal vóór verwerking | Alleen in bron | Open verschillen | Gecontroleerd',
+             '---|---:|---:|---:|---:|---:']
     for lang,d in report['languages'].items():
-        lines.append(f"{lang} | {d['sourceCount']} | {d['localCount']} | {len(d['unmatched'])} | {len(d['changed'])}")
+        lines.append(f"{lang} | {d['sourceCount']} | {d['localCount']} | {len(d['unmatched'])} | {len(d['changed'])} | {len(d['reviewedDifferences'])}")
     for key in ('unavailable','deferred','missingLogos'):
         if report[key]:
             lines.append(f"::warning::{key}: {len(report[key])}. Zie data/weekly-review.json")
