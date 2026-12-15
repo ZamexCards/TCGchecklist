@@ -1,3 +1,5 @@
-# Na stap 34 · Japans in preview 35
+# Na stap 36 · Chinees toegevoegd
 
-De taalkeuze, verkoop en filters werken met data/ja/catalogue. Zie docs/34-japans.md en docs/34-dekking.csv voor de resterende Japanse datacontroles. Houd 165 uitgesloten vermeldingen en SV8-095 apart tot de ontbrekende gegevens zijn gecontroleerd. De volgende geplande taal is Koreaans in stap 35. Laat de Engelse index en Pocket gescheiden.
+Stap 35 (Koreaans) staat nog open. Stap 37 gaat over het koppelen van taalversies. Gebruik afzonderlijke sleutels per taal. Een gelijk nummer en gelijke setcode zijn op zichzelf geen bewijs van een overeenkomst.
+
+Zie docs/36-chinees.md en docs/36-dekking.csv voor de Chinese controles. De Japanse open punten staan in docs/34-japans.md en docs/34-dekking.csv. Houd Pocket gescheiden van fysieke kaarten.

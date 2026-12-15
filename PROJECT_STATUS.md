@@ -43,7 +43,7 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 33. Filters, SEO en meerdere verkopers
 - [x] 34. Japans toevoegen aan de preview (gedeeltelijke dekking)
 - [ ] 35. Koreaans toevoegen
-- [ ] 36. Chinees toevoegen
+- [x] 36. Chinees toevoegen aan de preview (gedeeltelijke dekking)
 - [ ] 37. Taalversies koppelen
 - [ ] 38. Wekelijkse verwerking verbeteren
 - [ ] 39. Kwaliteitscontrole, waarschuwingen en herstel
@@ -104,3 +104,4 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 15 december 2026 · [Stap 33](docs/33-filters.md) · Filters, aanbieders vergelijken en SEO-voorbereiding in de webshoppreview.
 - 15 december 2026 · [Stap 34 gestart](docs/34-japans.md) · 31 Japanse sets met 3.552 kaarten in een aparte proefindex. Nog niet voor verkoop.
 - 15 december 2026 · [Stap 34](docs/34-japans.md) · Japans in preview 35. 4.968 kaarten, 39 sets en 6.326 uitvoeringen. Zie [open controles](docs/34-dekking.csv).
+- 15 december 2026 · [Stap 36](docs/36-chinees.md) · 4.062 Chinese kaarten en 5.048 uitvoeringen in twee taalkeuzes. Stap 35 blijft open.
