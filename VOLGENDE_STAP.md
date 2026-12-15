@@ -1,5 +1,5 @@
-# Hervatten bij stap 21 · Centrale zoekindex bouwen
+# Hervatten bij stap 24 · Alle zeven zoekcombinaties en schrijfwijzen
 
-Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en docs/20-beeldcontrole.md. Controleer eerst de actuele export. Het uitgangspunt is 218 actieve sets, 23.996 kaart-ID’s en 38.045 uitvoeringen. Houd de 2.480 digitale Pocket-kaarten herkenbaar en gescheiden van fysieke kaarten. Behoud de sleutels voor kaart en uitvoering en onderscheid een referentiebeeld van een echte scan.
+Lees PROJECT_STATUS.md, DATABASE_PROBLEMEN.md en [de documentatie voor stappen 21–23](docs/21-23-zoeken.md). Gebruik search/catalogue.mjs en data/search-index.json. Controleer alle zeven combinaties van set, kaartnaam en nummer, ook bij dubbelzinnige setcodes, voorloopnullen, letterkaarten en promonummers. Test vrije invoer in verschillende volgordes en zorg dat tegenstrijdige gegevens geen verkeerde kaart opleveren.
 
-Bouw een reproduceerbare index voor de latere combinatie van serie, setnaam, setcode, kaartnummer en naam. Bewaar nummers met letters en voorloopnullen. Houd rekening met gelijknamige kaarten, gedeelde codes en zoekaliassen. Controleer aantallen, dubbele sleutels en koppelingen met de openbare export. De uitwerking van zoekvelden en combinaties volgt in stappen 22–24.
+Behoud de scheiding tussen fysieke en digitale kaarten. Stap 25 toont resultaten en uitvoeringen. Het verkoopformulier en de webshopkoppeling volgen vanaf stap 27.

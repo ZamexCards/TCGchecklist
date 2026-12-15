@@ -28,9 +28,9 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - [x] 18. Speciale holo’s aanvullen
 - [x] 19. Promo’s, stempels en Jumbo aanvullen
 - [x] 20. Beeldkwaliteit en koppelingen toetsen
-- [ ] 21. Centrale zoekindex bouwen
-- [ ] 22. Serie, setnaam en setcode doorzoekbaar maken
-- [ ] 23. Naam en nummer doorzoekbaar maken
+- [x] 21. Centrale zoekindex bouwen
+- [x] 22. Serie, setnaam en setcode doorzoekbaar maken
+- [x] 23. Naam en nummer doorzoekbaar maken
 - [ ] 24. Alle zeven combinaties en schrijfwijzen ondersteunen
 - [ ] 25. Zoekresultaten en uitvoeringen tonen
 - [ ] 26. Zoekkwaliteit en snelheid testen
@@ -86,3 +86,5 @@ Geen dubbele kaart-ID’s of dubbele combinaties van set-ID en nummer in de inde
 - 14 december 2026 · [Stap 19](docs/19-promos.md) · 25 Jumbo-beelden en 21 gestempelde beelden toegevoegd voor 37 kaarten uit 17 sets.
 
 - 14 december 2026 · [Stap 20](docs/20-beeldcontrole.md) · Umbreon hersteld, 13 onjuiste of onbevestigde koppelingen teruggezet naar referentie. Nog 3.565 open beeldvragen.
+
+- 15 december 2026 · [Stappen 21–23](docs/21-23-zoeken.md) · Centrale zoekindex met 23.996 kaarten en 38.045 uitvoeringen. Zoeken op serie, setnaam, setcode, kaartnaam en nummer beschikbaar in de zoekmodule.
