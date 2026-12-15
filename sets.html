@@ -52,8 +52,8 @@ function mark(path,alt){
 function tile(s){
  const card=el('article'),fig=el('figure'),box=el('div','','body'),row=el('div','','row'),foot=el('footer');
  const meta=s.setReview||{}, images=s.images||{},p=meta.datePrecision;
- fig.append(images.logo?mark(images.logo,'Logo van '+s.name):el('span','Geen apart logo','muted'));
- row.append(el('code',s.codes[0]),images.symbol?mark(images.symbol,'Symbool van '+s.name):el('small',({'no-printed-symbol':'Geen setsymbool','varies-by-card':'Verschilt per kaart','sample-mark':'Sample-opdruk'})[meta.symbolStatus]||'Symbool onbekend'));
+ fig.append(images.logo?mark(images.logo,'Logo van '+s.name):el('span','Geen afzonderlijk logo bevestigd','muted'));
+ row.append(el('code',s.codes[0]||""),images.symbol?mark(images.symbol,'Symbool van '+s.name):el('small',({'no-printed-symbol':'Geen setsymbool','varies-by-card':'Verschilt per kaart','sample-mark':'Sample-opdruk'})[meta.symbolStatus]||'Symbool onbekend'));
  const date=new Date(s.releaseDate+'T00:00:00Z').toLocaleDateString('nl-NL',{timeZone:'UTC',day:p==='month'?undefined:'numeric',month:'long',year:'numeric'});
  box.append(row,el('h2',s.name),el('small',s.series),el('p',p==='collection'?'Verzamelreeks':date+(p==='regional'?' · per regio':' ')));
  foot.append(s.cardsAvailable?el('strong',s.storedCards.toLocaleString('nl-NL')+' kaarten'):el('span','Alleen setgegevens','pending'));
@@ -63,12 +63,16 @@ function tile(s){
 function render(){
  const [q,g,t]=controls.map(c=>c.value),key=norm(q);
  const found=sets.filter(s=>(!g||s.game===g)&&(!t||s.cardsAvailable===(t==='yes'))&&[s.name,s.id,s.series,...s.codes].some(v=>norm(v).includes(key)));
- const exact=s=>norm(s.codes[0])===key?2:s.codes.some(v=>norm(v)===key)?1:0;
+ const exact=s=>norm(s.codes[0]||"")===key?2:s.codes.some(v=>norm(v)===key)?1:0;
  if(key)found.sort((a,b)=>Number(exact(b))-Number(exact(a)));
  $('#total').textContent=found.length?found.length+' van '+sets.length+' sets':'Geen sets gevonden. Probeer een andere naam of code.';
  grid.replaceChildren(...found.map(tile));
 }
 for(const c of controls)c.addEventListener('input',render);
-fetch('./data/set-catalogue.json').then(r=>r.json()).then(data=>{sets=data.sets;render()}).catch(()=>$('#total').textContent='De sets konden niet worden geladen. Vernieuw de pagina.');
+fetch('./data/set-catalogue.json').then(r=>r.json()).then(data=>{sets=data.sets;render();
+ return fetch('./data/announced-sets.json').then(r=>r.json()).then(extra=>{
+   const fresh=extra.filter(a=>!sets.some(s=>s.game===a.game && (norm(s.name)===norm(a.name)||a.codes.some(c=>s.codes.includes(c)))));
+   sets=[...fresh,...sets];render();
+ }).catch(()=>console.warn('Aangekondigde sets niet geladen'))}).catch(()=>$('#total').textContent='De sets konden niet worden geladen. Vernieuw de pagina.');
 </script>
 </html>

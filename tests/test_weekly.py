@@ -55,3 +55,17 @@ class NameReview(unittest.TestCase):
         for x,y in [(dict(a,name='New'),b),(a,dict(b,name='New')),
                     (dict(a,localId='103'),b),(a,dict(b,number='103'))]:
             self.assertEqual(w.compare([x],[y],'en')['changed'],[a['id']])
+
+class AnnouncementTest(unittest.TestCase):
+    def test_announcements_are_metadata_only(self):
+        import hashlib
+        import datetime
+        rows = json.loads((w.ROOT/'data/announced-sets.json').read_text())
+        self.assertEqual(len(rows), len({r['id'] for r in rows}))
+        for r in rows:
+            self.assertFalse(r['cardsAvailable'])
+            self.assertIsNone(r['storedCards'])
+            datetime.date.fromisoformat(r['releaseDate'])
+            logo = (w.ROOT/r['images']['logo']).resolve()
+            self.assertTrue(logo.is_relative_to((w.ROOT/'assets/announced').resolve()))
+            self.assertEqual(hashlib.sha256(logo.read_bytes()).hexdigest(),r['setReview']['sha256'])

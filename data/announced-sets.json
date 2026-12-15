@@ -1,0 +1,40 @@
+[
+  {
+    "id": "announced-ocean",
+    "name": "Legend of the Silver Ocean",
+    "game": "pokemon-tcg-pocket",
+    "series": "TCG Pocket · C",
+    "codes": [],
+    "releaseDate": "2026-12-16",
+    "cardsAvailable": false,
+    "storedCards": null,
+    "images": {
+      "logo": "./assets/announced/ocean.png"
+    },
+    "setReview": {
+      "dateSource": "https://pokemon.gamespress.com/New-Pokemon-TCG-Pocket-Themed-Booster-Pack-Legend-of-the-Silver-Ocean-",
+      "logoSource": "https://www.serebii.net/tcgpocket/logo/legendofthesilverocean.png",
+      "sha256": "af23d6e082d65d4eec357a8814372c30c4a1a1d17e90101275043d3e605104c5"
+    }
+  },
+  {
+    "id": "announced-flow",
+    "name": "Flowing Fists",
+    "game": "pokemon-tcg",
+    "series": "Mega Evolution",
+    "codes": [
+      "FLO"
+    ],
+    "releaseDate": "2027-02-06",
+    "cardsAvailable": false,
+    "storedCards": null,
+    "images": {
+      "logo": "./assets/announced/flow.png"
+    },
+    "setReview": {
+      "dateSource": "https://press.pokemon.com/en/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C",
+      "logoSource": "https://den-media.pokellector.com/logos/Flowing-Fists.logo.442.png",
+      "sha256": "48e6b3dc96a9d6049da193c8ad57db20c3864a47ffc7af348ced295b2b69e044"
+    }
+  }
+]
