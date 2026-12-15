@@ -14,10 +14,10 @@ export function createCatalogue(data) {
     codes: set.codes.map(fold)
   }))
 
-  function findSets({set = '', series = '', game = 'pokemon-tcg'} = {}) {
+  function findSets({setId, set = '', series = '', game = 'pokemon-tcg'} = {}) {
     const term = fold(set), group = fold(series)
     if ((set && !term) || (series && !group)) return []
-    const eligible = sets.filter(s => (game === 'all' || game === s.set.game) &&
+    const eligible = sets.filter(s => (!setId || s.set.id === setId) && (game === 'all' || game === s.set.game) &&
       (!group || s.seriesId === group || s.series.includes(group)))
     if (!term) return eligible.map(s => s.set)
     const exact = eligible.filter(s => s.codes.includes(term) || s.name === term)
@@ -96,7 +96,7 @@ export function createCatalogue(data) {
     // A number can itself be a valid set code (SV10) or a name (151).
     // Only keep interpretations that actually exist in the requested set.
     const restrict = matches => {
-      if (!filters.set && !filters.name && filters.number == null) return matches
+      if (!filters.setId && !filters.set && !filters.name && filters.number == null) return matches
       const allowed = new Set(findCards(filters).map(r => r.card.id))
       return matches.filter(r => allowed.has(r.card.id))
     }

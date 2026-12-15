@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokémon-kaartzoeker · ZamexCards</title>
+<link rel="stylesheet" href="search/zoek.css">
+<header><div class="wrap"><a href="./"><img src="assets/zamexcards-logo.png" alt="ZamexCards" width="82" height="82"></a><a href="./">← Naar de checklist</a></div></header>
+<main class="wrap">
+<p class="tag">POKÉMON TCG &nbsp; / &nbsp; ENGELS</p>
+<h1>Kaartzoeker</h1>
+<form role="search">
+<div class="bar">
+<input type="search" aria-label="Kaartnaam, set of nummer" placeholder="Kaartnaam, set of nummer" id="query" maxlength="120" autocomplete="off">
+<select id="game" aria-label="Kaartsoort"><option value="pokemon-tcg">Fysieke kaarten</option><option value="pokemon-tcg-pocket">TCG Pocket</option></select>
+<button class="primary">Zoeken</button>
+</div>
+<details><summary>Aparte zoekvelden</summary><div class="fields">
+<label>Serie<input id="series" placeholder="Sword & Shield"></label>
+<label>Setnaam of code<input id="set" placeholder="BRS"></label>
+<label>Kaartnummer<input id="number" placeholder="017/172"></label>
+<label>Kaartnaam<input id="name" placeholder="Charizard V"></label>
+</div></details>
+</form>
+<div class="examples">Probeer <button>BRS 017</button><button>PFD 234</button><button>Ho-Oh CRI</button><button id="reset">Wis alles</button></div>
+<div class="heading"><h2 id="status" role="status">Kaarten laden…</h2><span id="range"></span></div>
+<div id="grid"></div>
+<nav hidden><button id="prev">← Vorige</button><span id="page"></span><button id="next">Volgende →</button></nav>
+<noscript>Schakel JavaScript in om kaarten te zoeken.</noscript>
+</main>
+<dialog aria-labelledby="title"><button aria-label="Sluiten" id="close">×</button>
+<div class="inside"><div id="preview"><img id="large" alt=""></div>
+<section><p class="tag" id="category"></p><h2 id="title"></h2><p id="subtitle"></p>
+<label>Uitvoering<select id="variant"></select></label><p id="note" role="status"></p>
+<a id="link">Link naar deze uitvoering</a></section></div></dialog>
+<script type="module" src="search/zoek.mjs"></script>
+</html>
