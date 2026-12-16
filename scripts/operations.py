@@ -1,0 +1,170 @@
+"""Read-only publication check. Run from repository root with Python 3.11+."""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone, timedelta
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+import hashlib, json, os, re, sys, time, zipfile
+
+SHOP = 'https://zamexcards.zameykat.chatgpt.site/'
+PAGES = 'https://zamexcards.github.io/TCGchecklist/'
+RUNS = 'https://api.github.com/repos/ZamexCards/TCGchecklist/actions/workflows/update.yml/runs?per_page=30'
+LANGS = ('en', 'ja', 'ko', 'zh-tw', 'zh-cn')
+DATA = Path('data')
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def read(path):
+    return json.loads((DATA / path).read_bytes())
+
+
+def catalogue():
+    report = read('quality-report.json')
+    files = ['quality-report.json', 'weekly-review.json', 'search-index.json', 'language-links.json']
+    checks = {PAGES+'data/'+p: p for p in files}
+    checks[SHOP+'cards/snapshot.json'] = 'search-index.json'
+    physical = set()
+    for lang in LANGS:
+        if lang == 'en':
+            index = read('search-index.json')
+            cards = index['cards']
+        else:
+            folder = lang+'/catalogue/'
+            index = read(folder+'index.json')
+            cards = []
+            for name in ['index.json', *index['files']]:
+                require(re.fullmatch(r'(index|[0-9]+)\.json',name), 'Ongeldige bestandsnaam')
+                files.append(folder+name)
+                checks[SHOP+'cards/'+lang+'/'+name] = folder+name
+                if name != 'index.json':
+                    cards.extend(read(folder+name))
+            require(len(cards)==index['total'], 'Onjuist totaal '+lang)
+            require(sum(not c.get('image') for c in cards)==report['missingImagePaths'][lang], 'Beeldtelling '+lang)
+        ids = {c['id'] for c in cards}
+        sets = {s['id']:s['game'] for s in index['sets']}
+        require(len(ids)==len(cards)==report['cards'][lang] and not ids.intersection(physical), 'Kaart-ID’s of aantal '+lang)
+        physical.update(c['id'] for c in cards if sets[c['setId']]=='pokemon-tcg')
+    require(len(physical)==report['physical'] and sum(report['cards'].values())-len(physical)==report['pocket'], 'Fysieke en digitale aantallen')
+    groups = read('language-links.json')
+    linked = [i for group in groups for i in group]
+    require(len(groups)==report['groups'] and len(set(linked))==len(linked)==report['linked'] and physical.issuperset(linked), 'Taalkoppelingen')
+    return files, checks
+
+
+def freshness(runs, now):
+    done = [r for r in runs if r['status']=='completed' and r['head_branch']=='main']
+    require(done and done[0]['conclusion']=='success', 'Laatste afgeronde weekcontrole ontbreekt of is mislukt')
+    stamp = datetime.fromisoformat(done[0]['updated_at'])
+    require(now-stamp < timedelta(days=9), 'Weekcontrole is negen dagen of ouder')
+    return stamp.isoformat()
+
+
+def fetch(url):
+    headers = {'User-Agent':'ZamexCards-publication-check'}
+    if url==RUNS and os.getenv('GH_TOKEN'):
+        headers['Authorization']='Bearer '+os.environ['GH_TOKEN']
+    for attempt in range(3):
+        try:
+            with urlopen(Request(url,headers=headers),timeout=35) as response:
+                return response.read()
+        except HTTPError as exc:
+            if url==SHOP+'api/v1/test/store' and exc.code==401:
+                return None
+            if attempt==2 or exc.code<500:
+                raise
+        except OSError:
+            if attempt==2:
+                raise
+        time.sleep(2**attempt)
+
+
+def compare(url, path, raw):
+    if path=='access':
+        require(raw is None, 'Testwinkel vereist geen aanmelding')
+    elif path=='home':
+        require(b'id="trial-open"' in raw and b'id="searchInput"' in raw, 'Webshoponderdelen ontbreken')
+    elif path=='translations':
+        groups = [[c[0] for c in g] for g in json.loads(raw)]
+        require(groups==read('language-links.json'), 'Taalkoppelingen wijken af')
+    else:
+        require(json.loads(raw)==read(path), 'Publicatie wijkt af van GitHub')
+
+
+def snapshot(files, target):
+    hashes = {p:hashlib.sha256((DATA/p).read_bytes()).hexdigest() for p in files}
+    with zipfile.ZipFile(target,'w',zipfile.ZIP_DEFLATED) as z:
+        for path in files:
+            z.write(DATA/path,path)
+        z.writestr('sha256.json',json.dumps(hashes))
+    verify(target)
+
+
+def verify(target):
+    with zipfile.ZipFile(target) as z:
+        hashes=json.loads(z.read('sha256.json'))
+        require(set(z.namelist())==set(hashes)|{'sha256.json'} and 'search-index.json' in hashes,'Onvolledig archief')
+        for path,digest in hashes.items():
+            raw=z.read(path)
+            require(hashlib.sha256(raw).hexdigest()==digest,'Afwijkende controlewaarde '+path)
+            json.loads(raw)
+
+
+def main():
+    out=Path('beheer')
+    out.mkdir(exist_ok=True)
+    now=datetime.now(timezone.utc)
+    errors=[]
+    lines=['# ZamexCards · beheer',now.isoformat(timespec='minutes')]
+    try:
+        files,checks=catalogue()
+        checks.update({SHOP:'home',SHOP+'api/v1/test/store':'access',SHOP+'cards/languages.json':'translations'})
+        q,w=read('quality-report.json'),read('weekly-review.json')
+        lines.extend(['',f"**{q['physical']} fysieke kaarten · {q['groups']} taalgroepen**",'',
+                      '| Taal | Kaarten | Alleen in bron bij inlezing | Zonder beeldpad |',
+                      '|---|---:|---:|---:|'])
+        for lang in LANGS:
+            n=len(w['languages'][lang]['unmatched']) if lang in w['languages'] else 'onbekend'
+            lines.append(f"| {lang} | {q['cards'][lang]} | {n} | {q['missingImagePaths'].get(lang,'zie beeldaudit')} |")
+        lines+=['','Engels is inclusief digitale kaarten.','', '## Open punten']
+        lines.extend(f'- {k} ({v})' for k,v in q['warnings'].items() if v)
+        if w['unavailable'] or set(w['languages'])!=set(LANGS):
+            errors.append('Broncontrole onvolledig')
+        if any(d['duplicates'] or d['changed'] for d in w['languages'].values()):
+            errors.append('Nieuwe dubbele bron-ID of afwijkende naam of nummer')
+        def check(pair):
+            url,path=pair
+            try:
+                compare(url,path,fetch(url))
+            except Exception as exc:
+                return url+' · '+(str(exc) if type(exc)==ValueError else type(exc).__name__)
+        with ThreadPoolExecutor(5) as pool:
+            failures=[v for v in pool.map(check,checks.items()) if v]
+        errors.extend(failures)
+        lines+=['','## Publicatie',f'{len(checks)-len(failures)} van {len(checks)} controles geslaagd.']
+        stamp=freshness(json.loads(fetch(RUNS))['workflow_runs'],now)
+        lines.append('Laatste geslaagde databasecontrole op '+stamp)
+        if not errors:
+            snapshot(files,out/'catalogus.zip')
+            lines.append('Catalogusarchief opnieuw ingelezen en gecontroleerd.')
+    except Exception as exc:
+        errors.append(type(exc).__name__+' · '+str(exc)[:160])
+    lines+=['','## Actie nodig' if errors else '## Technische controle geslaagd']
+    lines.extend('- '+e for e in errors)
+    text='\n'.join(lines)+'\n'
+    (out/'rapport.md').write_text(text)
+    print(text)
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+            f.write(text)
+    return int(bool(errors))
+
+
+if __name__=='__main__':
+    if len(sys.argv)==3 and sys.argv[1]=='--verify':
+        verify(sys.argv[2])
+    else:
+        sys.exit(main())

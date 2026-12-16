@@ -1,0 +1,56 @@
+name: ZamexCards beheer
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 8 * * *'
+  workflow_run:
+    workflows: ['Update Pokemon checklist data']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/beheer.yml'
+      - 'scripts/operations.py'
+      - 'tests/test_operations.py'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: zamexcards-beheer
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/operations.py
+            /tests/test_operations.py
+            /data/quality-report.json
+            /data/weekly-review.json
+            /data/search-index.json
+            /data/language-links.json
+            /data/*/catalogue/*.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Controleer foutafhandeling
+        run: python -m unittest discover -s tests -p test_operations.py -v
+      - name: Vergelijk GitHub, checklist en testwinkel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/operations.py
+      - name: Bewaar rapport en gecontroleerde cataloguskopie
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: beheer-${{ github.run_id }}-${{ github.run_attempt }}
+          path: beheer/
+          retention-days: 30
+          if-no-files-found: warn
