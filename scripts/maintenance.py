@@ -1,4 +1,4 @@
-"""Read-only checks on catalogue references. Keep diagnostics separate from sales."""
+"""Check references and restore only pre-approved image paths."""
 from collections import Counter
 import concurrent.futures, datetime, json, urllib.request, urllib.parse
 from pathlib import Path
@@ -27,7 +27,9 @@ def scan(report,observed=None):
     read=lambda p:json.loads(p.read_bytes())
     path=ROOT/'maintenance.json'
     previous=read(path) if path.exists() else {}
-    urls={}; langs={}
+    urls={}; langs={}; restored=[]
+    rules=ROOT/'approved-image-replacements.json'
+    approved=read(rules) if rules.exists() else {}
     for lang in ('en','ja','ko','zh-tw','zh-cn'):
         diff=report['languages'].get(lang)
         stats=langs[lang]={'available':diff is not None}
@@ -38,7 +40,16 @@ def scan(report,observed=None):
         seen=set()
         inv=stats['inventory']=dict(total=0,noArtist=0,noRarity=0,referenceNames=0,effects=0,duplicates=0)
         for f in read(folder/'index.json')['files']:
-            for c in read(folder/f):
+            items=read(folder/f)
+            modified=False
+            for c in items:
+                rule=approved.get(c['id'])
+                if (rule and observed is None and c['id'] in previous.get('pending',{})
+                    and all(c.get(key)==rule[key] for key in ('name','number'))
+                    and c.get('image')==rule['original'] and probe(rule['replacement'])=='ok'):
+                    c['image']=rule['replacement']
+                    restored.append(c['id'])
+                    modified=True
                 d=c.get('details') or {}
                 inv['total']+=1
                 inv['duplicates']+=int(c['id'] in seen)
@@ -48,6 +59,11 @@ def scan(report,observed=None):
                 inv['referenceNames']+=int(d.get('nameLanguage')=='en')
                 inv['effects']+=int(bool(d.get('effect') or any(a.get('effect') for k in ('attacks','abilities') for a in d.get(k) or [])))
                 if c.get('image'):urls[c['id']]=c['image']
+            if modified:
+                dest=folder/f
+                temp=dest.with_suffix('.tmp')
+                temp.write_text(json.dumps(items,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf8')
+                temp.replace(dest)
     keys=sorted(urls)
     if observed is None:
         start=previous.get('next',0)%max(len(keys),1)
@@ -57,15 +73,16 @@ def scan(report,observed=None):
         with concurrent.futures.ThreadPoolExecutor(5) as pool:
             observed=dict(zip(sample,pool.map(probe,[urls[k] for k in sample])))
         cursor=(start+len(batch))%max(len(keys),1)
-    else:cursor=0
+    else:cursor=previous.get("next",0)
     pending={k:v for k,v in previous.get('pending',{}).items() if k in urls}
+    for k in restored:observed.setdefault(k,'ok')
     for k,status in observed.items():
         if status=='ok':pending.pop(k,None)
         else:
             pending.pop(k,None)
             pending[k]=status
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
-    result=dict(checked=now,languages=langs,checkedImages=len(observed),next=cursor,pending=pending,
+    result=dict(checked=now,languages=langs,checkedImages=len(observed),next=cursor,pending=pending,restored=restored,
         statuses=dict(Counter(pending.values())),missingLogos=report.get('missingLogos',[]))
     path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n')
     print('Beeldcontrole',len(observed),'gecontroleerd,',len(pending),'opnieuw controleren')
