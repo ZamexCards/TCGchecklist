@@ -15,9 +15,12 @@ def probe(url):
         parts=urllib.parse.urlsplit(url)
         if parts.scheme!='https' or parts.netloc not in HOSTS:return 'onbekende bron'
         with urllib.request.build_opener(Direct).open(url,timeout=6) as response:
-            buf=response.read(6000001)
-        if len(buf)>6000000:return 'te groot'
+            # A small number of official, full-size PNGs exceed 6 MB.
+            limit=10000000 if parts.netloc=='asia.pokemon-card.com' else 6000000
+            buf=response.read(limit+1)
+        if len(buf)>limit:return 'te groot'
         with Image.open(BytesIO(buf)) as pic:
+            if pic.width*pic.height>16000000:return 'te groot'
             if min(pic.size)<80:return 'te klein'
             pic.verify()
         return 'ok'
@@ -44,6 +47,7 @@ def scan(report,observed=None):
         diff=report['languages'].get(lang)
         stats=langs[lang]={'available':diff is not None}
         if diff is not None:
+            stats.update(candidates=diff.get('candidates',[]),proposedCards=diff.get('proposedCards',[]))
             stats.update(sets=diff['unmatchedSets'],cards=len(diff['unmatched']),differences=len(diff['changed']),gaps=diff.get('coverage',{}).get('missingNumbers',{}))
         baseline=previous.get('languages',{}).get(lang,{}).get('baseline')
         if diff is not None:
@@ -101,6 +105,9 @@ def scan(report,observed=None):
     now=datetime.datetime.now(datetime.timezone.utc).isoformat()
     result=dict(checked=now,languages=langs,checkedImages=len(observed),next=cursor,pending=pending,restored=restored,
         statuses=dict(Counter(pending.values())),missingLogos=report.get('missingLogos',[]))
+    if (ROOT/'search-index.json').exists() and (ROOT/'research/open.json').exists() and (ROOT/'language-links.json').exists():
+        from catalogue_review import review
+        result['review']=review(ROOT)
     path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n')
     print('Beeldcontrole',len(observed),'gecontroleerd,',len(pending),'opnieuw controleren')
     return result

@@ -164,6 +164,8 @@ def run(fetch=source):
         diff['sourceSets'] = len(listing)
         diff['unmatchedSets'] = sorted({s['id'] for s in listing} -
                                        {s['id'].split(':',1)[-1] for s in local['sets']})
+        from catalogue_review import stage
+        stage(diff,listing,rows)
         if lang != 'en':
             continue
         check_snapshot(rows, {c['id'] for c in index['cards']})

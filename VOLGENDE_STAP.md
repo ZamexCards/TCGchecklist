@@ -1,5 +1,7 @@
 # Fase 2G tot stap 140 in de preview · vervolg 2F
 
+**[Fase 2J t/m 2O · catalogus, webshop en proefcontroles](docs/fase2jo/README.md)** · 66.514 fysieke kaartvermeldingen in 619 sets. De bestaande winkel blijft online.
+
 **[Fase 2I-A t/m 2I-F · import, scans en wekelijkse signalering](docs/fase2i/README.md)** · 66.163 fysieke kaartvermeldingen in 617 sets.
 
 **[Fase 2H-A t/m 2H-F · kaarten en beeldherstel](docs/fase2h/README.md)** · 65.862 fysieke kaartvermeldingen in 614 sets.
