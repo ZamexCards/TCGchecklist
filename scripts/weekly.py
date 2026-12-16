@@ -35,7 +35,7 @@ def compare(rows, existing, lang=None):
                                (c['name'] != local[c['id']]['name'] or
                                 str(c['localId']) != str(local[c['id']]['number']))))
     report['reviewedDifferences'] = []
-    if lang in ('en','ko') and report['changed']:
+    if lang in ('en','ko','zh-cn') and report['changed']:
         with (ROOT/'docs/fase2a/42-controle.csv').open(encoding='utf8') as f:
             approved = {tuple(r[:6]) for r in csv.reader(f) if len(r)==7 and r[-1]}
         reviewed = sorted(c['id'] for c in rows if c['id'] in report['changed']

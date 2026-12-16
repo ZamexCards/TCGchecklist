@@ -7,6 +7,9 @@ read=lambda p:json.loads(p.read_bytes())
 maps={'SV4K':{59:60,60:59,61:63,62:61,63:62,64:66,65:64,66:65,85:87,86:85,87:86,91:92,92:91},
 'SV4M':{61:63,63:61,65:66,66:65,86:87,87:86,91:92,92:91},
 'SV5K':{61:62,62:63,63:61,65:66,66:65,67:68,68:69,69:67,90:91,91:92,92:90}}
+for code, numbers in read(root/'imports/phase2c-korean.json').items():
+    assert sorted(numbers)==list(range(1,len(numbers)+1))
+    maps[code]=dict(enumerate(numbers,1))
 def tier(r):
     r=(r or '').lower()
     if r in ('rare','holo rare','rare holo'):return 'rare'
@@ -39,7 +42,7 @@ for s in sorted(physical):
 groups={};candidates=collections.defaultdict(list)
 for ref,members in sorted(ids.items()):
     s,n=ref.split('-')
-    series='SM' if s=='CSMPiC' else 'SV' if s.startswith('SV') else s[0]
+    series='SM' if s.startswith(('SM','CSMPiC')) else 'SV' if s.startswith('SV') else s[0]
     p=src/series/s/(n+'.ts')
     if not p.exists():continue
     t=p.read_text()
