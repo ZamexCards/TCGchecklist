@@ -1,6 +1,6 @@
 # Fase 2G-A · Losse kaarten
 
-[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolg vanaf stap 121](../../VOLGENDE_STAP.md)
+[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolg vanaf stap 125](../../VOLGENDE_STAP.md)
 
 101–104. De klant kan een kaartnaam, setcode en nummer in één veld typen. De pagina opent standaard in het Engels en ondersteunt Japans, Koreaans en beide Chinese taalvarianten.
 
@@ -53,3 +53,15 @@ Gepland op 16 december 2026. De bestaande demo heeft een algemeen productoverzic
 - Koppel het blok aan de centrale voorraad en publicatietijden. Bewaar de gepubliceerde indeling centraal. Controleer de bewerkingsrechten op de server. Het blok op de homepage blijft onafhankelijk van de filters op de lossekaartenpagina.
 - Test met minimaal zeven gepubliceerde artikelen van meerdere verkopers en categorieën. Controleer de volgorde, het doorschuiven bij verkoop, beide artikelkoppelingen, het verkopersprofiel en de fotogalerij. Test ook nul en minder dan zes artikelen.
 - Controleer toevoegen, verplaatsen, opmaken, verwijderen en opnieuw toevoegen op mobiel en desktop. Controleer op een tweede apparaat dat de gepubliceerde wijziging zichtbaar is en dat bezoekers en onbevoegde accounts de indeling niet kunnen aanpassen.
+
+## Fase 2G-C1 · Verkoperswinkel
+
+121. De keuzelijst begint bij Alle verkopers, inclusief ZamexCards. De verkopers komen uit het zichtbare demoaanbod.
+
+122. Kies één verkoper boven het serieoverzicht. De voorraad per set, aanbiedingen en de vergelijking in de kaartdetails volgen die keuze. Kies Alle verkopers om weer alle aanbieders mee te nemen.
+
+123. Na selectie verschijnt de knop **Alle artikelen van deze verkoper**. Dezelfde actie is beschikbaar in het verkopersprofiel.
+
+124. De aparte winkelweergave toont de actieve artikelen van de gekozen verkoper over alle categorieën heen. De zoekopdracht en kaartfilters gaan niet mee naar de winkel. Terug naar het overzicht herstelt de eerdere selectie.
+
+De browserproef op 375 en 1280 pixels gebruikte twee verkopers met dezelfde kaart en testte tevens een boosterbox, accessoires, een concept en een verwijderd artikel. De overige filter-, serie- en verkoopproeven slaagden eveneens. Het aanbod is lokaal in de preview. De deelbare winkellink volgt in 2G-C3 en de centrale koppeling in 2G-D.
