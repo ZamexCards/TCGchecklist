@@ -88,6 +88,8 @@ def compare(url, path, raw):
         require(raw is None, 'Testwinkel vereist geen aanmelding')
     elif path=='home':
         require(b'id="trial-open"' in raw and b'id="searchInput"' in raw, 'Webshoponderdelen ontbreken')
+    elif path=='card':
+        require('아라리' in raw.decode() and 'S9' in raw.decode(),'Koreaanse kaart ontbreekt in winkel')
     elif path=='release':
         envelope=read('shop-sync.json')
         require(hashlib.sha256(envelope['content'].encode()).hexdigest()==envelope['sha256'],'Ongeldige controlesom')
@@ -128,7 +130,7 @@ def main():
     lines=['# ZamexCards · beheer',now.isoformat(timespec='minutes')]
     try:
         files,checks=catalogue()
-        checks.update({SHOP:'home',SHOP+'api/v1/test/store':'access'})
+        checks.update({SHOP+'kaart/ko%3AS9-001':'card',SHOP:'home',SHOP+'api/v1/test/store':'access'})
         q,w=read('quality-report.json'),read('weekly-review.json')
         lines.extend(['',f"**{q['physical']} fysieke kaarten · {q['groups']} taalgroepen**",'',
                       '| Taal | Kaarten | Alleen in bron bij inlezing | Zonder beeldpad |',
@@ -145,7 +147,14 @@ def main():
         def check(pair):
             url,path=pair
             try:
-                compare(url,path,fetch(url))
+                # CDN and worker caches can carry the previous release during publication.
+                for delay in (0,30,90,210):
+                    if delay:time.sleep(delay)
+                    try:
+                        compare(url,path,fetch(url))
+                        return
+                    except (ValueError,HTTPError):
+                        if delay==210 or path not in ('release','card'):raise
             except Exception as exc:
                 return url+' · '+(str(exc) if type(exc)==ValueError else type(exc).__name__)
         with ThreadPoolExecutor(5) as pool:

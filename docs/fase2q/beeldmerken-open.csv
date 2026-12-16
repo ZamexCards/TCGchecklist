@@ -1,0 +1,101 @@
+type,taal,code,naam
+serie,en,mc,McDonald's Collection
+serie,en,tk,Trainer kits
+serie,ja,ADV,ADV
+serie,ja,BW,BW
+serie,ja,L,ポケモンカードゲームLEGEND
+serie,ja,PCG,PCG
+serie,ja,PMCG,ポケットモンスターカードゲーム
+serie,ja,VS,VS
+serie,ja,XY,XY
+serie,ja,e,ポケモンカードe
+serie,ja,neo,ポケモンカード★neo
+serie,ja,web,web
+serie,ko,M,포켓몬 카드 게임 MEGA
+serie,ko,S,소드&실드
+serie,ko,SV,스칼렛・바이올렛
+serie,zh-cn,30th,30周年庆典
+serie,zh-cn,CBB,宝石包
+serie,zh-cn,S,剑&盾
+serie,zh-cn,SM,太阳&月亮
+serie,zh-cn,SV,朱&紫
+serie,zh-tw,M,超級進化
+serie,zh-tw,S,劍＆盾
+serie,zh-tw,SM,太陽＆月亮
+serie,zh-tw,SV,朱&紫系列
+set,en,sp,Sample
+set,ja,ja:M7,ハドウシーカー
+set,ja,ja:MG,スペシャルデッキセットMEGA メガオーダイル・メガカイリュー・メガゲンガー
+set,ja,ja:M6a,30th CELEBRATION
+set,ja,ja:MF,30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー
+set,ja,ja:M-P,M-P プロモカード
+set,ja,ja:SV-P,SV-P プロモカード
+set,ja,ja:PMCG1,拡張パック
+set,ja,ja:SVLS,スターターセット テラスタイプ：ステラ ソウブレイズex
+set,ja,ja:WCS23,ポケモンワールドチャンピオンシップス2023横浜 記念デッキ「ピカチュウ」
+set,ja,ja:web1,ポケモンカード★web
+set,ja,ja:SVN,デッキビルドBOX「バトルパートナーズ」
+set,ja,ja:PCG10,ワールドチャンピオンズパック
+set,zh-cn,zh-cn:CSMPiC,对战派对组合 奖励包
+set,zh-cn,zh-cn:30thC,30周年庆典
+set,zh-cn,zh-cn:CBB1C,宝石包VOL.1
+set,zh-cn,zh-cn:CBB2C,宝石包VOL.2
+set,zh-cn,zh-cn:CBB3C,宝石包VOL.3
+set,zh-cn,zh-cn:CBB4C,宝石包VOL.4
+set,zh-cn,zh-cn:CBB5C,宝石包VOL.5
+set,zh-cn,zh-cn:CBB6C,宝石包VOL.6
+set,zh-cn,zh-cn:151C,收集啦151
+set,zh-cn,zh-cn:CSM1aC,横空出世 赫
+set,zh-cn,zh-cn:CSM1bC,横空出世 苍
+set,zh-cn,zh-cn:CSM1cC,横空出世 泽
+set,zh-cn,zh-cn:CSM1.5C,强化包【对战精英】
+set,zh-cn,zh-cn:CSM2aC,交相辉映 沐
+set,zh-cn,zh-cn:CSM2bC,交相辉映 魁
+set,zh-cn,zh-cn:CSM2cC,交相辉映 唤
+set,zh-cn,zh-cn:CSM2.5C,强化包【炫奇争胜】
+set,zh-cn,zh-cn:CS1aC,剑&盾：极巨争锋 雷
+set,zh-cn,zh-cn:CS1bC,剑&盾：极巨争锋 焰
+set,zh-cn,zh-cn:CS1.5C,强化包【极巨攻防】
+set,zh-cn,zh-cn:CS2aC,剑&盾：浓墨重彩 黎
+set,zh-cn,zh-cn:CS2bC,剑&盾：浓墨重彩 靛
+set,zh-cn,zh-cn:CS2.5C,强化包【璀璨反击】
+set,zh-cn,zh-cn:CS3aC,剑&盾：洪荒演武 茂
+set,zh-cn,zh-cn:CS3bC,剑&盾：洪荒演武 激
+set,zh-cn,zh-cn:CS3.5C,强化包【怒炎灼天】
+set,zh-cn,zh-cn:CS4aC,剑&盾：九彩汇聚 朋
+set,zh-cn,zh-cn:CS4bC,剑&盾：九彩汇聚 源
+set,zh-cn,zh-cn:CS4.5C,强化包【终末炎舞】
+set,zh-cn,zh-cn:CS5bC,剑&盾：勇魅群星 勇
+set,zh-cn,zh-cn:CS5aC,剑&盾：勇魅群星 魅
+set,zh-cn,zh-cn:CS5.5C,暗影夺辉
+set,zh-cn,zh-cn:CS6aC,碧海暗影 啸
+set,zh-cn,zh-cn:CS6bC,碧海暗影 逐
+set,zh-cn,zh-cn:CS6.5C,胜象星引
+set,zh-cn,zh-cn:CSV1C,亘古开来
+set,zh-cn,zh-cn:CSV2C,奇迹启程
+set,zh-cn,zh-cn:CSV3C,无畏太晶
+set,zh-cn,zh-cn:CSV4C,嘉奖回合
+set,zh-cn,zh-cn:CSV5C,黑晶炽诚
+set,zh-cn,zh-cn:CSV6C,真实玄虚
+set,zh-cn,zh-cn:CSV7C,利刃猛醒
+set,zh-cn,zh-cn:CSV8C,璀璨诡幻
+set,zh-cn,zh-cn:CSV9C,星彩晶璃
+set,zh-cn,zh-cn:CSV9.5C,太晶盛聚
+set,zh-cn,zh-cn:CSV10C,共逐荣光
+set,zh-cn,zh-cn:CBB7C,宝石包VOL.7
+set,zh-cn,zh-cn:CSV10.5C,黑雷奔流
+set,zh-cn,zh-cn:CSV10.6C,白焰迸涌
+set,zh-cn,zh-cn:CSVL1C,启程专题包
+set,zh-cn,zh-cn:CSVL2C,游历专题包
+set,zh-cn,zh-cn:CSVNC,北上乡专题包
+set,zh-cn,zh-cn:SV-P,朱&紫 特典卡
+set,zh-cn,zh-cn:CSVH6pC,嗨皮组合 训练家的宝可梦 奖赏包
+set,zh-tw,zh-tw:SV7,星晶奇跡
+set,zh-tw,zh-tw:SV7a,樂園騰龍
+set,zh-tw,zh-tw:SV9a,熱風競技場
+set,zh-tw,zh-tw:SV8a,太晶慶典ex
+set,zh-tw,zh-tw:SV10,火箭隊的榮耀
+set,zh-tw,zh-tw:SV9,對戰搭檔
+set,zh-tw,zh-tw:SP6,VSTAR特別組合
+set,zh-tw,zh-tw:SPZ,VSTAR&VMAX 高級牌組 捷拉奧拉
+set,zh-tw,zh-tw:SVP1,ex特別組合

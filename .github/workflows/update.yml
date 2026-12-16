@@ -8,6 +8,7 @@ on:
       - '.github/workflows/update.yml'
       - 'scripts/update_data.py'
       - 'scripts/weekly.py'
+      - 'docs/fase2a/42-controle.csv'
       - 'scripts/shop_release.py'
       - 'scripts/maintenance.py'
       - 'tests/test_shop_release.py'
