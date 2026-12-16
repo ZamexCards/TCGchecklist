@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**16 december 2026 · [Fase 2C, stappen 59–68](docs/fase2c/README.md)** levert 4.607 extra kaarten en 106 Chinese beelden voor bestaande kaarten. De preview vindt alle 35.443 fysieke vermeldingen. Er blijven 2.508 beeldvragen en 8.325 Aziatische bronregels buiten de catalogus. [Vervolg vanaf stap 69](VOLGENDE_STAP.md).
+
 **15 december 2026 · [Fase 2B, stappen 49–58](docs/fase2b/README.md)** heeft 1.905 beelden toegevoegd voor 1.672 Engelse kaarten in 36 sets. Er blijven 1.660 beeldvragen over. [Vervolg vanaf stap 59](VOLGENDE_STAP.md).
 
 **15 december 2026 · [Fase 2A, stappen 41–48](docs/fase2a/README.md)** is gecontroleerd. De weekcontrole onderscheidt beoordeelde namen van nieuwe verschillen. Twee aangekondigde sets met logo zijn toegevoegd aan de setpagina. Openstaande bronvragen en de importwachtrij staan in het rapport. [Vervolg vanaf stap 49](VOLGENDE_STAP.md).
