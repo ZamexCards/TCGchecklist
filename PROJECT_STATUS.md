@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**16 december 2026 · [Fase 2G-B, stappen 111–120](docs/fase2g/README.md)** – zoekvoorstellen, nummering, uitvoeringen en vergelijking per kaart in de [preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten). Het centrale aanbod volgt in 2G-D. [Vervolg vanaf 121](VOLGENDE_STAP.md).
+
 **16 december 2026 · [Fase 2G-A, stappen 101–110](docs/fase2g/README.md)** – [Losse kaarten](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) heeft een zoekbalk, vijf talen en 331 fysieke sets. De beschikbaarheid volgt de lokale demo. [Vervolg vanaf 111](VOLGENDE_STAP.md).
 
 **16 december 2026 · [Fase 2E, stappen 77–80](docs/fase2e/README.md)** – de [eerste beheercontrole](https://github.com/ZamexCards/TCGchecklist/actions/runs/49736883814) is geslaagd. De herstelproef leverde 44 identieke catalogusbestanden op. [Vervolgplanning](VOLGENDE_STAP.md).
