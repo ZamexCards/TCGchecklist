@@ -6,6 +6,7 @@ import concurrent.futures
 import urllib.error
 import os
 import csv
+from catalogue_gaps import audit
 
 import enrich_catalogue as archive
 import update_data as api
@@ -153,6 +154,8 @@ def run(fetch=source):
             local = archive.read(folder/'index.json')
             local['cards'] = [c for f in local['files'] for c in archive.read(folder/f)]
         diff = compare(rows,local["cards"],lang)
+        if lang in ("ja","ko","zh-tw","zh-cn"):
+            diff["coverage"] = audit(local)
         if lang == 'zh-cn':
             folder = DATA/'zh-tw'/'catalogue'
             tw = archive.read(folder/'index.json')
@@ -206,6 +209,10 @@ def run(fetch=source):
              '---|---:|---:|---:|---:|---:']
     for lang,d in report['languages'].items():
         lines.append(f"{lang} | {d['sourceCount']} | {d['localCount']} | {len(d['unmatched'])} | {len(d['changed'])} | {len(d['reviewedDifferences'])}")
+    for lang, stats in report['languages'].items():
+        if 'coverage' in stats:
+            coverage=stats['coverage']
+            lines.append(f"\n{lang} · {len(coverage['missingNumbers'])} sets met mogelijke nummergaten · {coverage['withoutImage']} zonder beeldadres")
     if 'zh-cn' in report['languages']:
         lines.append(f"\nExacte eerder beoordeelde Taiwan-overeenkomsten: {len(report['languages']['zh-cn']['taiwanMatches'])}")
     for key in ('unavailable','deferred','missingLogos'):
