@@ -1,0 +1,131 @@
+taal,code,bron,bronkaarten,lokale set of kandidaat,conclusie,url
+en,jumbo,Jumbo cards,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/en/sets/jumbo
+en,rc,Radiant Collection,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/en/sets/rc
+en,wp,W Promotional,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/en/sets/wp
+ja,CS1.5,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS1.5
+ja,CS1a,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS1a
+ja,CS1b,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS1b
+ja,CS2.5,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS2.5
+ja,CS2a,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS2a
+ja,CS2b,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS2b
+ja,CS3.5,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS3.5
+ja,CS3D,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS3D
+ja,CS3a,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS3a
+ja,CS3b,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS3b
+ja,CS4,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS4
+ja,CS4Da,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS4Da
+ja,CS4a,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS4a
+ja,CS4b,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CS4b
+ja,CSA,トリプレットビート,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ja/sets/CSA
+ja,PCG10,ワールドチャンピオンズパック,0,ja:PCG10,Toegevoegd via tweede bron,https://api.tcgdex.net/v2/ja/sets/PCG10
+ko,CS1.5,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS1.5
+ko,CS1a,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS1a
+ko,CS1b,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS1b
+ko,CS2.5,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS2.5
+ko,CS2a,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS2a
+ko,CS2b,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS2b
+ko,CS3.5,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS3.5
+ko,CS3D,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS3D
+ko,CS3a,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS3a
+ko,CS3b,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS3b
+ko,CS4,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS4
+ko,CS4Da,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS4Da
+ko,CS4a,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS4a
+ko,CS4b,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CS4b
+ko,CSA,트리플렛비트,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/ko/sets/CSA
+ko,S10D,타임게이저,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S10D
+ko,S10P,스페이스저글러,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S10P
+ko,S10a,다크판타스마,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S10a
+ko,S10b,Pokémon GO,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S10b
+ko,S11,트리플렛비트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S11
+ko,S11a,백열의 아르카나,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S11a
+ko,S12,패러다임트리거,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S12
+ko,S12a,VSTAR 유니버스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S12a
+ko,S1H,실드,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S1H
+ko,S1W,소드,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S1W
+ko,S1a,VMAX라이징,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S1a
+ko,S2,반역크래시,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S2
+ko,S2a,폭염워커,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S2a
+ko,S3,무한존,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S3
+ko,S3a,전설의 고동,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S3a
+ko,S4,앙천의 볼트태클,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S4
+ko,S4a,샤이니스타V,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S4a
+ko,S5I,일격마스터,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S5I
+ko,S5R,연격마스터,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S5R
+ko,S5a,쌍벽의 파이터,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S5a
+ko,S6H,백은의 랜스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S6H
+ko,S6K,칠흑의 가이스트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S6K
+ko,S6a,이브이 히어로즈,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S6a
+ko,S7D,마천퍼펙트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S7D
+ko,S7R,창공의스트림,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S7R
+ko,S8,퓨전아츠,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S8
+ko,S8a,25th Anniversary,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S8a
+ko,S8b,VMAX 클라이맥스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S8b
+ko,S9,스타버스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S9
+ko,S9a,배틀리전,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/S9a
+ko,SM1+,썬&문,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM1%2B
+ko,SM10,더블블레이즈,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM10
+ko,SM10a,GG엔드,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM10a
+ko,SM10b,스카이레전드,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM10b
+ko,SM11,미라클트윈,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM11
+ko,SM11a,리믹스바우트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM11a
+ko,SM11b,드림리그,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM11b
+ko,SM12,얼터제네시스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM12
+ko,SM12a,TAG TEAM GX 태그올스타즈,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM12a
+ko,SM1M,문 컬렉션,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM1M
+ko,SM1S,썬 컬렉션,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM1S
+ko,SM2K,알로라의 햇빛,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM2K
+ko,SM2L,알로라의 달빛,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM2L
+ko,SM3H,어둠을 밝힌 무지개,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM3H
+ko,SM3N,빛을 삼킨 어둠,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM3N
+ko,SM3p,빛나는 전설,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM3p
+ko,SM4+,GX 배틀부스트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM4%2B
+ko,SM4A,초차원의 침략자,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM4A
+ko,SM4S,각성의 용사,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM4S
+ko,SM5+,울트라포스,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM5%2B
+ko,SM5M,울트라문,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM5M
+ko,SM5S,울트라썬,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM5S
+ko,SM6,금단의 빛,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM6
+ko,SM6a,드래곤스톰,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM6a
+ko,SM6b,챔피언로드,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM6b
+ko,SM7,창공의 카리스마,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM7
+ko,SM7a,플라스마 스파크,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM7a
+ko,SM7b,페어리라이즈,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM7b
+ko,SM8,버스트임팩트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM8
+ko,SM8a,다크오더,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM8a
+ko,SM8b,GX 울트라샤이니 ULTIMATE,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM8b
+ko,SM9,태그볼트,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM9
+ko,SM9a,나이트유니슨,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM9a
+ko,SM9b,풀메탈월,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SM9b
+ko,SMP2,명탐정 피카츄,0,,Geen kaarten in bronset. Andere bron nodig voor identificatie,https://api.tcgdex.net/v2/ko/sets/SMP2
+ko,SV4a,샤이니트레저 ex,0,ko:SV4a,Toegevoegd via tweede bron,https://api.tcgdex.net/v2/ko/sets/SV4a
+zh-tw,CS1.5,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS1.5
+zh-tw,CS1a,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS1a
+zh-tw,CS1b,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS1b
+zh-tw,CS2.5,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS2.5
+zh-tw,CS2a,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS2a
+zh-tw,CS2b,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS2b
+zh-tw,CS3.5,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS3.5
+zh-tw,CS3D,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS3D
+zh-tw,CS3a,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS3a
+zh-tw,CS3b,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS3b
+zh-tw,CS4,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS4
+zh-tw,CS4Da,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS4Da
+zh-tw,CS4a,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS4a
+zh-tw,CS4b,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CS4b
+zh-tw,CSA,三連音爆,0,,Herhaalde naam en telling van 101. Geen kaartlijst en geen automatische import,https://api.tcgdex.net/v2/zh-tw/sets/CSA
+zh-cn,SV10,火箭隊的榮耀,98,zh-tw:SV10,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV10
+zh-cn,SV7,星晶奇跡,132,zh-tw:SV7,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV7
+zh-cn,SV7a,樂園騰龍,64,zh-tw:SV7a,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV7a
+zh-cn,SV8,超電突圍,106,zh-tw:SV8,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV8
+zh-cn,SV8a,太晶慶典ex,237,zh-tw:SV8a,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV8a
+zh-cn,SV9,對戰搭檔,100,zh-tw:SV9,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV9
+zh-cn,SV9a,熱風競技場,92,zh-tw:SV9a,Alle kaartnummers en namen staan al in traditioneel Chinees,https://api.tcgdex.net/v2/zh-cn/sets/SV9a
+zh-cn,csm1.5,战斗精英,0,zh-cn:CSM1.5C,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm1.5
+zh-cn,csm1a,风暴涌现,0,zh-cn:CSM1aC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm1a
+zh-cn,csm1b,风暴涌现,0,zh-cn:CSM1bC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm1b
+zh-cn,csm1c,风暴涌现,0,zh-cn:CSM1cC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm1c
+zh-cn,csm2.5,精彩的比赛,0,zh-cn:CSM2.5C,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm2.5
+zh-cn,csm2a,闪耀协同效应,0,zh-cn:CSM2aC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm2a
+zh-cn,csm2b,闪耀协同效应,0,zh-cn:CSM2bC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm2b
+zh-cn,csm2c,闪耀协同效应,0,zh-cn:CSM2cC,Mogelijk dezelfde set. Geen bronkaarten voor vergelijking,https://api.tcgdex.net/v2/zh-cn/sets/csm2c

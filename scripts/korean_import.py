@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import date
 
 # product number, card-page prefix, printed total, final numbered card
-SETS={'SV2a':(551,2023014,165,210),'SV3':(558,2023015,108,141),'SV1a':(536,2023010,73,103),'SV2P':(546,2023011,71,99),'SV2D':(545,2023012,71,99)}
+SETS={'SV4a':(601,2024001,190,360),'SV6a':(650,2024011,64,94),'SV7':(659,2024012,102,135),'SV7a':(668,2024016,64,94),'SV2a':(551,2023014,165,210),'SV3':(558,2023015,108,141),'SV1a':(536,2023010,73,103),'SV2P':(546,2023011,71,99),'SV2D':(545,2023012,71,99)}
 HOST='https://pokemoncard.co.kr'
 
 def clean(text):
