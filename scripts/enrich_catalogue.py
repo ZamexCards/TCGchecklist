@@ -164,7 +164,9 @@ def archive(url,sid,filename,kind,evidence,expected_source_sha=None,source_bytes
    if expected_source_sha and hashlib.sha256(body).hexdigest()!=expected_source_sha:raise ValueError('reviewed_source_image_changed')
    with Image.open(io.BytesIO(body))as source:
     source.load();w,h=source.size
-    if kind!='logo'and (w<200 or h<280):raise ValueError('not_a_card_image')
+    # HGSS18 Top Sixteen is a complete 200×279 scan. Preserve the reviewed bytes without resizing.
+    exact_hgss18 = kind=='variant' and (w,h)==(200,279) and hashlib.sha256(body).hexdigest()=='9cc08bf9666a882b085e98fd1a60134e037e633bdbb3c080c28c745215cd24a4'
+    if kind!='logo' and not exact_hgss18 and (w<200 or h<280):raise ValueError('not_a_card_image')
     if w*h>20_000_000:raise ValueError('oversized_image')
     target.parent.mkdir(parents=True,exist_ok=True);tmp=target.with_suffix('.tmp.webp')
     image=ImageOps.exif_transpose(source).convert('RGBA'if source.mode=='RGBA'else'RGB')

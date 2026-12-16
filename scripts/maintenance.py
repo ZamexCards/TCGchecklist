@@ -6,7 +6,7 @@ from io import BytesIO
 from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]/'data'
-HOSTS={'tcgplayer-cdn.tcgplayer.com','assets.tcgdex.net','asia.pokemon-card.com','www.pokemon-card.com','pokemoncard.co.kr','static.tcgcollector.com','den-cards.pokellector.com','img.cardcorpus.com','cncardsupply.com','jihuanshe-r2-imagex.jihuanshe.com','test-image-2825.s3.ap-east-1.amazonaws.com'}
+HOSTS={'cdn.shopify.com','tcgplayer-cdn.tcgplayer.com','assets.tcgdex.net','asia.pokemon-card.com','www.pokemon-card.com','pokemoncard.co.kr','static.tcgcollector.com','den-cards.pokellector.com','img.cardcorpus.com','cncardsupply.com','jihuanshe-r2-imagex.jihuanshe.com','test-image-2825.s3.ap-east-1.amazonaws.com'}
 class Direct(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args):return None
 
@@ -35,8 +35,18 @@ def scan(report,observed=None):
             stats.update(sets=diff['unmatchedSets'],cards=len(diff['unmatched']),differences=len(diff['changed']),gaps=diff.get('coverage',{}).get('missingNumbers',{}))
         if lang=='en':continue
         folder=ROOT/lang/'catalogue'
+        seen=set()
+        inv=stats['inventory']=dict(total=0,noArtist=0,noRarity=0,referenceNames=0,effects=0,duplicates=0)
         for f in read(folder/'index.json')['files']:
             for c in read(folder/f):
+                d=c.get('details') or {}
+                inv['total']+=1
+                inv['duplicates']+=int(c['id'] in seen)
+                seen.add(c['id'])
+                inv['noArtist']+=int(not d.get('illustrator'))
+                inv['noRarity']+=int(not d.get('rarity'))
+                inv['referenceNames']+=int(d.get('nameLanguage')=='en')
+                inv['effects']+=int(bool(d.get('effect') or any(a.get('effect') for k in ('attacks','abilities') for a in d.get(k) or [])))
                 if c.get('image'):urls[c['id']]=c['image']
     keys=sorted(urls)
     if observed is None:
