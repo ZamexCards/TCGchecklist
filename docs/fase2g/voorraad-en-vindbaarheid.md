@@ -4,7 +4,7 @@
 
 Het klantenmenu voor losse kaarten toont alleen sets met minstens één actieve, geprijsde losse kaart op voorraad binnen de selectie. De laatste beschikbare kaart bepaalt wanneer een set verdwijnt. De laatste zichtbare set bepaalt hetzelfde voor de serie. De catalogus voor verkopers blijft beschikbaar. Getest op desktop, mobiel en met een nieuw Koreaans aanbod.
 
-Bij 2G-D deze regel op centrale gegevens toepassen. Controleer publicatie, laatste verkoop, reservering, annulering, herbevoorrading en deactivering vanuit twee browsers. Ververs ook caches, aantallen en verkopersfilters.
+In preview 48 ook toegepast op centraal gepubliceerde artikelen. Controleer publicatie, laatste verkoop, reservering, annulering, herbevoorrading en deactivering vanuit twee browsers. Ververs ook caches, aantallen en verkopersfilters.
 
 ## Taalcontrole en restlijst voor 2F
 
@@ -26,7 +26,7 @@ Geen dubbele kaart-ID’s per taal, lege sets of ontbrekende namen en nummers ge
 
 ## Google vóór de domeinovergang
 
-De preview houdt noindex. De helper lib/catalogue-seo.mjs in de websitebron bereidt URL’s, paginagegevens, gestructureerde gegevens en een sitemap voor. In 2G-D koppelen aan de centrale database en de server. Deze functies zijn nog niet actief voor Google.
+De preview houdt noindex. De helper lib/catalogue-seo.mjs in de websitebron bereidt URL’s, paginagegevens, gestructureerde gegevens en een sitemap voor. De server levert inmiddels catalogus- en artikelpagina’s uit de centrale gegevens. Controleer de domeinconfiguratie en activeer de sitemap bij livegang. Deze functies zijn nog niet actief voor Google.
 
 - Maak voor iedere serie, set, kaart en ieder openbaar artikel een vaste HTTPS-pagina op het definitieve domein. Gebruik stabiele ID’s en echte HTML-links vanaf de catalogus, met kruimelpad en paginering. Vermijd hashlinks als enige route.
 - Scheid het voorraadmenu van een blijvende catalogus met eigen informatie, kaartlijsten en links naar actueel aanbod. Houd waardevolle setpagina’s bij nul voorraad bereikbaar. Publiceer geen lege zoekresultaten of duplicaten van filtercombinaties.

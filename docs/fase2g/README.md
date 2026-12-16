@@ -1,6 +1,40 @@
-# Fase 2G-A · Losse kaarten
+# Fase 2G · Losse kaarten en verkoperswinkels
 
-[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolg vanaf stap 129](../../VOLGENDE_STAP.md)
+## Preview 48
+
+[Open de winkel](https://zamexcards.zameykat.chatgpt.site/) · [Open de catalogus](https://zamexcards.zameykat.chatgpt.site/catalogus)
+
+### Zo publiceer je in de preview
+
+1. Open Account → Selleraccount → Mijn artikelen → Winkel en artikelen publiceren. Log zo nodig in met ChatGPT. Vul je winkelnaam en verzendinformatie in en publiceer het profiel. Bewaar je winkel-ID.
+2. De primaire admin opent Pagina’s & menu → Productgroepen en rechten. Controleer de winkel-ID en geef de verkoper publicatierechten. Het recht om Nieuw binnen te bewerken is apart instelbaar. Intrekken van verkooprechten verbergt het aanbod.
+3. Voeg een artikel toe of importeer CSV. Selecteer de juiste hoofdcategorie. Controleer de voorgestelde productgroep, prijs, voorraad en eigen foto’s. Een bewaarde lokale kaart moet actief zijn om in de publicatielijst te verschijnen.
+4. Open Winkel en artikelen publiceren opnieuw. Kies bij twijfel een productgroep en klik op Openbaar publiceren. Controleer de openbare winkel via Kopieer link. Bewerk centrale artikelen in Gepubliceerd en verborgen. De oorspronkelijke lokale invoer is geen synchronisatiebron. Een gedeelde publicatie is zichtbaar voor bezoekers van de preview.
+5. De admin kan ook eigen lokale ZamexCards-artikelen publiceren vanuit Pagina’s & menu. Controleer vooraf de winkelnaam van het gebruikte account.
+
+### 2G-C3 · stappen 129–130
+
+Deel de winkellink, open het profiel of bekijk alle artikelen. Verzendinformatie staat bij winkel, profiel en artikel. De centrale testbestelling gebruikt € 5,80 voor maximaal 15 losse kaarten en € 7,50 voor andere zendingen. De voorbeeldwinkelwagen blijft een demo.
+
+### 2G-C4 en D · stappen 130a–135a
+
+Onder Pagina’s & menu → Nieuw binnen · opmaak en publicatie staan drie posities, titel, kleuren, kaartstijl, kolommen en tussenruimte. Controleer desktop en mobiel vóór publicatie. Verwijderen en opnieuw toevoegen gebeurt via de zichtbaarheid van het blok. Het voorbeeld gebruikt fictieve gegevens als er geen aanbod is.
+
+Het blok toont maximaal zes beschikbare artikelen op eerste publicatiedatum. Bij nul artikelen verdwijnt het. De server bewaart profielen, verkoopfoto’s, voorraad, prijs, zichtbaarheid, rechten en blokinstellingen. De open winkel vernieuwt normaal elke 45 seconden. Testbestellingen vanuit de artikelpagina en annuleringen beïnvloeden de voorraad. Het reguliere afrekenen, lokale winkelwagen en overige demo-instellingen blijven buiten deze koppeling.
+
+### 2G-E · stappen 136–140
+
+Automatische productgroep bij naamherkenning, correctie bij publicatie en wijziging, beheerregels, categorieën met voorraad en vaste artikeladressen. De catalogus geeft series, sets en kaarten een eigen pagina. De preview houdt noindex. Sitemap en productgegevens voor Google vereisen bij de domeinovergang de geverifieerde HTTPS-origin in CATALOGUE_ORIGIN en controle van de overige indexeringsinstellingen.
+
+### Acceptatie
+
+28 geautomatiseerde tests geslaagd. Twee gesimuleerde verkopers en zeven artikelen in een geïsoleerde database. Volgorde, prijswijziging, nul en minder dan zes, verbergen, laatste verkoop, annulering, fototoegang, rechten en sitemap getest. Lokaal in de browser zes artikelen, foto- en titellinks, galerie, profiel en winkel gecontroleerd. Online de mobiele boosterboxfilter, catalogus, M26 en Pikachu gecontroleerd. Testdata is niet gepubliceerd.
+
+Nog open voor livegang: twee echte accounts en twee apparaten. Controleer het verlenen en intrekken van rechten, publicatie na CSV-import, correctie van een productgroep, tweede verkoper met dezelfde kaart, verwijderen en terugplaatsen van het blok op desktop en mobiel, een testbestelling en annulering met voorraadverversing. Controleer de Google-instellingen op het definitieve domein.
+
+## Fase 2G-A · Losse kaarten
+
+[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolgplanning](../../VOLGENDE_STAP.md)
 
 101–104. De klant kan een kaartnaam, setcode en nummer in één veld typen. De pagina opent standaard in het Engels en ondersteunt Japans, Koreaans en beide Chinese taalvarianten.
 
@@ -80,7 +114,7 @@ Getest op 375 en 1280 pixels met twee verkopers. Profiel en aanbod blijven in de
 
 ## Automatische artikelindeling
 
-Fase 2G-E · stappen 136–140 · gepland na 2G-D. Houd in 2G-D al rekening met vaste categorie-ID’s, een apart veld voor de productsoort en handmatige correcties. Bouw voort op het verkopersfilter van stap 126.
+Fase 2G-E · stappen 136–140 · in preview 48. Houd in 2G-D al rekening met vaste categorie-ID’s, een apart veld voor de productsoort en handmatige correcties. Bouw voort op het verkopersfilter van stap 126.
 
 136. Beheer één categorieoverzicht voor alle verkopers en alle artikelsoorten. Houd spel, serie, set en productsoort apart. Een Pokémon Brilliant Stars Booster Box hoort bij Pokémon TCG én bij Boosterboxen. Een losse booster uit dezelfde set hoort bij Losse packs. Ondersteun ook andere TCG’s, sportkaarten, accessoires, speelgoed en knuffels. De beheerder kan categorieën en herkenningsregels uitbreiden.
 

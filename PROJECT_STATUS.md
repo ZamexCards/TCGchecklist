@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**16 december 2026** · [Fase 2G tot en met 140 in preview 48](docs/fase2g/README.md#preview-48). Openstaande praktijkproef met echte accounts, taalcontrole 2F en domeinovergang.
+
 **16 december 2026** · [Voorraadmenu, controle van vijf talen en Google-planning](docs/fase2g/voorraad-en-vindbaarheid.md). De taalcollecties zijn nog onvolledig.
 
 **16 december 2026 · [Fase 2G-C2, stappen 125–128](docs/fase2g/README.md#fase-2g-c2--winkelfilters)** – winkellogo, categorieën, zoeken en prijs- en voorraadfilters in de [preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten). [Vervolg vanaf 129](VOLGENDE_STAP.md).
