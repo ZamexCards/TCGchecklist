@@ -10,6 +10,6 @@
 | 2D | 69–76 | Centrale testwinkel gepubliceerd. Controleer vóór livegang met twee echte accounts. |
 | 2E | 77–80 | Actief. [Dagelijks beheerrapport](https://github.com/ZamexCards/TCGchecklist/actions/workflows/beheer.yml) en herstelproef. |
 | 2F | 81–100 | Database aanvullen in twaalf hervatbare blokken A t/m L. |
-| 2G | 101–135 | A en B (101–120) uitgevoerd in de preview. Volgende stap C (121–130) verkoperswinkels en D (131–135) centrale koppeling en tests. |
+| 2G | 101–135 | A en B (101–120) uitgevoerd in de preview. Volgende stap C (121–130) verkoperswinkels en D (131–135) centrale koppeling en tests. Inclusief [Nieuw binnen op de homepage](docs/fase2g/README.md#nieuw-binnen-op-de-homepage) bij 130a, 130b en 135a. |
 
 De [testwinkel](https://zamexcards.zameykat.chatgpt.site/#testwinkel) gebruikt centrale opslag. De overige demofuncties bewaren gegevens in de browser. De automatische weekcontrole blijft actief op GitHub.

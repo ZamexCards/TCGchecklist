@@ -31,3 +31,25 @@ De Engelse en Japanse seriekoppen gebruiken beeldmateriaal uit de series van [Po
 120. Nieuwe Engelse fysieke sets worden bij het openen opgehaald via de online zoekindex met de setgegevens uit sets.json. Overige talen volgen hun lokale catalogusupdate. Pocket blijft uitgesloten. Bij een bronstoring blijft de lokale catalogus beschikbaar.
 
 De twintig geautomatiseerde tests en de browsertests met lokale aanbiedingen zijn geslaagd. Testaanbod uit de centrale testwinkel blijft apart tot fase 2G-D.
+
+## Nieuw binnen op de homepage
+
+Gepland op 16 december 2026. De bestaande demo heeft een algemeen productoverzicht en bewaart de pagina-indeling lokaal. Onderstaande taken staan nog open.
+
+### 130a · Zes nieuwste artikelen
+
+- Toon op de homepage de zes laatst voor het eerst gepubliceerde artikelen van alle verkopers en alle productcategorieën samen, nieuwste eerst. Een prijswijziging of andere bewerking verandert de volgorde niet.
+- Gebruik als uitgangspunt zichtbaar en op voorraad. Sla concepten, verborgen, verwijderde en uitverkochte artikelen over. Vul vrijgekomen plaatsen aan vanuit het oudere aanbod. Toon bij minder dan zes alleen de beschikbare artikelen en verberg het blok bij nul.
+- Toon per artikel de hoofdfoto, artikelnaam, actuele prijs en verkopersnaam. Elk artikel verschijnt eenmaal, onafhankelijk van het aantal foto’s of exemplaren.
+- De verkopersnaam opent het openbare verkopersprofiel uit 2G-C. De foto en artikelnaam openen dezelfde deelbare artikelpagina met de volledige beschrijving, alle verkoopfoto’s, prijs, voorraad en relevante productdetails.
+
+### 130b · Bewerkbaar blok in Pagina’s & menu
+
+- Voeg **Nieuw binnen** als zelfstandig blok toe aan de paginabewerker. De admin en beheerders met paginabewerkingsrechten kunnen het toevoegen, verplaatsen, verwijderen en opnieuw toevoegen. Het verwijderen van een blok laat de artikelen intact.
+- Maak titel, achtergrond, kleuren, kaartstijl, tussenruimte en kolomindeling instelbaar. Laat de inhoud automatisch uit het aanbod komen. Toon een voorbeeld voor desktop en mobiel vóór publicatie.
+
+### 135a · Centrale publicatie en acceptatie
+
+- Koppel het blok aan de centrale voorraad en publicatietijden. Bewaar de gepubliceerde indeling centraal. Controleer de bewerkingsrechten op de server. Het blok op de homepage blijft onafhankelijk van de filters op de lossekaartenpagina.
+- Test met minimaal zeven gepubliceerde artikelen van meerdere verkopers en categorieën. Controleer de volgorde, het doorschuiven bij verkoop, beide artikelkoppelingen, het verkopersprofiel en de fotogalerij. Test ook nul en minder dan zes artikelen.
+- Controleer toevoegen, verplaatsen, opmaken, verwijderen en opnieuw toevoegen op mobiel en desktop. Controleer op een tweede apparaat dat de gepubliceerde wijziging zichtbaar is en dat bezoekers en onbevoegde accounts de indeling niet kunnen aanpassen.
