@@ -77,3 +77,17 @@ De browserproef op 375 en 1280 pixels gebruikte twee verkopers met dezelfde kaar
 128. Combineer categorie en zoekterm met prijsgrenzen in euro’s, prijsvolgorde en voorraadstatus. Beide prijsgrenzen tellen mee. Onbekende voorraad heeft een eigen filter. Wis filters herstelt het hele aanbod van de verkoper.
 
 Getest op 375 en 1280 pixels met twee verkopers. Profiel en aanbod blijven in deze preview lokaal per browser tot de centrale koppeling in 2G-D.
+
+## Automatische artikelindeling
+
+Fase 2G-E · stappen 136–140 · gepland na 2G-D. Houd in 2G-D al rekening met vaste categorie-ID’s, een apart veld voor de productsoort en handmatige correcties. Bouw voort op het verkopersfilter van stap 126.
+
+136. Beheer één categorieoverzicht voor alle verkopers en alle artikelsoorten. Houd spel, serie, set en productsoort apart. Een Pokémon Brilliant Stars Booster Box hoort bij Pokémon TCG én bij Boosterboxen. Een losse booster uit dezelfde set hoort bij Losse packs. Ondersteun ook andere TCG’s, sportkaarten, accessoires, speelgoed en knuffels. De beheerder kan categorieën en herkenningsregels uitbreiden.
+
+137. Deel artikelen bij invoer, bewerking en CSV-import automatisch in. Gebruik bekende productgegevens en daarna de titel met synoniemen zoals booster box, boosterbox, ETB en Elite Trainer Box. Onderscheid boosterbundels, blisters, tins en collection boxen. Behoud de bestaande indeling voor losse en graded kaarten. Test ook een beschermhoes voor een boosterbox onder Accessoires.
+
+138. Toon de voorgestelde categorie vóór publicatie. Laat de verkoper die corrigeren en onthoud de correctie bij latere wijzigingen. Vraag bij twijfel om een keuze. Bied bij bulkimport een controlelijst aan. Controleer bestaande artikelen zonder eerdere handmatige keuzes te overschrijven.
+
+139. Gebruik dezelfde indeling in het hoofdmenu, de zoekresultaten, de verkoperswinkel en bij Nieuw binnen. Toon in het verkoopmenu alleen categorieën met minstens één actief koopbaar artikel, ook binnen een verkopersfilter. Verberg lege bovenliggende groepen en herstel ze automatisch bij nieuw aanbod of herbevoorrading. Tel een artikel per overzicht één keer.
+
+140. Test op mobiel en desktop met twee verkopers, handmatige invoer, import, correcties en de laatste verkoop. Verifieer dat de andere verkoper zichtbaar blijft als één verkoper uitverkocht raakt. Koppel elk artikel aan een vaste artikelpagina en de juiste categoriepagina. Behoud de artikel-URL bij verplaatsing. Controleer interne links, sitemap en actuele prijs en voorraad volgens de [Google-planning](voorraad-en-vindbaarheid.md).
