@@ -1,5 +1,7 @@
 # Fase 2G tot stap 140 in de preview · vervolg 2F
 
+**[Fase 2F-P t/m 2F-S · catalogus en beheer](docs/fase2ps/README.md)** · 59.537 vermeldingen in 540 fysieke sets.
+
 **[Fase 2F · aanvullingen en resterende bronnen](docs/fase2fc/README.md)** · 56.701 fysieke vermeldingen in 522 sets.
 
 **[Fase 2F-B · preview 51 en restlijst](docs/fase2fb/README.md)** · 53.072 fysieke vermeldingen in 495 sets.

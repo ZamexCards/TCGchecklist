@@ -205,6 +205,11 @@ def supplement(card,other,source):
 
 def process_card(old,info,secondary,secondary_url,refresh=False,templates=None,image_reviews=None):
  sid=info['id'];issues=[];card=copy.deepcopy(old);detail=None
+ if sid=='sp' and old.get('provenance',{}).get('scanReview'):
+  image=local(old['images']['small'])
+  if image and hashlib.sha256(image.read_bytes()).hexdigest()==old['provenance']['textReview']['sha256'] and all(old.get(f) for f in ('name','hp','types','stage','illustrator','attacks')):
+   card['dataQuality'].update(openResearch=0,detailsArchived=True)
+   return card,[]
  # These numbered alternates were verified separately and lack a TCGdex record.
  if old.get('variantOf') and old.get('provenance',{}).get('primary',{}).get('sourceId') and old.get('dataQuality',{}).get('detailsArchived') and all(valid_image(p['images']['small']) for p in old['printings']):return card,[]
  cached=card.get('_schemaVersion')==SCHEMA and (card.get('provenance',{}).get('primary',{}).get('fetchedAt')or card.get('provenance',{}).get('primary',{}).get('recoveredAt',''))> (dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=7)).isoformat()
@@ -385,7 +390,8 @@ def main():
     payload['set']['total']=max(len(payload['cards']),expected or 0)
     if (source_set.get('cardCount')or{}).get('official'):payload['set']['printedTotal']=source_set['cardCount']['official']
     if source_set.get('releaseDate'):payload['set']['releaseDate']=source_set['releaseDate']
-    if expected and expected>len(payload['cards']):set_issues.append({'setId':sid,'type':'set_card_count','reason':'Source count exceeds enumerated card records.','expected':expected,'stored':len(payload['cards'])})
+    printed_copies=(sid=='mfb' and expected==48 and len({c['number'] for c in payload['cards']})==len(payload['cards'])==34 and sum(len(c['printings']) for c in payload['cards'])==48)
+    if expected and expected>len(payload['cards']) and not printed_copies:set_issues.append({'setId':sid,'type':'set_card_count','reason':'Source count exceeds enumerated card records.','expected':expected,'stored':len(payload['cards'])})
     for kind in ('logo','symbol'):
      target=payload['set'].setdefault('images',{})
      if source_set.get(kind)and not valid_image(target.get(kind,'')):

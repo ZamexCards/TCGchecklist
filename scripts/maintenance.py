@@ -1,0 +1,62 @@
+"""Read-only checks on catalogue references. Keep diagnostics separate from sales."""
+from collections import Counter
+import concurrent.futures, datetime, json, urllib.request, urllib.parse
+from pathlib import Path
+from io import BytesIO
+from PIL import Image
+
+ROOT=Path(__file__).resolve().parents[1]/'data'
+HOSTS={'assets.tcgdex.net','asia.pokemon-card.com','www.pokemon-card.com','pokemoncard.co.kr','static.tcgcollector.com','den-cards.pokellector.com','img.cardcorpus.com','cncardsupply.com','jihuanshe-r2-imagex.jihuanshe.com','test-image-2825.s3.ap-east-1.amazonaws.com'}
+class Direct(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self,*args):return None
+
+def probe(url):
+    try:
+        parts=urllib.parse.urlsplit(url)
+        if parts.scheme!='https' or parts.netloc not in HOSTS:return 'onbekende bron'
+        with urllib.request.build_opener(Direct).open(url,timeout=6) as response:
+            buf=response.read(6000001)
+        if len(buf)>6000000:return 'te groot'
+        with Image.open(BytesIO(buf)) as pic:
+            if min(pic.size)<80:return 'te klein'
+            pic.verify()
+        return 'ok'
+    except Exception as exc:return str(getattr(exc,'code',type(exc).__name__))
+
+def scan(report,observed=None):
+    read=lambda p:json.loads(p.read_bytes())
+    path=ROOT/'maintenance.json'
+    previous=read(path) if path.exists() else {}
+    urls={}; langs={}
+    for lang in ('en','ja','ko','zh-tw','zh-cn'):
+        diff=report['languages'].get(lang)
+        stats=langs[lang]={'available':diff is not None}
+        if diff is not None:
+            stats.update(sets=diff['unmatchedSets'],cards=len(diff['unmatched']),differences=len(diff['changed']),gaps=diff.get('coverage',{}).get('missingNumbers',{}))
+        if lang=='en':continue
+        folder=ROOT/lang/'catalogue'
+        for f in read(folder/'index.json')['files']:
+            for c in read(folder/f):
+                if c.get('image'):urls[c['id']]=c['image']
+    keys=sorted(urls)
+    if observed is None:
+        start=previous.get('next',0)%max(len(keys),1)
+        batch=(keys[start:]+keys[:start])[:100]
+        retries=[k for k in previous.get("pending",{}) if k in urls and k not in batch][:15]
+        sample=batch+retries
+        with concurrent.futures.ThreadPoolExecutor(5) as pool:
+            observed=dict(zip(sample,pool.map(probe,[urls[k] for k in sample])))
+        cursor=(start+len(batch))%max(len(keys),1)
+    else:cursor=0
+    pending={k:v for k,v in previous.get('pending',{}).items() if k in urls}
+    for k,status in observed.items():
+        if status=='ok':pending.pop(k,None)
+        else:
+            pending.pop(k,None)
+            pending[k]=status
+    now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+    result=dict(checked=now,languages=langs,checkedImages=len(observed),next=cursor,pending=pending,
+        statuses=dict(Counter(pending.values())),missingLogos=report.get('missingLogos',[]))
+    path.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n')
+    print('Beeldcontrole',len(observed),'gecontroleerd,',len(pending),'opnieuw controleren')
+    return result

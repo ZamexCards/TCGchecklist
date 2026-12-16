@@ -200,6 +200,9 @@ def run(fetch=source):
                         updated=archive.now())
         archive.write(DATA/'sets.json',manifest)
     report['missingLogos'] = sorted(s for s,v in sets.items() if not v.get('images',{}).get('logo','').startswith('./assets/'))
+    if fetch is source:
+        import maintenance
+        maintenance.scan(report)
     archive.write(DATA/'weekly-review.json',report)
     if os.getenv('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'],'a') as f:
@@ -213,6 +216,9 @@ def run(fetch=source):
         if 'coverage' in stats:
             coverage=stats['coverage']
             lines.append(f"\n{lang} · {len(coverage['missingNumbers'])} sets met mogelijke nummergaten · {coverage['withoutImage']} zonder beeldadres")
+    for lang,stats in report['languages'].items():
+        if stats['unmatchedSets']:
+            lines.append(f"\n{lang} · {len(stats['unmatchedSets'])} broncodes zonder lokale set. Zie data/maintenance.json.")
     if 'zh-cn' in report['languages']:
         lines.append(f"\nExacte eerder beoordeelde Taiwan-overeenkomsten: {len(report['languages']['zh-cn']['taiwanMatches'])}")
     for key in ('unavailable','deferred','missingLogos'):
