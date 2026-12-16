@@ -1,0 +1,362 @@
+{
+  "set": {
+    "id": "2026me",
+    "name": "McDonald's Collection 2026",
+    "series": "McDonald's Collection",
+    "seriesId": "mc",
+    "printedTotal": 15,
+    "game": "pokemon-tcg",
+    "official": "M26",
+    "codes": [
+      "M26",
+      "MCD26",
+      "M26EN",
+      "2026ME"
+    ],
+    "aliases": [
+      "MCD26",
+      "M26EN"
+    ],
+    "path": "data/sets/2026me.json",
+    "releaseDate": "2026-11-03",
+    "language": "en",
+    "total": 15
+  },
+  "cards": [
+    {
+      "id": "2026me-1",
+      "setId": "2026me",
+      "number": "001",
+      "name": "Decidueye",
+      "hp": 150,
+      "types": [
+        "Grass"
+      ],
+      "stage": "Stage 2",
+      "regulationMark": "H",
+      "illustrator": "DOM",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en001",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-1.png?size=large"
+    },
+    {
+      "id": "2026me-2",
+      "setId": "2026me",
+      "number": "002",
+      "name": "Chandelure",
+      "hp": 150,
+      "types": [
+        "Fire"
+      ],
+      "stage": "Stage 2",
+      "regulationMark": "G",
+      "illustrator": "Haru Akasaka",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en002",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-2.png?size=large"
+    },
+    {
+      "id": "2026me-3",
+      "setId": "2026me",
+      "number": "003",
+      "name": "Palafin",
+      "hp": 150,
+      "types": [
+        "Water"
+      ],
+      "stage": "Stage 1",
+      "regulationMark": "G",
+      "illustrator": "Souichirou Gunjima",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en003",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-3.png?size=large"
+    },
+    {
+      "id": "2026me-4",
+      "setId": "2026me",
+      "number": "004",
+      "name": "Pikachu",
+      "hp": 70,
+      "types": [
+        "Lightning"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "kodama",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en004",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-4.png?size=large"
+    },
+    {
+      "id": "2026me-5",
+      "setId": "2026me",
+      "number": "005",
+      "name": "Mimikyu",
+      "hp": 70,
+      "types": [
+        "Psychic"
+      ],
+      "stage": "Basic",
+      "regulationMark": "I",
+      "illustrator": "miki kudo",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en005",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-5.png?size=large"
+    },
+    {
+      "id": "2026me-6",
+      "setId": "2026me",
+      "number": "006",
+      "name": "Lucario",
+      "hp": 130,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Stage 1",
+      "regulationMark": "G",
+      "illustrator": "Nurikabe",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en006",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-6.png?size=large"
+    },
+    {
+      "id": "2026me-7",
+      "setId": "2026me",
+      "number": "007",
+      "name": "Hawlucha",
+      "hp": 70,
+      "types": [
+        "Fighting"
+      ],
+      "stage": "Basic",
+      "regulationMark": "G",
+      "illustrator": "GOSSAN",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en007",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-7.png?size=large"
+    },
+    {
+      "id": "2026me-8",
+      "setId": "2026me",
+      "number": "008",
+      "name": "Tyranitar",
+      "hp": 180,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage 2",
+      "regulationMark": "G",
+      "illustrator": "hncl",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en008",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-8.png?size=large"
+    },
+    {
+      "id": "2026me-9",
+      "setId": "2026me",
+      "number": "009",
+      "name": "Absol",
+      "hp": 110,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "rika",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en009",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-9.png?size=large"
+    },
+    {
+      "id": "2026me-10",
+      "setId": "2026me",
+      "number": "010",
+      "name": "Zoroark",
+      "hp": 120,
+      "types": [
+        "Darkness"
+      ],
+      "stage": "Stage 1",
+      "regulationMark": "I",
+      "illustrator": "akagi",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en010",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-10.png?size=large"
+    },
+    {
+      "id": "2026me-11",
+      "setId": "2026me",
+      "number": "011",
+      "name": "Metagross",
+      "hp": 180,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Stage 2",
+      "regulationMark": "H",
+      "illustrator": "Nurikabe",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en011",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-11.png?size=large"
+    },
+    {
+      "id": "2026me-12",
+      "setId": "2026me",
+      "number": "012",
+      "name": "Jirachi",
+      "hp": 80,
+      "types": [
+        "Metal"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "Kuroimori",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en012",
+          "label": "Confetti Holo"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-12.png?size=large"
+    },
+    {
+      "id": "2026me-13",
+      "setId": "2026me",
+      "number": "013",
+      "name": "Eevee",
+      "hp": 70,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "Susumu Maeya",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en013",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-13.png?size=large"
+    },
+    {
+      "id": "2026me-14",
+      "setId": "2026me",
+      "number": "014",
+      "name": "Snorlax",
+      "hp": 160,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "Souichirou Gunjima",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en014",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-14.png?size=large"
+    },
+    {
+      "id": "2026me-15",
+      "setId": "2026me",
+      "number": "015",
+      "name": "Wooloo",
+      "hp": 70,
+      "types": [
+        "Colorless"
+      ],
+      "stage": "Basic",
+      "regulationMark": "H",
+      "illustrator": "Wintr Wandr",
+      "supertype": "Pokémon",
+      "language": "en",
+      "printings": [
+        {
+          "key": "m26en015",
+          "label": "Normal"
+        }
+      ],
+      "source": "https://cdn.pooka.app/card/en-mcd26-15.png?size=large"
+    }
+  ],
+  "sources": [
+    "https://bulbapedia.bulbagarden.net/wiki/McDonald%27s_Collection_2026_(TCG)",
+    "https://cardtracker.nl/en/sets/mcdonalds-collection-2026-mcd26"
+  ],
+  "status": "Preview only. Import into the central catalogue pending."
+}
