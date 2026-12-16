@@ -23,6 +23,16 @@ def probe(url):
         return 'ok'
     except Exception as exc:return str(getattr(exc,'code',type(exc).__name__))
 
+def compare_coverage(diff,baseline,local_sets):
+    # A missing source must never turn last week's entire backlog into new alerts.
+    now=dict(sets=sorted(diff['unmatchedSets']),cards=sorted(diff['unmatched']),
+             gaps=sorted(f'{sid}-{number:03}' for sid,numbers in diff.get('coverage',{}).get('missingNumbers',{}).items() for number in numbers))
+    old=baseline if baseline is not None else now
+    return now,dict(newSets=sorted(set(now['sets'])-set(old['sets'])),
+                    newCards=sorted(set(now['cards'])-set(old['cards'])),
+                    newGaps=sorted(set(now['gaps'])-set(old['gaps'])),
+                    resolved=sorted((set(old['sets'])-set(now['sets'])) & local_sets))
+
 def scan(report,observed=None):
     read=lambda p:json.loads(p.read_bytes())
     path=ROOT/'maintenance.json'
@@ -35,6 +45,13 @@ def scan(report,observed=None):
         stats=langs[lang]={'available':diff is not None}
         if diff is not None:
             stats.update(sets=diff['unmatchedSets'],cards=len(diff['unmatched']),differences=len(diff['changed']),gaps=diff.get('coverage',{}).get('missingNumbers',{}))
+        baseline=previous.get('languages',{}).get(lang,{}).get('baseline')
+        if diff is not None:
+            index=read(ROOT/'search-index.json' if lang=='en' else ROOT/lang/'catalogue/index.json')
+            local_sets={s['id'].split(':',1)[-1] for s in index['sets']}
+            stats['baseline'],stats['changes']=compare_coverage(diff,baseline,local_sets)
+        elif baseline is not None:
+            stats['baseline']=baseline
         if lang=='en':continue
         folder=ROOT/lang/'catalogue'
         seen=set()

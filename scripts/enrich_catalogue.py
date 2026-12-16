@@ -164,9 +164,17 @@ def archive(url,sid,filename,kind,evidence,expected_source_sha=None,source_bytes
    if expected_source_sha and hashlib.sha256(body).hexdigest()!=expected_source_sha:raise ValueError('reviewed_source_image_changed')
    with Image.open(io.BytesIO(body))as source:
     source.load();w,h=source.size
-    # HGSS18 Top Sixteen is a complete 200×279 scan. Preserve the reviewed bytes without resizing.
-    exact_hgss18 = kind=='variant' and (w,h)==(200,279) and hashlib.sha256(body).hexdigest()=='9cc08bf9666a882b085e98fd1a60134e037e633bdbb3c080c28c745215cd24a4'
-    if kind!='logo' and not exact_hgss18 and (w<200 or h<280):raise ValueError('not_a_card_image')
+    # Seven individually reviewed, complete 200×279 scans. Never resample the source.
+    reviewed_small = kind=='variant' and (w,h)==(200,279) and hashlib.sha256(body).hexdigest() in {
+     '9cc08bf9666a882b085e98fd1a60134e037e633bdbb3c080c28c745215cd24a4',
+     'b5d49bc28f61b3a70c697d21268e88ac5afdecedf483435c1347a96a78023ec7',
+     '178bf8b50a3b5e0f61ed0e9b3d8eae10362d5e08369702caf2618452d6868e05',
+     '6d080f82211101cd91ced8539d15108e8db93f55076b953f305f087f1b27ff15',
+     '2478b9f8c3804002334a5c39b7b5612926d5c2a26a83f03d2d6b9c739f13a98d',
+     '701c8efd97c59cc270544a9814352f442056b7166e064e1f61df9f77c199060f',
+     'e7ed4dafa89337de13b5df34b94a0f80c53d140b0dce65b52810ead6b9d2fc02',
+    }
+    if kind!='logo' and not reviewed_small and (w<200 or h<280):raise ValueError('not_a_card_image')
     if w*h>20_000_000:raise ValueError('oversized_image')
     target.parent.mkdir(parents=True,exist_ok=True);tmp=target.with_suffix('.tmp.webp')
     image=ImageOps.exif_transpose(source).convert('RGBA'if source.mode=='RGBA'else'RGB')
