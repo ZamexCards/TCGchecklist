@@ -1,0 +1,17 @@
+set,nieuw genummerd,beelden aangevuld,nummers in bron,noemer,datum,bron
+ja:MBG,0,22,22,21,2025-09-05,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=947&page=1
+ja:MBD,22,0,22,21,2025-09-05,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=948&page=1
+ja:MA,43,0,43,43,2025-08-01,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=946&page=1
+ja:SVOD,19,0,19,18,2025-02-21,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=939&page=1
+ja:SVOM,20,0,20,19,2025-02-21,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=938&page=1
+ja:SVN,45,0,45,45,2025-01-24,https://www.pokemon-card.com/card-search/resultAPI.php?regulation_sidebar_form=all&pg=936&page=1
+zh-tw:SP5,13,0,13,13,2021-08-27,https://asia.pokemon-card.com/tw/card-search/detail/2067/
+zh-tw:MF,44,0,44,40,2026-09-16,https://asia.pokemon-card.com/tw/card-search/list/?expansionCodes=MF&pageNo=1
+zh-tw:MTL,23,0,23,23,2026-07-17,https://asia.pokemon-card.com/tw/card-search/list/?expansionCodes=MTL&pageNo=1
+zh-tw:MTS,23,0,23,23,2026-07-17,https://asia.pokemon-card.com/tw/card-search/list/?expansionCodes=MTS&pageNo=1
+zh-tw:MTH,20,0,20,20,2026-07-17,https://asia.pokemon-card.com/tw/card-search/list/?expansionCodes=MTH&pageNo=1
+zh-tw:MTK,23,0,23,23,2026-07-17,https://asia.pokemon-card.com/tw/card-search/list/?expansionCodes=MTK&pageNo=1
+ko:M3,117,0,117,80,2026-03-13,https://pokemoncard.co.kr/cards/detail/BS2026002001
+ko:M4,120,0,120,83,2026-05-01,https://pokemoncard.co.kr/cards/detail/BS2026003001
+ko:M5,118,0,118,81,2026-06-26,https://pokemoncard.co.kr/cards/detail/BS2026004001
+ko:M6,113,0,113,76,2026-08-21,https://pokemoncard.co.kr/cards/detail/BS2026005001

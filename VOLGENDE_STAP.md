@@ -1,5 +1,7 @@
 # Fase 2G tot stap 140 in de preview · vervolg 2F
 
+**[Fase 2F-B · preview 51 en restlijst](docs/fase2fb/README.md)** · 53.072 fysieke vermeldingen in 495 sets.
+
 **[Fase 2F · centrale import en restlijsten](docs/fase2f/README.md)** · 52.190 fysieke vermeldingen in 480 sets. Praktijkproef, Google en domein zijn uitgesteld.
 
 [Taalcontrole, acceptatie en domeinovergang](docs/fase2g/voorraad-en-vindbaarheid.md) · Controle per taal, centraal voorraadmenu en Google per serie, set, kaart en artikel.

@@ -35,7 +35,7 @@ def compare(rows, existing, lang=None):
                                (c['name'] != local[c['id']]['name'] or
                                 str(c['localId']) != str(local[c['id']]['number']))))
     report['reviewedDifferences'] = []
-    if lang in ('en','ko','zh-cn') and report['changed']:
+    if lang in ('en','ja','ko','zh-cn') and report['changed']:
         with (ROOT/'docs/fase2a/42-controle.csv').open(encoding='utf8') as f:
             approved = {tuple(r[:6]) for r in csv.reader(f) if len(r)==7 and r[-1]}
         reviewed = sorted(c['id'] for c in rows if c['id'] in report['changed']
@@ -119,6 +119,19 @@ def append_set(item, previous, incoming, excluded):
     return payload['set']
 
 
+def review_tw_matches(diff, rows, taiwan):
+    # Only an exact, previously reviewed identity can leave the pending queue.
+    with (ROOT/'docs/fase2fb/taiwan.csv').open(encoding='utf8') as f:
+        approved = {(r['bron-ID'], r['nummer'], r['naam']) for r in csv.DictReader(f)}
+    local = {(c['id'].removeprefix('zh-tw:'), c['number'], c['name']) for c in taiwan}
+    pending = set(diff['unmatched']) - set(diff['duplicates'])
+    allowed = approved & local
+    matches = {r['id'] for r in rows if r['id'] in pending and
+               (r['id'], str(r['localId']), r['name']) in allowed}
+    diff['taiwanMatches'] = sorted(matches)
+    diff['unmatched'] = sorted(set(diff['unmatched']) - matches)
+
+
 def run(fetch=source):
     report = {'logos':[], 'languages':{}, 'added':[], 'deferred':{}, 'unavailable':[]}
     index = archive.read(DATA/'search-index.json')
@@ -140,6 +153,10 @@ def run(fetch=source):
             local = archive.read(folder/'index.json')
             local['cards'] = [c for f in local['files'] for c in archive.read(folder/f)]
         diff = compare(rows,local["cards"],lang)
+        if lang == 'zh-cn':
+            folder = DATA/'zh-tw'/'catalogue'
+            tw = archive.read(folder/'index.json')
+            review_tw_matches(diff, rows, [c for f in tw['files'] for c in archive.read(folder/f)])
         report['languages'][lang] = diff
         diff['sourceSets'] = len(listing)
         diff['unmatchedSets'] = sorted({s['id'] for s in listing} -
@@ -189,6 +206,8 @@ def run(fetch=source):
              '---|---:|---:|---:|---:|---:']
     for lang,d in report['languages'].items():
         lines.append(f"{lang} | {d['sourceCount']} | {d['localCount']} | {len(d['unmatched'])} | {len(d['changed'])} | {len(d['reviewedDifferences'])}")
+    if 'zh-cn' in report['languages']:
+        lines.append(f"\nExacte eerder beoordeelde Taiwan-overeenkomsten: {len(report['languages']['zh-cn']['taiwanMatches'])}")
     for key in ('unavailable','deferred','missingLogos'):
         if report[key]:
             lines.append(f"::warning::{key}: {len(report[key])}. Zie data/weekly-review.json")
