@@ -1,6 +1,6 @@
-# Na stap 80 · Voorgesteld vervolg vanaf fase 2G-A
+# Na stap 110 · Vervolg vanaf fase 2G-B
 
-[Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
+[Resultaten 101–110](docs/fase2g/README.md) · [Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
 
 | Fase | Stappen | Werk |
 |---|---|---|
@@ -10,6 +10,6 @@
 | 2D | 69–76 | Centrale testwinkel gepubliceerd. Controleer vóór livegang met twee echte accounts. |
 | 2E | 77–80 | Actief. [Dagelijks beheerrapport](https://github.com/ZamexCards/TCGchecklist/actions/workflows/beheer.yml) en herstelproef. |
 | 2F | 81–100 | Database aanvullen in twaalf hervatbare blokken A t/m L. |
-| 2G | 101–135 | Voorgesteld. A (101–110) series en sets, B (111–120) zoeken en plaatsen, C (121–130) verkoperswinkels en D (131–135) centrale koppeling en tests. |
+| 2G | 101–135 | A (101–110) uitgevoerd in de preview. Volgende stap B (111–120) zoeken en plaatsen, C (121–130) verkoperswinkels en D (131–135) centrale koppeling en tests. |
 
 De [testwinkel](https://zamexcards.zameykat.chatgpt.site/#testwinkel) gebruikt centrale opslag. De overige demofuncties bewaren gegevens in de browser. De automatische weekcontrole blijft actief op GitHub.
