@@ -1,5 +1,7 @@
 # Na stap 128 · Vervolg vanaf fase 2G-C3
 
+[Open taken voor 2F, 2G-D en de domeinovergang](docs/fase2g/voorraad-en-vindbaarheid.md) · Controle per taal, centraal voorraadmenu en Google per serie, set, kaart en artikel.
+
 [Resultaten 101–128](docs/fase2g/README.md) · [Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
 
 | Fase | Stappen | Werk |
