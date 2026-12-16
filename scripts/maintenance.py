@@ -6,7 +6,7 @@ from io import BytesIO
 from PIL import Image
 
 ROOT=Path(__file__).resolve().parents[1]/'data'
-HOSTS={'cdn.shopify.com','tcgplayer-cdn.tcgplayer.com','assets.tcgdex.net','asia.pokemon-card.com','www.pokemon-card.com','pokemoncard.co.kr','static.tcgcollector.com','den-cards.pokellector.com','img.cardcorpus.com','cncardsupply.com','jihuanshe-r2-imagex.jihuanshe.com','test-image-2825.s3.ap-east-1.amazonaws.com'}
+HOSTS={'lastsold.com','cdn.shopify.com','tcgplayer-cdn.tcgplayer.com','assets.tcgdex.net','asia.pokemon-card.com','www.pokemon-card.com','pokemoncard.co.kr','static.tcgcollector.com','den-cards.pokellector.com','img.cardcorpus.com','cncardsupply.com','jihuanshe-r2-imagex.jihuanshe.com','test-image-2825.s3.ap-east-1.amazonaws.com'}
 class Direct(urllib.request.HTTPRedirectHandler):
     def redirect_request(self,*args):return None
 

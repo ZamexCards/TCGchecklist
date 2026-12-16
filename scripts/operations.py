@@ -26,7 +26,8 @@ def catalogue():
     report = read('quality-report.json')
     files = ['quality-report.json', 'weekly-review.json', 'search-index.json', 'language-links.json']
     checks = {PAGES+'data/'+p: p for p in files}
-    checks[SHOP+'cards/snapshot.json'] = 'search-index.json'
+    files.append('shop-sync.json')
+    checks[SHOP+'api/v1/cards/release'] = 'release'
     physical = set()
     for lang in LANGS:
         if lang == 'en':
@@ -37,9 +38,9 @@ def catalogue():
             index = read(folder+'index.json')
             cards = []
             for name in ['index.json', *index['files']]:
-                require(re.fullmatch(r'(index|[0-9]+)\.json',name), 'Ongeldige bestandsnaam')
+                require(re.fullmatch(r'(index|[A-Za-z0-9_-]+)\.json',name), 'Ongeldige bestandsnaam')
                 files.append(folder+name)
-                checks[SHOP+'cards/'+lang+'/'+name] = folder+name
+                checks[PAGES+'data/'+folder+name] = folder+name
                 if name != 'index.json':
                     cards.extend(read(folder+name))
             require(len(cards)==index['total'], 'Onjuist totaal '+lang)
@@ -87,6 +88,12 @@ def compare(url, path, raw):
         require(raw is None, 'Testwinkel vereist geen aanmelding')
     elif path=='home':
         require(b'id="trial-open"' in raw and b'id="searchInput"' in raw, 'Webshoponderdelen ontbreken')
+    elif path=='release':
+        envelope=read('shop-sync.json')
+        require(hashlib.sha256(envelope['content'].encode()).hexdigest()==envelope['sha256'],'Ongeldige controlesom')
+        expected=json.loads(envelope['content'])
+        expected.pop('coverage')
+        require(expected['total']==read('quality-report.json')['physical'] and json.loads(raw)==expected,'Winkelversie wijkt af van database')
     elif path=='translations':
         groups = [[c[0] for c in g] for g in json.loads(raw)]
         require(groups==read('language-links.json'), 'Taalkoppelingen wijken af')
@@ -121,7 +128,7 @@ def main():
     lines=['# ZamexCards · beheer',now.isoformat(timespec='minutes')]
     try:
         files,checks=catalogue()
-        checks.update({SHOP:'home',SHOP+'api/v1/test/store':'access',SHOP+'cards/languages.json':'translations'})
+        checks.update({SHOP:'home',SHOP+'api/v1/test/store':'access'})
         q,w=read('quality-report.json'),read('weekly-review.json')
         lines.extend(['',f"**{q['physical']} fysieke kaarten · {q['groups']} taalgroepen**",'',
                       '| Taal | Kaarten | Alleen in bron bij inlezing | Zonder beeldpad |',

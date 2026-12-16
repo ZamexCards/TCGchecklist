@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import date
 
 # product number, card-page prefix, printed total, final numbered card
-SETS={'SV4a':(601,2024001,190,360),'SV6a':(650,2024011,64,94),'SV7':(659,2024012,102,135),'SV7a':(668,2024016,64,94),'SV2a':(551,2023014,165,210),'SV3':(558,2023015,108,141),'SV1a':(536,2023010,73,103),'SV2P':(546,2023011,71,99),'SV2D':(545,2023012,71,99)}
+SETS={'S9':(407,2022002,100,127),'SV8':(675,2024017,106,138),'SV8a':(708,2024019,187,237),'SV10':(785,2025006,98,132),'SV11B':(797,2025007,86,174),'SV11W':(796,2025008,86,174),'SV4a':(601,2024001,190,360),'SV6a':(650,2024011,64,94),'SV7':(659,2024012,102,135),'SV7a':(668,2024016,64,94),'SV2a':(551,2023014,165,210),'SV3':(558,2023015,108,141),'SV1a':(536,2023010,73,103),'SV2P':(546,2023011,71,99),'SV2D':(545,2023012,71,99)}
 HOST='https://pokemoncard.co.kr'
 
 def clean(text):
@@ -21,7 +21,8 @@ def fetch(path):
 def read_card(code,number,total,title,source,s):
     printed=find(s,'class="p_num">([^<]+)')
     image=find(s,'src="([^"]+)" class="feature_image"')
-    expected=f'/public-assets/home/data/cards.image_www/data/wmimages/SV/{code}/{code}_{number}.webp'
+    family='S' if code=='S9' else 'SV'
+    expected=f'/public-assets/home/data/cards.image_www/data/wmimages/{family}/{code}/{code}_{number}.webp'
     name=find(s,'class="card-hp title">(.*?)</span>')
     if (not name or printed!=f'{number}/{total:03}' or image.split('?')[0]!=expected
         or '「'+title+'」' not in find(s,'class="search_href">(.*?)</a>')):
@@ -77,9 +78,10 @@ def install(payload,folder):
         old=[c for f in index['files'] for c in json.loads((folder/f).read_bytes()) if c['setId']==sid]
         if old!=records:raise ValueError('Existing set differs, review manually')
         return False
-    series=next(s['series'] for s in index['sets'] if s['seriesId']=='SV')
+    family='S' if code=='S9' else 'SV'
+    series='소드&실드' if family=='S' else next(s['series'] for s in index['sets'] if s['seriesId']=='SV')
     index['sets'].append(dict(id=sid,name=payload['name'],official=code,codes=[code],
-        game='pokemon-tcg',language='ko',seriesId='SV',series=series,printedTotal=payload['printedTotal']))
+        game='pokemon-tcg',language='ko',seriesId=family,series=series,printedTotal=payload['printedTotal']))
     file=code+'.json'
     if file in index['files']:raise ValueError('File already indexed')
     index['files'].append(file)

@@ -8,6 +8,9 @@ on:
       - '.github/workflows/update.yml'
       - 'scripts/update_data.py'
       - 'scripts/weekly.py'
+      - 'scripts/shop_release.py'
+      - 'scripts/maintenance.py'
+      - 'tests/test_shop_release.py'
       - 'scripts/quality_gate.py'
       - 'tests/test_quality_gate.py'
       - 'tests/test_weekly.py'
@@ -82,6 +85,8 @@ jobs:
         run: python scripts/quality_gate.py --repair --baseline "$RUNNER_TEMP/quality-start.json"
       - name: Validate complete database and reusable exports
         run: python scripts/validate_catalogue.py
+      - name: Build checked incremental catalogue for the preview
+        run: python scripts/shop_release.py
       - name: Explain a failed pre-publication check
         if: failure()
         run: |

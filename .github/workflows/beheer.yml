@@ -35,6 +35,7 @@ jobs:
             /data/quality-report.json
             /data/weekly-review.json
             /data/search-index.json
+            /data/shop-sync.json
             /data/language-links.json
             /data/*/catalogue/*.json
       - uses: actions/setup-python@v5
