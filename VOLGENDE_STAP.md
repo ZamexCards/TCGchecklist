@@ -1,6 +1,6 @@
-# Na stap 124 · Vervolg vanaf fase 2G-C2
+# Na stap 128 · Vervolg vanaf fase 2G-C3
 
-[Resultaten 101–124](docs/fase2g/README.md) · [Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
+[Resultaten 101–128](docs/fase2g/README.md) · [Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
 
 | Fase | Stappen | Werk |
 |---|---|---|
@@ -10,6 +10,6 @@
 | 2D | 69–76 | Centrale testwinkel gepubliceerd. Controleer vóór livegang met twee echte accounts. |
 | 2E | 77–80 | Actief. [Dagelijks beheerrapport](https://github.com/ZamexCards/TCGchecklist/actions/workflows/beheer.yml) en herstelproef. |
 | 2F | 81–100 | Database aanvullen in twaalf hervatbare blokken A t/m L. |
-| 2G | 101–135 | A, B en C1 (101–124) uitgevoerd in de preview. C2 (125–128) winkelinformatie en filters, C3 (129–130) winkellink en verzending, C4 (130a–130b) homepage en D (131–135a) centrale koppeling en tests. Inclusief [Nieuw binnen op de homepage](docs/fase2g/README.md#nieuw-binnen-op-de-homepage) bij 130a, 130b en 135a. |
+| 2G | 101–135 | A t/m C2 (101–128) uitgevoerd in de preview. C3 (129–130) winkellink en verzending, C4 (130a–130b) homepage en D (131–135a) centrale koppeling en tests. Inclusief [Nieuw binnen op de homepage](docs/fase2g/README.md#nieuw-binnen-op-de-homepage) bij 130a, 130b en 135a. |
 
 De [testwinkel](https://zamexcards.zameykat.chatgpt.site/#testwinkel) gebruikt centrale opslag. De overige demofuncties bewaren gegevens in de browser. De automatische weekcontrole blijft actief op GitHub.

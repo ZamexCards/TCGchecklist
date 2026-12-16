@@ -1,6 +1,6 @@
 # Fase 2G-A · Losse kaarten
 
-[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolg vanaf stap 125](../../VOLGENDE_STAP.md)
+[Open de preview](https://zamexcards.zameykat.chatgpt.site/#losse-kaarten) · [Vervolg vanaf stap 129](../../VOLGENDE_STAP.md)
 
 101–104. De klant kan een kaartnaam, setcode en nummer in één veld typen. De pagina opent standaard in het Engels en ondersteunt Japans, Koreaans en beide Chinese taalvarianten.
 
@@ -65,3 +65,15 @@ Gepland op 16 december 2026. De bestaande demo heeft een algemeen productoverzic
 124. De aparte winkelweergave toont de actieve artikelen van de gekozen verkoper over alle categorieën heen. De zoekopdracht en kaartfilters gaan niet mee naar de winkel. Terug naar het overzicht herstelt de eerdere selectie.
 
 De browserproef op 375 en 1280 pixels gebruikte twee verkopers met dezelfde kaart en testte tevens een boosterbox, accessoires, een concept en een verwijderd artikel. De overige filter-, serie- en verkoopproeven slaagden eveneens. Het aanbod is lokaal in de preview. De deelbare winkellink volgt in 2G-C3 en de centrale koppeling in 2G-D.
+
+## Fase 2G-C2 · Winkelfilters
+
+125. Winkelnaam, logo en profieltekst staan boven het aanbod. In het voorbeeldprofiel van Card Corner NL kan de verkoper een JPG, PNG of WebP tot 5 MB kiezen en het logo verwijderen. Zonder logo verschijnen initialen.
+
+126. Het categoriefilter toont de productgroepen van deze verkoper. Bij bestaande artikelen kan de indeling uit de naam komen. Controleer de groep bij het invoeren van een artikel.
+
+127. Zoek binnen de winkel op artikelnaam of kaartgegevens, bijvoorbeeld BRS 017. Bij terugkeer blijft de oorspronkelijke zoekopdracht op Losse kaarten behouden.
+
+128. Combineer categorie en zoekterm met prijsgrenzen in euro’s, prijsvolgorde en voorraadstatus. Beide prijsgrenzen tellen mee. Onbekende voorraad heeft een eigen filter. Wis filters herstelt het hele aanbod van de verkoper.
+
+Getest op 375 en 1280 pixels met twee verkopers. Profiel en aanbod blijven in deze preview lokaal per browser tot de centrale koppeling in 2G-D.
