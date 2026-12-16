@@ -4,17 +4,17 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 
 ## Totaaloverzicht
 
-- sets: 218
-- cards: 23996
-- local_cards: 23996
+- sets: 219
+- cards: 24011
+- local_cards: 24011
 - missing_cards: 0
 - external_cards: 0
 - broken_cards: 0
-- local_logos: 217
+- local_logos: 218
 - missing_logos: 1
 - external_logos: 0
 - broken_logos: 0
-- complete_sets: 217
+- complete_sets: 218
 
 ## Per set
 
@@ -32,6 +32,7 @@ Lokale bestanden worden op aanwezigheid en minimale grootte gecontroleerd. Exter
 | 2022swsh – McDonald's Collection 2022 | local | 15/15 | 0 | 0 | 0 |
 | 2023sv – McDonald's Collection 2023 | local | 15/15 | 0 | 0 | 0 |
 | 2024sv – McDonald's Collection 2024 | local | 15/15 | 0 | 0 | 0 |
+| 2026me – McDonald's Collection 2026 | local | 15/15 | 0 | 0 | 0 |
 | 30th-c – 30th Classic Collection | local | 30/30 | 0 | 0 | 0 |
 | 30th – 30th Celebration | local | 161/161 | 0 | 0 | 0 |
 | A1 – Genetic Apex | local | 286/286 | 0 | 0 | 0 |

@@ -1,5 +1,7 @@
 # Fase 2G tot stap 140 in de preview · vervolg 2F
 
+**[Fase 2F · centrale import en restlijsten](docs/fase2f/README.md)** · 52.190 fysieke vermeldingen in 480 sets. Praktijkproef, Google en domein zijn uitgesteld.
+
 [Taalcontrole, acceptatie en domeinovergang](docs/fase2g/voorraad-en-vindbaarheid.md) · Controle per taal, centraal voorraadmenu en Google per serie, set, kaart en artikel.
 
 [Resultaten 101–140](docs/fase2g/README.md) · [Resultaten 77–80](docs/fase2e/README.md) · [Resultaten 69–76](docs/fase2d/README.md) · [Resultaten 59–68](docs/fase2c/README.md) · [Resultaten 49–58](docs/fase2b/README.md) · [Resultaten 41–48](docs/fase2a/README.md) · [Controle tot stap 40](docs/40-eindcontrole.md) · [Actuele kwaliteitscontrole](data/quality-report.json)
@@ -14,4 +16,4 @@
 | 2F | 81–100 | Database aanvullen in twaalf hervatbare blokken A t/m L. |
 | 2G | 101–140 | [Preview 48 en handleiding](docs/fase2g/README.md#preview-48). Centrale publicatie, verkoperswinkels, Nieuw binnen, automatische indeling en catalogus. Praktijkproef met echte accounts en twee apparaten staat open. |
 
-Volgende werkzaamheden zijn de acceptatieproef en de taalcontroles uit 2F. Centraal gepubliceerde artikelen staan los van lokale concepten. Er zijn geen echte betalingen. Google-activering volgt bij de domeinovergang.
+Eerst verder met de bronverschillen uit 2F. De praktijkproef volgt later. Centraal gepubliceerde artikelen staan los van lokale concepten. Er zijn geen echte betalingen. Google-activering volgt bij de domeinovergang.

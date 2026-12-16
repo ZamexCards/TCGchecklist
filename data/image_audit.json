@@ -1,17 +1,17 @@
 {
   "note": "External URLs are not downloaded or verified by this audit. Missing means no URL; broken means a local reference is absent, too small or invalid.",
   "totals": {
-    "sets": 218,
-    "cards": 23996,
-    "local_cards": 23996,
+    "sets": 219,
+    "cards": 24011,
+    "local_cards": 24011,
     "missing_cards": 0,
     "external_cards": 0,
     "broken_cards": 0,
-    "local_logos": 217,
+    "local_logos": 218,
     "missing_logos": 1,
     "external_logos": 0,
     "broken_logos": 0,
-    "complete_sets": 217
+    "complete_sets": 218
   },
   "sets": [
     {
@@ -127,6 +127,16 @@
     {
       "id": "2024sv",
       "name": "McDonald's Collection 2024",
+      "logo_status": "local",
+      "total_cards": 15,
+      "local_cards": 15,
+      "missing_cards": [],
+      "external_unverified_cards": [],
+      "broken_cards": []
+    },
+    {
+      "id": "2026me",
+      "name": "McDonald's Collection 2026",
       "logo_status": "local",
       "total_cards": 15,
       "local_cards": 15,

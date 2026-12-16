@@ -1,0 +1,951 @@
+taal,bron-ID,nummer,bronnaam,controle
+ja,M6a-156,156,サーナイトEX,andere naam: メガサーナイトEX
+ja,M6a-160,160,ピカチュウ&ゼクロムGX,andere naam: ピカチュウ&amp;ゼクロムGX
+ja,M6a-B,B,ミュウ,geen identieke ID
+ja,M6a-DAR,DAR,基本悪エネルギー,geen identieke ID
+ja,M6a-FIG,FIG,基本闘エネルギー,geen identieke ID
+ja,M6a-FIR,FIR,基本炎エネルギー,geen identieke ID
+ja,M6a-G,G,ミュウ,geen identieke ID
+ja,M6a-GRA,GRA,基本草エネルギー,geen identieke ID
+ja,M6a-LIG,LIG,基本雷エネルギー,geen identieke ID
+ja,M6a-MET,MET,基本鋼エネルギー,geen identieke ID
+ja,M6a-PSY,PSY,基本超エネルギー,geen identieke ID
+ja,M6a-R,R,ミュウ,geen identieke ID
+ja,M6a-WAT,WAT,基本水エネルギー,geen identieke ID
+ja,MC-DAR,DAR,基本悪エネルギー,geen identieke ID
+ja,MC-FIG,FIG,基本闘エネルギー,geen identieke ID
+ja,MC-FIR,FIR,基本炎エネルギー,geen identieke ID
+ja,MC-GRA,GRA,基本草エネルギー,geen identieke ID
+ja,MC-LIG,LIG,基本雷エネルギー,geen identieke ID
+ja,MC-MET,MET,基本鋼エネルギー,geen identieke ID
+ja,MC-PSY,PSY,基本超エネルギー,geen identieke ID
+ja,MC-WAT,WAT,基本水エネルギー,geen identieke ID
+ja,MF-DAR,DAR,基本悪エネルギー,geen identieke ID
+ja,MF-FIR,FIR,基本炎エネルギー,geen identieke ID
+ja,MF-GRA,GRA,基本草エネルギー,geen identieke ID
+ja,MF-LIG,LIG,基本雷エネルギー,geen identieke ID
+ja,MF-PSY,PSY,基本超エネルギー,geen identieke ID
+ja,SV-P-037,037,基本草エネルギー,geen identieke ID
+ja,SV-P-038,038,基本炎エネルギー,geen identieke ID
+ja,SV-P-039,039,基本水エネルギー,geen identieke ID
+ja,SV-P-040,040,基本雷エネルギー,geen identieke ID
+ja,SV-P-041,041,基本超エネルギー,geen identieke ID
+ja,SV-P-042,042,基本闘エネルギー,geen identieke ID
+ja,SV-P-043,043,基本悪エネルギー,geen identieke ID
+ja,SV-P-044,044,基本鋼エネルギー,geen identieke ID
+ja,SV-P-136,136,バトルコンプレッサー,andere naam: バトルコンプレッサー（フレア団ギア）
+zh-tw,S10b-DAR,DAR,基本惡能量,geen identieke ID
+zh-tw,S10b-FIG,FIG,基本鬥能量,geen identieke ID
+zh-tw,S10b-FIR,FIR,基本火能量,geen identieke ID
+zh-tw,S10b-GRA,GRA,基本草能量,geen identieke ID
+zh-tw,S10b-LIG,LIG,基本雷能量,geen identieke ID
+zh-tw,S10b-MET,MET,基本鋼能量,geen identieke ID
+zh-tw,S10b-PSY,PSY,基本超能量,geen identieke ID
+zh-tw,S10b-WAT,WAT,基本水能量,geen identieke ID
+zh-tw,S8a-DAR,DAR,基本惡能量,geen identieke ID
+zh-tw,S8a-FIG,FIG,基本鬥能量,geen identieke ID
+zh-tw,S8a-FIR,FIR,基本火能量,geen identieke ID
+zh-tw,S8a-GRA,GRA,基本草能量,geen identieke ID
+zh-tw,S8a-LIG,LIG,基本雷能量,geen identieke ID
+zh-tw,S8a-MET,MET,基本鋼能量,geen identieke ID
+zh-tw,S8a-PSY,PSY,基本超能量,geen identieke ID
+zh-tw,S8a-WAT,WAT,基本水能量,geen identieke ID
+zh-tw,SH-DAR,DAR,基本惡能量,geen identieke ID
+zh-tw,SH-FIG,FIG,基本鬥能量,geen identieke ID
+zh-tw,SH-FIR,FIR,基本火能量,geen identieke ID
+zh-tw,SH-GRA,GRA,基本草能量,geen identieke ID
+zh-tw,SH-LIG,LIG,基本雷能量,geen identieke ID
+zh-tw,SH-WAT,WAT,基本水能量,geen identieke ID
+zh-tw,SI-DAR,DAR,基本【惡】能量,geen identieke ID
+zh-tw,SI-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SI-FIR,FIR,基本【炎】能量,geen identieke ID
+zh-tw,SI-GRA,GRA,基本【草】能量,geen identieke ID
+zh-tw,SI-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SI-MET,MET,基本【鋼】能量,geen identieke ID
+zh-tw,SI-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SI-WAT,WAT,基本【水】能量,geen identieke ID
+zh-tw,SLD-DAR,DAR,基本惡能量,geen identieke ID
+zh-tw,SLL-FIG,FIG,基本鬥能量,geen identieke ID
+zh-tw,SN-LIG,LIG,基本雷能量,geen identieke ID
+zh-tw,SP5-001,001,甲賀忍蛙V-UNION,geen identieke ID
+zh-tw,SP5-005,005,超夢V-UNION,geen identieke ID
+zh-tw,SP5-009,009,蒼響V-UNION,geen identieke ID
+zh-tw,SP5-013,013,芭內特博士,geen identieke ID
+zh-tw,SV-P-DAR,DAR,基本惡能量,geen identieke ID
+zh-tw,SV-P-FIG,FIG,基本鬥能量,geen identieke ID
+zh-tw,SV-P-FIR,FIR,基本火能量,geen identieke ID
+zh-tw,SV-P-GRA,GRA,基本草能量,geen identieke ID
+zh-tw,SV-P-LIG,LIG,基本雷能量,geen identieke ID
+zh-tw,SV-P-MET,MET,基本鋼能量,geen identieke ID
+zh-tw,SV-P-PSY,PSY,基本超能量,geen identieke ID
+zh-tw,SV-P-WAT,WAT,基本水能量,geen identieke ID
+zh-tw,SV-P-no0,no0,樂園度假地,geen identieke ID
+zh-tw,SV-P-no1,no1,勝利之證(冠軍),geen identieke ID
+zh-tw,SV-P-no2,no2,勝利之證(亞軍),geen identieke ID
+zh-tw,SV-P-no3,no3,勝利之證(季軍),geen identieke ID
+zh-tw,SVAL-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVAL-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVAM-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SVAM-GRA,GRA,基本【草】能量,geen identieke ID
+zh-tw,SVAW-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SVAW-WAT,WAT,基本【水】能量,geen identieke ID
+zh-tw,SVB-DAR,DAR,基本【惡】能量,geen identieke ID
+zh-tw,SVB-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SVB-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVB-GRA,GRA,基本【草】能量,geen identieke ID
+zh-tw,SVB-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVB-MET,MET,基本【鋼】能量,geen identieke ID
+zh-tw,SVB-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SVB-WAT,WAT,基本【水】能量,geen identieke ID
+zh-tw,SVC-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVD-DAR,DAR,基本【惡】能量,geen identieke ID
+zh-tw,SVD-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SVD-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVD-GRA,GRA,基本【草】能量,geen identieke ID
+zh-tw,SVD-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVD-MET,MET,基本【鋼】能量,geen identieke ID
+zh-tw,SVD-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SVD-WAT,WAT,基本【水】能量,geen identieke ID
+zh-tw,SVEL-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVEM-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SVF-DAR,DAR,基本【惡】能量,geen identieke ID
+zh-tw,SVF-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SVF-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVF-GRA,GRA,基本【草】能量,geen identieke ID
+zh-tw,SVF-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVF-MET,MET,基本【鋼】能量,geen identieke ID
+zh-tw,SVF-PSY,PSY,基本【超】能量,geen identieke ID
+zh-tw,SVF-WAT,WAT,基本【水】能量,geen identieke ID
+zh-tw,SVHK-FIG,FIG,基本【鬥】能量,geen identieke ID
+zh-tw,SVHK-FIR,FIR,基本【火】能量,geen identieke ID
+zh-tw,SVHM-LIG,LIG,基本【雷】能量,geen identieke ID
+zh-tw,SVHM-PSY,PSY,基本【超】能量,geen identieke ID
+zh-cn,SV10-001,001,榛果球,markt/code controleren
+zh-cn,SV10-002,002,蘑蘑菇,markt/code controleren
+zh-cn,SV10-003,003,斗笠菇,markt/code controleren
+zh-cn,SV10-004,004,切割洛托姆,markt/code controleren
+zh-cn,SV10-005,005,偽螳草,markt/code controleren
+zh-cn,SV10-006,006,蘭螳花,markt/code controleren
+zh-cn,SV10-007,007,<火箭隊的>索偵蟲,markt/code controleren
+zh-cn,SV10-008,008,<火箭隊的>團珠蛛,markt/code controleren
+zh-cn,SV10-009,009,<火箭隊的>操陷蛛,markt/code controleren
+zh-cn,SV10-010,010,迷你芙,markt/code controleren
+zh-cn,SV10-011,011,奧利紐,markt/code controleren
+zh-cn,SV10-012,012,奧利瓦ex,markt/code controleren
+zh-cn,SV10-013,013,卡蒂狗,markt/code controleren
+zh-cn,SV10-014,014,風速狗,markt/code controleren
+zh-cn,SV10-015,015,<火箭隊的>火焰鳥ex,markt/code controleren
+zh-cn,SV10-016,016,<火箭隊的>戴魯比,markt/code controleren
+zh-cn,SV10-017,017,<火箭隊的>黑魯加,markt/code controleren
+zh-cn,SV10-018,018,火稚雞,markt/code controleren
+zh-cn,SV10-019,019,力壯雞,markt/code controleren
+zh-cn,SV10-020,020,火焰雞,markt/code controleren
+zh-cn,SV10-021,021,加熱洛托姆,markt/code controleren
+zh-cn,SV10-022,022,<火箭隊的>急凍鳥,markt/code controleren
+zh-cn,SV10-023,023,珍珠貝,markt/code controleren
+zh-cn,SV10-024,024,獵斑魚,markt/code controleren
+zh-cn,SV10-025,025,櫻花魚,markt/code controleren
+zh-cn,SV10-026,026,雪笠怪,markt/code controleren
+zh-cn,SV10-027,027,暴雪王,markt/code controleren
+zh-cn,SV10-028,028,清洗洛托姆,markt/code controleren
+zh-cn,SV10-029,029,刺梭魚,markt/code controleren
+zh-cn,SV10-030,030,戽斗尖梭,markt/code controleren
+zh-cn,SV10-031,031,走鯨,markt/code controleren
+zh-cn,SV10-032,032,浩大鯨ex,markt/code controleren
+zh-cn,SV10-033,033,<火箭隊的>閃電鳥,markt/code controleren
+zh-cn,SV10-034,034,<火箭隊的>咩利羊,markt/code controleren
+zh-cn,SV10-035,035,<火箭隊的>茸茸羊,markt/code controleren
+zh-cn,SV10-036,036,<火箭隊的>電龍,markt/code controleren
+zh-cn,SV10-037,037,<火箭隊的>催眠貘,markt/code controleren
+zh-cn,SV10-038,038,<火箭隊的>引夢貘人,markt/code controleren
+zh-cn,SV10-039,039,<火箭隊的>超夢ex,markt/code controleren
+zh-cn,SV10-040,040,<火箭隊的>果然翁,markt/code controleren
+zh-cn,SV10-041,041,<火箭隊的>鈴鐺響,markt/code controleren
+zh-cn,SV10-042,042,<火箭隊的>謎擬Ｑ,markt/code controleren
+zh-cn,SV10-043,043,<火箭隊的>天罩蟲,markt/code controleren
+zh-cn,SV10-044,044,<火箭隊的>以歐路普,markt/code controleren
+zh-cn,SV10-045,045,猴怪,markt/code controleren
+zh-cn,SV10-046,046,火爆猴,markt/code controleren
+zh-cn,SV10-047,047,棄世猴,markt/code controleren
+zh-cn,SV10-048,048,<火箭隊的>幼基拉斯,markt/code controleren
+zh-cn,SV10-049,049,<火箭隊的>沙基拉斯,markt/code controleren
+zh-cn,SV10-050,050,<火箭隊的>班基拉斯,markt/code controleren
+zh-cn,SV10-051,051,朝北鼻,markt/code controleren
+zh-cn,SV10-052,052,大朝北鼻,markt/code controleren
+zh-cn,SV10-053,053,瑪沙那,markt/code controleren
+zh-cn,SV10-054,054,恰雷姆,markt/code controleren
+zh-cn,SV10-055,055,雷吉洛克ex,markt/code controleren
+zh-cn,SV10-056,056,<火箭隊的>阿柏蛇,markt/code controleren
+zh-cn,SV10-057,057,<火箭隊的>阿柏怪,markt/code controleren
+zh-cn,SV10-058,058,<火箭隊的>尼多蘭,markt/code controleren
+zh-cn,SV10-059,059,<火箭隊的>尼多娜,markt/code controleren
+zh-cn,SV10-060,060,<火箭隊的>尼多后,markt/code controleren
+zh-cn,SV10-061,061,<火箭隊的>尼多朗,markt/code controleren
+zh-cn,SV10-062,062,<火箭隊的>尼多力諾,markt/code controleren
+zh-cn,SV10-063,063,<火箭隊的>尼多王ex,markt/code controleren
+zh-cn,SV10-064,064,<火箭隊的>超音蝠,markt/code controleren
+zh-cn,SV10-065,065,<火箭隊的>大嘴蝠,markt/code controleren
+zh-cn,SV10-066,066,<火箭隊的>叉字蝠ex,markt/code controleren
+zh-cn,SV10-067,067,<火箭隊的>臭泥,markt/code controleren
+zh-cn,SV10-068,068,<火箭隊的>臭臭泥,markt/code controleren
+zh-cn,SV10-069,069,<火箭隊的>瓦斯彈,markt/code controleren
+zh-cn,SV10-070,070,<火箭隊的>雙彈瓦斯,markt/code controleren
+zh-cn,SV10-071,071,<火箭隊的>黑暗鴉,markt/code controleren
+zh-cn,SV10-072,072,<火箭隊的>狃拉,markt/code controleren
+zh-cn,SV10-073,073,佛烈托斯,markt/code controleren
+zh-cn,SV10-074,074,盔甲鳥,markt/code controleren
+zh-cn,SV10-075,075,藏瑪然特,markt/code controleren
+zh-cn,SV10-076,076,<火箭隊的>小拉達,markt/code controleren
+zh-cn,SV10-077,077,<火箭隊的>拉達,markt/code controleren
+zh-cn,SV10-078,078,<火箭隊的>喵喵,markt/code controleren
+zh-cn,SV10-079,079,<火箭隊的>貓老大ex,markt/code controleren
+zh-cn,SV10-080,080,袋獸,markt/code controleren
+zh-cn,SV10-081,081,<火箭隊的>多邊獸,markt/code controleren
+zh-cn,SV10-082,082,<火箭隊的>多邊獸Ⅱ,markt/code controleren
+zh-cn,SV10-083,083,<火箭隊的>多邊獸Ｚ,markt/code controleren
+zh-cn,SV10-084,084,傲骨燕,markt/code controleren
+zh-cn,SV10-085,085,大王燕,markt/code controleren
+zh-cn,SV10-086,086,怒鸚哥,markt/code controleren
+zh-cn,SV10-087,087,火箭隊的妨礙機器人,markt/code controleren
+zh-cn,SV10-088,088,火箭隊的超級球,markt/code controleren
+zh-cn,SV10-089,089,火箭隊的驚嚇炸彈,markt/code controleren
+zh-cn,SV10-090,090,火箭隊的接收器,markt/code controleren
+zh-cn,SV10-091,091,火箭隊的雅典娜,markt/code controleren
+zh-cn,SV10-092,092,火箭隊的阿波羅,markt/code controleren
+zh-cn,SV10-093,093,火箭隊的坂木,markt/code controleren
+zh-cn,SV10-094,094,火箭隊的拉姆達,markt/code controleren
+zh-cn,SV10-095,095,火箭隊的蘭斯,markt/code controleren
+zh-cn,SV10-096,096,火箭隊的監視塔,markt/code controleren
+zh-cn,SV10-097,097,火箭隊的工廠,markt/code controleren
+zh-cn,SV10-098,098,火箭隊能量,markt/code controleren
+zh-cn,SV7-001,001,芭瓢蟲,markt/code controleren
+zh-cn,SV7-002,002,安瓢蟲,markt/code controleren
+zh-cn,SV7-003,003,觸手百合,markt/code controleren
+zh-cn,SV7-004,004,搖籃百合,markt/code controleren
+zh-cn,SV7-005,005,尖牙籠,markt/code controleren
+zh-cn,SV7-006,006,切割洛托姆,markt/code controleren
+zh-cn,SV7-007,007,強顎雞母蟲,markt/code controleren
+zh-cn,SV7-008,008,幼棉棉,markt/code controleren
+zh-cn,SV7-009,009,白蓬蓬,markt/code controleren
+zh-cn,SV7-010,010,啃果蟲,markt/code controleren
+zh-cn,SV7-011,011,裹蜜蟲,markt/code controleren
+zh-cn,SV7-012,012,蜜集大蛇ex,markt/code controleren
+zh-cn,SV7-013,013,夜盜火蜥,markt/code controleren
+zh-cn,SV7-014,014,焰后蜥,markt/code controleren
+zh-cn,SV7-015,015,爆焰龜獸,markt/code controleren
+zh-cn,SV7-016,016,炎兔兒,markt/code controleren
+zh-cn,SV7-017,017,騰蹴小將,markt/code controleren
+zh-cn,SV7-018,018,閃焰王牌ex,markt/code controleren
+zh-cn,SV7-019,019,拉普拉斯ex,markt/code controleren
+zh-cn,SV7-020,020,螢光魚,markt/code controleren
+zh-cn,SV7-021,021,霓虹魚,markt/code controleren
+zh-cn,SV7-022,022,原蓋海龜,markt/code controleren
+zh-cn,SV7-023,023,肋骨海龜,markt/code controleren
+zh-cn,SV7-024,024,好勝毛蟹,markt/code controleren
+zh-cn,SV7-025,025,咬咬龜,markt/code controleren
+zh-cn,SV7-026,026,暴噬龜,markt/code controleren
+zh-cn,SV7-027,027,輕身鱈,markt/code controleren
+zh-cn,SV7-028,028,電擊獸,markt/code controleren
+zh-cn,SV7-029,029,電擊魔獸,markt/code controleren
+zh-cn,SV7-030,030,燈籠魚,markt/code controleren
+zh-cn,SV7-031,031,電燈怪,markt/code controleren
+zh-cn,SV7-032,032,電電蟲,markt/code controleren
+zh-cn,SV7-033,033,電蜘蛛ex,markt/code controleren
+zh-cn,SV7-034,034,蟲電寶,markt/code controleren
+zh-cn,SV7-035,035,鍬農炮蟲,markt/code controleren
+zh-cn,SV7-036,036,托戈德瑪爾,markt/code controleren
+zh-cn,SV7-037,037,捷拉奧拉,markt/code controleren
+zh-cn,SV7-038,038,呆呆獸,markt/code controleren
+zh-cn,SV7-039,039,呆呆王,markt/code controleren
+zh-cn,SV7-040,040,飄飄球,markt/code controleren
+zh-cn,SV7-041,041,隨風球,markt/code controleren
+zh-cn,SV7-042,042,花療環環,markt/code controleren
+zh-cn,SV7-043,043,小仙奶,markt/code controleren
+zh-cn,SV7-044,044,霜奶仙,markt/code controleren
+zh-cn,SV7-045,045,狗仔包,markt/code controleren
+zh-cn,SV7-046,046,麻花犬ex,markt/code controleren
+zh-cn,SV7-047,047,鐵磐岩,markt/code controleren
+zh-cn,SV7-048,048,卡拉卡拉,markt/code controleren
+zh-cn,SV7-049,049,嘎啦嘎啦,markt/code controleren
+zh-cn,SV7-050,050,獨角犀牛,markt/code controleren
+zh-cn,SV7-051,051,鑽角犀獸,markt/code controleren
+zh-cn,SV7-052,052,超甲狂犀,markt/code controleren
+zh-cn,SV7-053,053,瑪沙那,markt/code controleren
+zh-cn,SV7-054,054,恰雷姆ex,markt/code controleren
+zh-cn,SV7-055,055,功夫鼬,markt/code controleren
+zh-cn,SV7-056,056,師父鼬,markt/code controleren
+zh-cn,SV7-057,057,頑皮熊貓,markt/code controleren
+zh-cn,SV7-058,058,蒂安希,markt/code controleren
+zh-cn,SV7-059,059,好勝蟹,markt/code controleren
+zh-cn,SV7-060,060,列陣兵,markt/code controleren
+zh-cn,SV7-061,061,溶食獸,markt/code controleren
+zh-cn,SV7-062,062,吞食獸,markt/code controleren
+zh-cn,SV7-063,063,流氓熊貓,markt/code controleren
+zh-cn,SV7-064,064,搗蛋小妖,markt/code controleren
+zh-cn,SV7-065,065,詐唬魔,markt/code controleren
+zh-cn,SV7-066,066,長毛巨魔,markt/code controleren
+zh-cn,SV7-067,067,齒輪兒,markt/code controleren
+zh-cn,SV7-068,068,齒輪組,markt/code controleren
+zh-cn,SV7-069,069,齒輪怪,markt/code controleren
+zh-cn,SV7-070,070,美錄坦,markt/code controleren
+zh-cn,SV7-071,071,美錄梅塔,markt/code controleren
+zh-cn,SV7-072,072,鋁鋼龍,markt/code controleren
+zh-cn,SV7-073,073,鋁鋼橋龍,markt/code controleren
+zh-cn,SV7-074,074,拖拖蚓ex,markt/code controleren
+zh-cn,SV7-075,075,猛雷鼓,markt/code controleren
+zh-cn,SV7-076,076,咕咕,markt/code controleren
+zh-cn,SV7-077,077,貓頭夜鷹,markt/code controleren
+zh-cn,SV7-078,078,魅力喵,markt/code controleren
+zh-cn,SV7-079,079,東施喵,markt/code controleren
+zh-cn,SV7-080,080,旋轉洛托姆,markt/code controleren
+zh-cn,SV7-081,081,爆炸頭水牛,markt/code controleren
+zh-cn,SV7-082,082,龍捲雲,markt/code controleren
+zh-cn,SV7-083,083,小箭雀,markt/code controleren
+zh-cn,SV7-084,084,火箭雀,markt/code controleren
+zh-cn,SV7-085,085,烈箭鷹,markt/code controleren
+zh-cn,SV7-086,086,毛辮羊,markt/code controleren
+zh-cn,SV7-087,087,毛毛角羊,markt/code controleren
+zh-cn,SV7-088,088,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV7-089,089,玻璃喇叭,markt/code controleren
+zh-cn,SV7-090,090,陳舊的根狀化石,markt/code controleren
+zh-cn,SV7-091,091,陳舊的背蓋化石,markt/code controleren
+zh-cn,SV7-092,092,福祿果,markt/code controleren
+zh-cn,SV7-093,093,巧可果,markt/code controleren
+zh-cn,SV7-094,094,璀璨結晶,markt/code controleren
+zh-cn,SV7-095,095,重力之玉,markt/code controleren
+zh-cn,SV7-096,096,奢華炸彈,markt/code controleren
+zh-cn,SV7-097,097,赤松,markt/code controleren
+zh-cn,SV7-098,098,紫竽,markt/code controleren
+zh-cn,SV7-099,099,海岱,markt/code controleren
+zh-cn,SV7-100,100,白蕾雅,markt/code controleren
+zh-cn,SV7-101,101,壯偉碩木,markt/code controleren
+zh-cn,SV7-102,102,零之大空洞,markt/code controleren
+zh-cn,SV7-103,103,安瓢蟲,markt/code controleren
+zh-cn,SV7-104,104,觸手百合,markt/code controleren
+zh-cn,SV7-105,105,爆焰龜獸,markt/code controleren
+zh-cn,SV7-106,106,騰蹴小將,markt/code controleren
+zh-cn,SV7-107,107,好勝毛蟹,markt/code controleren
+zh-cn,SV7-108,108,電電蟲,markt/code controleren
+zh-cn,SV7-109,109,捷拉奧拉,markt/code controleren
+zh-cn,SV7-110,110,小仙奶,markt/code controleren
+zh-cn,SV7-111,111,瑪沙那,markt/code controleren
+zh-cn,SV7-112,112,溶食獸,markt/code controleren
+zh-cn,SV7-113,113,鋁鋼橋龍,markt/code controleren
+zh-cn,SV7-114,114,貓頭夜鷹,markt/code controleren
+zh-cn,SV7-115,115,蜜集大蛇ex,markt/code controleren
+zh-cn,SV7-116,116,閃焰王牌ex,markt/code controleren
+zh-cn,SV7-117,117,拉普拉斯ex,markt/code controleren
+zh-cn,SV7-118,118,電蜘蛛ex,markt/code controleren
+zh-cn,SV7-119,119,麻花犬ex,markt/code controleren
+zh-cn,SV7-120,120,恰雷姆ex,markt/code controleren
+zh-cn,SV7-121,121,拖拖蚓ex,markt/code controleren
+zh-cn,SV7-122,122,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV7-123,123,赤松,markt/code controleren
+zh-cn,SV7-124,124,紫竽,markt/code controleren
+zh-cn,SV7-125,125,海岱,markt/code controleren
+zh-cn,SV7-126,126,白蕾雅,markt/code controleren
+zh-cn,SV7-127,127,蜜集大蛇ex,markt/code controleren
+zh-cn,SV7-128,128,電蜘蛛ex,markt/code controleren
+zh-cn,SV7-129,129,麻花犬ex,markt/code controleren
+zh-cn,SV7-130,130,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV7-131,131,紫竽,markt/code controleren
+zh-cn,SV7-132,132,白蕾雅,markt/code controleren
+zh-cn,SV7a-001,001,蛋蛋,markt/code controleren
+zh-cn,SV7a-002,002,睡睡菇,markt/code controleren
+zh-cn,SV7a-003,003,燈罩夜菇,markt/code controleren
+zh-cn,SV7a-004,004,破破舵輪,markt/code controleren
+zh-cn,SV7a-005,005,薩戮德,markt/code controleren
+zh-cn,SV7a-006,006,飄浮泡泡 太陽的樣子,markt/code controleren
+zh-cn,SV7a-007,007,爆香猴,markt/code controleren
+zh-cn,SV7a-008,008,爆香猿,markt/code controleren
+zh-cn,SV7a-009,009,破空焰,markt/code controleren
+zh-cn,SV7a-010,010,幾何雪花,markt/code controleren
+zh-cn,SV7a-011,011,闇黑酋雷姆ex,markt/code controleren
+zh-cn,SV7a-012,012,磨牙彩皮魚,markt/code controleren
+zh-cn,SV7a-013,013,潤水鴨,markt/code controleren
+zh-cn,SV7a-014,014,湧躍鴨,markt/code controleren
+zh-cn,SV7a-015,015,狂歡浪舞鴨,markt/code controleren
+zh-cn,SV7a-016,016,走鯨,markt/code controleren
+zh-cn,SV7a-017,017,浩大鯨,markt/code controleren
+zh-cn,SV7a-018,018,迷唇娃,markt/code controleren
+zh-cn,SV7a-019,019,拉帝亞斯ex,markt/code controleren
+zh-cn,SV7a-020,020,拉帝歐斯,markt/code controleren
+zh-cn,SV7a-021,021,卡璞・蝶蝶,markt/code controleren
+zh-cn,SV7a-022,022,飄飄雛,markt/code controleren
+zh-cn,SV7a-023,023,超能豔鴕,markt/code controleren
+zh-cn,SV7a-024,024,索財靈,markt/code controleren
+zh-cn,SV7a-025,025,大顎蟻,markt/code controleren
+zh-cn,SV7a-026,026,超音波幼蟲,markt/code controleren
+zh-cn,SV7a-027,027,沙漠蜻蜓ex,markt/code controleren
+zh-cn,SV7a-028,028,螺釘地鼠,markt/code controleren
+zh-cn,SV7a-029,029,龍頭地鼠,markt/code controleren
+zh-cn,SV7a-030,030,土地雲,markt/code controleren
+zh-cn,SV7a-031,031,投擲猴,markt/code controleren
+zh-cn,SV7a-032,032,拳拳蛸,markt/code controleren
+zh-cn,SV7a-033,033,八爪武師,markt/code controleren
+zh-cn,SV7a-034,034,盔甲鳥,markt/code controleren
+zh-cn,SV7a-035,035,鑰圈兒,markt/code controleren
+zh-cn,SV7a-036,036,鋁鋼龍,markt/code controleren
+zh-cn,SV7a-037,037,鋁鋼橋龍ex,markt/code controleren
+zh-cn,SV7a-038,038,賽富豪,markt/code controleren
+zh-cn,SV7a-039,039,鐵頭殼,markt/code controleren
+zh-cn,SV7a-040,040,阿羅拉 椰蛋樹ex,markt/code controleren
+zh-cn,SV7a-041,041,七夕青鳥,markt/code controleren
+zh-cn,SV7a-042,042,帝牙盧卡,markt/code controleren
+zh-cn,SV7a-043,043,帕路奇亞,markt/code controleren
+zh-cn,SV7a-044,044,爆焰龜獸,markt/code controleren
+zh-cn,SV7a-045,045,啃果蟲,markt/code controleren
+zh-cn,SV7a-046,046,蘋裹龍,markt/code controleren
+zh-cn,SV7a-047,047,豐蜜龍,markt/code controleren
+zh-cn,SV7a-048,048,青綿鳥,markt/code controleren
+zh-cn,SV7a-049,049,毛頭小鷹,markt/code controleren
+zh-cn,SV7a-050,050,勇士雄鷹,markt/code controleren
+zh-cn,SV7a-051,051,摩托蜥ex,markt/code controleren
+zh-cn,SV7a-052,052,能量輸送PRO,markt/code controleren
+zh-cn,SV7a-053,053,幫忙鈴,markt/code controleren
+zh-cn,SV7a-054,054,黑暗球,markt/code controleren
+zh-cn,SV7a-055,055,妨害信函,markt/code controleren
+zh-cn,SV7a-056,056,百萬噸吹風機,markt/code controleren
+zh-cn,SV7a-057,057,龍之秘藥,markt/code controleren
+zh-cn,SV7a-058,058,千香果,markt/code controleren
+zh-cn,SV7a-059,059,反擊增幅器,markt/code controleren
+zh-cn,SV7a-060,060,杜若,markt/code controleren
+zh-cn,SV7a-061,061,衝浪手,markt/code controleren
+zh-cn,SV7a-062,062,朵拉塞娜,markt/code controleren
+zh-cn,SV7a-063,063,琉琪亞的展示,markt/code controleren
+zh-cn,SV7a-064,064,富裕能量,markt/code controleren
+zh-cn,SV8-001,001,蛋蛋,markt/code controleren
+zh-cn,SV8-002,002,椰蛋樹,markt/code controleren
+zh-cn,SV8-003,003,鐵蟻ex,markt/code controleren
+zh-cn,SV8-004,004,粉蝶蟲,markt/code controleren
+zh-cn,SV8-005,005,粉蝶蛹,markt/code controleren
+zh-cn,SV8-006,006,彩粉蝶,markt/code controleren
+zh-cn,SV8-007,007,熱辣娃,markt/code controleren
+zh-cn,SV8-008,008,蟲滾泥,markt/code controleren
+zh-cn,SV8-009,009,蟲甲聖,markt/code controleren
+zh-cn,SV8-010,010,古簡蝸,markt/code controleren
+zh-cn,SV8-011,011,帕底亞 肯泰羅,markt/code controleren
+zh-cn,SV8-012,012,比克提尼,markt/code controleren
+zh-cn,SV8-013,013,燃燒蟲,markt/code controleren
+zh-cn,SV8-014,014,火神蛾,markt/code controleren
+zh-cn,SV8-015,015,燒火蚣,markt/code controleren
+zh-cn,SV8-016,016,焚焰蚣,markt/code controleren
+zh-cn,SV8-017,017,呆火鱷,markt/code controleren
+zh-cn,SV8-018,018,炙燙鱷,markt/code controleren
+zh-cn,SV8-019,019,骨紋巨聲鱷,markt/code controleren
+zh-cn,SV8-020,020,炭小侍,markt/code controleren
+zh-cn,SV8-021,021,紅蓮鎧騎,markt/code controleren
+zh-cn,SV8-022,022,蒼炎刃鬼,markt/code controleren
+zh-cn,SV8-023,023,狠辣椒ex,markt/code controleren
+zh-cn,SV8-024,024,帕底亞 肯泰羅,markt/code controleren
+zh-cn,SV8-025,025,醜醜魚,markt/code controleren
+zh-cn,SV8-026,026,美納斯ex,markt/code controleren
+zh-cn,SV8-027,027,海豹球,markt/code controleren
+zh-cn,SV8-028,028,海魔獅,markt/code controleren
+zh-cn,SV8-029,029,帝牙海獅,markt/code controleren
+zh-cn,SV8-030,030,無殼海兔,markt/code controleren
+zh-cn,SV8-031,031,鐵包袱,markt/code controleren
+zh-cn,SV8-032,032,古劍豹,markt/code controleren
+zh-cn,SV8-033,033,皮卡丘ex,markt/code controleren
+zh-cn,SV8-034,034,小磁怪,markt/code controleren
+zh-cn,SV8-035,035,三合一磁怪,markt/code controleren
+zh-cn,SV8-036,036,自爆磁怪,markt/code controleren
+zh-cn,SV8-037,037,洛托姆,markt/code controleren
+zh-cn,SV8-038,038,斑斑馬,markt/code controleren
+zh-cn,SV8-039,039,雷電斑馬,markt/code controleren
+zh-cn,SV8-040,040,泥巴魚,markt/code controleren
+zh-cn,SV8-041,041,卡璞・鳴鳴,markt/code controleren
+zh-cn,SV8-042,042,電海燕,markt/code controleren
+zh-cn,SV8-043,043,大電海燕,markt/code controleren
+zh-cn,SV8-044,044,密勒頓,markt/code controleren
+zh-cn,SV8-045,045,波克比,markt/code controleren
+zh-cn,SV8-046,046,波克基古,markt/code controleren
+zh-cn,SV8-047,047,波克基斯,markt/code controleren
+zh-cn,SV8-048,048,由克希,markt/code controleren
+zh-cn,SV8-049,049,艾姆利多,markt/code controleren
+zh-cn,SV8-050,050,亞克諾姆,markt/code controleren
+zh-cn,SV8-051,051,哭哭面具,markt/code controleren
+zh-cn,SV8-052,052,死神棺,markt/code controleren
+zh-cn,SV8-053,053,妙喵,markt/code controleren
+zh-cn,SV8-054,054,超能妙喵,markt/code controleren
+zh-cn,SV8-055,055,咚咚鼠,markt/code controleren
+zh-cn,SV8-056,056,沙丘娃,markt/code controleren
+zh-cn,SV8-057,057,噬沙堡爺ex,markt/code controleren
+zh-cn,SV8-058,058,愛管侍,markt/code controleren
+zh-cn,SV8-059,059,振翼髮,markt/code controleren
+zh-cn,SV8-060,060,猴怪,markt/code controleren
+zh-cn,SV8-061,061,火爆猴,markt/code controleren
+zh-cn,SV8-062,062,棄世猴,markt/code controleren
+zh-cn,SV8-063,063,帕底亞 肯泰羅,markt/code controleren
+zh-cn,SV8-064,064,小小象,markt/code controleren
+zh-cn,SV8-065,065,頓甲,markt/code controleren
+zh-cn,SV8-066,066,海兔獸,markt/code controleren
+zh-cn,SV8-067,067,晶光芽,markt/code controleren
+zh-cn,SV8-068,068,晶光花,markt/code controleren
+zh-cn,SV8-069,069,故勒頓,markt/code controleren
+zh-cn,SV8-070,070,單首龍,markt/code controleren
+zh-cn,SV8-071,071,雙首暴龍,markt/code controleren
+zh-cn,SV8-072,072,三首惡龍ex,markt/code controleren
+zh-cn,SV8-073,073,滋汁鼴,markt/code controleren
+zh-cn,SV8-074,074,塗標客,markt/code controleren
+zh-cn,SV8-075,075,桃歹郎,markt/code controleren
+zh-cn,SV8-076,076,阿羅拉 地鼠,markt/code controleren
+zh-cn,SV8-077,077,阿羅拉 三地鼠,markt/code controleren
+zh-cn,SV8-078,078,銅鏡怪,markt/code controleren
+zh-cn,SV8-079,079,青銅鐘,markt/code controleren
+zh-cn,SV8-080,080,無極汰那,markt/code controleren
+zh-cn,SV8-081,081,米立龍ex,markt/code controleren
+zh-cn,SV8-082,082,懶人獺,markt/code controleren
+zh-cn,SV8-083,083,過動猿,markt/code controleren
+zh-cn,SV8-084,084,請假王ex,markt/code controleren
+zh-cn,SV8-085,085,貓鼬斬,markt/code controleren
+zh-cn,SV8-086,086,變隱龍,markt/code controleren
+zh-cn,SV8-087,087,爆炸頭水牛,markt/code controleren
+zh-cn,SV8-088,088,傘電蜥,markt/code controleren
+zh-cn,SV8-089,089,光電傘蜥,markt/code controleren
+zh-cn,SV8-090,090,智揮猩,markt/code controleren
+zh-cn,SV8-091,091,一對鼠,markt/code controleren
+zh-cn,SV8-092,092,一家鼠,markt/code controleren
+zh-cn,SV8-093,093,太樂巴戈斯,markt/code controleren
+zh-cn,SV8-094,094,推理組合,markt/code controleren
+zh-cn,SV8-095,095,急進開關,markt/code controleren
+zh-cn,SV8-096,096,悠哉尾草棒,markt/code controleren
+zh-cn,SV8-097,097,奇跡耳麥,markt/code controleren
+zh-cn,SV8-098,098,希望護身符,markt/code controleren
+zh-cn,SV8-099,099,刺耳果,markt/code controleren
+zh-cn,SV8-100,100,霹霹果,markt/code controleren
+zh-cn,SV8-101,101,招式學習器 螢石,markt/code controleren
+zh-cn,SV8-102,102,席藍,markt/code controleren
+zh-cn,SV8-103,103,希特隆的機智,markt/code controleren
+zh-cn,SV8-104,104,阿蜜的目光,markt/code controleren
+zh-cn,SV8-105,105,激動競技場,markt/code controleren
+zh-cn,SV8-106,106,引力山岳,markt/code controleren
+zh-cn,SV8a-001,001,含羞苞,markt/code controleren
+zh-cn,SV8a-002,002,葉伊布,markt/code controleren
+zh-cn,SV8a-003,003,葉伊布ex,markt/code controleren
+zh-cn,SV8a-004,004,木棉球,markt/code controleren
+zh-cn,SV8a-005,005,風妖精,markt/code controleren
+zh-cn,SV8a-006,006,敲音猴,markt/code controleren
+zh-cn,SV8a-007,007,啪咚猴,markt/code controleren
+zh-cn,SV8a-008,008,啃果蟲,markt/code controleren
+zh-cn,SV8a-009,009,裹蜜蟲,markt/code controleren
+zh-cn,SV8a-010,010,蜜集大蛇ex,markt/code controleren
+zh-cn,SV8a-011,011,納噬草,markt/code controleren
+zh-cn,SV8a-012,012,怖納噬草,markt/code controleren
+zh-cn,SV8a-013,013,蟲滾泥,markt/code controleren
+zh-cn,SV8a-014,014,蟲甲聖,markt/code controleren
+zh-cn,SV8a-015,015,古簡蝸,markt/code controleren
+zh-cn,SV8a-016,016,鐵斑葉ex,markt/code controleren
+zh-cn,SV8a-017,017,斯魔茶,markt/code controleren
+zh-cn,SV8a-018,018,來悲粗茶,markt/code controleren
+zh-cn,SV8a-019,019,來悲粗茶ex,markt/code controleren
+zh-cn,SV8a-020,020,厄鬼椪 碧草面具ex,markt/code controleren
+zh-cn,SV8a-021,021,火伊布,markt/code controleren
+zh-cn,SV8a-022,022,火伊布ex,markt/code controleren
+zh-cn,SV8a-023,023,炭小侍,markt/code controleren
+zh-cn,SV8a-024,024,鐵毒蛾,markt/code controleren
+zh-cn,SV8a-025,025,古玉魚,markt/code controleren
+zh-cn,SV8a-026,026,厄鬼椪 火灶面具ex,markt/code controleren
+zh-cn,SV8a-027,027,破空焰ex,markt/code controleren
+zh-cn,SV8a-028,028,角金魚,markt/code controleren
+zh-cn,SV8a-029,029,金魚王,markt/code controleren
+zh-cn,SV8a-030,030,水伊布,markt/code controleren
+zh-cn,SV8a-031,031,水伊布ex,markt/code controleren
+zh-cn,SV8a-032,032,小鋸鱷,markt/code controleren
+zh-cn,SV8a-033,033,藍鱷,markt/code controleren
+zh-cn,SV8a-034,034,大力鱷,markt/code controleren
+zh-cn,SV8a-035,035,醜醜魚,markt/code controleren
+zh-cn,SV8a-036,036,美納斯,markt/code controleren
+zh-cn,SV8a-037,037,雪童子,markt/code controleren
+zh-cn,SV8a-038,038,雪妖女,markt/code controleren
+zh-cn,SV8a-039,039,烈咬陸鯊ex,markt/code controleren
+zh-cn,SV8a-040,040,冰伊布,markt/code controleren
+zh-cn,SV8a-041,041,冰伊布ex,markt/code controleren
+zh-cn,SV8a-042,042,海地鼠,markt/code controleren
+zh-cn,SV8a-043,043,三海地鼠,markt/code controleren
+zh-cn,SV8a-044,044,波普海豚,markt/code controleren
+zh-cn,SV8a-045,045,海豚俠,markt/code controleren
+zh-cn,SV8a-046,046,海豚俠ex,markt/code controleren
+zh-cn,SV8a-047,047,鐵包袱,markt/code controleren
+zh-cn,SV8a-048,048,古劍豹,markt/code controleren
+zh-cn,SV8a-049,049,波盪水ex,markt/code controleren
+zh-cn,SV8a-050,050,厄鬼椪 水井面具ex,markt/code controleren
+zh-cn,SV8a-051,051,雷伊布,markt/code controleren
+zh-cn,SV8a-052,052,雷伊布ex,markt/code controleren
+zh-cn,SV8a-053,053,捷拉奧拉,markt/code controleren
+zh-cn,SV8a-054,054,鐵臂膀ex,markt/code controleren
+zh-cn,SV8a-055,055,鐵荊棘,markt/code controleren
+zh-cn,SV8a-056,056,鐵荊棘ex,markt/code controleren
+zh-cn,SV8a-057,057,凱西,markt/code controleren
+zh-cn,SV8a-058,058,勇基拉,markt/code controleren
+zh-cn,SV8a-059,059,胡地,markt/code controleren
+zh-cn,SV8a-060,060,天然雀,markt/code controleren
+zh-cn,SV8a-061,061,天然鳥,markt/code controleren
+zh-cn,SV8a-062,062,太陽伊布,markt/code controleren
+zh-cn,SV8a-063,063,太陽伊布ex,markt/code controleren
+zh-cn,SV8a-064,064,夜巡靈,markt/code controleren
+zh-cn,SV8a-065,065,彷徨夜靈,markt/code controleren
+zh-cn,SV8a-066,066,黑夜魔靈,markt/code controleren
+zh-cn,SV8a-067,067,綿綿泡芙,markt/code controleren
+zh-cn,SV8a-068,068,仙子伊布,markt/code controleren
+zh-cn,SV8a-069,069,仙子伊布ex,markt/code controleren
+zh-cn,SV8a-070,070,蒼炎刃鬼,markt/code controleren
+zh-cn,SV8a-071,071,吼叫尾,markt/code controleren
+zh-cn,SV8a-072,072,振翼髮,markt/code controleren
+zh-cn,SV8a-073,073,索財靈,markt/code controleren
+zh-cn,SV8a-074,074,鐵武者ex,markt/code controleren
+zh-cn,SV8a-075,075,願增猿,markt/code controleren
+zh-cn,SV8a-076,076,吉雉雞,markt/code controleren
+zh-cn,SV8a-077,077,鐵磐岩,markt/code controleren
+zh-cn,SV8a-078,078,鐵頭殼ex,markt/code controleren
+zh-cn,SV8a-079,079,古空棘魚,markt/code controleren
+zh-cn,SV8a-080,080,固拉多,markt/code controleren
+zh-cn,SV8a-081,081,圓陸鯊,markt/code controleren
+zh-cn,SV8a-082,082,尖牙陸鯊,markt/code controleren
+zh-cn,SV8a-083,083,螺釘地鼠,markt/code controleren
+zh-cn,SV8a-084,084,摔角鷹人,markt/code controleren
+zh-cn,SV8a-085,085,月月熊 赫月,markt/code controleren
+zh-cn,SV8a-086,086,雄偉牙,markt/code controleren
+zh-cn,SV8a-087,087,爬地翅,markt/code controleren
+zh-cn,SV8a-088,088,沙鐵皮ex,markt/code controleren
+zh-cn,SV8a-089,089,古鼎鹿,markt/code controleren
+zh-cn,SV8a-090,090,夠讚狗,markt/code controleren
+zh-cn,SV8a-091,091,厄鬼椪 礎石面具ex,markt/code controleren
+zh-cn,SV8a-092,092,月亮伊布,markt/code controleren
+zh-cn,SV8a-093,093,月亮伊布ex,markt/code controleren
+zh-cn,SV8a-094,094,破破袋,markt/code controleren
+zh-cn,SV8a-095,095,灰塵山,markt/code controleren
+zh-cn,SV8a-096,096,索羅亞,markt/code controleren
+zh-cn,SV8a-097,097,索羅亞克,markt/code controleren
+zh-cn,SV8a-098,098,莫魯貝可,markt/code controleren
+zh-cn,SV8a-099,099,猛惡菇,markt/code controleren
+zh-cn,SV8a-100,100,轟鳴月,markt/code controleren
+zh-cn,SV8a-101,101,轟鳴月ex,markt/code controleren
+zh-cn,SV8a-102,102,夠讚狗ex,markt/code controleren
+zh-cn,SV8a-103,103,願增猿ex,markt/code controleren
+zh-cn,SV8a-104,104,吉雉雞ex,markt/code controleren
+zh-cn,SV8a-105,105,桃歹郎ex,markt/code controleren
+zh-cn,SV8a-106,106,鐵啞鈴,markt/code controleren
+zh-cn,SV8a-107,107,金屬怪,markt/code controleren
+zh-cn,SV8a-108,108,基拉祈,markt/code controleren
+zh-cn,SV8a-109,109,獨劍鞘,markt/code controleren
+zh-cn,SV8a-110,110,雙劍鞘,markt/code controleren
+zh-cn,SV8a-111,111,堅盾劍怪,markt/code controleren
+zh-cn,SV8a-112,112,鋁鋼龍,markt/code controleren
+zh-cn,SV8a-113,113,鋁鋼橋龍,markt/code controleren
+zh-cn,SV8a-114,114,噗隆隆,markt/code controleren
+zh-cn,SV8a-115,115,普隆隆姆,markt/code controleren
+zh-cn,SV8a-116,116,鐵轍跡,markt/code controleren
+zh-cn,SV8a-117,117,賽富豪ex,markt/code controleren
+zh-cn,SV8a-118,118,多龍梅西亞,markt/code controleren
+zh-cn,SV8a-119,119,多龍奇,markt/code controleren
+zh-cn,SV8a-120,120,多龍巴魯托ex,markt/code controleren
+zh-cn,SV8a-121,121,米立龍,markt/code controleren
+zh-cn,SV8a-122,122,故勒頓,markt/code controleren
+zh-cn,SV8a-123,123,密勒頓,markt/code controleren
+zh-cn,SV8a-124,124,猛雷鼓ex,markt/code controleren
+zh-cn,SV8a-125,125,伊布,markt/code controleren
+zh-cn,SV8a-126,126,伊布ex,markt/code controleren
+zh-cn,SV8a-127,127,咕咕,markt/code controleren
+zh-cn,SV8a-128,128,貓頭夜鷹,markt/code controleren
+zh-cn,SV8a-129,129,土龍弟弟,markt/code controleren
+zh-cn,SV8a-130,130,土龍節節,markt/code controleren
+zh-cn,SV8a-131,131,旋轉洛托姆,markt/code controleren
+zh-cn,SV8a-132,132,雷吉奇卡斯,markt/code controleren
+zh-cn,SV8a-133,133,爆炸頭水牛,markt/code controleren
+zh-cn,SV8a-134,134,月月熊 赫月ex,markt/code controleren
+zh-cn,SV8a-135,135,鐵脖頸,markt/code controleren
+zh-cn,SV8a-136,136,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV8a-137,137,鬼之假面,markt/code controleren
+zh-cn,SV8a-138,138,改造之錘,markt/code controleren
+zh-cn,SV8a-139,139,反擊捕捉器,markt/code controleren
+zh-cn,SV8a-140,140,玻璃喇叭,markt/code controleren
+zh-cn,SV8a-141,141,超級能量回收,markt/code controleren
+zh-cn,SV8a-142,142,釣竿MAX,markt/code controleren
+zh-cn,SV8a-143,143,大地之容器,markt/code controleren
+zh-cn,SV8a-144,144,高科技雷達,markt/code controleren
+zh-cn,SV8a-145,145,太晶珠,markt/code controleren
+zh-cn,SV8a-146,146,珍寶配件,markt/code controleren
+zh-cn,SV8a-147,147,好友寶芬,markt/code controleren
+zh-cn,SV8a-148,148,頂尖捕捉器,markt/code controleren
+zh-cn,SV8a-149,149,寶可夢旋風回收機,markt/code controleren
+zh-cn,SV8a-150,150,捕蟲組合,markt/code controleren
+zh-cn,SV8a-151,151,夜間擔架,markt/code controleren
+zh-cn,SV8a-152,152,璀璨結晶,markt/code controleren
+zh-cn,SV8a-153,153,緊急滑板,markt/code controleren
+zh-cn,SV8a-154,154,鎖鏈糬,markt/code controleren
+zh-cn,SV8a-155,155,豪華斗篷,markt/code controleren
+zh-cn,SV8a-156,156,莓榴果,markt/code controleren
+zh-cn,SV8a-157,157,驅勁能量 古代,markt/code controleren
+zh-cn,SV8a-158,158,驅勁能量 未來,markt/code controleren
+zh-cn,SV8a-159,159,極限腰帶,markt/code controleren
+zh-cn,SV8a-160,160,招式學習器 演進,markt/code controleren
+zh-cn,SV8a-161,161,招式學習器 ‌衰退,markt/code controleren
+zh-cn,SV8a-162,162,青木的手法,markt/code controleren
+zh-cn,SV8a-163,163,赤松,markt/code controleren
+zh-cn,SV8a-164,164,阿克羅瑪的執著,markt/code controleren
+zh-cn,SV8a-165,165,暗碼迷的解讀,markt/code controleren
+zh-cn,SV8a-166,166,阿杏的秘招,markt/code controleren
+zh-cn,SV8a-167,167,奧琳博士的氣魄,markt/code controleren
+zh-cn,SV8a-168,168,水蓮的照顧,markt/code controleren
+zh-cn,SV8a-169,169,烏栗,markt/code controleren
+zh-cn,SV8a-170,170,丹瑜,markt/code controleren
+zh-cn,SV8a-171,171,紫竽,markt/code controleren
+zh-cn,SV8a-172,172,探險家的嚮導,markt/code controleren
+zh-cn,SV8a-173,173,納莉,markt/code controleren
+zh-cn,SV8a-174,174,帕底亞的夥伴,markt/code controleren
+zh-cn,SV8a-175,175,弗圖博士的劇本,markt/code controleren
+zh-cn,SV8a-176,176,白蕾雅,markt/code controleren
+zh-cn,SV8a-177,177,白露的真心,markt/code controleren
+zh-cn,SV8a-178,178,松葉的信心,markt/code controleren
+zh-cn,SV8a-179,179,梅洛可,markt/code controleren
+zh-cn,SV8a-180,180,祭典會場,markt/code controleren
+zh-cn,SV8a-181,181,阻礙之塔,markt/code controleren
+zh-cn,SV8a-182,182,零之大空洞,markt/code controleren
+zh-cn,SV8a-183,183,月光丘陵,markt/code controleren
+zh-cn,SV8a-184,184,中立中心,markt/code controleren
+zh-cn,SV8a-185,185,噴射能量,markt/code controleren
+zh-cn,SV8a-186,186,薄霧能量,markt/code controleren
+zh-cn,SV8a-187,187,古舊能量,markt/code controleren
+zh-cn,SV8a-188,188,青木的手法,markt/code controleren
+zh-cn,SV8a-189,189,奧爾迪加,markt/code controleren
+zh-cn,SV8a-190,190,寇沙,markt/code controleren
+zh-cn,SV8a-191,191,秋明,markt/code controleren
+zh-cn,SV8a-192,192,秋明,markt/code controleren
+zh-cn,SV8a-193,193,泰姆,markt/code controleren
+zh-cn,SV8a-194,194,納莉,markt/code controleren
+zh-cn,SV8a-195,195,帕底亞的夥伴,markt/code controleren
+zh-cn,SV8a-196,196,皮拿,markt/code controleren
+zh-cn,SV8a-197,197,枇琶,markt/code controleren
+zh-cn,SV8a-198,198,梅洛可,markt/code controleren
+zh-cn,SV8a-199,199,蕾荷,markt/code controleren
+zh-cn,SV8a-200,200,葉伊布ex,markt/code controleren
+zh-cn,SV8a-201,201,厄鬼椪 碧草面具ex,markt/code controleren
+zh-cn,SV8a-202,202,火伊布ex,markt/code controleren
+zh-cn,SV8a-203,203,蒼炎刃鬼ex,markt/code controleren
+zh-cn,SV8a-204,204,厄鬼椪 火灶面具ex,markt/code controleren
+zh-cn,SV8a-205,205,水伊布ex,markt/code controleren
+zh-cn,SV8a-206,206,冰伊布ex,markt/code controleren
+zh-cn,SV8a-207,207,海豚俠ex,markt/code controleren
+zh-cn,SV8a-208,208,厄鬼椪 水井面具ex,markt/code controleren
+zh-cn,SV8a-209,209,雷伊布ex,markt/code controleren
+zh-cn,SV8a-210,210,鐵臂膀ex,markt/code controleren
+zh-cn,SV8a-211,211,太陽伊布ex,markt/code controleren
+zh-cn,SV8a-212,212,仙子伊布ex,markt/code controleren
+zh-cn,SV8a-213,213,鐵武者ex,markt/code controleren
+zh-cn,SV8a-214,214,鐵頭殼ex,markt/code controleren
+zh-cn,SV8a-215,215,沙鐵皮ex,markt/code controleren
+zh-cn,SV8a-216,216,厄鬼椪 礎石面具ex,markt/code controleren
+zh-cn,SV8a-217,217,月亮伊布ex,markt/code controleren
+zh-cn,SV8a-218,218,轟鳴月ex,markt/code controleren
+zh-cn,SV8a-219,219,桃歹郎ex,markt/code controleren
+zh-cn,SV8a-220,220,賽富豪ex,markt/code controleren
+zh-cn,SV8a-221,221,多龍巴魯托ex,markt/code controleren
+zh-cn,SV8a-222,222,猛雷鼓ex,markt/code controleren
+zh-cn,SV8a-223,223,伊布ex,markt/code controleren
+zh-cn,SV8a-224,224,伊布ex,markt/code controleren
+zh-cn,SV8a-225,225,月月熊 赫月ex,markt/code controleren
+zh-cn,SV8a-226,226,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV8a-227,227,赤松,markt/code controleren
+zh-cn,SV8a-228,228,阿杏的秘招,markt/code controleren
+zh-cn,SV8a-229,229,杜若,markt/code controleren
+zh-cn,SV8a-230,230,烏栗,markt/code controleren
+zh-cn,SV8a-231,231,紫竽,markt/code controleren
+zh-cn,SV8a-232,232,納莉,markt/code controleren
+zh-cn,SV8a-233,233,鐵斑葉ex,markt/code controleren
+zh-cn,SV8a-234,234,厄鬼椪 碧草面具ex,markt/code controleren
+zh-cn,SV8a-235,235,波盪水ex,markt/code controleren
+zh-cn,SV8a-236,236,皮卡丘ex,markt/code controleren
+zh-cn,SV8a-237,237,太樂巴戈斯ex,markt/code controleren
+zh-cn,SV9-001,001,綠毛蟲,markt/code controleren
+zh-cn,SV9-002,002,鐵甲蛹,markt/code controleren
+zh-cn,SV9-003,003,巴大蝶,markt/code controleren
+zh-cn,SV9-004,004,派拉斯,markt/code controleren
+zh-cn,SV9-005,005,派拉斯特,markt/code controleren
+zh-cn,SV9-006,006,沙鈴仙人掌,markt/code controleren
+zh-cn,SV9-007,007,蓋蓋蟲,markt/code controleren
+zh-cn,SV9-008,008,小嘴蝸,markt/code controleren
+zh-cn,SV9-009,009,敏捷蟲,markt/code controleren
+zh-cn,SV9-010,010,新葉喵,markt/code controleren
+zh-cn,SV9-011,011,蒂蕾喵,markt/code controleren
+zh-cn,SV9-012,012,魔幻假面喵,markt/code controleren
+zh-cn,SV9-013,013,鴨嘴火獸,markt/code controleren
+zh-cn,SV9-014,014,鴨嘴炎獸,markt/code controleren
+zh-cn,SV9-015,015,N的火紅不倒翁,markt/code controleren
+zh-cn,SV9-016,016,N的達摩狒狒,markt/code controleren
+zh-cn,SV9-017,017,波爾凱尼恩ex,markt/code controleren
+zh-cn,SV9-018,018,急凍鳥,markt/code controleren
+zh-cn,SV9-019,019,鐵炮魚,markt/code controleren
+zh-cn,SV9-020,020,章魚桶,markt/code controleren
+zh-cn,SV9-021,021,蓮葉童子,markt/code controleren
+zh-cn,SV9-022,022,蓮帽小童,markt/code controleren
+zh-cn,SV9-023,023,樂天河童,markt/code controleren
+zh-cn,SV9-024,024,吼吼鯨,markt/code controleren
+zh-cn,SV9-025,025,吼鯨王,markt/code controleren
+zh-cn,SV9-026,026,奇樹的霹靂電球,markt/code controleren
+zh-cn,SV9-027,027,奇樹的頑皮雷彈,markt/code controleren
+zh-cn,SV9-028,028,N的電電蟲,markt/code controleren
+zh-cn,SV9-029,029,奇樹的光蚪仔,markt/code controleren
+zh-cn,SV9-030,030,奇樹的電肚蛙ex,markt/code controleren
+zh-cn,SV9-031,031,奇樹的電海燕,markt/code controleren
+zh-cn,SV9-032,032,奇樹的大電海燕,markt/code controleren
+zh-cn,SV9-033,033,莉莉艾的皮皮ex,markt/code controleren
+zh-cn,SV9-034,034,魔牆人偶,markt/code controleren
+zh-cn,SV9-035,035,怨影娃娃,markt/code controleren
+zh-cn,SV9-036,036,詛咒娃娃,markt/code controleren
+zh-cn,SV9-037,037,鐵啞鈴,markt/code controleren
+zh-cn,SV9-038,038,金屬怪,markt/code controleren
+zh-cn,SV9-039,039,巨金怪,markt/code controleren
+zh-cn,SV9-040,040,N的象徵鳥,markt/code controleren
+zh-cn,SV9-041,041,莉莉艾的萌虻,markt/code controleren
+zh-cn,SV9-042,042,莉莉艾的蝶結萌虻,markt/code controleren
+zh-cn,SV9-043,043,莉莉艾的花療環環,markt/code controleren
+zh-cn,SV9-044,044,小山豬,markt/code controleren
+zh-cn,SV9-045,045,長毛豬,markt/code controleren
+zh-cn,SV9-046,046,象牙豬ex,markt/code controleren
+zh-cn,SV9-047,047,幼基拉斯,markt/code controleren
+zh-cn,SV9-048,048,沙基拉斯,markt/code controleren
+zh-cn,SV9-049,049,雷吉洛克,markt/code controleren
+zh-cn,SV9-050,050,頑皮熊貓,markt/code controleren
+zh-cn,SV9-051,051,岩狗狗,markt/code controleren
+zh-cn,SV9-052,052,鬃岩狼人,markt/code controleren
+zh-cn,SV9-053,053,赫普的沙包蛇,markt/code controleren
+zh-cn,SV9-054,054,赫普的沙螺蟒,markt/code controleren
+zh-cn,SV9-055,055,毛崖蟹,markt/code controleren
+zh-cn,SV9-056,056,瓦斯彈,markt/code controleren
+zh-cn,SV9-057,057,雙彈瓦斯,markt/code controleren
+zh-cn,SV9-058,058,班基拉斯,markt/code controleren
+zh-cn,SV9-059,059,N的扒手貓,markt/code controleren
+zh-cn,SV9-060,060,N的索羅亞,markt/code controleren
+zh-cn,SV9-061,061,N的索羅亞克ex,markt/code controleren
+zh-cn,SV9-062,062,流氓熊貓,markt/code controleren
+zh-cn,SV9-063,063,騎士蝸牛,markt/code controleren
+zh-cn,SV9-064,064,N的齒輪兒,markt/code controleren
+zh-cn,SV9-065,065,N的齒輪組,markt/code controleren
+zh-cn,SV9-066,066,N的齒輪怪,markt/code controleren
+zh-cn,SV9-067,067,瑪機雅娜,markt/code controleren
+zh-cn,SV9-068,068,赫普的鋼鎧鴉,markt/code controleren
+zh-cn,SV9-069,069,赫普的蒼響ex,markt/code controleren
+zh-cn,SV9-070,070,寶貝龍,markt/code controleren
+zh-cn,SV9-071,071,甲殼龍,markt/code controleren
+zh-cn,SV9-072,072,暴飛龍ex,markt/code controleren
+zh-cn,SV9-073,073,赤面龍,markt/code controleren
+zh-cn,SV9-074,074,N的萊希拉姆,markt/code controleren
+zh-cn,SV9-075,075,赫普的卡比獸,markt/code controleren
+zh-cn,SV9-076,076,尾立,markt/code controleren
+zh-cn,SV9-077,077,大尾立,markt/code controleren
+zh-cn,SV9-078,078,土龍弟弟,markt/code controleren
+zh-cn,SV9-079,079,土龍節節ex,markt/code controleren
+zh-cn,SV9-080,080,嗡蝠,markt/code controleren
+zh-cn,SV9-081,081,音波龍,markt/code controleren
+zh-cn,SV9-082,082,樹枕尾熊,markt/code controleren
+zh-cn,SV9-083,083,赫普的稚山雀,markt/code controleren
+zh-cn,SV9-084,084,赫普的藍鴉,markt/code controleren
+zh-cn,SV9-085,085,赫普的毛辮羊,markt/code controleren
+zh-cn,SV9-086,086,赫普的毛毛角羊,markt/code controleren
+zh-cn,SV9-087,087,赫普的古月鳥,markt/code controleren
+zh-cn,SV9-088,088,好傷藥,markt/code controleren
+zh-cn,SV9-089,089,N的ＰＰ提升劑,markt/code controleren
+zh-cn,SV9-090,090,調換票,markt/code controleren
+zh-cn,SV9-091,091,赫普的包包,markt/code controleren
+zh-cn,SV9-092,092,赫普的講究頭帶,markt/code controleren
+zh-cn,SV9-093,093,莉莉艾的珍珠,markt/code controleren
+zh-cn,SV9-094,094,艾莉絲的鬥志,markt/code controleren
+zh-cn,SV9-095,095,可怕的哥哥,markt/code controleren
+zh-cn,SV9-096,096,小剛的發掘,markt/code controleren
+zh-cn,SV9-097,097,N的城堡,markt/code controleren
+zh-cn,SV9-098,098,釀光市,markt/code controleren
+zh-cn,SV9-099,099,化朗鎮,markt/code controleren
+zh-cn,SV9-100,100,扣殺能量,markt/code controleren
+zh-cn,SV9a-001,001,<阿響的>凱羅斯,markt/code controleren
+zh-cn,SV9a-002,002,蜻蜻蜓,markt/code controleren
+zh-cn,SV9a-003,003,遠古巨蜓ex,markt/code controleren
+zh-cn,SV9a-004,004,<竹蘭的>毒薔薇,markt/code controleren
+zh-cn,SV9a-005,005,<竹蘭的>羅絲雷朵,markt/code controleren
+zh-cn,SV9a-006,006,謝米,markt/code controleren
+zh-cn,SV9a-007,007,石居蟹,markt/code controleren
+zh-cn,SV9a-008,008,岩殿居蟹,markt/code controleren
+zh-cn,SV9a-009,009,啃果蟲,markt/code controleren
+zh-cn,SV9a-010,010,裹蜜蟲,markt/code controleren
+zh-cn,SV9a-011,011,蜜集大蛇,markt/code controleren
+zh-cn,SV9a-012,012,厄鬼椪 碧草面具,markt/code controleren
+zh-cn,SV9a-013,013,小火馬,markt/code controleren
+zh-cn,SV9a-014,014,烈焰馬,markt/code controleren
+zh-cn,SV9a-015,015,<阿響的>火球鼠,markt/code controleren
+zh-cn,SV9a-016,016,<阿響的>火岩鼠,markt/code controleren
+zh-cn,SV9a-017,017,<阿響的>火爆獸,markt/code controleren
+zh-cn,SV9a-018,018,<阿響的>熔岩蟲,markt/code controleren
+zh-cn,SV9a-019,019,<阿響的>熔岩蝸牛,markt/code controleren
+zh-cn,SV9a-020,020,<阿響的>鳳王ex,markt/code controleren
+zh-cn,SV9a-021,021,厄鬼椪 火灶面具,markt/code controleren
+zh-cn,SV9a-022,022,<小霞的>可達鴨,markt/code controleren
+zh-cn,SV9a-023,023,<小霞的>海星星,markt/code controleren
+zh-cn,SV9a-024,024,<小霞的>寶石海星,markt/code controleren
+zh-cn,SV9a-025,025,<小霞的>鯉魚王,markt/code controleren
+zh-cn,SV9a-026,026,<小霞的>暴鯉龍,markt/code controleren
+zh-cn,SV9a-027,027,<小霞的>拉普拉斯,markt/code controleren
+zh-cn,SV9a-028,028,<竹蘭的>醜醜魚,markt/code controleren
+zh-cn,SV9a-029,029,<竹蘭的>美納斯,markt/code controleren
+zh-cn,SV9a-030,030,泳圈鼬,markt/code controleren
+zh-cn,SV9a-031,031,浮潛鼬,markt/code controleren
+zh-cn,SV9a-032,032,吃吼霸ex,markt/code controleren
+zh-cn,SV9a-033,033,厄鬼椪 水井面具,markt/code controleren
+zh-cn,SV9a-034,034,電擊獸,markt/code controleren
+zh-cn,SV9a-035,035,電擊魔獸ex,markt/code controleren
+zh-cn,SV9a-036,036,<阿響的>皮丘,markt/code controleren
+zh-cn,SV9a-037,037,落雷獸,markt/code controleren
+zh-cn,SV9a-038,038,雷電獸,markt/code controleren
+zh-cn,SV9a-039,039,洛托姆,markt/code controleren
+zh-cn,SV9a-040,040,捷拉奧拉,markt/code controleren
+zh-cn,SV9a-041,041,<阿響的>樹才怪,markt/code controleren
+zh-cn,SV9a-042,042,<竹蘭的>圓陸鯊,markt/code controleren
+zh-cn,SV9a-043,043,<竹蘭的>尖牙陸鯊,markt/code controleren
+zh-cn,SV9a-044,044,<竹蘭的>烈咬陸鯊ex,markt/code controleren
+zh-cn,SV9a-045,045,泥驢仔,markt/code controleren
+zh-cn,SV9a-046,046,重泥挽馬,markt/code controleren
+zh-cn,SV9a-047,047,<派帕的>原野水母,markt/code controleren
+zh-cn,SV9a-048,048,<派帕的>陸地水母,markt/code controleren
+zh-cn,SV9a-049,049,厄鬼椪 礎石面具,markt/code controleren
+zh-cn,SV9a-050,050,<竹蘭的>花岩怪,markt/code controleren
+zh-cn,SV9a-051,051,<派帕的>偶叫獒,markt/code controleren
+zh-cn,SV9a-052,052,<派帕的>獒教父ex,markt/code controleren
+zh-cn,SV9a-053,053,肯泰羅,markt/code controleren
+zh-cn,SV9a-054,054,<派帕的>貪心栗鼠,markt/code controleren
+zh-cn,SV9a-055,055,<派帕的>藏飽栗鼠,markt/code controleren
+zh-cn,SV9a-056,056,聖灰,markt/code controleren
+zh-cn,SV9a-057,057,派帕的三明治,markt/code controleren
+zh-cn,SV9a-058,058,寶可夢交替,markt/code controleren
+zh-cn,SV9a-059,059,寶可夢捕捉器,markt/code controleren
+zh-cn,SV9a-060,060,竹蘭的力量負重,markt/code controleren
+zh-cn,SV9a-061,061,主持人的帶動,markt/code controleren
+zh-cn,SV9a-062,062,裁判,markt/code controleren
+zh-cn,SV9a-063,063,阿響的冒險,markt/code controleren
+zh-cn,SV9a-064,064,蜻蜻蜓,markt/code controleren
+zh-cn,SV9a-065,065,<竹蘭的>羅絲雷朵,markt/code controleren
+zh-cn,SV9a-066,066,謝米,markt/code controleren
+zh-cn,SV9a-067,067,岩殿居蟹,markt/code controleren
+zh-cn,SV9a-068,068,蜜集大蛇,markt/code controleren
+zh-cn,SV9a-069,069,烈焰馬,markt/code controleren
+zh-cn,SV9a-070,070,<阿響的>火爆獸,markt/code controleren
+zh-cn,SV9a-071,071,<小霞的>可達鴨,markt/code controleren
+zh-cn,SV9a-072,072,<小霞的>拉普拉斯,markt/code controleren
+zh-cn,SV9a-073,073,落雷獸,markt/code controleren
+zh-cn,SV9a-074,074,洛托姆,markt/code controleren
+zh-cn,SV9a-075,075,<派帕的>藏飽栗鼠,markt/code controleren
+zh-cn,SV9a-076,076,遠古巨蜓ex,markt/code controleren
+zh-cn,SV9a-077,077,<阿響的>鳳王ex,markt/code controleren
+zh-cn,SV9a-078,078,吃吼霸ex,markt/code controleren
+zh-cn,SV9a-079,079,電擊魔獸ex,markt/code controleren
+zh-cn,SV9a-080,080,<竹蘭的>烈咬陸鯊ex,markt/code controleren
+zh-cn,SV9a-081,081,<派帕的>獒教父ex,markt/code controleren
+zh-cn,SV9a-082,082,主持人的帶動,markt/code controleren
+zh-cn,SV9a-083,083,裁判,markt/code controleren
+zh-cn,SV9a-084,084,阿響的冒險,markt/code controleren
+zh-cn,SV9a-085,085,遠古巨蜓ex,markt/code controleren
+zh-cn,SV9a-086,086,<阿響的>鳳王ex,markt/code controleren
+zh-cn,SV9a-087,087,<竹蘭的>烈咬陸鯊ex,markt/code controleren
+zh-cn,SV9a-088,088,<派帕的>獒教父ex,markt/code controleren
+zh-cn,SV9a-089,089,阿響的冒險,markt/code controleren
+zh-cn,SV9a-090,090,<阿響的>鳳王ex,markt/code controleren
+zh-cn,SV9a-091,091,<竹蘭的>烈咬陸鯊ex,markt/code controleren
+zh-cn,SV9a-092,092,釀光市,markt/code controleren

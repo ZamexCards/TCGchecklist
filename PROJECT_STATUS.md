@@ -1,5 +1,7 @@
 # ZamexCards · Pokémon-database
 
+**[Fase 2F · centrale import en restlijsten](docs/fase2f/README.md)** · 52.190 fysieke vermeldingen in 480 sets. Praktijkproef, Google en domein zijn uitgesteld.
+
 **16 december 2026** · [Fase 2G tot en met 140 in preview 48](docs/fase2g/README.md#preview-48). Openstaande praktijkproef met echte accounts, taalcontrole 2F en domeinovergang.
 
 **16 december 2026** · [Voorraadmenu, controle van vijf talen en Google-planning](docs/fase2g/voorraad-en-vindbaarheid.md). De taalcollecties zijn nog onvolledig.
