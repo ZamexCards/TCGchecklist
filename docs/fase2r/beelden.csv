@@ -1,0 +1,6 @@
+kaart,naam,bron,archief,sha256,breedte,hoogte
+ja:L1a-001,ビードル,https://img.japanesepokecards.com/s/heartgold-collection-japanese/weedle-001-heartgold-collection-japanese.webp,assets/reviewed-sources/ja/L1a-001.webp,e54b7abcec53ad8a480c1e82bac2c2fc040ff0a0acb822f0f45842d94971d733,480,669
+ja:L1b-001,キャタピー,https://img.japanesepokecards.com/s/soulsilver-collection-japanese/caterpie-001-soulsilver-collection-japanese.webp,assets/reviewed-sources/ja/L1b-001.webp,086453966779101dc1f7a1e07e1b9486607309caa03316bb354c80a1356d69a5,480,669
+zh-tw:SV-P-no1,勝利之證(冠軍),https://asia.pokemon-card.com/tw/card-search/detail/9025/,https://asia.pokemon-card.com/tw/card-img/tw00009025.png,f8ec225cf420197a0dc636027c712798b57d137b9c14add3a36c1b0b521a61f4,1736,2424
+zh-tw:SV-P-no2,勝利之證(亞軍),https://asia.pokemon-card.com/tw/card-search/detail/9026/,https://asia.pokemon-card.com/tw/card-img/tw00009026.png,6f046877b1dfc4e59b4ea75dbd18eae165fa3ce720fac6cf86dc9bf96559cbb1,1736,2424
+zh-tw:SV-P-no3,勝利之證(季軍),https://asia.pokemon-card.com/tw/card-search/detail/9027/,https://asia.pokemon-card.com/tw/card-img/tw00009027.png,e6de3dd1ebd61fd43fe18ff090d99c1201d334eeba629bb3e5774c37319168a9,1736,2424

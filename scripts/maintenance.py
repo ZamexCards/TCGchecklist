@@ -13,7 +13,8 @@ class Direct(urllib.request.HTTPRedirectHandler):
 def probe(url):
     try:
         parts=urllib.parse.urlsplit(url)
-        if parts.scheme!='https' or parts.netloc not in HOSTS:return 'onbekende bron'
+        local=parts.netloc=='zamexcards.github.io' and parts.path.startswith('/TCGchecklist/assets/reviewed-sources/')
+        if parts.scheme!='https' or (parts.netloc not in HOSTS and not local):return 'onbekende bron'
         with urllib.request.build_opener(Direct).open(url,timeout=6) as response:
             # A small number of official, full-size PNGs exceed 6 MB.
             limit=10000000 if parts.netloc=='asia.pokemon-card.com' else 6000000
