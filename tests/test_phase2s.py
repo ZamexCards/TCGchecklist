@@ -29,3 +29,11 @@ class Phase2S(unittest.TestCase):
         cards={c['id']:c for n in ('20','33') for c in read('ja/catalogue/'+n+'.json')}
         for key,name,url,_ in rows('nieuwe-kaarten.csv'):
             self.assertEqual((cards[key]['name'],cards[key]['image']),(name,url))
+    def test_sm3plus_printed_numbers(self):
+        cards={c['number']:c for c in read('ko/catalogue/SM3p.json')}
+        for n,name,artist in [('061','수퍼볼','Ryo Ueda'),('062','수퍼 포켓몬 회수','Toyste Beach')]:
+            c=cards[n]
+            self.assertEqual(c['name'],name)
+            self.assertEqual(c['details']['illustrator'],artist)
+            self.assertIn('SM3plus_'+n+'.webp',c['image'])
+        self.assertEqual(sum(bool(c['details'].get('unnumbered')) for c in cards.values()),9)
