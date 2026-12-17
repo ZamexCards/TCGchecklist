@@ -143,6 +143,52 @@ def drill(target):
         return len(files)
 
 
+def source_status(key, raw):
+    """Report candidates only. Never assign a scan, credit or card automatically."""
+    if key == 'M7a':
+        links = set(re.findall(r'href="(/cards/ja/[^"]+)"', raw.decode()))
+        require(links, 'Geen herkenbare kaartlijst')
+        expected = {'/cards/ja/japan-preview-m7a-'+n for n in ('208','214','217','218')}
+        if links != expected:
+            return f'Kaartlijst gewijzigd ({len(links)} links). Controleer de Japanse uitgave.'
+        return 'Vier voorlopige kaarten, nog geen volledige lijst.'
+    if key == 'CSVL2C':
+        body = raw.decode().replace(r'\"', '"')
+        codes = set('GRA FIR WAT LIG PSY FIG DAR MET'.split())
+        rows = re.findall(r'"imageUrl":"([^"]*)"[^{}]{0,300}?"cardCode":"([A-Z]{3})"', body)
+        found = {code for url, code in rows if code in codes and url.strip()}
+        absent = codes - {code for _,code in rows}
+        notes = []
+        if found:
+            notes.append('Controleer mogelijke beelden voor '+', '.join(sorted(found)))
+        if absent:
+            notes.append('Bron niet uitleesbaar voor '+', '.join(sorted(absent)))
+        return '. '.join(notes) or 'Alle acht ongenummerde kaarten hebben een leeg beeldveld.'
+    obj = json.loads(raw)
+    require(obj.get('id') == key, 'Verkeerde kaart')
+    name = str(obj.get('illustrator') or '').strip().casefold()
+    if name not in ('', 'unknown', 'unknown artist', 'n/a'):
+        return 'Mogelijke illustrator vermeld. Controleer de vermelding op de juiste druk.'
+    return 'Geen bevestigde naam in TCGdex.'
+
+
+def source_watch():
+    urls = {key:'https://api.tcgdex.net/v2/en/cards/'+key
+            for key in ('miscp-001','g1-63','smp-SM170')}
+    urls['M7a'] = 'https://dexli.st/sets/japan/m7a'
+    urls['CSVL2C'] = 'https://www.tt-poke.com/zh-TW/products/raw-card/sc-csvl2c'
+    def inspect(key):
+        try:
+            request = Request(urls[key],headers={'User-Agent':'ZamexCards-catalogue-review'})
+            with urlopen(request,timeout=12) as res:
+                result = source_status(key,res.read(3000000))
+        except Exception as exc:
+            result = 'Controle niet gelukt ('+type(exc).__name__+').'
+        return f'- [{key}]({urls[key]}) — {result}'
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        return list(pool.map(inspect,urls))
+
+
 def main():
     out=Path('beheer')
     out.mkdir(exist_ok=True)
@@ -196,6 +242,7 @@ def main():
 
     except Exception as exc:
         errors.append(type(exc).__name__+' · '+str(exc)[:160])
+    lines+=['','## Externe bronnen voor handmatige beoordeling','',*source_watch()]
     lines+=['','## Actie nodig' if errors else '## Technische controle geslaagd']
     lines.extend('- '+e for e in errors)
     text='\n'.join(lines)+'\n'

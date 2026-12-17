@@ -54,3 +54,16 @@ class Operations(unittest.TestCase):
                 for k in files:archive.writestr(k,'{}')
             with self.assertRaisesRegex(ValueError,'Onveilig'):
                 ops.verify(f)
+
+    def test_external_evidence(self):
+        cards = ' '.join(f'href="/cards/ja/japan-preview-m7a-{n}"' for n in (208,214,217,218)).encode()
+        self.assertIn('Vier voorlopige',ops.source_status('M7a',cards))
+        self.assertIn('gewijzigd',ops.source_status('M7a',cards+b' href="/cards/ja/another"'))
+        with self.assertRaises(ValueError):
+            ops.source_status('M7a',b'no cards')
+        raw = json.dumps([dict(imageUrl='',cardCode=k)for k in 'GRA FIR WAT LIG PSY FIG DAR MET'.split()],separators=(',',':')).encode()
+        self.assertIn('acht',ops.source_status('CSVL2C',raw))
+        self.assertIn('GRA',ops.source_status('CSVL2C',raw.replace(b'""',b'"https://example.org/a.png"',1)))
+        self.assertIn('niet uitleesbaar',ops.source_status('CSVL2C',b''))
+        self.assertIn('Mogelijke',ops.source_status('g1-63',b'{"id":"g1-63","illustrator":"A"}'))
+        self.assertIn('Geen bevestigde',ops.source_status('g1-63',b'{"id":"g1-63"}'))

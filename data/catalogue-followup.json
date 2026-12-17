@@ -478,87 +478,7 @@
     "zh-tw:SM",
     "zh-tw:SV"
   ],
-  "missingSetArt": [
-    "ja:ADV-AQ",
-    "ja:ADV-GB1",
-    "ja:ADV-GB2",
-    "ja:ADV-MG",
-    "ja:ADV-S1",
-    "ja:ADV-S2",
-    "ja:ADV-S3",
-    "ja:ADV-S4",
-    "ja:ADV-S5",
-    "ja:ADV-S6",
-    "ja:ADV-VS",
-    "ja:E-MC",
-    "ja:E-ST",
-    "ja:E-VS",
-    "ja:EXTRA-BW-XY",
-    "ja:GYM-D1",
-    "ja:GYM-D2",
-    "ja:GYM-D3",
-    "ja:GYM-D4",
-    "ja:GYM-D5",
-    "ja:GYM-D6",
-    "ja:INTRO-B",
-    "ja:INTRO-S",
-    "ja:INTRO-X",
-    "ja:NEO-INTRO-C",
-    "ja:NEO-INTRO-CX",
-    "ja:NEO-INTRO-T",
-    "ja:NEO-INTRO-TX",
-    "ja:PCG-GBE1",
-    "ja:PCG-GBE2",
-    "ja:PCG-GBMR",
-    "ja:PCG-GBMR1",
-    "ja:PCG-GBMR2",
-    "ja:PCG-GBMR3",
-    "ja:PCG-GBMR4",
-    "ja:PCG-H1",
-    "ja:PCG-H2",
-    "ja:PCG-H3",
-    "ja:PCG-MK1",
-    "ja:PCG-MK2",
-    "ja:PCG-MKS",
-    "ja:PCG-Q1",
-    "ja:PCG-Q2",
-    "ja:PCG-Q3",
-    "ja:PCG-Q4",
-    "ja:PCG-Q5",
-    "ja:PCG-Q6",
-    "ja:PCG-RB",
-    "ja:PCG-RS",
-    "ja:PCG-RSV",
-    "ja:PCG-S1",
-    "ja:PCG-S10",
-    "ja:PCG-S2",
-    "ja:PCG-S3",
-    "ja:PCG-S4",
-    "ja:PCG-S5",
-    "ja:PCG-S6",
-    "ja:PCG-S7",
-    "ja:PCG-S8",
-    "ja:PCG-S9",
-    "ja:PCG-VS1",
-    "ja:PCG-VS2",
-    "ja:PCG-VS3",
-    "ja:PF1",
-    "ja:PF2",
-    "ja:PF3",
-    "ja:PMCG-SI",
-    "ja:PMCG-ST",
-    "ja:QSG",
-    "ja:web1",
-    "sp",
-    "zh-cn:30th-P",
-    "zh-cn:CSEC",
-    "zh-cn:CSFC",
-    "zh-cn:CSVE1C",
-    "zh-cn:CSVE2C",
-    "zh-cn:S-P",
-    "zh-cn:SM-P",
-    "zh-cn:SV-P"
-  ],
+  "missingSetArt": [],
   "physical": 85540,
   "referenceOnlyEN": {
     "2021swsh": 25,
@@ -663,6 +583,324 @@
     "swsh8": 3,
     "swsh9": 3,
     "swshp": 39
+  },
+  "setArtExamples": {
+    "ja:ADV-AQ": [
+      "kaartvoorbeeld",
+      "ja:ADV-AQ-001"
+    ],
+    "ja:ADV-GB1": [
+      "kaartvoorbeeld",
+      "ja:ADV-GB1-011"
+    ],
+    "ja:ADV-GB2": [
+      "kaartvoorbeeld",
+      "ja:ADV-GB2-011"
+    ],
+    "ja:ADV-MG": [
+      "kaartvoorbeeld",
+      "ja:ADV-MG-001"
+    ],
+    "ja:ADV-S1": [
+      "kaartvoorbeeld",
+      "ja:ADV-S1-002"
+    ],
+    "ja:ADV-S2": [
+      "kaartvoorbeeld",
+      "ja:ADV-S2-002"
+    ],
+    "ja:ADV-S3": [
+      "kaartvoorbeeld",
+      "ja:ADV-S3-002"
+    ],
+    "ja:ADV-S4": [
+      "kaartvoorbeeld",
+      "ja:ADV-S4-011"
+    ],
+    "ja:ADV-S5": [
+      "kaartvoorbeeld",
+      "ja:ADV-S5-011"
+    ],
+    "ja:ADV-S6": [
+      "kaartvoorbeeld",
+      "ja:ADV-S6-005"
+    ],
+    "ja:ADV-VS": [
+      "kaartvoorbeeld",
+      "ja:ADV-VS-001"
+    ],
+    "ja:E-MC": [
+      "kaartvoorbeeld",
+      "ja:E-MC-010"
+    ],
+    "ja:E-ST": [
+      "kaartvoorbeeld",
+      "ja:E-ST-001"
+    ],
+    "ja:E-VS": [
+      "kaartvoorbeeld",
+      "ja:E-VS-001"
+    ],
+    "ja:EXTRA-BW-XY": [
+      "kaartvoorbeeld",
+      "ja:EXTRA-BW-XY-001"
+    ],
+    "ja:GYM-D1": [
+      "kaartvoorbeeld",
+      "ja:GYM-D1-REF018"
+    ],
+    "ja:GYM-D2": [
+      "kaartvoorbeeld",
+      "ja:GYM-D2-REF015"
+    ],
+    "ja:GYM-D3": [
+      "kaartvoorbeeld",
+      "ja:GYM-D3-REF021"
+    ],
+    "ja:GYM-D4": [
+      "kaartvoorbeeld",
+      "ja:GYM-D4-REF016"
+    ],
+    "ja:GYM-D5": [
+      "kaartvoorbeeld",
+      "ja:GYM-D5-REF014"
+    ],
+    "ja:GYM-D6": [
+      "kaartvoorbeeld",
+      "ja:GYM-D6-REF017"
+    ],
+    "ja:INTRO-B": [
+      "kaartvoorbeeld",
+      "ja:INTRO-B-001"
+    ],
+    "ja:INTRO-S": [
+      "kaartvoorbeeld",
+      "ja:INTRO-S-016"
+    ],
+    "ja:INTRO-X": [
+      "kaartvoorbeeld",
+      "ja:INTRO-X-REF001"
+    ],
+    "ja:NEO-INTRO-C": [
+      "kaartvoorbeeld",
+      "ja:NEO-INTRO-C-001"
+    ],
+    "ja:NEO-INTRO-CX": [
+      "kaartvoorbeeld",
+      "ja:NEO-INTRO-CX-REF001"
+    ],
+    "ja:NEO-INTRO-T": [
+      "kaartvoorbeeld",
+      "ja:NEO-INTRO-T-016"
+    ],
+    "ja:NEO-INTRO-TX": [
+      "kaartvoorbeeld",
+      "ja:NEO-INTRO-TX-REF001"
+    ],
+    "ja:PCG-GBE1": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBE1-007"
+    ],
+    "ja:PCG-GBE2": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBE2-003"
+    ],
+    "ja:PCG-GBMR": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBMR-001"
+    ],
+    "ja:PCG-GBMR1": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBMR1-005"
+    ],
+    "ja:PCG-GBMR2": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBMR2-003"
+    ],
+    "ja:PCG-GBMR3": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBMR3-005"
+    ],
+    "ja:PCG-GBMR4": [
+      "kaartvoorbeeld",
+      "ja:PCG-GBMR4-006"
+    ],
+    "ja:PCG-H1": [
+      "kaartvoorbeeld",
+      "ja:PCG-H1-001"
+    ],
+    "ja:PCG-H2": [
+      "kaartvoorbeeld",
+      "ja:PCG-H2-001"
+    ],
+    "ja:PCG-H3": [
+      "kaartvoorbeeld",
+      "ja:PCG-H3-001"
+    ],
+    "ja:PCG-MK1": [
+      "kaartvoorbeeld",
+      "ja:PCG-MK1-001"
+    ],
+    "ja:PCG-MK2": [
+      "kaartvoorbeeld",
+      "ja:PCG-MK2-001"
+    ],
+    "ja:PCG-MKS": [
+      "kaartvoorbeeld",
+      "ja:PCG-MKS-001"
+    ],
+    "ja:PCG-Q1": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q1-001"
+    ],
+    "ja:PCG-Q2": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q2-001"
+    ],
+    "ja:PCG-Q3": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q3-001"
+    ],
+    "ja:PCG-Q4": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q4-001"
+    ],
+    "ja:PCG-Q5": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q5-001"
+    ],
+    "ja:PCG-Q6": [
+      "kaartvoorbeeld",
+      "ja:PCG-Q6-001"
+    ],
+    "ja:PCG-RB": [
+      "kaartvoorbeeld",
+      "ja:PCG-RB-001"
+    ],
+    "ja:PCG-RS": [
+      "kaartvoorbeeld",
+      "ja:PCG-RS-001"
+    ],
+    "ja:PCG-RSV": [
+      "kaartvoorbeeld",
+      "ja:PCG-RSV-010"
+    ],
+    "ja:PCG-S1": [
+      "kaartvoorbeeld",
+      "ja:PCG-S1-006"
+    ],
+    "ja:PCG-S10": [
+      "kaartvoorbeeld",
+      "ja:PCG-S10-004"
+    ],
+    "ja:PCG-S2": [
+      "kaartvoorbeeld",
+      "ja:PCG-S2-008"
+    ],
+    "ja:PCG-S3": [
+      "kaartvoorbeeld",
+      "ja:PCG-S3-003"
+    ],
+    "ja:PCG-S4": [
+      "kaartvoorbeeld",
+      "ja:PCG-S4-003"
+    ],
+    "ja:PCG-S5": [
+      "kaartvoorbeeld",
+      "ja:PCG-S5-003"
+    ],
+    "ja:PCG-S6": [
+      "kaartvoorbeeld",
+      "ja:PCG-S6-005"
+    ],
+    "ja:PCG-S7": [
+      "kaartvoorbeeld",
+      "ja:PCG-S7-008"
+    ],
+    "ja:PCG-S8": [
+      "kaartvoorbeeld",
+      "ja:PCG-S8-006"
+    ],
+    "ja:PCG-S9": [
+      "kaartvoorbeeld",
+      "ja:PCG-S9-005"
+    ],
+    "ja:PCG-VS1": [
+      "kaartvoorbeeld",
+      "ja:PCG-VS1-001"
+    ],
+    "ja:PCG-VS2": [
+      "kaartvoorbeeld",
+      "ja:PCG-VS2-012"
+    ],
+    "ja:PCG-VS3": [
+      "kaartvoorbeeld",
+      "ja:PCG-VS3-005"
+    ],
+    "ja:PF1": [
+      "kaartvoorbeeld",
+      "ja:PF1-REF001"
+    ],
+    "ja:PF2": [
+      "kaartvoorbeeld",
+      "ja:PF2-REF001"
+    ],
+    "ja:PF3": [
+      "kaartvoorbeeld",
+      "ja:PF3-REF001"
+    ],
+    "ja:PMCG-SI": [
+      "kaartvoorbeeld",
+      "ja:PMCG-SI-REF001"
+    ],
+    "ja:PMCG-ST": [
+      "kaartvoorbeeld",
+      "ja:PMCG-ST-REF001"
+    ],
+    "ja:QSG": [
+      "kaartvoorbeeld",
+      "ja:QSG-REF020"
+    ],
+    "ja:web1": [
+      "kaartvoorbeeld",
+      "ja:web1-001"
+    ],
+    "sp": [
+      "kaartvoorbeeld",
+      "sp-016"
+    ],
+    "zh-cn:30th-P": [
+      "kaartvoorbeeld",
+      "zh-cn:30th-P-030"
+    ],
+    "zh-cn:CSEC": [
+      "productvoorbeeld",
+      "CSEC"
+    ],
+    "zh-cn:CSFC": [
+      "productvoorbeeld",
+      "CSFC4"
+    ],
+    "zh-cn:CSVE1C": [
+      "productvoorbeeld",
+      "CSVE1C1"
+    ],
+    "zh-cn:CSVE2C": [
+      "productvoorbeeld",
+      "CSVE2C1"
+    ],
+    "zh-cn:S-P": [
+      "kaartvoorbeeld",
+      "zh-cn:S-P-005"
+    ],
+    "zh-cn:SM-P": [
+      "kaartvoorbeeld",
+      "zh-cn:SM-P-037"
+    ],
+    "zh-cn:SV-P": [
+      "kaartvoorbeeld",
+      "zh-cn:SV-P-001"
+    ]
   },
   "sets": 999
 }

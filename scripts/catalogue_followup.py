@@ -17,7 +17,11 @@ def followup(root,sets,cards,coverage):
         if type(end)!=int or not 1<=end<=5000:continue
         missing=sorted(set(range(1,end+1))-nums)
         if missing:gaps[sid]=missing
-    result=dict(physical=len(cards),sets=len(sets),missingImages=sorted(images),
+    art_path=root/'shop-art.json'
+    art=json.loads(art_path.read_bytes()) if art_path.exists() else {}
+    examples={sid:[m['artKind'],m['artSourceId']] for sid,m in art.items()
+              if sid in sets and m.get('artKind') in ('kaartvoorbeeld','productvoorbeeld')}
+    result=dict(setArtExamples=examples,physical=len(cards),sets=len(sets),missingImages=sorted(images),
         missingSetArt=sorted(x['id'] for x in coverage if not x['logo']),
         missingSeriesArt=sorted({x['language']+':'+x['seriesId'] for x in coverage if not x['seriesLogo']}),
         referenceOnlyEN={x['id']:x['open'] for x in coverage if x['open']},
