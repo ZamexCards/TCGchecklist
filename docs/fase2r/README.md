@@ -25,3 +25,9 @@ De [44 resterende Koreaanse codes](restlijst.csv) zijn nog niet geïmporteerd. D
 Van de 154 ontbrekende beeldadressen zijn er [vijf hersteld](beelden.csv). De twee Japanse scans staan in het archief. De Taiwanese scans komen rechtstreeks van de officiële kaartpagina’s. De gouden, zilveren en bronzen druk zijn op de afbeelding gecontroleerd. De [resterende 149 vermeldingen](beelden-open.csv) bevatten 109 vereenvoudigd Chinese SV-P-promokaarten waarvoor [TT Poké](https://www.tt-poke.com/zh-TW/products/raw-card/sc-sv-p-promos) naam en nummer geeft, maar geen beeldadres. Een mislukte download bewijst niet dat een scan ontbreekt.
 
 Test met de reguliere weekcontrole en tests/test_phase2r.py. De import is reproduceerbaar met scripts/korea_2r.py en de officiële HTML-pagina’s, lokaal opgeslagen onder het numerieke deel na BS in de URL. De tabel producten.csv bevat de prefix per product.
+
+## B – Dubbele beelden en setcodes
+
+De controle op exacte beeldadressen voor de fysieke catalogus vond [21 gedeelde adressen](gedeelde-beelden.csv). Geen daarvan hoort bij de nieuwe import. Zeventien adressen betreffen meerdere nummers binnen één set. Controleer bij deze groepen eerst of de scan een samengestelde kaart toont.
+
+De overige vier adressen wijzen op [vier paren Japanse setcodes](japan.csv). Voor 321 overlappende nummers zijn 304 namen identiek. Bij 17 verklaart een spatie of het symbool ◇ het verschil. Alleen sm2+ bevat nummer 066, 基本悪エネルギー. Houd die regel apart. Controleer vóór samenvoegen de druk, afwerking, bestaande taalkoppelingen en verwijzingen van verkopers. De telling van 70.063 is het aantal fysieke catalogusvermeldingen. De vier paren zijn daar nog niet uit gefilterd.
