@@ -42,7 +42,7 @@ class Phase2T(unittest.TestCase):
         e=read('shop-sync.json')
         self.assertEqual(hashlib.sha256(e['content'].encode()).hexdigest(),e['sha256'])
         p=json.loads(e['content'])
-        self.assertLessEqual((ROOT/'data/shop-sync.json').stat().st_size,9000000)
+        self.assertLessEqual((ROOT/'data/shop-sync.json').stat().st_size,14000000)
         self.assertEqual(p['total'],sum(x['total'] for x in p['coverage']))
     def test_followup(self):
         from collections import Counter

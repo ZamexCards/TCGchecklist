@@ -1,0 +1,26 @@
+adv-s6-13 Potion
+adv-s6-15 PokéNav
+adv-s6-16 Switch
+adv-s6-17 Poké Ball
+adv-s6-18 Steven's Advice
+adv-s1-13 Energy Search
+adv-s1-14 Energy Removal 2
+adv-s1-16 PokéNav
+adv-s1-17 Poké Ball
+adv-s1-18 Professor Birch
+adv-s1-19 Lum Berry
+adv-s2-13 Energy Restore
+adv-s2-14 Potion
+adv-s4-13 Energy Recycle System
+adv-s4-14 Potion
+adv-s4-15 PokéNav
+adv-s4-16 Poké Ball
+adv-s4-17 TV Reporter
+adv-s4-18 Balloon Berry
+adv-s4-19 Low Pressure System
+adv-s5-9 Shelgon
+adv-s5-13 Energy Recycle System
+adv-s5-14 Potion
+adv-s5-15 PokéNav
+adv-s5-16 Poké Ball
+adv-s5-18 Balloon Berry

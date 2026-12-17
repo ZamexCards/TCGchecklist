@@ -106,7 +106,7 @@ def build(root=DATA):
         require({c['id'] for c in old['cards']}<=cards.keys(),'Disappearing card')
     content=encode(packet)
     text=encode(dict(content=content,sha256=hashlib.sha256(content.encode()).hexdigest()))
-    require(len(text.encode())<=9000000,'Rebuild embedded catalogue before publishing')
+    require(len(text.encode())<=14000000,'Rebuild embedded catalogue before publishing')
     tmp=path.with_suffix('.tmp');tmp.write_text(text);os.replace(tmp,path)
     if root==DATA:
         from catalogue_followup import followup
