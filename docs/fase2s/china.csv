@@ -1,0 +1,9 @@
+code,bron,gemeld,aanwezig,kaartregels,status,actie
+zh-cn:CSM1.5C,https://api.tcgdex.net/v2/zh-cn/sets/csm1.5,151,88,0,verschil,geen koppeling zonder kaartregels
+zh-cn:CSM1aC,https://api.tcgdex.net/v2/zh-cn/sets/csm1a,211,211,0,aantal gelijk,geen koppeling zonder kaartregels
+zh-cn:CSM1bC,https://api.tcgdex.net/v2/zh-cn/sets/csm1b,204,204,0,aantal gelijk,geen koppeling zonder kaartregels
+zh-cn:CSM1cC,https://api.tcgdex.net/v2/zh-cn/sets/csm1c,212,212,0,aantal gelijk,geen koppeling zonder kaartregels
+zh-cn:CSM2.5C,https://api.tcgdex.net/v2/zh-cn/sets/csm2.5,151,99,0,verschil,geen koppeling zonder kaartregels
+zh-cn:CSM2aC,https://api.tcgdex.net/v2/zh-cn/sets/csm2a,194,194,0,aantal gelijk,geen koppeling zonder kaartregels
+zh-cn:CSM2bC,https://api.tcgdex.net/v2/zh-cn/sets/csm2b,193,193,0,aantal gelijk,geen koppeling zonder kaartregels
+zh-cn:CSM2cC,https://api.tcgdex.net/v2/zh-cn/sets/csm2c,192,192,0,aantal gelijk,geen koppeling zonder kaartregels

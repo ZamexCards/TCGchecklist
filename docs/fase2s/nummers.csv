@@ -1,0 +1,14 @@
+set,open binnen numeriek bereik,verklaring of actie
+ecard2,4,"ecard2-50b, ecard2-50a, ecard2-74a, ecard2-74b, ecard2-95a, ecard2-95b, ecard2-103a, ecard2-103b"
+ja:M-P,4,Promonummers afzonderlijk bevestigen
+ja:S12a,0,251–254 aangevuld op basis van scans
+ja:VS1,6,"142 aangevuld. 145–150 vallen buiten het gedrukte totaal, aanvullende energiekaarten controleren."
+ja:neo4,116,"113 van 113, 229 is een afwijkend nummer. Geen aanvulling."
+mep,2,Promonummers afzonderlijk bevestigen
+sp,77,"Selectie Sample-kaarten, geen doorlopende reeks veronderstellen"
+svp,274,"1–225 volledig, nummer 500 apart houden"
+zh-cn:SV-P,11,Promonummers afzonderlijk bevestigen
+zh-tw:M-P,26,Promonummers afzonderlijk bevestigen
+zh-tw:S-P,16,Promonummers afzonderlijk bevestigen
+zh-tw:SCC,1,131 al vastgelegd als niet uitgegeven in catalogue_gaps.py
+zh-tw:SV-P,46,Promonummers afzonderlijk bevestigen
