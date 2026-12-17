@@ -47,6 +47,9 @@ def scan(report,observed=None):
         diff=report['languages'].get(lang)
         stats=langs[lang]={'available':diff is not None}
         if diff is not None:
+            for key in ('sourceReview','sourceSummary','openSets'):
+                if key in diff:
+                    stats[key]=diff[key]
             stats.update(candidates=diff.get('candidates',[]),proposedCards=diff.get('proposedCards',[]))
             stats.update(sets=diff['unmatchedSets'],cards=len(diff['unmatched']),differences=len(diff['changed']),gaps=diff.get('coverage',{}).get('missingNumbers',{}))
         baseline=previous.get('languages',{}).get(lang,{}).get('baseline')

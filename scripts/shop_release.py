@@ -87,7 +87,15 @@ def build(root=DATA):
         packet['links']=[[row(i)for i in group]for group in links]
     path=root/'shop-sync.json'
     if path.exists():
-        old=json.loads(read(path)['content'])
+        envelope=read(path)
+        require(hashlib.sha256(envelope['content'].encode()).hexdigest()==envelope['sha256'],'Damaged previous shop release')
+        old=json.loads(envelope['content'])
+        require(old['base']==packet['base'],'Unexpected catalogue baseline')
+        for previous in old['cards']:
+            current=cards.get(previous['id'])
+            require(current and current['setId']==previous['setId'] and str(current['number'])==str(previous['number']),'Changed card identity')
+            require(previous['variants'].keys()<=current['variants'].keys(),'Disappearing printing')
+            require(not previous.get('image') or current.get('image'),'Disappearing image')
         require(old['version']<packet['version'] and old['total']<=len(cards),'Reject stale or shrinking snapshot')
         require({c['id'] for c in old['cards']}<=cards.keys(),'Disappearing card')
     content=encode(packet)

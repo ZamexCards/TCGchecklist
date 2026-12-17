@@ -166,6 +166,8 @@ def run(fetch=source):
                                        {s['id'].split(':',1)[-1] for s in local['sets']})
         from catalogue_review import stage
         stage(diff,listing,rows)
+        from source_review import classify
+        classify(lang, diff, listing, rows, local["cards"])
         if lang != 'en':
             continue
         check_snapshot(rows, {c['id'] for c in index['cards']})
@@ -220,7 +222,7 @@ def run(fetch=source):
             lines.append(f"\n{lang} · {len(coverage['missingNumbers'])} sets met mogelijke nummergaten · {coverage['withoutImage']} zonder beeldadres")
     for lang,stats in report['languages'].items():
         if stats['unmatchedSets']:
-            lines.append(f"\n{lang} · {len(stats['unmatchedSets'])} broncodes zonder lokale set. Zie data/maintenance.json.")
+            lines.append(f"\n{lang} · {len(stats['unmatchedSets'])} broncodes, {len(stats['openSets'])} te beoordelen. Zie data/maintenance.json.")
     if 'zh-cn' in report['languages']:
         lines.append(f"\nExacte eerder beoordeelde Taiwan-overeenkomsten: {len(report['languages']['zh-cn']['taiwanMatches'])}")
     for key in ('unavailable','deferred','missingLogos'):
