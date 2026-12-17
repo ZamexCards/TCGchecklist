@@ -43,3 +43,14 @@ class Operations(unittest.TestCase):
         with patch.object(ops,'read',return_value=[['a','b']]):
             with self.assertRaises(ValueError):
                 ops.compare('', 'translations', b'[[["a"],["c"]]]')
+
+    def test_bad_path(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as tmp:
+            f=Path(tmp)/'copy.zip'
+            with zipfile.ZipFile(f,'w') as archive:
+                files=['search-index.json','../escape.json']
+                archive.writestr('sha256.json',json.dumps({k:hashlib.sha256(b'{}').hexdigest() for k in files}))
+                for k in files:archive.writestr(k,'{}')
+            with self.assertRaisesRegex(ValueError,'Onveilig'):
+                ops.verify(f)

@@ -4,6 +4,7 @@ from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
+import tempfile
 import hashlib, json, os, re, sys, time, zipfile
 
 SHOP = 'https://zamexcards.zameykat.chatgpt.site/'
@@ -22,7 +23,9 @@ def read(path):
     return json.loads((DATA / path).read_bytes())
 
 
-def catalogue():
+def catalogue(root=None):
+    if root is None:root=DATA
+    def read(path):return json.loads((root/path).read_bytes())
     report = read('quality-report.json')
     files = ['quality-report.json', 'weekly-review.json', 'search-index.json', 'language-links.json']
     checks = {PAGES+'data/'+p: p for p in files}
@@ -112,14 +115,32 @@ def snapshot(files, target):
     verify(target)
 
 
-def verify(target):
+def verify(target, destination=None):
     with zipfile.ZipFile(target) as z:
+        require(len(z.namelist())==len(set(z.namelist())), 'Dubbele archiefnaam')
         hashes=json.loads(z.read('sha256.json'))
         require(set(z.namelist())==set(hashes)|{'sha256.json'} and 'search-index.json' in hashes,'Onvolledig archief')
         for path,digest in hashes.items():
+            require(re.fullmatch(r'[A-Za-z0-9_-]+(?:/[A-Za-z0-9_-]+)*\.json',path),'Onveilig archiefpad')
             raw=z.read(path)
             require(hashlib.sha256(raw).hexdigest()==digest,'Afwijkende controlewaarde '+path)
             json.loads(raw)
+            if destination is not None:
+                out=destination/path
+                out.parent.mkdir(parents=True,exist_ok=True)
+                with out.open('xb') as f:f.write(raw)
+
+
+def drill(target):
+    with tempfile.TemporaryDirectory() as temp:
+        root=Path(temp)
+        verify(target,root)
+        files,_=catalogue(root)
+        for name in files:
+            require((root/name).read_bytes()==(DATA/name).read_bytes(),'Afwijking na herstel '+name)
+        envelope=json.loads((root/'shop-sync.json').read_bytes())
+        compare('', 'release', json.dumps({k:v for k,v in json.loads(envelope['content']).items() if k!='coverage'}).encode())
+        return len(files)
 
 
 def main():
@@ -130,6 +151,14 @@ def main():
     lines=['# ZamexCards · beheer',now.isoformat(timespec='minutes')]
     try:
         files,checks=catalogue()
+        archive=out/'catalogus.tmp'
+        try:
+            snapshot(files,archive)
+            count=drill(archive)
+            archive.replace(out/'catalogus.zip')
+            lines.append(f'Herstelproef geslaagd voor {count} bestanden uit GitHub. Publicatiestatus staat verderop.')
+        finally:
+            archive.unlink(missing_ok=True)
         checks.update({SHOP+'kaart/ko%3AS9-001':'card',SHOP:'home',SHOP+'api/v1/test/store':'access'})
         q,w=read('quality-report.json'),read('weekly-review.json')
         lines.extend(['',f"**{q['physical']} fysieke kaarten · {q['groups']} taalgroepen**",'',
@@ -163,9 +192,7 @@ def main():
         lines+=['','## Publicatie',f'{len(checks)-len(failures)} van {len(checks)} controles geslaagd.']
         stamp=freshness(json.loads(fetch(RUNS))['workflow_runs'],now)
         lines.append('Laatste geslaagde databasecontrole op '+stamp)
-        if not errors:
-            snapshot(files,out/'catalogus.zip')
-            lines.append('Catalogusarchief opnieuw ingelezen en gecontroleerd.')
+
     except Exception as exc:
         errors.append(type(exc).__name__+' · '+str(exc)[:160])
     lines+=['','## Actie nodig' if errors else '## Technische controle geslaagd']

@@ -95,6 +95,10 @@ def build(root=DATA):
             current=cards.get(previous['id'])
             require(current and current['setId']==previous['setId'] and str(current['number'])==str(previous['number']),'Changed card identity')
             require(previous['variants'].keys()<=current['variants'].keys(),'Disappearing printing')
+            for key,printing in previous['variants'].items():
+                if printing[1]=='catalogue_image' and len(printing)>2 and printing[2]:
+                    replacement=current['variants'][key]
+                    require(replacement[1]=='catalogue_image' and len(replacement)>2 and replacement[2] and replacement[2]!=current.get('image'),'Disappearing variant image '+previous['id'])
             require(not previous.get('image') or current.get('image'),'Disappearing image')
         require(old['version']<packet['version'] and old['total']<=len(cards),'Reject stale or shrinking snapshot')
         require({c['id'] for c in old['cards']}<=cards.keys(),'Disappearing card')
