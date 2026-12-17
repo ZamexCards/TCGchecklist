@@ -23,3 +23,25 @@ Bij het maken van een nieuwe winkelversie blokkeert verlies van een eerder afzon
 ## G – Winkelkoppeling
 
 925 Engelse zoeknamen toegevoegd aan Koreaanse kaartgegevens, met behoud van de oorspronkelijke Koreaanse kaartnaam. Het volledige winkelpakket door de decoder gehaald en alle gewijzigde kaart- en uitvoeringspaden gecontroleerd. De gewijzigde testwinkel ondersteunt de 1.975 eerder afgewezen paden. De server controleert bij bezoek na twee minuten op updates en probeert na een fout na 30 seconden opnieuw. Bestaande tabbladen behouden hun momentopname tot herladen. Verkopersfoto’s, prijzen, bestellingen en voorraad blijven afzonderlijk opgeslagen.
+
+## H – Eindcontrole
+
+De [weekupdate](https://github.com/ZamexCards/TCGchecklist/actions/runs/50006062297) is geslaagd. De 650 sets bevatten 70.063 unieke fysieke kaart-ID’s. De 2.480 digitale Pocket-kaarten blijven apart. Er zijn 8.900 taalgroepen met 24.849 kaart-ID’s en 45.214 vermeldingen zonder taalkoppeling. Dit zijn catalogusregels, geen telling van unieke illustraties of verschillende ontwerpen.
+
+| Taal | Fysieke vermeldingen |
+|---|---:|
+| Engels | 21.531 |
+| Japans | 19.027 |
+| Koreaans | 6.951 |
+| Traditioneel Chinees | 13.421 |
+| Vereenvoudigd Chinees | 9.133 |
+
+In de [nummercontrole](nummerranges.csv) zijn geen dubbele zuiver numerieke nummers binnen een set aangetroffen. 13 sets hebben onderbrekingen tussen minimum en maximum. Letters, ongenummerde kaarten en promotionele nummering kunnen verschillen verklaren. Zie ook de vier bestaande [Japanse setparen](japan.csv). 149 kaartvermeldingen missen nog een beeldadres.
+
+23 lokale catalogus- en beheertests en 39 winkeltests geslaagd, plus twee extra tests op afbeeldingsbronnen en herstel bij een bronstoring. In een lokale mobiele browser is S9a 001 via Oddish gevonden, als Mirror geselecteerd en bij de juiste set aangeboden. Een tweede lokale proef doorliep een graded aanbieding, bestelling en statuswijziging. Geen echte bestelling geplaatst.
+
+De eerste beheercontrole liep tijdens de publicatie en faalde. In de vergelijking kreeg de checklist nog de oude versie terwijl de winkel al de nieuwe gegevens had. De beheercontrole probeert voortaan alleen de mislukte adressen opnieuw, ook bij vertraging van de checklist. Zie [actuele beheercontroles](https://github.com/ZamexCards/TCGchecklist/actions/workflows/beheer.yml).
+
+### Open brononderzoek
+
+De [26 productverwijzingen](beeldkandidaten.csv) uit een aanvullende steekproef van 339 overeenkomende Engelse uitvoeringssleutels zijn onderzoekskandidaten. Een productnummer kan bij verschillende kaarten terugkomen en is geen bewijs voor een scan. De eerdere referentiestatus blijft staan. Controleer daarnaast de open beeldmerken, 3 makers, ontbrekende kaartbeelden, nummerreeksen en taalkoppelingen. Deze ronde betreft de catalogus en de testwinkel. Het webshopdomein en de Google-instellingen blijven ongewijzigd.

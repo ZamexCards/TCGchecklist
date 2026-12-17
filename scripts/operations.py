@@ -176,18 +176,19 @@ def main():
         def check(pair):
             url,path=pair
             try:
-                # CDN and worker caches can carry the previous release during publication.
-                for delay in (0,30,90,210):
-                    if delay:time.sleep(delay)
-                    try:
-                        compare(url,path,fetch(url))
-                        return
-                    except (ValueError,HTTPError):
-                        if delay==210 or path not in ('release','card'):raise
+                compare(url,path,fetch(url))
             except Exception as exc:
                 return url+' · '+(str(exc) if type(exc)==ValueError else type(exc).__name__)
+        # Pages and the shop cache roll out independently. Retry only failed URLs,
+        # in rounds so the delay is bounded even when many files are stale.
+        pending=list(checks.items())
         with ThreadPoolExecutor(5) as pool:
-            failures=[v for v in pool.map(check,checks.items()) if v]
+            for delay in (0,30,90,210):
+                if delay:time.sleep(delay)
+                failed=[(pair,error) for pair,error in zip(pending,pool.map(check,pending)) if error]
+                if not failed:break
+                pending=[pair for pair,_ in failed]
+        failures=[error for _,error in failed]
         errors.extend(failures)
         lines+=['','## Publicatie',f'{len(checks)-len(failures)} van {len(checks)} controles geslaagd.']
         stamp=freshness(json.loads(fetch(RUNS))['workflow_runs'],now)
