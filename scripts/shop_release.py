@@ -26,6 +26,21 @@ def inventory(root):
             if lang=='en' and c['setId'] not in sets:continue
             require(c['id'] not in cards and sets[c['setId']]['language']==lang and c['variants'] and c['name'].strip() and str(c['number']).strip(),'Invalid card')
             cards[c['id']]=c
+    # Reviewed oversized printings are additive to the regenerated English index.
+    jumbo=root/'imports/jumbo-2w.json'
+    if jumbo.exists():
+        for cid,(key,label,image) in read(jumbo).items():
+            c=cards[cid]
+            require(sets[c['setId']]['language']=='en' and key.startswith('jumbo-archive-')
+                    and label.startswith('Jumbo · ') and image.startswith(('https://chonky.cards/preview/assets/cards/','https://tcgplayer-cdn.tcgplayer.com/product/')),
+                    'Invalid Jumbo evidence '+cid)
+            value=[label,'catalogue_image',image]
+            require(c['variants'].get(key,value)==value,'Changed Jumbo variant '+cid)
+            c['variants'][key]=value
+        for cid in ('smp-SM170','g1-63','miscp-001'):
+            details=cards[cid].setdefault('details',{})
+            if not details.get('illustrator'):
+                details['illustratorStatus']='Gecontroleerd, maker onbekend'
     return sets,cards
 
 def freeze(root,menu):
@@ -49,6 +64,15 @@ def build(root=DATA):
     extra=read(root/'shop-art.json') if (root/'shop-art.json').exists() else {}
     en={s['id']:s for s in read(root/'sets.json')['sets']}
     totals={};changed=set();delta=[]
+    # Keep previously published patches. A new menu logo or alias does not
+    # require sending every unchanged base card from that set again.
+    path=root/'shop-sync.json'
+    previous_ids=set()
+    if path.exists():
+        envelope=read(path)
+        require(hashlib.sha256(envelope['content'].encode()).hexdigest()==envelope['sha256'],'Damaged previous shop release')
+        old=json.loads(envelope['content'])
+        previous_ids={c['id'] for c in old['cards']}
     # A new set in an existing series shares its menu artwork.
     series_art={(sets[sid]['language'],sets[sid]['seriesId']) for sid,info in base['art'].items() if info[2]}
     for sid,s in sets.items():
@@ -67,7 +91,7 @@ def build(root=DATA):
             require(label and mode in ('reference_only','reverse_overlay','catalogue_image'),'Invalid printing')
             row['open']+=int(mode=='reference_only' and row['language']=='en')
             row['overlay']+=int(mode=='reverse_overlay')
-        if base['cards'].get(cid)!=digest(c) or c['setId'] in changed:
+        if cid in previous_ids or base['cards'].get(cid)!=digest(c):
             require(cid==c['setId']+'-'+str(c['number']),'Ambiguous changed ID '+cid)
             delta.append(c)
     patches=[]
@@ -87,11 +111,7 @@ def build(root=DATA):
             c=cards[i];s=sets[c['setId']]
             return [i,c['name'],s.get('official')or s['id'],c['number']]
         packet['links']=[[row(i)for i in group]for group in links]
-    path=root/'shop-sync.json'
     if path.exists():
-        envelope=read(path)
-        require(hashlib.sha256(envelope['content'].encode()).hexdigest()==envelope['sha256'],'Damaged previous shop release')
-        old=json.loads(envelope['content'])
         require(old['base']==packet['base'],'Unexpected catalogue baseline')
         for previous in old['cards']:
             current=cards.get(previous['id'])
@@ -106,6 +126,7 @@ def build(root=DATA):
         require({c['id'] for c in old['cards']}<=cards.keys(),'Disappearing card')
     content=encode(packet)
     text=encode(dict(content=content,sha256=hashlib.sha256(content.encode()).hexdigest()))
+    print('release bytes',len(text.encode()),'cards',len(delta))
     require(len(text.encode())<=14000000,'Rebuild embedded catalogue before publishing')
     tmp=path.with_suffix('.tmp');tmp.write_text(text);os.replace(tmp,path)
     if root==DATA:
