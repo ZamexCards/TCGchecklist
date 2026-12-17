@@ -19,3 +19,7 @@ Alle 93 open setcodes en 25 series zijn bij een bron gecontroleerd. De 17 offici
 ## F – Weekupdate en herstel
 
 Bij het maken van een nieuwe winkelversie blokkeert verlies van een eerder afzonderlijk toegewezen uitvoeringsbeeld de update. De dagelijkse beheercontrole maakt de kopie van GitHub vóór de controles van de websites. Ook bij netwerkuitval kan de kopie daardoor beschikbaar blijven. De herstelproef schrijft in een lege tijdelijke map en controleert alle 169 bestanden byte voor byte, kaarttotalen, taalgroepen en het winkelpakket. Lokaal geslaagd. Dubbele archiefnamen, onveilige paden en foutieve controlesommen worden geweigerd. De kopie omvat catalogusdata, geen externe media, bestellingen of verkopersfoto’s. De bestaande bewaartermijn is 30 dagen.
+
+## G – Winkelkoppeling
+
+925 Engelse zoeknamen toegevoegd aan Koreaanse kaartgegevens, met behoud van de oorspronkelijke Koreaanse kaartnaam. Het volledige winkelpakket door de decoder gehaald en alle gewijzigde kaart- en uitvoeringspaden gecontroleerd. De gewijzigde testwinkel ondersteunt de 1.975 eerder afgewezen paden. De server controleert bij bezoek na twee minuten op updates en probeert na een fout na 30 seconden opnieuw. Bestaande tabbladen behouden hun momentopname tot herladen. Verkopersfoto’s, prijzen, bestellingen en voorraad blijven afzonderlijk opgeslagen.
