@@ -1,0 +1,9 @@
+bron,naam,datum,opgegeven,kaartregels,lokaal,naam lokaal,gedrukt,totaal,besluit
+https://api.tcgdex.net/v2/zh-cn/sets/csm1.5,战斗精英,2022-12-16,151,0,zh-cn:CSM1.5C,强化包【对战精英】,60,88,"aantalsconflict, gescheiden houden"
+https://api.tcgdex.net/v2/zh-cn/sets/csm1a,风暴涌现,2022-10-22,211,0,zh-cn:CSM1aC,横空出世 赫,151,211,wacht op kaartregels
+https://api.tcgdex.net/v2/zh-cn/sets/csm1b,风暴涌现,2022-10-22,204,0,zh-cn:CSM1bC,横空出世 苍,151,204,wacht op kaartregels
+https://api.tcgdex.net/v2/zh-cn/sets/csm1c,风暴涌现,2022-10-22,212,0,zh-cn:CSM1cC,横空出世 泽,151,212,wacht op kaartregels
+https://api.tcgdex.net/v2/zh-cn/sets/csm2.5,精彩的比赛,2023-03-13,151,0,zh-cn:CSM2.5C,强化包【炫奇争胜】,61,99,"aantalsconflict, gescheiden houden"
+https://api.tcgdex.net/v2/zh-cn/sets/csm2a,闪耀协同效应,2023-01-18,194,0,zh-cn:CSM2aC,交相辉映 沐,150,194,wacht op kaartregels
+https://api.tcgdex.net/v2/zh-cn/sets/csm2b,闪耀协同效应,2023-01-18,193,0,zh-cn:CSM2bC,交相辉映 魁,150,193,wacht op kaartregels
+https://api.tcgdex.net/v2/zh-cn/sets/csm2c,闪耀协同效应,2023-01-18,192,0,zh-cn:CSM2cC,交相辉映 唤,150,192,wacht op kaartregels
