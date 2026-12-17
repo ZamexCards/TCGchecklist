@@ -1,0 +1,7 @@
+set,te onderzoeken nummers,reden
+ja:M-P,128 129 130,Uitgifte per regio bevestigen
+mep,118 119,Uitgifte per regio bevestigen
+zh-cn:SV-P,125 431 432 435 490 491 492 493 494 495 497,Uitgifte per regio bevestigen
+zh-tw:M-P,19 109 110 111 112 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 202 203 204 205 216 249,Uitgifte per regio bevestigen
+zh-tw:S-P,84 100 101 110 114 126 127 157 162 163 164 165 194 195 196 201,Uitgifte per regio bevestigen
+zh-tw:SV-P,67 68 69 70 71 72 73 74 75 76 77 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 173 193 194 195 196 197 198 199 200 201 202 203 205 206 207 216 217 219 241 248,Uitgifte per regio bevestigen

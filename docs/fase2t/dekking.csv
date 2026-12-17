@@ -1,0 +1,1323 @@
+bron,taal,code,naam,bronregels,lokale kandidaten,uitkomst
+https://api.tcgdex.net/v2/en/sets,en,miscp,Miscellaneous Promos,1,miscp,code
+https://api.tcgdex.net/v2/en/sets,en,base1,Base Set,102,base1,code
+https://api.tcgdex.net/v2/en/sets,en,base2,Jungle,64,base2,code
+https://api.tcgdex.net/v2/en/sets,en,basep,Wizards Black Star Promos,53,basep,code
+https://api.tcgdex.net/v2/en/sets,en,wp,W Promotional,7,,onderdeel andere set
+https://api.tcgdex.net/v2/en/sets,en,base3,Fossil,62,base3,code
+https://api.tcgdex.net/v2/en/sets,en,jumbo,Jumbo cards,160,,onderzoek
+https://api.tcgdex.net/v2/en/sets,en,base4,Base Set 2,130,base4,code
+https://api.tcgdex.net/v2/en/sets,en,base5,Team Rocket,83,base5,code
+https://api.tcgdex.net/v2/en/sets,en,gym1,Gym Heroes,132,gym1,code
+https://api.tcgdex.net/v2/en/sets,en,gym2,Gym Challenge,132,gym2,code
+https://api.tcgdex.net/v2/en/sets,en,neo1,Neo Genesis,111,neo1,code
+https://api.tcgdex.net/v2/en/sets,en,neo2,Neo Discovery,75,neo2,code
+https://api.tcgdex.net/v2/en/sets,en,si1,Southern Islands,18,si1,code
+https://api.tcgdex.net/v2/en/sets,en,neo3,Neo Revelation,66,neo3,code
+https://api.tcgdex.net/v2/en/sets,en,neo4,Neo Destiny,113,neo4,code
+https://api.tcgdex.net/v2/en/sets,en,lc,Legendary Collection,110,lc,code
+https://api.tcgdex.net/v2/en/sets,en,sp,Sample,10,sp,code
+https://api.tcgdex.net/v2/en/sets,en,ecard1,Expedition Base Set,165,ecard1,code
+https://api.tcgdex.net/v2/en/sets,en,bog,Best of game,9,bog,code
+https://api.tcgdex.net/v2/en/sets,en,ecard2,Aquapolis,186,ecard2,code
+https://api.tcgdex.net/v2/en/sets,en,ecard3,Skyridge,182,ecard3,code
+https://api.tcgdex.net/v2/en/sets,en,ex1,Ruby & Sapphire,109,ex1,code
+https://api.tcgdex.net/v2/en/sets,en,ex2,Sandstorm,100,ex2,code
+https://api.tcgdex.net/v2/en/sets,en,np,Nintendo Black Star Promos,40,np,code
+https://api.tcgdex.net/v2/en/sets,en,ex3,Dragon,100,ex3,code
+https://api.tcgdex.net/v2/en/sets,en,ex4,Team Magma vs Team Aqua,97,ex4,code
+https://api.tcgdex.net/v2/en/sets,en,ex5,Hidden Legends,102,ex5,code
+https://api.tcgdex.net/v2/en/sets,en,ex5.5,Poké Card Creator Pack,5,ex5.5,code
+https://api.tcgdex.net/v2/en/sets,en,tk-ex-latio,EX trainer Kit (Latios),10,tk-ex-latio,code
+https://api.tcgdex.net/v2/en/sets,en,tk-ex-latia,EX trainer Kit (Latias),10,tk-ex-latia,code
+https://api.tcgdex.net/v2/en/sets,en,ex6,FireRed & LeafGreen,116,ex6,code
+https://api.tcgdex.net/v2/en/sets,en,pop1,POP Series 1,17,pop1,code
+https://api.tcgdex.net/v2/en/sets,en,ex7,Team Rocket Returns,111,ex7,code
+https://api.tcgdex.net/v2/en/sets,en,ex8,Deoxys,108,ex8,code
+https://api.tcgdex.net/v2/en/sets,en,ex9,Emerald,107,ex9,code
+https://api.tcgdex.net/v2/en/sets,en,pop2,POP Series 2,17,pop2,code
+https://api.tcgdex.net/v2/en/sets,en,exu,Unseen Forces Unown Collection,28,exu,code
+https://api.tcgdex.net/v2/en/sets,en,ex10,Unseen Forces,117,ex10,code
+https://api.tcgdex.net/v2/en/sets,en,ex11,Delta Species,114,ex11,code
+https://api.tcgdex.net/v2/en/sets,en,ex12,Legend Maker,93,ex12,code
+https://api.tcgdex.net/v2/en/sets,en,tk-ex-p,EX trainer Kit 2 (Plusle),12,tk-ex-p,code
+https://api.tcgdex.net/v2/en/sets,en,tk-ex-m,EX trainer Kit 2 (Minun),12,tk-ex-m,code
+https://api.tcgdex.net/v2/en/sets,en,pop3,POP Series 3,17,pop3,code
+https://api.tcgdex.net/v2/en/sets,en,ex13,Holon Phantoms,111,ex13,code
+https://api.tcgdex.net/v2/en/sets,en,pop4,POP Series 4,17,pop4,code
+https://api.tcgdex.net/v2/en/sets,en,ex14,Crystal Guardians,100,ex14,code
+https://api.tcgdex.net/v2/en/sets,en,ex15,Dragon Frontiers,101,ex15,code
+https://api.tcgdex.net/v2/en/sets,en,ex16,Power Keepers,108,ex16,code
+https://api.tcgdex.net/v2/en/sets,en,pop5,POP Series 5,17,pop5,code
+https://api.tcgdex.net/v2/en/sets,en,dpp,DP Black Star Promos,56,dpp,code
+https://api.tcgdex.net/v2/en/sets,en,dp1,Diamond & Pearl,130,dp1,code
+https://api.tcgdex.net/v2/en/sets,en,dp2,Mysterious Treasures,124,dp2,code
+https://api.tcgdex.net/v2/en/sets,en,pop6,POP Series 6,17,pop6,code
+https://api.tcgdex.net/v2/en/sets,en,tk-dp-m,DP trainer Kit (Manaphy),12,tk-dp-m,code
+https://api.tcgdex.net/v2/en/sets,en,tk-dp-l,DP trainer Kit (Lucario),11,tk-dp-l,code
+https://api.tcgdex.net/v2/en/sets,en,dp3,Secret Wonders,132,dp3,code
+https://api.tcgdex.net/v2/en/sets,en,dp4,Great Encounters,106,dp4,code
+https://api.tcgdex.net/v2/en/sets,en,pop7,POP Series 7,17,pop7,code
+https://api.tcgdex.net/v2/en/sets,en,dp5,Majestic Dawn,100,dp5,code
+https://api.tcgdex.net/v2/en/sets,en,dp6,Legends Awakened,146,dp6,code
+https://api.tcgdex.net/v2/en/sets,en,pop8,POP Series 8,17,pop8,code
+https://api.tcgdex.net/v2/en/sets,en,dp7,Stormfront,106,dp7,code
+https://api.tcgdex.net/v2/en/sets,en,pl1,Platinum,133,pl1,code
+https://api.tcgdex.net/v2/en/sets,en,pop9,POP Series 9,17,pop9,code
+https://api.tcgdex.net/v2/en/sets,en,pl2,Rising Rivals,120,pl2,code
+https://api.tcgdex.net/v2/en/sets,en,pl3,Supreme Victors,153,pl3,code
+https://api.tcgdex.net/v2/en/sets,en,pl4,Arceus,111,pl4,code
+https://api.tcgdex.net/v2/en/sets,en,ru1,Pokémon Rumble,16,ru1,code
+https://api.tcgdex.net/v2/en/sets,en,hgss1,HeartGold SoulSilver,124,hgss1,code
+https://api.tcgdex.net/v2/en/sets,en,hgssp,HGSS Black Star Promos,25,hgssp,code
+https://api.tcgdex.net/v2/en/sets,en,tk-hs-r,HS trainer Kit (Raichu),30,tk-hs-r,code
+https://api.tcgdex.net/v2/en/sets,en,tk-hs-g,HS trainer Kit (Gyarados),30,tk-hs-g,code
+https://api.tcgdex.net/v2/en/sets,en,hgss2,Unleashed,96,hgss2,code
+https://api.tcgdex.net/v2/en/sets,en,hgss3,Undaunted,91,hgss3,code
+https://api.tcgdex.net/v2/en/sets,en,hgss4,Triumphant,103,hgss4,code
+https://api.tcgdex.net/v2/en/sets,en,col1,Call of Legends,106,col1,code
+https://api.tcgdex.net/v2/en/sets,en,bw1,Black & White,115,bw1,code
+https://api.tcgdex.net/v2/en/sets,en,bwp,BW Black Star Promos,101,bwp,code
+https://api.tcgdex.net/v2/en/sets,en,2011bw,McDonald's Collection 2011,12,2011bw,code
+https://api.tcgdex.net/v2/en/sets,en,bw2,Emerging Powers,98,bw2,code
+https://api.tcgdex.net/v2/en/sets,en,tk-bw-e,BW trainer Kit (Excadrill),30,tk-bw-e,code
+https://api.tcgdex.net/v2/en/sets,en,tk-bw-z,BW trainer Kit (Zoroark),30,tk-bw-z,code
+https://api.tcgdex.net/v2/en/sets,en,bw3,Noble Victories,102,bw3,code
+https://api.tcgdex.net/v2/en/sets,en,bw4,Next Destinies,103,bw4,code
+https://api.tcgdex.net/v2/en/sets,en,bw5,Dark Explorers,111,bw5,code
+https://api.tcgdex.net/v2/en/sets,en,2012bw,McDonald's Collection 2012,12,2012bw,code
+https://api.tcgdex.net/v2/en/sets,en,bw6,Dragons Exalted,128,bw6,code
+https://api.tcgdex.net/v2/en/sets,en,dv1,Dragon Vault,21,dv1,code
+https://api.tcgdex.net/v2/en/sets,en,bw7,Boundaries Crossed,153,bw7,code
+https://api.tcgdex.net/v2/en/sets,en,bw8,Plasma Storm,138,bw8,code
+https://api.tcgdex.net/v2/en/sets,en,bw9,Plasma Freeze,122,bw9,code
+https://api.tcgdex.net/v2/en/sets,en,bw10,Plasma Blast,105,bw10,code
+https://api.tcgdex.net/v2/en/sets,en,xyp,XY Black Star Promos,216,xyp,code
+https://api.tcgdex.net/v2/en/sets,en,bw11,Legendary Treasures,140,bw11,code
+https://api.tcgdex.net/v2/en/sets,en,rc,Radiant Collection,25,,onderdeel andere set
+https://api.tcgdex.net/v2/en/sets,en,xy0,Kalos Starter Set,39,xy0,code
+https://api.tcgdex.net/v2/en/sets,en,xya,Yellow A Alternate,6,xya,code
+https://api.tcgdex.net/v2/en/sets,en,xy1,XY,146,xy1,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-sy,XY trainer Kit (Sylveon),30,tk-xy-sy,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-n,XY trainer Kit (Noivern),30,tk-xy-n,code
+https://api.tcgdex.net/v2/en/sets,en,xy2,Flashfire,110,xy2,code
+https://api.tcgdex.net/v2/en/sets,en,2014xy,McDonald's Collection 2014,12,2014xy,code
+https://api.tcgdex.net/v2/en/sets,en,xy3,Furious Fists,114,xy3,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-w,XY trainer Kit (Wigglytuff),30,tk-xy-w,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-b,XY trainer Kit (Bisharp),30,tk-xy-b,code
+https://api.tcgdex.net/v2/en/sets,en,xy4,Phantom Forces,124,xy4,code
+https://api.tcgdex.net/v2/en/sets,en,xy5,Primal Clash,164,xy5,code
+https://api.tcgdex.net/v2/en/sets,en,dc1,Double Crisis,34,dc1,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-latia,XY trainer Kit (Latias),30,tk-xy-latia,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-latio,XY trainer Kit (Latios),30,tk-xy-latio,code
+https://api.tcgdex.net/v2/en/sets,en,xy6,Roaring Skies,112,xy6,code
+https://api.tcgdex.net/v2/en/sets,en,xy7,Ancient Origins,101,xy7,code
+https://api.tcgdex.net/v2/en/sets,en,xy8,BREAKthrough,165,xy8,code
+https://api.tcgdex.net/v2/en/sets,en,2015xy,McDonald's Collection 2015,12,2015xy,code
+https://api.tcgdex.net/v2/en/sets,en,xy9,BREAKpoint,126,xy9,code
+https://api.tcgdex.net/v2/en/sets,en,g1,Generations,117,g1 gym1,meerdere
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-p,XY trainer Kit (Pikachu Libre),30,tk-xy-p,code
+https://api.tcgdex.net/v2/en/sets,en,tk-xy-su,XY trainer Kit (Suicune),30,tk-xy-su,code
+https://api.tcgdex.net/v2/en/sets,en,xy10,Fates Collide,129,xy10,code
+https://api.tcgdex.net/v2/en/sets,en,xy11,Steam Siege,116,xy11,code
+https://api.tcgdex.net/v2/en/sets,en,2016xy,McDonald's Collection 2016,12,2016xy,code
+https://api.tcgdex.net/v2/en/sets,en,xy12,Evolutions,113,xy12,code
+https://api.tcgdex.net/v2/en/sets,en,sm1,Sun & Moon,172,sm1,code
+https://api.tcgdex.net/v2/en/sets,en,smp,SM Black Star Promos,248,smp,code
+https://api.tcgdex.net/v2/en/sets,en,tk-sm-l,SM trainer Kit (Lycanroc),30,tk-sm-l,code
+https://api.tcgdex.net/v2/en/sets,en,tk-sm-r,SM trainer Kit (Alolan Raichu),30,tk-sm-r,code
+https://api.tcgdex.net/v2/en/sets,en,sm2,Guardians Rising,169,sm2,code
+https://api.tcgdex.net/v2/en/sets,en,2017sm,McDonald's Collection 2017,12,2017sm,code
+https://api.tcgdex.net/v2/en/sets,en,sm3,Burning Shadows,169,sm3,code
+https://api.tcgdex.net/v2/en/sets,en,sm3.5,Shining Legends,78,sm3.5,code
+https://api.tcgdex.net/v2/en/sets,en,sm4,Crimson Invasion,125,sm4,code
+https://api.tcgdex.net/v2/en/sets,en,sm5,Ultra Prism,173,sm5,code
+https://api.tcgdex.net/v2/en/sets,en,sm6,Forbidden Light,146,sm6,code
+https://api.tcgdex.net/v2/en/sets,en,sm7,Celestial Storm,183,sm7,code
+https://api.tcgdex.net/v2/en/sets,en,sm7.5,Dragon Majesty,78,sm7.5,code
+https://api.tcgdex.net/v2/en/sets,en,2018sm,McDonald's Collection 2018,12,2018sm,code
+https://api.tcgdex.net/v2/en/sets,en,sm8,Lost Thunder,236,sm8,code
+https://api.tcgdex.net/v2/en/sets,en,sm9,Team Up,196,sm9,code
+https://api.tcgdex.net/v2/en/sets,en,det1,Detective Pikachu,18,det1,code
+https://api.tcgdex.net/v2/en/sets,en,sm10,Unbroken Bonds,235,sm10,code
+https://api.tcgdex.net/v2/en/sets,en,sm11,Unified Minds,258,sm11,code
+https://api.tcgdex.net/v2/en/sets,en,sm115,Hidden Fates,69,sm115,code
+https://api.tcgdex.net/v2/en/sets,en,sma,Hidden Fates Shiny Vault,94,sma,code
+https://api.tcgdex.net/v2/en/sets,en,2019sm,McDonald's Collection 2019,12,2019sm,code
+https://api.tcgdex.net/v2/en/sets,en,sm12,Cosmic Eclipse,271,sm12,code
+https://api.tcgdex.net/v2/en/sets,en,swshp,SWSH Black Star Promos,307,swshp,code
+https://api.tcgdex.net/v2/en/sets,en,swsh1,Sword & Shield,216,swsh1,code
+https://api.tcgdex.net/v2/en/sets,en,swsh2,Rebel Clash,209,swsh2,code
+https://api.tcgdex.net/v2/en/sets,en,swsh3,Darkness Ablaze,201,swsh3,code
+https://api.tcgdex.net/v2/en/sets,en,fut2020,Pokémon Futsal 2020,5,fut2020,code
+https://api.tcgdex.net/v2/en/sets,en,swsh3.5,Champion's Path,80,swsh3.5,code
+https://api.tcgdex.net/v2/en/sets,en,swsh4,Vivid Voltage,203,swsh4,code
+https://api.tcgdex.net/v2/en/sets,en,2021swsh,McDonald's Collection 2021,25,2021swsh,code
+https://api.tcgdex.net/v2/en/sets,en,swsh4.5sv,Shining Fates Shiny Vault,122,swsh4.5sv,code
+https://api.tcgdex.net/v2/en/sets,en,swsh4.5,Shining Fates,73,swsh4.5,code
+https://api.tcgdex.net/v2/en/sets,en,swsh5,Battle Styles,183,swsh5,code
+https://api.tcgdex.net/v2/en/sets,en,swsh6,Chilling Reign,233,swsh6,code
+https://api.tcgdex.net/v2/en/sets,en,swsh7,Evolving Skies,237,swsh7,code
+https://api.tcgdex.net/v2/en/sets,en,cel25,Celebrations,25,cel25,code
+https://api.tcgdex.net/v2/en/sets,en,cel25cc,Celebrations Classic Collection,25,cel25cc,code
+https://api.tcgdex.net/v2/en/sets,en,swsh8,Fusion Strike,284,swsh8,code
+https://api.tcgdex.net/v2/en/sets,en,swsh9,Brilliant Stars,186,swsh9,code
+https://api.tcgdex.net/v2/en/sets,en,swsh9tg,Brilliant Stars Trainer Gallery,30,swsh9tg,code
+https://api.tcgdex.net/v2/en/sets,en,swsh10,Astral Radiance,216,swsh10,code
+https://api.tcgdex.net/v2/en/sets,en,swsh10tg,Astral Radiance Trainer Gallery,30,swsh10tg,code
+https://api.tcgdex.net/v2/en/sets,en,swsh10.5,Pokémon GO,88,swsh10.5,code
+https://api.tcgdex.net/v2/en/sets,en,2022swsh,McDonald's Collection 2022,15,2022swsh,code
+https://api.tcgdex.net/v2/en/sets,en,swsh11,Lost Origin,217,swsh11,code
+https://api.tcgdex.net/v2/en/sets,en,swsh11tg,Lost Origin Trainer Gallery,30,swsh11tg,code
+https://api.tcgdex.net/v2/en/sets,en,swsh12tg,Silver Tempest Trainer Gallery,30,swsh12tg,code
+https://api.tcgdex.net/v2/en/sets,en,swsh12,Silver Tempest,215,swsh12,code
+https://api.tcgdex.net/v2/en/sets,en,swsh12.5gg,Crown Zenith Galarian Gallery,70,swsh12.5gg,code
+https://api.tcgdex.net/v2/en/sets,en,swsh12.5,Crown Zenith,160,swsh12.5,code
+https://api.tcgdex.net/v2/en/sets,en,svp,SVP Black Star Promos,226,svp,code
+https://api.tcgdex.net/v2/en/sets,en,sve,Scarlet & Violet Energy,24,sve,code
+https://api.tcgdex.net/v2/en/sets,en,sv01,Scarlet & Violet,258,sv01,code
+https://api.tcgdex.net/v2/en/sets,en,sv02,Paldea Evolved,279,sv02,code
+https://api.tcgdex.net/v2/en/sets,en,2023sv,McDonald's Collection 2023,15,2023sv,code
+https://api.tcgdex.net/v2/en/sets,en,sv03,Obsidian Flames,230,sv03,code
+https://api.tcgdex.net/v2/en/sets,en,sv03.5,151,207,sv03.5,code
+https://api.tcgdex.net/v2/en/sets,en,mfb,My First Battle,48,mfb,code
+https://api.tcgdex.net/v2/en/sets,en,sv04,Paradox Rift,266,sv04,code
+https://api.tcgdex.net/v2/en/sets,en,sv04.5,Paldean Fates,245,sv04.5,code
+https://api.tcgdex.net/v2/en/sets,en,sv05,Temporal Forces,218,sv05,code
+https://api.tcgdex.net/v2/en/sets,en,sv06,Twilight Masquerade,226,sv06,code
+https://api.tcgdex.net/v2/en/sets,en,sv06.5,Shrouded Fable,99,sv06.5,code
+https://api.tcgdex.net/v2/en/sets,en,sv07,Stellar Crown,175,sv07,code
+https://api.tcgdex.net/v2/en/sets,en,P-A,Promos-A,100,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,A1,Genetic Apex,286,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,sv08,Surging Sparks,252,sv08,code
+https://api.tcgdex.net/v2/en/sets,en,2024sv,McDonald's Collection 2024,15,2024sv,code
+https://api.tcgdex.net/v2/en/sets,en,A1a,Mythical Island,86,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,sv08.5,Prismatic Evolutions,180,sv08.5,code
+https://api.tcgdex.net/v2/en/sets,en,A2,Space-Time Smackdown,207,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,A2a,Triumphant Light,96,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,A2b,Shining Revelry,111,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,sv09,Journey Together,190,sv09,code
+https://api.tcgdex.net/v2/en/sets,en,A3,Celestial Guardians,239,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,A3a,Extradimensional Crisis,103,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,sv10,Destined Rivals,244,sv10,code
+https://api.tcgdex.net/v2/en/sets,en,A3b,Eevee Grove,107,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,sv10.5b,Black Bolt,172,sv10.5b,code
+https://api.tcgdex.net/v2/en/sets,en,sv10.5w,White Flare,173,sv10.5w,code
+https://api.tcgdex.net/v2/en/sets,en,A4,Wisdom of Sea and Sky,241,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,A4a,Secluded Springs,105,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,mee,Mega Evolution Energy,16,mee,code
+https://api.tcgdex.net/v2/en/sets,en,mep,MEP Black Star Promos,119,mep,code
+https://api.tcgdex.net/v2/en/sets,en,me01,Mega Evolution,188,me01,code
+https://api.tcgdex.net/v2/en/sets,en,B1,Mega Rising,331,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,me02,Phantasmal Flames,130,me02,code
+https://api.tcgdex.net/v2/en/sets,en,B1a,Crimson Blaze,103,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,B2,Fantastical Parade,234,base4,Pocket
+https://api.tcgdex.net/v2/en/sets,en,me02.5,Ascended Heroes,295,me02.5,code
+https://api.tcgdex.net/v2/en/sets,en,B2a,Paldean Wonders,131,,Pocket
+https://api.tcgdex.net/v2/en/sets,en,me03,Perfect Order,124,me03,code
+https://api.tcgdex.net/v2/en/sets,en,me04,Chaos Rising,122,me04,code
+https://api.tcgdex.net/v2/en/sets,en,me05,Pitch Black,120,me05,code
+https://api.tcgdex.net/v2/en/sets,en,30th,30th Celebration,161,30th,code
+https://api.tcgdex.net/v2/en/sets,en,30th-c,30th Classic Collection,30,30th-c,code
+https://api.tcgdex.net/v2/en/sets,en,me06,Delta Reign,141,me06,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG1,拡張パック,102,ja:PMCG1,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG2,ポケモンジャングル,48,ja:PMCG2,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG3,化石の秘密,48,ja:PMCG3,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG4,ロケット団,65,ja:PMCG4,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG5,リーダーズスタジアム,96,ja:PMCG5,code
+https://api.tcgdex.net/v2/ja/sets,ja,PMCG6,闇からの挑戦,98,ja:PMCG6,code
+https://api.tcgdex.net/v2/ja/sets,ja,neo1,金、銀、新世界へ...,96,ja:neo1,code
+https://api.tcgdex.net/v2/ja/sets,ja,neo2,遺跡をこえて...,57,ja:neo2,code
+https://api.tcgdex.net/v2/ja/sets,ja,neo3,めざめる伝説,57,ja:neo3,code
+https://api.tcgdex.net/v2/ja/sets,ja,neo4,闇、そして光へ...,113,ja:neo4,code
+https://api.tcgdex.net/v2/ja/sets,ja,VS1,ポケモンカード★VS,143,ja:VS1,code
+https://api.tcgdex.net/v2/ja/sets,ja,web1,ポケモンカード★web,48,ja:web1,code
+https://api.tcgdex.net/v2/ja/sets,ja,E1,基本拡張パック,128,ja:E1,code
+https://api.tcgdex.net/v2/ja/sets,ja,E2,地図にない町,92,ja:E2,code
+https://api.tcgdex.net/v2/ja/sets,ja,E3,海からの風,90,ja:E3,code
+https://api.tcgdex.net/v2/ja/sets,ja,E4,裂けた大地,91,ja:E4,code
+https://api.tcgdex.net/v2/ja/sets,ja,E5,神秘なる山,91,ja:E5,code
+https://api.tcgdex.net/v2/ja/sets,ja,ADV1,拡張パック,55,ja:ADV1,code
+https://api.tcgdex.net/v2/ja/sets,ja,ADV2,砂漠のきせき,53,ja:ADV2,code
+https://api.tcgdex.net/v2/ja/sets,ja,ADV3,天空の覇者,54,ja:ADV3,code
+https://api.tcgdex.net/v2/ja/sets,ja,ADV4,強化拡張パックex1マグマVSアクア ふたつの野望,80,ja:ADV4,code
+https://api.tcgdex.net/v2/ja/sets,ja,ADV5,とかれた封印,83,ja:ADV5,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG1,伝説の飛翔,82,ja:PCG1,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG2,蒼空の激突,82,ja:PCG2,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG3,ロケット団の逆襲,85,ja:PCG3,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG4,金の空、銀の海,106,ja:PCG4,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG5,まぼろしの森,86,ja:PCG5,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG6,ホロンの研究塔,86,ja:PCG6,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG7,ホロンの幻影,52,ja:PCG7,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG8,きせきの結晶,75,ja:PCG8,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG9,さいはての攻防,68,ja:PCG9,code
+https://api.tcgdex.net/v2/ja/sets,ja,PCG10,ワールドチャンピオンズパック,108,ja:PCG10,code
+https://api.tcgdex.net/v2/ja/sets,ja,L1a,ハートゴールドコレクション,70,ja:L1a,code
+https://api.tcgdex.net/v2/ja/sets,ja,L1b,ソウルシルバーコレクション,70,ja:L1b,code
+https://api.tcgdex.net/v2/ja/sets,ja,L2,よみがえる伝説,70,ja:L2,code
+https://api.tcgdex.net/v2/ja/sets,ja,LL,強化パック ロストリンク,40,ja:LL,code
+https://api.tcgdex.net/v2/ja/sets,ja,L3,頂上大激突,70,ja:L3,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW1b,ホワイトコレクション,53,ja:BW1b,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW1a,ブラックコレクション,53,ja:BW1a,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW2,レッドコレクション,66,ja:BW2,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW3a,サイコドライブ,52,ja:BW3a,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW3b,ヘイルブリザード,52,ja:BW3b,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW4,ダークラッシュ,69,ja:BW4,code
+https://api.tcgdex.net/v2/ja/sets,ja,DS,ドラゴンセレクション,20,ja:DS,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW5b,リューノブレード,50,ja:BW5b,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW5a,リューズブラスト,50,ja:BW5a,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW6a,フリーズボルト,59,ja:BW6a,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW6b,コールドフレア,59,ja:BW6b,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW7,プラズマゲイル,70,ja:BW7,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW8a,ラセンフォース,58,ja:BW8a,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW8b,ライデンナックル,51,ja:BW8b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SC,シャイニーコレクション,20,ja:SC,code
+https://api.tcgdex.net/v2/ja/sets,ja,BW9,メガロキャノン,76,ja:BW9,code
+https://api.tcgdex.net/v2/ja/sets,ja,EBB,EXバトルブースト,96,ja:EBB,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY1b,コレクションY,60,ja:XY1b,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY1a,コレクションX,60,ja:XY1a,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY2,ワイルドブレイズ,80,ja:XY2,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY3,ライジングフィスト,96,ja:XY3,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY4,ファントムゲート,88,ja:XY4,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY5b,タイダルストーム,70,ja:XY5b,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY5a,ガイアボルケーノ,70,ja:XY5a,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP1,マグマ団VSアクア団 ダブルクライシス,34,ja:CP1,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY6,エメラルドブレイク,78,ja:XY6,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY7,バンデットリング,81,ja:XY7,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP2,伝説キラコレクション,27,ja:CP2,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY8b,赤い閃光,59,ja:XY8b,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY8a,青い衝撃,59,ja:XY8a,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY9,破天の怒り,80,ja:XY9,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP3,ポケキュンコレクション,32,ja:CP3,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY10,めざめる超王,78,ja:XY10,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP4,プレミアムチャンピオンパック EX×M×BREAK,131,ja:CP4,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY11a,爆熱の闘士,54,ja:XY11a,code
+https://api.tcgdex.net/v2/ja/sets,ja,XY11b,冷酷の反逆者,54,ja:XY11b,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP5,冷酷の反逆者,36,ja:CP5,code
+https://api.tcgdex.net/v2/ja/sets,ja,CP6,ポケットモンスターカードゲーム 拡張パック 20th Anniversary,87,ja:CP6,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM0,ピカチュウと新しい仲間たち,4,ja:SM0,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM1S,コレクションサン,73,ja:SM1S,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM1M,コレクションムーン,73,ja:SM1M,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM1+,サン＆ムーン,51,ja:SM1+ ja:SM1p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM2K,キミを待つ島々,61,ja:SM2K,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM2L,アローラの月光,62,ja:SM2L,code
+https://api.tcgdex.net/v2/ja/sets,ja,sm2+,新たなる試練の向こう,49,ja:SM2p ja:sm2+,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM3H,闘う虹を見たか,64,ja:SM3H,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM3N,光を喰らう闇,64,ja:SM3N,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM3p,ひかる伝説,82,ja:SM3p,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM4A,超次元の暴獣,61,ja:SM4A,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM4S,覚醒の勇者,62,ja:SM4S,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM4+,GXバトルブースト,114,ja:SM4+ ja:SM4p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM5M,ウルトラムーン,78,ja:SM5M,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM5S,ウルトラサン,78,ja:SM5S,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM5+,ウルトラフォース,50,ja:SM5+ ja:SM5p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM6,禁断の光,110,ja:SM6,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM6a,ドラゴンストーム,66,ja:SM6a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM6b,チャンピオンロード,86,ja:SM6b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM7,裂空のカリスマ,112,ja:SM7,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM7b,フェアリーライズ,63,ja:SM7b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM7a,迅雷スパーク,73,ja:SM7a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM8,超爆インパクト,111,ja:SM8,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM8a,ダークオーダー,65,ja:SM8a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM8b,GXウルトラシャイニー,250,ja:SM8b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM9,タッグボルト,118,ja:SM9,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM9a,ナイトユニゾン,70,ja:SM9a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM9b,フルメタルウォール,69,ja:SM9b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM10,ダブルブレイズ,116,ja:SM10,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM10a,ジージーエンド,69,ja:SM10a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SMP2,名探偵ピカチュウ,24,ja:SMP2,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM10b,スカイレジェンド,69,ja:SM10b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM11,ミラクルツイン,115,ja:SM11,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM11a,リミックスバウト,80,ja:SM11a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM11b,ドリームリーグ,75,ja:SM11b,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM12,オルタージェネシス,117,ja:SM12,code
+https://api.tcgdex.net/v2/ja/sets,ja,SM12a,TAG TEAM GX タッグオールスターズ,226,ja:SM12a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S1H,シールド,60,ja:S1H,code
+https://api.tcgdex.net/v2/ja/sets,ja,S1W,ソード,60,ja:S1W,code
+https://api.tcgdex.net/v2/ja/sets,ja,S1a,VMAXライジング,70,ja:S1a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S2,反逆クラッシュ,96,ja:S2,code
+https://api.tcgdex.net/v2/ja/sets,ja,S3,ムゲンゾーン,100,ja:S3,code
+https://api.tcgdex.net/v2/ja/sets,ja,S3a,伝説の鼓動,76,ja:S3a,code
+https://api.tcgdex.net/v2/ja/sets,ja,CS3b,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS1.5,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS2b,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS4a,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS2a,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS3.5,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS3D,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CSA,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS3a,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS4,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS4b,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS1b,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS4Da,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS2.5,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,CS1a,トリプレットビート,101,ja:SV1a,naam
+https://api.tcgdex.net/v2/ja/sets,ja,SM5p,ウルトラフォース,63,ja:SM5+ ja:SM5p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM2p,新たなる試練の向こう,65,ja:SM2p ja:sm2+,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM1p,サン＆ムーン,68,ja:SM1+ ja:SM1p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,SM4p,GXバトルブースト,125,ja:SM4+ ja:SM4p,meerdere
+https://api.tcgdex.net/v2/ja/sets,ja,M1L,メガブレイブ,92,ja:M1L,code
+https://api.tcgdex.net/v2/ja/sets,ja,M3,ムニキスゼロ,117,ja:M3,code
+https://api.tcgdex.net/v2/ja/sets,ja,MF,30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー,49,ja:MF,code
+https://api.tcgdex.net/v2/ja/sets,ja,M4,ニンジャスピナー,120,ja:M4,code
+https://api.tcgdex.net/v2/ja/sets,ja,MBG,スターターセットMEGA メガゲンガーex,22,ja:MBG,code
+https://api.tcgdex.net/v2/ja/sets,ja,MC,スタートデッキ100 バトルコレクション,774,ja:MC,code
+https://api.tcgdex.net/v2/ja/sets,ja,M-P,メガ プロモカード,132,ja:M-P,code
+https://api.tcgdex.net/v2/ja/sets,ja,M2a,MEGAドリームex,250,ja:M2a,code
+https://api.tcgdex.net/v2/ja/sets,ja,M5,アビスアイ,118,ja:M5,code
+https://api.tcgdex.net/v2/ja/sets,ja,M6,ストームエメラルダ,113,ja:M6,code
+https://api.tcgdex.net/v2/ja/sets,ja,M2,インフェルノX,116,ja:M2,code
+https://api.tcgdex.net/v2/ja/sets,ja,M6a,30th CELEBRATION,176,ja:M6a,code
+https://api.tcgdex.net/v2/ja/sets,ja,M1S,メガシンフォニア,92,ja:M1S,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV1V,バイオレットex,108,ja:SV1V,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV2P,スノーハザード,99,ja:SV2P,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV7,ステラミラクル,135,ja:SV7,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV4K,古代の咆哮,95,ja:SV4K,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV8,超電ブレイカー,138,ja:SV8,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV11W,ホワイトフレア,174,ja:SV11W,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV2D,クレイバースト,99,ja:SV2D,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV3a,レイジングサーフ,92,ja:SV3a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SVLS,スターターセット テラスタイプ：ステラ ソウブレイズex,22,ja:SVLS,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV6,変幻の仮面,133,ja:SV6,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV11B,ブラックボルト,174,ja:SV11B,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV-P,スカーレット&バイオレット プロモカード,288,ja:SV-P,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV7a,楽園ドラゴーナ,94,ja:SV7a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV4M,未来の一閃,95,ja:SV4M,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV9a,熱風のアリーナ,92,ja:SV9a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV3,黒炎の支配者,141,ja:SV3,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV8a,テラスタルフェスex,237,ja:SV8a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV10,ロケット団の栄光,132,ja:SV10,code
+https://api.tcgdex.net/v2/ja/sets,ja,SVK,デッキビルドBOX ステラミラクル,44,ja:SVK,code
+https://api.tcgdex.net/v2/ja/sets,ja,WCS23,ポケモンワールドチャンピオンシップス2023横浜 記念デッキ「ピカチュウ」,30,ja:WCS23,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV2a,ポケモンカード151,210,ja:SV2a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV1a,トリプレットビート,103,ja:SV1a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV1S,スカーレットex,108,ja:SV1S,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV4a,シャイニートレジャーex,360,ja:SV4a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV5a,クリムゾンヘイズ,96,ja:SV5a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV9,バトルパートナーズ,132,ja:SV9,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV5K,ワイルドフォース,100,ja:SV5K,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV5M,サイバージャッジ,100,ja:SV5M,code
+https://api.tcgdex.net/v2/ja/sets,ja,SV6a,ナイトワンダラー,94,ja:SV6a,code
+https://api.tcgdex.net/v2/ja/sets,ja,SVLN,スターターセット テラスタイプ：ステラ ニンフィアex,22,ja:SVLN,code
+https://api.tcgdex.net/v2/ja/sets,ja,S4,仰天のボルテッカー,100,ja:S4,code
+https://api.tcgdex.net/v2/ja/sets,ja,S10a,ダークファンタズマ,99,ja:S10a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S10P,スペースジャグラー,88,ja:S10P,code
+https://api.tcgdex.net/v2/ja/sets,ja,S6K,漆黒のガイスト,95,ja:S6K,code
+https://api.tcgdex.net/v2/ja/sets,ja,S12,パラダイムトリガー,125,ja:S12,code
+https://api.tcgdex.net/v2/ja/sets,ja,S6a,イーブイヒーローズ,69,ja:S6a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S7R,蒼空ストリーム,67,ja:S7R,code
+https://api.tcgdex.net/v2/ja/sets,ja,S8a,25th アニバーサリーコレクション,28,ja:S8a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S8b,VMAXクライマックス,285,ja:S8b,code
+https://api.tcgdex.net/v2/ja/sets,ja,S8,フュージョンアーツ,129,ja:S8,code
+https://api.tcgdex.net/v2/ja/sets,ja,S5a,双璧のファイター,70,ja:S5a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S5R,連撃マスター,91,ja:S5R,code
+https://api.tcgdex.net/v2/ja/sets,ja,S11,ロストアビス,127,ja:S11,code
+https://api.tcgdex.net/v2/ja/sets,ja,S4a,シャイニースターV,190,ja:S4a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S5I,一撃マスター,91,ja:S5I,code
+https://api.tcgdex.net/v2/ja/sets,ja,S10b,Pokémon GO,71,ja:S10b,code
+https://api.tcgdex.net/v2/ja/sets,ja,S2a,爆炎ウォーカー,70,ja:S2a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S10D,タイムゲイザー,88,ja:S10D,code
+https://api.tcgdex.net/v2/ja/sets,ja,S9a,バトルリージョン,93,ja:S9a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S7D,摩天パーフェクト,90,ja:S7D,code
+https://api.tcgdex.net/v2/ja/sets,ja,S11a,白熱のアルカナ,94,ja:S11a,code
+https://api.tcgdex.net/v2/ja/sets,ja,S6H,白銀のランス,95,ja:S6H,code
+https://api.tcgdex.net/v2/ja/sets,ja,S9,スターバース,127,ja:S9,code
+https://api.tcgdex.net/v2/ja/sets,ja,S12a,VSTARユニバース,258,ja:S12a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM1S,썬 컬렉션,60,ko:SM1S,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM1M,문 컬렉션,60,ko:SM1M,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM1+,썬&문,51,ko:SM1+,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM2K,알로라의 햇빛,50,ko:SM2K,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM2L,알로라의 달빛,50,ko:SM2L,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM3H,어둠을 밝힌 무지개,51,ko:SM3H,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM3N,빛을 삼킨 어둠,51,ko:SM3N,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM3p,빛나는 전설,72,ko:SM3p,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM4A,초차원의 침략자,50,ko:SM4A,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM4S,각성의 용사,50,ko:SM4S,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM4+,GX 배틀부스트,114,ko:SM4+,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM5M,울트라문,66,ko:SM5M,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM5S,울트라썬,66,ko:SM5S,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM5+,울트라포스,50,ko:SM5+,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM6,금단의 빛,94,ko:SM6,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM6a,드래곤스톰,53,ko:SM6a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM6b,챔피언로드,66,ko:SM6b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM7,창공의 카리스마,96,ko:SM7,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM7b,페어리라이즈,50,ko:SM7b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM7a,플라스마 스파크,50,ko:SM7a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM8,버스트임팩트,95,ko:SM8,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM8a,다크오더,52,ko:SM8a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM8b,GX 울트라샤이니 ULTIMATE,150,ko:SM8b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM9,태그볼트,95,ko:SM9,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM9a,나이트유니슨,55,ko:SM9a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM9b,풀메탈월,54,ko:SM9b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM10,더블블레이즈,95,ko:SM10,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM10a,GG엔드,54,ko:SM10a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SMP2,명탐정 피카츄,24,ko:SMP2,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM10b,스카이레전드,54,ko:SM10b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM11,미라클트윈,94,ko:SM11,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM11a,리믹스바우트,64,ko:SM11a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM11b,드림리그,49,ko:SM11b,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM12,얼터제네시스,95,ko:SM12,code
+https://api.tcgdex.net/v2/ko/sets,ko,SM12a,TAG TEAM GX 태그올스타즈,173,ko:SM12a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S1H,실드,60,ko:S1H,code
+https://api.tcgdex.net/v2/ko/sets,ko,S1W,소드,60,ko:S1W,code
+https://api.tcgdex.net/v2/ko/sets,ko,S1a,VMAX라이징,70,ko:S1a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S2,반역크래시,96,ko:S2,code
+https://api.tcgdex.net/v2/ko/sets,ko,S3,무한존,100,ko:S3,code
+https://api.tcgdex.net/v2/ko/sets,ko,S3a,전설의 고동,76,ko:S3a,code
+https://api.tcgdex.net/v2/ko/sets,ko,CS3b,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS1.5,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS2b,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS4a,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS2a,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS3.5,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS3D,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CSA,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS3a,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS4,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS4b,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS1b,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS4Da,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS2.5,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,CS1a,트리플렛비트,101,ko:SV1a,naam
+https://api.tcgdex.net/v2/ko/sets,ko,SV1V,바이올렛ex,78,ko:SV1V,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV2P,스노해저드,71,ko:SV2P,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV4K,고대의 포효,95,ko:SV4K,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV2D,클레이버스트,71,ko:SV2D,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV3a,레이징서프,62,ko:SV3a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV6,변환의 가면,101,ko:SV6,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV4M,미래의 일섬,95,ko:SV4M,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV3,흑염의 지배자,108,ko:SV3,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV2a,포켓몬 카드 151,165,ko:SV2a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV1a,트리플렛비트,73,ko:SV1a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV1S,스칼렛ex,78,ko:SV1S,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV4a,샤이니트레저 ex,190,ko:SV4a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV5a,크림슨헤이즈,66,ko:SV5a,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV5K,와일드포스,71,ko:SV5K,code
+https://api.tcgdex.net/v2/ko/sets,ko,SV5M,사이버저지,71,ko:SV5M,code
+https://api.tcgdex.net/v2/ko/sets,ko,S4,앙천의 볼트태클,100,ko:S4,code
+https://api.tcgdex.net/v2/ko/sets,ko,S10a,다크판타스마,71,ko:S10a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S10P,스페이스저글러,67,ko:S10P,code
+https://api.tcgdex.net/v2/ko/sets,ko,S6K,칠흑의 가이스트,70,ko:S6K,code
+https://api.tcgdex.net/v2/ko/sets,ko,S12,패러다임트리거,98,ko:S12,code
+https://api.tcgdex.net/v2/ko/sets,ko,S6a,이브이 히어로즈,69,ko:S6a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S7R,창공의스트림,67,ko:S7R,code
+https://api.tcgdex.net/v2/ko/sets,ko,S8a,25th Anniversary,28,ko:S8a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S8b,VMAX 클라이맥스,184,ko:S8b,code
+https://api.tcgdex.net/v2/ko/sets,ko,S8,퓨전아츠,100,ko:S8,code
+https://api.tcgdex.net/v2/ko/sets,ko,S5a,쌍벽의 파이터,70,ko:S5a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S5R,연격마스터,70,ko:S5R,code
+https://api.tcgdex.net/v2/ko/sets,ko,S11,트리플렛비트,100,ko:S11,code
+https://api.tcgdex.net/v2/ko/sets,ko,S4a,샤이니스타V,190,ko:S4a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S5I,일격마스터,70,ko:S5I,code
+https://api.tcgdex.net/v2/ko/sets,ko,S10b,Pokémon GO,71,ko:S10b,code
+https://api.tcgdex.net/v2/ko/sets,ko,S2a,폭염워커,70,ko:S2a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S10D,타임게이저,67,ko:S10D,code
+https://api.tcgdex.net/v2/ko/sets,ko,S9a,배틀리전,67,ko:S9a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S7D,마천퍼펙트,67,ko:S7D,code
+https://api.tcgdex.net/v2/ko/sets,ko,S11a,백열의 아르카나,68,ko:S11a,code
+https://api.tcgdex.net/v2/ko/sets,ko,S6H,백은의 랜스,70,ko:S6H,code
+https://api.tcgdex.net/v2/ko/sets,ko,S9,스타버스,100,ko:S9,code
+https://api.tcgdex.net/v2/ko/sets,ko,S12a,VSTAR 유니버스,172,ko:S12a,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM1cC,横空出世 泽,151,zh-cn:CSM1cC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM1aC,横空出世 赫,151,zh-cn:CSM1aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM1bC,横空出世 苍,151,zh-cn:CSM1bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm1a,风暴涌现,211,zh-cn:CSM1aC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm1b,风暴涌现,204,zh-cn:CSM1bC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm1c,风暴涌现,212,zh-cn:CSM1cC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm1.5,战斗精英,151,zh-cn:CSM1.5C,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM1.5C,对战精英,60,zh-cn:CSM1.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM2bC,交相辉映 魁,150,zh-cn:CSM2bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm2c,闪耀协同效应,192,zh-cn:CSM2cC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm2a,闪耀协同效应,194,zh-cn:CSM2aC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM2aC,交相辉映 沐,150,zh-cn:CSM2aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm2b,闪耀协同效应,193,zh-cn:CSM2bC,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM2cC,交相辉映 唤,150,zh-cn:CSM2cC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,csm2.5,精彩的比赛,151,zh-cn:CSM2.5C,broncontrole china.csv
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSM2.5C,炫奇争胜,61,zh-cn:CSM2.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSMPiC,对战派对组合 奖励包,48,zh-cn:CSMPiC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS1aC,横空出世 赫,135,zh-cn:CS1aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS1bC,极巨争锋 焰,136,zh-cn:CS1bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS1.5C,极巨攻防,55,zh-cn:CS1.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS2bC,浓墨重彩 靛,115,zh-cn:CS2bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS2aC,浓墨重彩 黎,115,zh-cn:CS2aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS2.5C,璀璨反击,59,zh-cn:CS2.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS3aC,洪荒演武 茂,125,zh-cn:CS3aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS3bC,洪荒演武 激,122,zh-cn:CS3bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS3.5C,怒炎灼天,66,zh-cn:CS3.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS4bC,九彩汇聚 源,132,zh-cn:CS4bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS4aC,九彩汇聚 朋,132,zh-cn:CS4aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS4.5C,终末炎舞,63,zh-cn:CS4.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS5aC,勇魅群星 魅,127,zh-cn:CS5aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS5bC,勇魅群星 勇,128,zh-cn:CS5bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS5.5C,暗影夺辉,66,zh-cn:CS5.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS6bC,碧海暗影 逐,131,zh-cn:CS6bC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS6aC,碧海暗影 啸,131,zh-cn:CS6aC,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CS6.5C,胜象星引,72,zh-cn:CS6.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV1C,宝石包 第一卷,9,zh-cn:CSV1C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV1C,亘古开来,127,zh-cn:CSV1C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV2C,奇迹启程,128,zh-cn:CSV2C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV3C,无畏太晶,130,zh-cn:CSV3C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CBB2C,宝石包Vol.2,15,zh-cn:CBB2C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV4C,嘉奖回合,129,zh-cn:CSV4C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV5C,黑晶炽诚,129,zh-cn:CSV5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CBB3C,宝石包Vol.3,7,zh-cn:CBB3C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV6C,真实玄虚,128,zh-cn:CSV6C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV7C,利刃猛醒,204,zh-cn:CSV7C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CBB4C,宝石包 Vol.4,7,zh-cn:CBB4C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV8C,璀璨诡幻,207,zh-cn:CSV8C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CBB5C,宝石包 Vol.5,7,zh-cn:CBB5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV9C,星彩晶璃,208,zh-cn:CSV9C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,CSV9.5C,太晶盛聚,208,zh-cn:CSV9.5C,code
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV7,星晶奇跡,132,zh-tw:SV7,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV8,超電突圍,106,zh-tw:SV8,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV7a,樂園騰龍,64,zh-tw:SV7a,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV9a,熱風競技場,92,zh-tw:SV9a,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV8a,太晶慶典ex,237,zh-tw:SV8a,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV10,火箭隊的榮耀,98,zh-tw:SV10,controle Taiwan
+https://api.tcgdex.net/v2/zh-cn/sets,zh-cn,SV9,對戰搭檔,100,zh-tw:SV9,controle Taiwan
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC2D,無極力量,157,zh-tw:SC2D,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC2b,無極力量 SET B,144,zh-tw:SC2b,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC2a,無極力量 SET A,145,zh-tw:SC2a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS3b,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS1.5,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS2b,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS4a,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS2a,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS3.5,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS3D,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CSA,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS3a,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS4,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS4b,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS1b,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS4Da,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS2.5,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,CS1a,三連音爆,101,zh-tw:SV1a,naam
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV1V,紫ex,78,zh-tw:SV1V,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV2P,冰雪險境,71,zh-tw:SV2P,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV7,星晶奇跡,132,zh-tw:SV7,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV4K,古代咆哮,66,zh-tw:SV4K,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV8,超電突圍,106,zh-tw:SV8,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVHM,閃色寶藏ex,24,zh-tw:SVHM,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV2D,碟旋暴擊,71,zh-tw:SV2D,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV3a,激狂駭浪,89,zh-tw:SV3a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV6,變幻假面,130,zh-tw:SV6,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVD,ex初階牌組,147,zh-tw:SVD,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV-P,特典卡 朱&紫,94,zh-tw:SV-P,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVF,黯焰支配者,46,zh-tw:SVF,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV7a,樂園騰龍,64,zh-tw:SV7a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVAL,起始組合ex 呆火鱷&電龍 ex,23,zh-tw:SVAL,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV4M,未來閃光,66,zh-tw:SV4M,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV9a,熱風競技場,92,zh-tw:SV9a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVEM,超夢ex,21,zh-tw:SVEM,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV3,黯焰支配者,138,zh-tw:SV3,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV8a,太晶慶典ex,237,zh-tw:SV8a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVAW,起始組合ex 潤水鴨&謎擬Ｑ ex,25,zh-tw:SVAW,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV10,火箭隊的榮耀,98,zh-tw:SV10,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVP1,ex特別組合,7,zh-tw:SVP1,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV2a,寶可夢卡牌151,207,zh-tw:SV2a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVC,皮卡丘特別組合,22,zh-tw:SVC,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV1a,三連音爆,73,zh-tw:SV1a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV1S,朱ex,78,zh-tw:SV1S,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV4a,閃色寶藏ex,314,zh-tw:SV4a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV5a,緋紅薄霧,66,zh-tw:SV5a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV9,對戰搭檔,100,zh-tw:SV9,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVEL,骨紋巨聲鱷ex,21,zh-tw:SVEL,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV5K,狂野之力,71,zh-tw:SV5K,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVB,頂級訓練家收藏箱ex,36,zh-tw:SVB,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV5M,異度審判,97,zh-tw:SV5M,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVHK,未來密勒頓ex,24,zh-tw:SVHK,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SV6a,黑夜漫遊者,64,zh-tw:SV6a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SVAM,起始組合ex 新葉喵&路卡利歐 ex,25,zh-tw:SVAM,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S4,驚天伏特攻擊,100,zh-tw:S4,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S10a,黑暗亡靈,71,zh-tw:S10a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S10P,空間魔術師,67,zh-tw:S10P,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S6K,漆黑幽魂,70,zh-tw:S6K,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S12,思維激盪,114,zh-tw:S12,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SCA,搭檔,135,zh-tw:SCA,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SLD,起始組合VSTAR 達克萊伊,21,zh-tw:SLD,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SI,初階牌組100,422,zh-tw:SI,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S6a,伊布英雄,69,zh-tw:S6a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SCD,強大,159,zh-tw:SCD,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S7R,蒼空烈流,67,zh-tw:S7R,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SCB,挑戰,156,zh-tw:SCB,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SCC,進化,172,zh-tw:SCC,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S8a,25週年收藏款,33,zh-tw:S8a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S8b,VMAX絕群壓軸,184,zh-tw:S8b,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S8,匯流藝術,100,zh-tw:S8,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S5a,雙璧戰士,70,zh-tw:S5a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S5R,連撃大師,70,zh-tw:S5R,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S11,三連音爆,100,zh-tw:S11,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SDL,噴火龍,21,zh-tw:SDL,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SH,寶可夢卡牌家庭組合,59,zh-tw:SH,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S4a,閃色明星V,190,zh-tw:S4a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SJ,藏瑪然特VS無極汰那,30,zh-tw:SJ,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SN,初階牌組100 特別版,25,zh-tw:SN,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SDP,皮卡丘,22,zh-tw:SDP,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S5I,一撃大師,70,zh-tw:S5I,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S10b,Pokémon GO,79,zh-tw:S10b,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S10D,時間觀察者,67,zh-tw:S10D,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S9a,對戰地區,67,zh-tw:S9a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S7D,摩天巔峰,67,zh-tw:S7D,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SDM,超夢,22,zh-tw:SDM,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC1D,劍&盾,164,zh-tw:SC1D,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SPZ,VSTAR&VMAX 高級牌組 捷拉奧拉,20,zh-tw:SPZ,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SPD,VSTAR&VMAX 高級牌組 代歐奇希斯,20,zh-tw:SPD,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S11a,白熱奧祕,68,zh-tw:S11a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC1b,劍&盾 SET B,171,zh-tw:SC1b,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S6H,銀白戰槍,70,zh-tw:S6H,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SP6,VSTAR特別組合,6,zh-tw:SP6,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S9,星星誕生,100,zh-tw:S9,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SP5,強大,4,zh-tw:SP5,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SC1a,劍&盾 SET A,172,zh-tw:SC1a,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SLL,起始組合VSTAR 路卡利歐,22,zh-tw:SLL,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,SK,頂級訓練家收藏箱 VSTAR,30,zh-tw:SK,code
+https://api.tcgdex.net/v2/zh-tw/sets,zh-tw,S12a,天地萬物VSTAR,250,zh-tw:S12a,code
+https://dexli.st/sets/japan/m7a,ja,M7a,MEGA × MEGA Parade,4,,onderzoek
+https://dexli.st/sets/japan/m7,ja,M7,Aura Seeker,114,ja:M7,code
+https://dexli.st/sets/japan/mg-mega,ja,MG,"Mega Feraligatr, Mega Dragonite & Mega Gengar Special Deck Set",38,ja:MG,code
+https://dexli.st/sets/japan/m6a,ja,M6a,30th Celebration,176,ja:M6a,code
+https://dexli.st/sets/japan/mf,ja,MF,30th Celebration Premium Deck Set Espeon & Umbreon,49,ja:MF,code
+https://dexli.st/sets/japan/m6,ja,M6,Storm Emeralda,113,ja:M6,code
+https://dexli.st/sets/japan/mee,ja,MEE,ex Starter Set Eevee ex,20,ja:MEE,code
+https://dexli.st/sets/japan/mem,ja,MEM,ex Starter Set Sprigatito & Meowscarada ex,18,ja:MEM,code
+https://dexli.st/sets/japan/mez,ja,MEZ,ex Starter Set Zorua & Zoroark ex,20,ja:MEZ,code
+https://dexli.st/sets/japan/m5,ja,M5,Abyss Eye,118,ja:M5,code
+https://dexli.st/sets/japan/m4,ja,M4,Ninja Spinner,120,ja:M4,code
+https://dexli.st/sets/japan/m3,ja,M3,Nihil Zero,117,ja:M3,code
+https://dexli.st/sets/japan/mc,ja,MC,Starter Decks 100 Battle Collection,774,ja:MC,code
+https://dexli.st/sets/japan/mp1,ja,MP1,Starter Decks 100 Battle Collection CoroCiao ver.,23,,onderzoek
+https://dexli.st/sets/japan/m2a,ja,M2a,Mega Dream ex,250,ja:M2a,code
+https://dexli.st/sets/japan/m2,ja,M2,Inferno X,116,ja:M2,code
+https://dexli.st/sets/japan/mbd,ja,MBD,MEGA Starter Set Mega Diancie ex,23,ja:MBD,code
+https://dexli.st/sets/japan/mbg,ja,MBG,MEGA Starter Set Mega Gengar ex,23,ja:MBG,code
+https://dexli.st/sets/japan/m1l,ja,M1L,Mega Brave,92,ja:M1L,code
+https://dexli.st/sets/japan/m1s,ja,M1S,Mega Symphonia,92,ja:M1S,code
+https://dexli.st/sets/japan/ma,ja,MA,Premium Trainer Box MEGA,51,ja:MA,code
+https://dexli.st/sets/japan/m-p,ja,M-P,M-P Promotional Cards,192,ja:M-P,code
+https://dexli.st/sets/japan/sv11b,ja,SV11B,Black Bolt,174,ja:SV11B,code
+https://dexli.st/sets/japan/sv11w,ja,SV11W,White Flare,174,ja:SV11W,code
+https://dexli.st/sets/japan/sv10,ja,SV10,Glory of Team Rocket,132,ja:SV10,code
+https://dexli.st/sets/japan/sv9a,ja,SV9a,Heat Wave Arena,92,ja:SV9a,code
+https://dexli.st/sets/japan/svod,ja,SVOD,ex Starter Set Steven's Beldum & Metagross ex,19,ja:SVOD,code
+https://dexli.st/sets/japan/svom,ja,SVOM,ex Starter Set Marnie's Morpeko & Grimmsnarl ex,20,ja:SVOM,code
+https://dexli.st/sets/japan/sv9,ja,SV9,Battle Partners,132,ja:SV9,code
+https://dexli.st/sets/japan/svn,ja,SVN,Battle Partners Deck Build Box,45,ja:SVN,code
+https://dexli.st/sets/japan/sv8a,ja,SV8a,Terastal Fest ex,237,ja:SV8a,code
+https://dexli.st/sets/japan/svm,ja,SVM,Starter Decks Generations,175,ja:SVM,code
+https://dexli.st/sets/japan/sv8,ja,SV8,Super Electric Breaker,138,ja:SV8,code
+https://dexli.st/sets/japan/sv7a,ja,SV7a,Paradise Dragona,94,ja:SV7a,code
+https://dexli.st/sets/japan/svln,ja,SVLN,Stellar Tera Type Starter Set Sylveon ex,22,ja:SVLN,code
+https://dexli.st/sets/japan/svls,ja,SVLS,Stellar Tera Type Starter Set Ceruledge ex,22,ja:SVLS,code
+https://dexli.st/sets/japan/sv7,ja,SV7,Stellar Miracle,135,ja:SV7,code
+https://dexli.st/sets/japan/svk,ja,SVK,Stellar Miracle Deck Build Box,52,ja:SVK,code
+https://dexli.st/sets/japan/sv6a,ja,SV6a,Night Wanderer,94,ja:SV6a,code
+https://dexli.st/sets/japan/svjl,ja,SVJL,Battle Master Deck Charizard ex,21,ja:SVJL,code
+https://dexli.st/sets/japan/svjp,ja,SVJP,Battle Master Deck Chien-Pao ex,19,ja:SVJP,code
+https://dexli.st/sets/japan/sv6,ja,SV6,Mask of Change,133,ja:SV6,code
+https://dexli.st/sets/japan/sv5a,ja,SV5a,Crimson Haze,96,ja:SV5a,code
+https://dexli.st/sets/japan/svi,ja,SVI,Scarlet & Violet: Battle Academy,102,,onderzoek
+https://dexli.st/sets/japan/sv5k,ja,SV5K,Wild Force,100,ja:SV5K,code
+https://dexli.st/sets/japan/sv5m,ja,SV5M,Cyber Judge,100,ja:SV5M,code
+https://dexli.st/sets/japan/svhk,ja,SVHK,Ancient Koraidon ex Starter Deck & Build Set,53,,onderzoek
+https://dexli.st/sets/japan/svhm,ja,SVHM,Future Miradon ex Starter Deck & Build Set,53,,onderzoek
+https://dexli.st/sets/japan/sv4a,ja,SV4a,Shiny Treasure ex,360,ja:SV4a,code
+https://dexli.st/sets/japan/svg,ja,SVG,Special Deck Set ex Venusaur & Charizard & Blastoise,52,,onderzoek
+https://dexli.st/sets/japan/sv4k,ja,SV4K,Ancient Roar,95,ja:SV4K,code
+https://dexli.st/sets/japan/sv4m,ja,SV4M,Future Flash,95,ja:SV4M,code
+https://dexli.st/sets/japan/sv3a,ja,SV3a,Raging Surf,92,ja:SV3a,code
+https://dexli.st/sets/japan/svel,ja,SVEL,Terastal Starter Set Skeledirge ex,20,,onderzoek
+https://dexli.st/sets/japan/svem,ja,SVEM,Terastal Starter Set Mewtwo ex,20,,onderzoek
+https://dexli.st/sets/japan/sv3,ja,SV3,Ruler of the Black Flame,141,ja:SV3,code
+https://dexli.st/sets/japan/svf,ja,SVF,Deck Build Box Ruler of the Black Flame,38,,onderzoek
+https://dexli.st/sets/japan/wcs23,ja,WCS23,World Championships 2023 Yokohama Deck –Pikachu–,32,ja:WCS23,code
+https://dexli.st/sets/japan/svd,ja,SVD,ex Starter Decks,139,,onderzoek
+https://dexli.st/sets/japan/sv2a,ja,SV2a,Pokémon Card 151,210,ja:SV2a,code
+https://dexli.st/sets/japan/svp1,ja,SVP1,ex Special Set,7,,onderzoek
+https://dexli.st/sets/japan/sv2d,ja,SV2D,Clay Burst,99,ja:SV2D,code
+https://dexli.st/sets/japan/sv2p,ja,SV2P,Snow Hazard,99,ja:SV2P,code
+https://dexli.st/sets/japan/svc,ja,SVC,ex Starter Set Pikachu ex & Pawmot,21,,onderzoek
+https://dexli.st/sets/japan/sv1a,ja,SV1a,Triplet Beat,103,ja:SV1a,code
+https://dexli.st/sets/japan/sv1s,ja,SV1S,Scarlet ex,108,ja:SV1S,code
+https://dexli.st/sets/japan/sv1v,ja,SV1V,Violet ex,108,ja:SV1V,code
+https://dexli.st/sets/japan/sval,ja,SVAL,ex Starter Set Fuecoco & Ampharos ex,21,,onderzoek
+https://dexli.st/sets/japan/svam,ja,SVAM,ex Starter Set Sprigatito & Lucario ex,23,,onderzoek
+https://dexli.st/sets/japan/svaw,ja,SVAW,ex Starter Set Quaxly & Mimikyu ex,23,,onderzoek
+https://dexli.st/sets/japan/svb,ja,SVB,Premium Trainer Box ex,28,,onderzoek
+https://dexli.st/sets/japan/sv-p,ja,SV-P,SV-P Promotional Cards,333,ja:SV-P,code
+https://dexli.st/sets/japan/clf,ja,CLF,Pokémon TCG Classic (Venusaur),34,,onderzoek
+https://dexli.st/sets/japan/clk,ja,CLK,Pokémon TCG Classic (Blastoise),34,,onderzoek
+https://dexli.st/sets/japan/cll,ja,CLL,Pokémon TCG Classic (Charizard),34,,onderzoek
+https://dexli.st/sets/japan/hxy,ja,HXY,Starting Set XY,51,,onderzoek
+https://dexli.st/sets/japan/bw10-b,ja,BW10-B,EX Battle Boost,99,,onderzoek
+https://dexli.st/sets/japan/mg,ja,MG,Mewtwo vs Genesect Deck Kit,34,,code hergebruikt
+https://dexli.st/sets/japan/bw9-b,ja,BW9-B,Megalo Cannon,86,,onderzoek
+https://dexli.st/sets/japan/kk,ja,KK,Blastoise & Kyurem-EX Deck,19,,onderzoek
+https://dexli.st/sets/japan/sc,ja,SC,Shiny Collection,25,ja:SC,code
+https://dexli.st/sets/japan/bw8-brf,ja,BW8-Brf,Spiral Force,58,,onderzoek
+https://dexli.st/sets/japan/bw8-brn,ja,BW8-Brn,Thunder Knuckle,58,,onderzoek
+https://dexli.st/sets/japan/pbg,ja,PBG,Team Plasma Battle Gift Set,18,,onderzoek
+https://dexli.st/sets/japan/wak,ja,WAK,Everyone's Exciting Battle,72,,onderzoek
+https://dexli.st/sets/japan/bkb,ja,BKB,Black Kyurem-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/bkw,ja,BKW,White Kyurem-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/bw7-b,ja,BW7-B,Plasma Gale,79,,onderzoek
+https://dexli.st/sets/japan/mdb,ja,MDB,Master Deck Build Box EX,51,,onderzoek
+https://dexli.st/sets/japan/ppd,ja,PPD,Team Plasma Powered Deck,19,,onderzoek
+https://dexli.st/sets/japan/bw6-bc,ja,BW6-Bc,Cold Flare,65,,onderzoek
+https://dexli.st/sets/japan/bw6-bf,ja,BW6-Bf,Freeze Bolt,65,,onderzoek
+https://dexli.st/sets/japan/hszm,ja,HSZm,National Beginning Set (Oshawott),16,,onderzoek
+https://dexli.st/sets/japan/hszp,ja,HSZp,National Beginning Set (Tepig),16,,onderzoek
+https://dexli.st/sets/japan/hszt,ja,HSZt,National Beginning Set (Snivy),16,,onderzoek
+https://dexli.st/sets/japan/kld,ja,KLD,Keldeo Half Deck,18,,onderzoek
+https://dexli.st/sets/japan/bw5-brn,ja,BW5-Brn,Dragon Blade,55,,onderzoek
+https://dexli.st/sets/japan/bw5-brz,ja,BW5-Brz,Dragon Blast,55,,onderzoek
+https://dexli.st/sets/japan/gbr,ja,GBR,Garchomp Half Deck,18,,onderzoek
+https://dexli.st/sets/japan/szd,ja,SZD,Hydreigon Half Deck,18,,onderzoek
+https://dexli.st/sets/japan/ds,ja,DS,Dragon Selection,20,ja:DS,code
+https://dexli.st/sets/japan/bw4-b,ja,BW4-B,Dark Rush,76,,onderzoek
+https://dexli.st/sets/japan/bgst,ja,BGSt,Thundurus vs Tornadus Battle Gift Set (Tornadus),16,,onderzoek
+https://dexli.st/sets/japan/bgsv,ja,BGSv,Thundurus vs Tornadus Battle Gift Set (Thundurus),16,,onderzoek
+https://dexli.st/sets/japan/hspm,ja,HSPm,Beginning Set Pikachu (Oshawott),16,,onderzoek
+https://dexli.st/sets/japan/hspp,ja,HSPp,Beginning Set Pikachu (Tepig),16,,onderzoek
+https://dexli.st/sets/japan/hspt,ja,HSPt,Beginning Set Pikachu (Snivy),16,,onderzoek
+https://dexli.st/sets/japan/hsp,ja,HSp,Starting Set BW Pikachu Edition,18,,onderzoek
+https://dexli.st/sets/japan/bkr,ja,BKR,Reshiram-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/bkz,ja,BKZ,Zekrom-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/bw3-bh,ja,BW3-Bh,Hail Blizzard,57,,onderzoek
+https://dexli.st/sets/japan/bw3-bp,ja,BW3-Bp,Psycho Drive,57,,onderzoek
+https://dexli.st/sets/japan/bw2-b,ja,BW2-B,Red Collection,72,,onderzoek
+https://dexli.st/sets/japan/btv,ja,BTV,Victini Deck,24,,onderzoek
+https://dexli.st/sets/japan/bkc,ja,BKc,Cobalion Deck,16,,onderzoek
+https://dexli.st/sets/japan/bkt,ja,BKt,Terrakion Deck,17,,onderzoek
+https://dexli.st/sets/japan/bkv,ja,BKv,Virizion Deck,17,,onderzoek
+https://dexli.st/sets/japan/bw1-bb,ja,BW1-Bb,Black Collection,56,,onderzoek
+https://dexli.st/sets/japan/bw1-bw,ja,BW1-Bw,White Collection,55,,onderzoek
+https://dexli.st/sets/japan/hsm,ja,HSm,Beginning Set for Girls (Oshawott),18,,onderzoek
+https://dexli.st/sets/japan/hst,ja,HSt,Beginning Set for Girls (Snivy),18,,onderzoek
+https://dexli.st/sets/japan/cs1m,ja,CS1m,Journey Partners Collection Sheet (Oshawott),3,,onderzoek
+https://dexli.st/sets/japan/cs1p,ja,CS1p,Journey Partners Collection Sheet (Tepig),3,,onderzoek
+https://dexli.st/sets/japan/cs1t,ja,CS1t,Journey Partners Collection Sheet (Snivy),3,,onderzoek
+https://dexli.st/sets/japan/s12a,ja,S12a,VSTAR Universe,262,ja:S12a,code
+https://dexli.st/sets/japan/so,ja,SO,Special Deck Set: Charizard VSTAR vs Rayquaza VMAX,32,,onderzoek
+https://dexli.st/sets/japan/s12,ja,S12,Paradigm Trigger,125,ja:S12,code
+https://dexli.st/sets/japan/s11a,ja,S11a,Incandescent Arcana,94,ja:S11a,code
+https://dexli.st/sets/japan/sp6,ja,SP6,VSTAR Special Set,6,,onderzoek
+https://dexli.st/sets/japan/s11,ja,S11,Lost Abyss,127,ja:S11,code
+https://dexli.st/sets/japan/spd,ja,SPD,VSTAR&VMAX High-Class Deck Deoxys,21,,onderzoek
+https://dexli.st/sets/japan/spz,ja,SPZ,VSTAR&VMAX High-Class Deck Zeraora,21,,onderzoek
+https://dexli.st/sets/japan/s10b,ja,S10b,Pokémon GO,101,ja:S10b,code
+https://dexli.st/sets/japan/s10a,ja,S10a,Dark Phantasma,99,ja:S10a,code
+https://dexli.st/sets/japan/s10d,ja,S10D,Time Gazer,88,ja:S10D,code
+https://dexli.st/sets/japan/s10p,ja,S10P,Space Juggler,88,ja:S10P,code
+https://dexli.st/sets/japan/sn,ja,SN,Starter Deck 100 CoroCoro ver.,25,,onderzoek
+https://dexli.st/sets/japan/s9a,ja,S9a,Battle Region,93,ja:S9a,code
+https://dexli.st/sets/japan/sld,ja,SLD,Starter Set Darkrai VSTAR,21,,onderzoek
+https://dexli.st/sets/japan/sll,ja,SLL,Starter Set Lucario VSTAR,22,,onderzoek
+https://dexli.st/sets/japan/s9,ja,S9,Star Birth,127,ja:S9,code
+https://dexli.st/sets/japan/sk,ja,SK,VSTAR Premium Trainer Box,30,,onderzoek
+https://dexli.st/sets/japan/si,ja,SI,Starter Decks 100,438,,onderzoek
+https://dexli.st/sets/japan/s8b,ja,S8b,VMAX Climax,293,ja:S8b,code
+https://dexli.st/sets/japan/sj,ja,SJ,Special Deck Set: Zacian & Zamazenta vs Eternatus,30,,onderzoek
+https://dexli.st/sets/japan/s8a,ja,S8a,25th Anniversary Collection,38,ja:S8a,code
+https://dexli.st/sets/japan/s8,ja,S8,Fusion Arts,129,ja:S8,code
+https://dexli.st/sets/japan/sp5,ja,SP5,V-UNION Special Card Sets,13,,onderzoek
+https://dexli.st/sets/japan/s7d,ja,S7D,Skyscraping Perfection,90,ja:S7D,code
+https://dexli.st/sets/japan/s7r,ja,S7R,Blue Sky Stream,90,ja:S7R,code
+https://dexli.st/sets/japan/sh,ja,SH,Family Pokémon Card Game,78,,onderzoek
+https://dexli.st/sets/japan/s6a,ja,S6a,Eevee Heroes,101,ja:S6a,code
+https://dexli.st/sets/japan/sgg,ja,SGG,High-Class Deck Gengar VMAX,21,,onderzoek
+https://dexli.st/sets/japan/sgi,ja,SGI,High-Class Deck Inteleon VMAX,24,,onderzoek
+https://dexli.st/sets/japan/sp4,ja,SP4,VMAX Special Set Eevee Heroes,8,,onderzoek
+https://dexli.st/sets/japan/s6h,ja,S6H,Silver Lance,95,ja:S6H,code
+https://dexli.st/sets/japan/s6k,ja,S6K,Jet-Black Spirit,95,ja:S6K,code
+https://dexli.st/sets/japan/sp3,ja,SP3,Jumbo-Pack Set Silver Lance & Jet-Black Spirit,6,,onderzoek
+https://dexli.st/sets/japan/s5a,ja,S5a,Matchless Fighters,96,ja:S5a,code
+https://dexli.st/sets/japan/s5i,ja,S5I,Single Strike Master,91,ja:S5I,code
+https://dexli.st/sets/japan/s5r,ja,S5R,Rapid Strike Master,91,ja:S5R,code
+https://dexli.st/sets/japan/sf,ja,SF,Premium Trainer Box Single Strike & Rapid Strike,33,,onderzoek
+https://dexli.st/sets/japan/sc2,ja,SC2,Charizard VMAX Starter Set 2,21,,onderzoek
+https://dexli.st/sets/japan/sef,ja,SEF,Venusaur VMAX Starter Set,21,,onderzoek
+https://dexli.st/sets/japan/sek,ja,SEK,Blastoise VMAX Starter Set,20,,onderzoek
+https://dexli.st/sets/japan/s4a,ja,S4a,Shiny Star V,330,ja:S4a,code
+https://dexli.st/sets/japan/sp2,ja,SP2,VMAX Special Set,8,,onderzoek
+https://dexli.st/sets/japan/s4,ja,S4,Amazing Volt Tackle,121,ja:S4,code
+https://dexli.st/sets/japan/s3a,ja,S3a,Legendary Heartbeat,94,ja:S3a,code
+https://dexli.st/sets/japan/sd,ja,SD,V Starter Decks,127,,onderzoek
+https://dexli.st/sets/japan/s3,ja,S3,Infinity Zone,119,ja:S3,code
+https://dexli.st/sets/japan/s2a,ja,S2a,Explosive Walker,86,ja:S2a,code
+https://dexli.st/sets/japan/scs,ja,SCS,Charizard Starter Set VMAX,41,,onderzoek
+https://dexli.st/sets/japan/s2,ja,S2,Rebel Clash,115,ja:S2,code
+https://dexli.st/sets/japan/s1a,ja,S1a,VMAX Rising,86,ja:S1a,code
+https://dexli.st/sets/japan/sp1,ja,SP1,Zacian & Zamazenta Box,7,,onderzoek
+https://dexli.st/sets/japan/s1h,ja,S1H,Shield,75,ja:S1H,code
+https://dexli.st/sets/japan/s1w,ja,S1W,Sword,75,ja:S1W,code
+https://dexli.st/sets/japan/sb,ja,SB,Premium Trainer Box Sword & Shield,24,,onderzoek
+https://dexli.st/sets/japan/sa,ja,SA,Starter Set V,122,,onderzoek
+https://dexli.st/sets/japan/bw,ja,XY,Extra Regulation Box,48,,onderzoek
+https://dexli.st/sets/japan/sm12a,ja,SM12a,Tag All Stars,226,ja:SM12a,code
+https://dexli.st/sets/japan/sm12,ja,SM12,Alter Genesis,117,ja:SM12,code
+https://dexli.st/sets/japan/sm11b,ja,SM11b,Dream League,75,ja:SM11b,code
+https://dexli.st/sets/japan/sm11a,ja,SM11a,Remix Bout,80,ja:SM11a,code
+https://dexli.st/sets/japan/sm11,ja,SM11,Miracle Twin,115,ja:SM11,code
+https://dexli.st/sets/japan/smm,ja,SMM,Tag Team GX Starter Sets,31,,onderzoek
+https://dexli.st/sets/japan/sm10b,ja,SM10b,Sky Legend,69,ja:SM10b,code
+https://dexli.st/sets/japan/smp2,ja,SMP2,Movie Special Pack Great Detective Pikachu,25,ja:SMP2,code
+https://dexli.st/sets/japan/sm10a,ja,SM10a,GG End,69,ja:SM10a,code
+https://dexli.st/sets/japan/sml,ja,SML,Family Pokémon Card Game,69,,onderzoek
+https://dexli.st/sets/japan/sm10,ja,SM10,Double Blaze,116,ja:SM10,code
+https://dexli.st/sets/japan/smn,ja,SMN,Tag Team GX Deck Build Box,29,,onderzoek
+https://dexli.st/sets/japan/sm9b,ja,SM9b,Full Metal Force,69,ja:SM9b,code
+https://dexli.st/sets/japan/smk,ja,SMK,Brock & Misty Trainer Battle Decks,31,,onderzoek
+https://dexli.st/sets/japan/sm9a,ja,SM9a,Night Unison,70,ja:SM9a,code
+https://dexli.st/sets/japan/sm9,ja,SM9,Tag Bolt,118,ja:SM9,code
+https://dexli.st/sets/japan/smj,ja,SMJ,Tag Team GX Premium Trainer Box,35,,onderzoek
+https://dexli.st/sets/japan/smi,ja,SMI,Starter Sets Flareon & Jolteon & Vaporeon,38,,onderzoek
+https://dexli.st/sets/japan/sm8b,ja,SM8b,GX Ultra Shiny,250,ja:SM8b,code
+https://dexli.st/sets/japan/sm8a,ja,SM8a,Dark Order,65,ja:SM8a,code
+https://dexli.st/sets/japan/sm8,ja,SM8,Super Burst Impact,111,ja:SM8,code
+https://dexli.st/sets/japan/sm7b,ja,SM7b,Fairy Rise,63,ja:SM7b,code
+https://dexli.st/sets/japan/smh,ja,SMH,GX Starter Decks,131,,onderzoek
+https://dexli.st/sets/japan/sm7a,ja,SM7a,Thunderclap Spark,73,ja:SM7a,code
+https://dexli.st/sets/japan/sm7,ja,SM7,Charisma of the Ripped Sky,112,ja:SM7,code
+https://dexli.st/sets/japan/sm6b,ja,SM6b,Champion's Road,86,ja:SM6b,code
+https://dexli.st/sets/japan/sm6a,ja,SM6a,Dragon Storm,66,ja:SM6a,code
+https://dexli.st/sets/japan/sm6,ja,SM6,Forbidden Light,110,ja:SM6,code
+https://dexli.st/sets/japan/smg,ja,XY,Ultra Sun & Ultra Moon Deck Battle Box,50,,onderzoek
+https://dexli.st/sets/japan/sm5p,ja,SM5p,Ultra Force,63,ja:SM5+ ja:SM5p,meerdere
+https://dexli.st/sets/japan/sm5m,ja,SM5M,Ultra Moon,78,ja:SM5M,code
+https://dexli.st/sets/japan/sm5s,ja,SM5S,Ultra Sun,78,ja:SM5S,code
+https://dexli.st/sets/japan/smf,ja,SMF,Premium Trainer Box Ultra Sun & Ultra Moon,20,,onderzoek
+https://dexli.st/sets/japan/sme,ja,SME,Starter Set Solgaleo-GX & Lunala-GX,21,,onderzoek
+https://dexli.st/sets/japan/sm4p,ja,SM4p,GX Battle Boost,125,ja:SM4+ ja:SM4p,meerdere
+https://dexli.st/sets/japan/sm4a,ja,SM4A,Beasts from the Ultradimension,62,ja:SM4A,code
+https://dexli.st/sets/japan/sm4s,ja,SM4S,Awakened Heroes,62,ja:SM4S,code
+https://dexli.st/sets/japan/sm3p,ja,SM3p,Shining Legends,82,ja:SM3p,code
+https://dexli.st/sets/japan/sm3h,ja,SM3H,Did You See The Fighting Rainbow,64,ja:SM3H,code
+https://dexli.st/sets/japan/sm3n,ja,SM3N,Light Consuming Darkness,64,ja:SM3N,code
+https://dexli.st/sets/japan/sm2p,ja,SM2p,Let's Face New Trials,70,ja:SM2p ja:sm2+,meerdere
+https://dexli.st/sets/japan/smd,ja,SMD,Ash VS Team Rocket Half Decks,32,,onderzoek
+https://dexli.st/sets/japan/xy,ja,XY,Best of XY,188,,onderzoek
+https://dexli.st/sets/japan/sm2k,ja,SM2K,Islands Await You,62,ja:SM2K,code
+https://dexli.st/sets/japan/sm2l,ja,SM2L,Alolan Moonlight,62,ja:SM2L,code
+https://dexli.st/sets/japan/smc,ja,SMC,Starter Set Tapu Bulu-GX,21,,onderzoek
+https://dexli.st/sets/japan/sm1p,ja,SM1p,Sun and Moon plus,73,ja:SM1+ ja:SM1p,meerdere
+https://dexli.st/sets/japan/smp1,ja,SMP1,Rockruff Full Strength Deck,13,,onderzoek
+https://dexli.st/sets/japan/sm-xy,ja,SM-XY,Premium Trainer Box,12,,onderzoek
+https://dexli.st/sets/japan/sm1m,ja,SM1M,Collection Moon,73,ja:SM1M,code
+https://dexli.st/sets/japan/sm1s,ja,SM1S,Collection Sun,73,ja:SM1S,code
+https://dexli.st/sets/japan/sma,ja,SMA,Starter Set SM,68,,onderzoek
+https://dexli.st/sets/japan/smb,ja,SMB,Premium Trainer Box,15,,onderzoek
+https://dexli.st/sets/japan/sm0,ja,SM0,Pikachu and new Friends,4,ja:SM0,code
+https://dexli.st/sets/japan/cp6,ja,CP6,20th Anniversary Pack,103,ja:CP6,code
+https://dexli.st/sets/japan/cp5,ja,CP5,Illusion - Legend - Dream Holo Collection,38,ja:CP5,code
+https://dexli.st/sets/japan/xy11-bb,ja,XY11-Bb,Fever-Burst Fighter,59,,onderzoek
+https://dexli.st/sets/japan/xy11-br,ja,XY11-Br,Cruel Traitor,59,,onderzoek
+https://dexli.st/sets/japan/cp4,ja,CP4,EX x MEGA x BREAK Champion Pack,140,ja:CP4,code
+https://dexli.st/sets/japan/xy10-b,ja,XY10-B,Awakening Psychic King,88,,onderzoek
+https://dexli.st/sets/japan/xyg,ja,XYG,Perfect Battle Deck Zygarde-EX,20,,onderzoek
+https://dexli.st/sets/japan/xyh,ja,XYH,Mega Battle Deck Audino-EX,27,,onderzoek
+https://dexli.st/sets/japan/20th,ja,20th,Pokemon Card Game Starter Pack,84,,onderzoek
+https://dexli.st/sets/japan/cp3,ja,CP3,Pokekyun Collection,32,ja:CP3,code
+https://dexli.st/sets/japan/xy9-b,ja,XY9-B,Rage of the Broken Heavens,89,,onderzoek
+https://dexli.st/sets/japan/xyf,ja,XYF,Golduck BREAK and Palkia-EX Deck,17,,onderzoek
+https://dexli.st/sets/japan/snpo,ja,SNPo,Noivern BREAK Evolution Pack,10,,onderzoek
+https://dexli.st/sets/japan/snpr,ja,SNPr,Raichu BREAK Evolution Pack,10,,onderzoek
+https://dexli.st/sets/japan/xy8-bb,ja,XY8-Bb,Blue Shock,65,,onderzoek
+https://dexli.st/sets/japan/xy8-br,ja,XY8-Br,Red Flash,65,,onderzoek
+https://dexli.st/sets/japan/mmb-s,ja,MMB-S,M Master Deck Build Box Speed Style,58,,onderzoek
+https://dexli.st/sets/japan/cp2,ja,CP2,Legendary Holo Collection,27,ja:CP2,code
+https://dexli.st/sets/japan/xye,ja,XYE,Emboar-EX VS Togekiss-EX Half Decks,32,,onderzoek
+https://dexli.st/sets/japan/xy7,ja,XY7,Bandit Ring,13,ja:XY7,code
+https://dexli.st/sets/japan/xy7-b,ja,XY7-B,Bandit Ring,84,,onderzoek
+https://dexli.st/sets/japan/xy6,ja,XY6,Emerald Break,13,ja:XY6,code
+https://dexli.st/sets/japan/xy6-b,ja,XY6-B,Emerald Break,78,,onderzoek
+https://dexli.st/sets/japan/xyd,ja,XYD,MEGA Rayquaza-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/cp1,ja,CP1,Team Magma VS Team Aqua Double Crisis,34,ja:CP1,code
+https://dexli.st/sets/japan/xy5-bg,ja,XY5-Bg,Gaia Volcano,80,,onderzoek
+https://dexli.st/sets/japan/xy5-bt,ja,XY5-Bt,Tidal Storm,80,,onderzoek
+https://dexli.st/sets/japan/xyc,ja,XYC,Xerneas-EX and Yveltal-EX Deck,25,,onderzoek
+https://dexli.st/sets/japan/xy4,ja,XY4,Phantom Gate,97,ja:XY4,code
+https://dexli.st/sets/japan/xyb,ja,XYB,Dialga-EX and Aegislash-EX Deck,20,,onderzoek
+https://dexli.st/sets/japan/xy3,ja,XY3,Rising Fist,105,ja:XY3,code
+https://dexli.st/sets/japan/xy2,ja,XY2,Wild Blaze,90,ja:XY2,code
+https://dexli.st/sets/japan/xya,ja,XYA,MEGA Charizard Deck,23,,onderzoek
+https://dexli.st/sets/japan/x30,ja,X30,Xerneas Half Deck,15,,onderzoek
+https://dexli.st/sets/japan/y30,ja,Y30,Yveltal Half Deck,15,,onderzoek
+https://dexli.st/sets/japan/xy1-bx,ja,XY1-Bx,Collection X,63,,onderzoek
+https://dexli.st/sets/japan/xy1-by,ja,XY1-By,Collection Y,63,,onderzoek
+https://dexli.st/sets/japan/l3-b,ja,L3-B,Clash at the Summit,81,,onderzoek
+https://dexli.st/sets/japan/ll,ja,LL,Lost Link,40,ja:LL,code
+https://dexli.st/sets/japan/l2-b,ja,L2-B,Reviving Legends,81,,onderzoek
+https://dexli.st/sets/japan/l2-sb,ja,L2-Sb,Tyranitar Constructed Standard Deck,20,,onderzoek
+https://dexli.st/sets/japan/l2-sh,ja,L2-Sh,Steelix Constructed Standard Deck,20,,onderzoek
+https://dexli.st/sets/japan/bb,ja,Bb,Battle Starter Deck (Magmortar),10,,onderzoek
+https://dexli.st/sets/japan/bd,ja,Bd,Battle Starter Deck (Torterra),10,,onderzoek
+https://dexli.st/sets/japan/bk,ja,Bk,Battle Starter Deck (Blastoise),11,,onderzoek
+https://dexli.st/sets/japan/br,ja,Br,Battle Starter Deck (Raichu),12,,onderzoek
+https://dexli.st/sets/japan/el,ja,El,Leafeon vs Metagross Expert Deck (Leafeon),15,,onderzoek
+https://dexli.st/sets/japan/em,ja,Em,Leafeon vs Metagross Expert Deck (Metagross),14,,onderzoek
+https://dexli.st/sets/japan/l1-bhg,ja,L1-Bhg,HeartGold Collection,71,,onderzoek
+https://dexli.st/sets/japan/l1-bss,ja,L1-Bss,SoulSilver Collection,71,,onderzoek
+https://dexli.st/sets/japan/dpt4-b,ja,DPt4-B,Advent of Arceus,90,,onderzoek
+https://dexli.st/sets/japan/dpt4-sgf,ja,DPt4-Sgf,Arceus LV.X Deck: Grass & Fire,17,,onderzoek
+https://dexli.st/sets/japan/dpt4-slp,ja,DPt4-Slp,Arceus LV.X Deck: Lightning & Psychic,17,,onderzoek
+https://dexli.st/sets/japan/cpm,ja,CPm,Mewtwo LV.X Collection Pack,12,,onderzoek
+https://dexli.st/sets/japan/cpr,ja,CPr,Regigigas LV.X Collection Pack,12,,onderzoek
+https://dexli.st/sets/japan/cps,ja,CPs,Shaymin LV.X Collection Pack,12,,onderzoek
+https://dexli.st/sets/japan/dpt3-b,ja,DPt3-B,Beat of the Frontier,100,,onderzoek
+https://dexli.st/sets/japan/dpt3-sg,ja,DPt3-Sg,Garchomp vs Charizard SP Deck Kit (Garchomp),16,,onderzoek
+https://dexli.st/sets/japan/dpt3-sl,ja,DPt3-Sl,Garchomp vs Charizard SP Deck Kit (Charizard),16,,onderzoek
+https://dexli.st/sets/japan/dpt2-b,ja,DPt2-B,Bonds to the End of Time,90,,onderzoek
+https://dexli.st/sets/japan/dpt2-se,ja,DPt2-Se,Infernape vs Gallade SP Deck Kit (Gallade),18,,onderzoek
+https://dexli.st/sets/japan/dpt2-sg,ja,DPt2-Sg,Infernape vs Gallade SP Deck Kit (Infernape),18,,onderzoek
+https://dexli.st/sets/japan/dpt-gbhi,ja,DPt-GBhi,DPt Gift Box (Chimchar),13,,onderzoek
+https://dexli.st/sets/japan/dpt-gbna,ja,DPt-GBna,DPt Gift Box (Turtwig),14,,onderzoek
+https://dexli.st/sets/japan/dpt-gbpi,ja,DPt-GBpi,DPt Gift Box (Pikachu),15,,onderzoek
+https://dexli.st/sets/japan/dpt-gbpo,ja,DPt-GBpo,DPt Gift Box (Piplup),15,,onderzoek
+https://dexli.st/sets/japan/dpt-epd,ja,DPt-EPd,DPt Entry Pack (Dialga),13,,onderzoek
+https://dexli.st/sets/japan/dpt-epg,ja,DPt-EPg,DPt Entry Pack (Giratina),13,,onderzoek
+https://dexli.st/sets/japan/dpt-epp,ja,DPt-EPp,DPt Entry Pack (Palkia),13,,onderzoek
+https://dexli.st/sets/japan/dpt1-b,ja,DPt1-B,Galactic's Conquest,96,,onderzoek
+https://dexli.st/sets/japan/dps-b,ja,DPs-B,Intense Fight in the Destroyed Sky,92,,onderzoek
+https://dexli.st/sets/japan/dps-sd,ja,DPs-Sd,Giratina vs Dialga Deck Kit (Dialga),14,,onderzoek
+https://dexli.st/sets/japan/dps-sg,ja,DPs-Sg,Giratina vs Dialga Deck Kit (Giratina),14,,onderzoek
+https://dexli.st/sets/japan/dp5,ja,DP5,Temple of Anger,154,,onderzoek
+https://dexli.st/sets/japan/ep08,ja,EP08,Entry Pack '08 DX,42,,onderzoek
+https://dexli.st/sets/japan/dp4,ja,DP4,Dawn Dash,161,,onderzoek
+https://dexli.st/sets/japan/dp3,ja,DP3,Shining Darkness,144,,onderzoek
+https://dexli.st/sets/japan/wcp,ja,WCP,World Champions Pack,108,,onderzoek
+https://dexli.st/sets/japan/dp2,ja,DP2,Secret of the Lakes,145,,onderzoek
+https://dexli.st/sets/japan/dp1,ja,DP1,Space-Time Creation,122,,onderzoek
+https://dexli.st/sets/japan/pcg-s10,ja,PCG-S10,Shockwave! Tyranitar ex Constructed Standard Deck,24,,onderzoek
+https://dexli.st/sets/japan/pcg-s7,ja,PCG-S7,Earth's Groudon ex Constructed Starter Deck,19,,onderzoek
+https://dexli.st/sets/japan/pcg-s8,ja,PCG-S8,Ocean's Kyogre ex Constructed Starter Deck,19,,onderzoek
+https://dexli.st/sets/japan/pcg-s9,ja,PCG-S9,Imprison! Gardevoir ex Constructed Standard Deck,24,,onderzoek
+https://dexli.st/sets/japan/pcg-vs3,ja,PCG-VS3,Movie Commemoration VS Pack: Sea's Manaphy,19,,onderzoek
+https://dexli.st/sets/japan/pcg7,ja,PCG7,Holon Phantom,60,ja:PCG7,code
+https://dexli.st/sets/japan/pcg8,ja,PCG8,Miracle Crystal,75,ja:PCG8,code
+https://dexli.st/sets/japan/pcg9,ja,PCG9,Offense and Defense of the Furthest Ends,68,ja:PCG9,code
+https://dexli.st/sets/japan/pcg-gbmr,ja,PCG-GBMR,Gift Box Mew Lucario: Pokémon ★,2,,onderzoek
+https://dexli.st/sets/japan/pcg-gbmr1,ja,PCG-GBMR1,Gift Box Mew Lucario: Crawdaunt Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-gbmr2,ja,PCG-GBMR2,Gift Box Mew Lucario: Mew Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-gbmr3,ja,PCG-GBMR3,Gift Box Mew Lucario: Mightyena Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-gbmr4,ja,PCG-GBMR4,Gift Box Mew Lucario: Lucario Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-h1,ja,PCG-H1,Holon Research Tower Fire Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-h2,ja,PCG-H2,Holon Research Tower Water Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-h3,ja,PCG-H3,Holon Research Tower Lightning Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-mk1,ja,PCG-MK1,Master Kit: Bulbasaur Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-mk2,ja,PCG-MK2,Master Kit: Torchic Quarter Deck,15,,onderzoek
+https://dexli.st/sets/japan/pcg-mks,ja,PCG-MKS,Master Kit: Side Deck,12,,onderzoek
+https://dexli.st/sets/japan/pcg-q1,ja,PCG-Q1,Quick Construction Pack: Grass,15,,onderzoek
+https://dexli.st/sets/japan/pcg-q2,ja,PCG-Q2,Quick Construction Pack: Fire,15,,onderzoek
+https://dexli.st/sets/japan/pcg-q3,ja,PCG-Q3,Quick Construction Pack: Water,15,,onderzoek
+https://dexli.st/sets/japan/pcg-q4,ja,PCG-Q4,Quick Construction Pack: Lightning,15,,onderzoek
+https://dexli.st/sets/japan/pcg-q5,ja,PCG-Q5,Quick Construction Pack: Fighting,15,,onderzoek
+https://dexli.st/sets/japan/pcg-q6,ja,PCG-Q6,Quick Construction Pack: Psychic,15,,onderzoek
+https://dexli.st/sets/japan/pcg-s3,ja,PCG-S3,Meganium Constructed Starter Deck,16,,onderzoek
+https://dexli.st/sets/japan/pcg-s4,ja,PCG-S4,Feraligatr Constructed Starter Deck,16,,onderzoek
+https://dexli.st/sets/japan/pcg-s5,ja,PCG-S5,Typhlosion Constructed Starter Deck,16,,onderzoek
+https://dexli.st/sets/japan/pcg-s6,ja,PCG-S6,Mirage's Mew Constructed Starter Deck,16,,onderzoek
+https://dexli.st/sets/japan/pcg-vs2,ja,PCG-VS2,Movie Commemoration VS Pack: Aura's Lucario,20,,onderzoek
+https://dexli.st/sets/japan/pcg4,ja,PCG4,"Golden Sky, Silvery Ocean",106,ja:PCG4,code
+https://dexli.st/sets/japan/pcg5,ja,PCG5,Mirage Forest,86,ja:PCG5,code
+https://dexli.st/sets/japan/pcg6,ja,PCG6,Holon Research Tower,86,ja:PCG6,code
+https://dexli.st/sets/japan/pcg-gbe1,ja,PCG-GBE1,Gift Box Emerald: Groudon Deck,19,,onderzoek
+https://dexli.st/sets/japan/pcg-gbe2,ja,PCG-GBE2,Gift Box Emerald: Kyogre Deck,19,,onderzoek
+https://dexli.st/sets/japan/pcg-rb,ja,PCG-RB,Rocket Gang Half Deck: Black,20,,onderzoek
+https://dexli.st/sets/japan/pcg-rs,ja,PCG-RS,Random Constructed Starter,52,,onderzoek
+https://dexli.st/sets/japan/pcg-rsv,ja,PCG-RSV,Rocket Gang Half Deck: Silver,20,,onderzoek
+https://dexli.st/sets/japan/pcg-s1,ja,PCG-S1,Constructed Starter Deck: Deoxys,15,,onderzoek
+https://dexli.st/sets/japan/pcg-s2,ja,PCG-S2,Constructed Starter Deck: Rayquaza,15,,onderzoek
+https://dexli.st/sets/japan/pcg-vs1,ja,PCG-VS1,Movie Commemoration VS Pack: Sky-Splitting Deoxys,19,,onderzoek
+https://dexli.st/sets/japan/pcg1,ja,PCG1,Flight of Legends,82,ja:PCG1,code
+https://dexli.st/sets/japan/pcg2,ja,PCG2,Clash of the Blue Sky,82,ja:PCG2,code
+https://dexli.st/sets/japan/pcg3,ja,PCG3,Rocket Gang Strikes Back,85,ja:PCG3,code
+https://dexli.st/sets/japan/adv-s6,ja,ADV-S6,Constructed Starter Deck: Metagross,19,,onderzoek
+https://dexli.st/sets/japan/adv4,ja,ADV4,Undone Seal,83,ja:ADV4,code
+https://dexli.st/sets/japan/adv-aq,ja,ADV-AQ,Team Aqua Half Deck,33,,onderzoek
+https://dexli.st/sets/japan/adv-ex1,ja,ADV-ex1,Magma VS Aqua: Two Ambitions,88,,onderzoek
+https://dexli.st/sets/japan/adv-gb1,ja,ADV-GB1,Gift Box: Latios Deck,18,,onderzoek
+https://dexli.st/sets/japan/adv-gb2,ja,ADV-GB2,Gift Box: Latias Deck,18,,onderzoek
+https://dexli.st/sets/japan/adv-mg,ja,ADV-MG,Team Magma Half Deck,33,,onderzoek
+https://dexli.st/sets/japan/adv-s1,ja,ADV-S1,Constructed Starter Deck: Treecko,22,,onderzoek
+https://dexli.st/sets/japan/adv-s2,ja,ADV-S2,Constructed Starter Deck: Torchic,22,,onderzoek
+https://dexli.st/sets/japan/adv-s3,ja,ADV-S3,Constructed Starter Deck: Mudkip,22,,onderzoek
+https://dexli.st/sets/japan/adv-s4,ja,ADV-S4,Constructed Starter Deck: Flygon,19,,onderzoek
+https://dexli.st/sets/japan/adv-s5,ja,ADV-S5,Constructed Starter Deck: Salamence,19,,onderzoek
+https://dexli.st/sets/japan/adv-vs,ja,ADV-VS,Movie Commemoration VS Pack,17,,onderzoek
+https://dexli.st/sets/japan/adv1,ja,ADV1,Expansion Pack,55,ja:ADV1,code
+https://dexli.st/sets/japan/adv2,ja,ADV2,Miracle of the Desert,53,ja:ADV2,code
+https://dexli.st/sets/japan/adv3,ja,ADV3,Rulers of the Heavens,54,ja:ADV3,code
+https://dexli.st/sets/japan/e2,ja,E2,The Town on No Map,92,ja:E2,code
+https://dexli.st/sets/japan/e-mc,ja,E-MC,McDonald's Minimum Pack,18,,onderzoek
+https://dexli.st/sets/japan/e-vs,ja,E-VS,Theater Limited VS Pack,18,,onderzoek
+https://dexli.st/sets/japan/e3,ja,E3,Wind from the Sea,90,ja:E3,code
+https://dexli.st/sets/japan/e4,ja,E4,Split Earth,91,ja:E4,code
+https://dexli.st/sets/japan/e5,ja,E5,Mysterious Mountains,91,ja:E5,code
+https://dexli.st/sets/japan/e-st,ja,E-ST,Starter Pack,35,,onderzoek
+https://dexli.st/sets/japan/e1,ja,E1,Base Expansion Pack,128,ja:E1,code
+https://dexli.st/sets/japan/neo-intro-c,ja,NEO-INTRO-C,Intro Pack Neo: Chikorita Deck,30,,onderzoek
+https://dexli.st/sets/japan/neo-intro-cx,ja,NEO-INTRO-CX,Intro Pack Neo: Chikorita Deck Expansion Cards,10,,onderzoek
+https://dexli.st/sets/japan/neo-intro-t,ja,NEO-INTRO-T,Intro Pack Neo: Totodile Deck,30,,onderzoek
+https://dexli.st/sets/japan/neo-intro-tx,ja,NEO-INTRO-TX,Intro Pack Neo: Totodile Deck Expansion Cards,10,,onderzoek
+https://dexli.st/sets/japan/neo4,ja,neo4,"Darkness, and to Light...",113,ja:neo4,code
+https://dexli.st/sets/japan/neo2,ja,neo2,Crossing the Ruins...,57,ja:neo2,code
+https://dexli.st/sets/japan/neo3,ja,neo3,Awakening Legends,57,ja:neo3,code
+https://dexli.st/sets/japan/pf2,ja,PF2,Premium File 2,9,,onderzoek
+https://dexli.st/sets/japan/pf3,ja,PF3,Premium File 3,9,,onderzoek
+https://dexli.st/sets/japan/neo1,ja,neo1,"Gold, Silver, to a New World...",96,ja:neo1,code
+https://dexli.st/sets/japan/pf1,ja,PF1,Premium File,9,,onderzoek
+https://dexli.st/sets/japan/vs1,ja,VS1,Pokémon VS,151,ja:VS1,code
+https://dexli.st/sets/japan/web,ja,WEB,Pokémon Card Web,48,,onderzoek
+https://dexli.st/sets/japan/gym-d5,ja,GYM-D5,Cinnabar Island Gym: Blaine,25,,onderzoek
+https://dexli.st/sets/japan/gym-d6,ja,GYM-D6,Saffron City Gym: Sabrina,26,,onderzoek
+https://dexli.st/sets/japan/intro-b,ja,INTRO-B,Intro Pack: Bulbasaur Deck,40,,onderzoek
+https://dexli.st/sets/japan/intro-s,ja,INTRO-S,Intro Pack: Squirtle Deck,40,,onderzoek
+https://dexli.st/sets/japan/intro-x,ja,INTRO-X,Intro Pack Bonus Cards,2,,onderzoek
+https://dexli.st/sets/japan/pmcg-si,ja,PMCG-SI,Southern Islands Movie Commemoration Pack,18,,onderzoek
+https://dexli.st/sets/japan/pmcg6,ja,PMCG6,Challenge from the Darkness,98,ja:PMCG6,code
+https://dexli.st/sets/japan/gym-d1,ja,GYM-D1,Pewter City Gym: Brock,25,,onderzoek
+https://dexli.st/sets/japan/gym-d2,ja,GYM-D2,Cerulean City Gym: Misty,24,,onderzoek
+https://dexli.st/sets/japan/gym-d3,ja,GYM-D3,Vermilion City Gym: Lt. Surge,25,,onderzoek
+https://dexli.st/sets/japan/gym-d4,ja,GYM-D4,Celadon City Gym: Erika,28,,onderzoek
+https://dexli.st/sets/japan/pmcg5,ja,PMCG5,Leaders’ Stadium,96,ja:PMCG5,code
+https://dexli.st/sets/japan/qsg,ja,QSG,Quick Starter Gift,58,,onderzoek
+https://dexli.st/sets/japan/ven1,ja,VEN1,Vending Series 1 (Blue),36,,onderzoek
+https://dexli.st/sets/japan/ven2,ja,VEN2,Vending Series 2 (Red),36,,onderzoek
+https://dexli.st/sets/japan/ven3,ja,VEN3,Vending Series 3 (Green),38,,onderzoek
+https://dexli.st/sets/japan/pmcg3,ja,PMCG3,Mystery of the Fossils,48,ja:PMCG3,code
+https://dexli.st/sets/japan/pmcg2,ja,PMCG2,Pokémon Jungle,48,ja:PMCG2,code
+https://dexli.st/sets/japan/pmcg4,ja,PMCG4,Rocket Gang,65,ja:PMCG4,code
+https://dexli.st/sets/japan/pmcg1,ja,PMCG1,Expansion Pack,102,ja:PMCG1,code
+https://dexli.st/sets/japan/pmcg-st,ja,PMCG-ST,Starter Pack,6,,onderzoek
+https://dexli.st/sets/china/promoeng,zh-cn,PROMOENG,Black & White Special Energy Set,18,,onderzoek
+https://dexli.st/sets/china/cbb7c,zh-cn,CBB7C,Gem Pack Vol. 7,196,zh-cn:CBB7C,code
+https://dexli.st/sets/china/mission11,zh-cn,MISSION11,Mission Reward Pack 11,12,,onderzoek
+https://dexli.st/sets/china/promosvevent06,zh-cn,PROMOSVEVENT06,Event Special Pack 6,30,,onderzoek
+https://dexli.st/sets/china/promogift06,zh-cn,PROMOGIFT06,Event Reward Pack 6,9,,onderzoek
+https://dexli.st/sets/china/csv10-5c,zh-cn,CSV10.5C,Black Thunder Surge,175,zh-cn:CSV10.5C,code
+https://dexli.st/sets/china/csv10-6c,zh-cn,CSV10.6C,White Flame Burst,174,zh-cn:CSV10.6C,code
+https://dexli.st/sets/china/csvh6c,zh-cn,CSVH6C,Happy Set Trainer's Pokémon,59,,onderzoek
+https://dexli.st/sets/china/csvh6ec,zh-cn,CSVH6eC,Happy Set Trainer's Pokémon Happy Pack,49,,onderzoek
+https://dexli.st/sets/china/csvh6pc,zh-cn,CSVH6pC,Happy Set Trainer's Pokémon Reward Pack,14,zh-cn:CSVH6pC,code
+https://dexli.st/sets/china/csvh6ac,zh-cn,CSVH6aC,Happy Set Trainer's Pokémon Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/30thc-pikachu,zh-cn,30thC_Pikachu,30th Celebration Iridescent Future Commemorative Box,2,,onderzoek
+https://dexli.st/sets/china/promogift05,zh-cn,PROMOGIFT05,Event Reward Pack 5,9,,onderzoek
+https://dexli.st/sets/china/promosvevent05,zh-cn,PROMOSVEVENT05,Event Special Pack 5,30,,onderzoek
+https://dexli.st/sets/china/mission10,zh-cn,MISSION10,Mission Reward Pack 10,12,,onderzoek
+https://dexli.st/sets/china/promo-lisia,zh-cn,PROMO_Lisia,Lisia's Sparkle Exclusive Box,1,,onderzoek
+https://dexli.st/sets/china/cbb6c,zh-cn,CBB6C,Gem Pack Vol. 6,196,zh-cn:CBB6C,code
+https://dexli.st/sets/china/151promof3,zh-cn,151PROMOf3,Finishing Touch Eevee Family Figure Set,1,,onderzoek
+https://dexli.st/sets/china/promor,zh-cn,PROMOR,Team Rocket's Grand Plan Exclusive Box,1,,onderzoek
+https://dexli.st/sets/china/promogift04,zh-cn,PROMOGIFT04,Event Reward Pack 4,9,,onderzoek
+https://dexli.st/sets/china/promosvevent04,zh-cn,PROMOSVEVENT04,Event Special Pack 4,30,,onderzoek
+https://dexli.st/sets/china/mission9,zh-cn,MISSION9,Mission Reward Pack 9,12,,onderzoek
+https://dexli.st/sets/china/csvm2cc,zh-cn,CSVM2cC,Master Strategy Deck Build Set Gholdengo ex,32,,onderzoek
+https://dexli.st/sets/china/csvm2bc,zh-cn,CSVM2bC,Master Strategy Deck Build Set Dragapult ex,34,,onderzoek
+https://dexli.st/sets/china/csvm2ac,zh-cn,CSVM2aC,Master Strategy Deck Build Set Raging Bolt ex,31,,onderzoek
+https://dexli.st/sets/china/csvh5ec,zh-cn,CSVH5eC,Happy Set Dragonite & Mewtwo & Camerupt & Sinistcha Happy Pack,49,,onderzoek
+https://dexli.st/sets/china/csvh5pc,zh-cn,CSVH5pC,Happy Set Dragonite & Mewtwo & Camerupt & Sinistcha Reward Pack,6,,onderzoek
+https://dexli.st/sets/china/csvh5ac,zh-cn,CSVH5aC,Happy Set Dragonite & Mewtwo & Camerupt & Sinistcha Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/csvh5c,zh-cn,CSVH5C,Happy Set Dragonite & Mewtwo & Camerupt & Sinistcha,64,,onderzoek
+https://dexli.st/sets/china/csv10c,zh-cn,CSV10C,Chasing Glory Together,287,zh-cn:CSV10C,code
+https://dexli.st/sets/china/promo-26hl,zh-cn,PROMO_26HL,2026 Premier Tournament Summer,2,,onderzoek
+https://dexli.st/sets/china/csv9-5c-coin,zh-cn,CSV9.5C_Coin,Eevee Family Coin Set,9,,onderzoek
+https://dexli.st/sets/china/promoeevee,zh-cn,PROMOEEVEE,Eevee Family Exclusive Box,2,,onderzoek
+https://dexli.st/sets/china/csv9-5c,zh-cn,CSV9.5C,Terastal Gathering,259,zh-cn:CSV9.5C,code
+https://dexli.st/sets/china/mission8,zh-cn,MISSION8,Mission Reward Pack 8,12,,onderzoek
+https://dexli.st/sets/china/promosvevent03,zh-cn,PROMOSVEVENT03,Event Special Pack 3,30,,onderzoek
+https://dexli.st/sets/china/promogift03,zh-cn,PROMOGIFT03,Event Reward Pack 3,9,,onderzoek
+https://dexli.st/sets/china/csvnc,zh-cn,CSVNC,Kitakami Special Pack (5 cards),44,zh-cn:CSVNC,code
+https://dexli.st/sets/china/csv9c,zh-cn,CSV9C,Stellar Crystal,266,zh-cn:CSV9C,code
+https://dexli.st/sets/china/151promof2,zh-cn,151PROMOf2,Finishing Touch Aquatic Figure Set,1,,onderzoek
+https://dexli.st/sets/china/cbb5c,zh-cn,CBB5C,Gem Pack Vol. 5,196,zh-cn:CBB5C,code
+https://dexli.st/sets/china/csvh4c,zh-cn,CSVH4C,Happy Set Decidueye & Melmetal & Koraidon & Miraidon,65,,onderzoek
+https://dexli.st/sets/china/csvh4ac,zh-cn,CSVH4aC,Happy Set Decidueye & Melmetal & Koraidon & Miraidon Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/csvh4ec,zh-cn,CSVH4eC,Happy Set Decidueye & Melmetal & Koraidon & Miraidon Happy Pack,49,,onderzoek
+https://dexli.st/sets/china/csvh4pc,zh-cn,CSVH4pC,Happy Set Decidueye & Melmetal & Koraidon & Miraidon Reward Pack,14,,onderzoek
+https://dexli.st/sets/china/csv8c,zh-cn,CSV8C,Dazzling Phantasm,264,zh-cn:CSV8C,code
+https://dexli.st/sets/china/promosvpaldea,zh-cn,promosvPaldea,Paldea Trainers Photo Card Charm Set & Battle Box,10,,onderzoek
+https://dexli.st/sets/china/promogift02,zh-cn,PROMOGIFT02,Event Reward Pack 2,9,,onderzoek
+https://dexli.st/sets/china/promosvevent02,zh-cn,PROMOSVEVENT02,Event Special Pack 2,30,,onderzoek
+https://dexli.st/sets/china/mission07,zh-cn,MISSION07,Mission Reward Pack 7,12,,onderzoek
+https://dexli.st/sets/china/cbb4c,zh-cn,CBB4C,Gem Pack Vol. 4,196,zh-cn:CBB4C,code
+https://dexli.st/sets/china/promocbb01,zh-cn,PROMOCBB01,Gem Pack Badge Set,3,,onderzoek
+https://dexli.st/sets/china/mission06,zh-cn,MISSION06,Mission Reward Pack 6,13,,onderzoek
+https://dexli.st/sets/china/promogift01,zh-cn,PROMOGIFT01,Event Reward Pack 1,9,,onderzoek
+https://dexli.st/sets/china/promosvevent01,zh-cn,PROMOSVEVENT01,Event Special Pack 1,30,,onderzoek
+https://dexli.st/sets/china/csvm1ac,zh-cn,CSVM1aC,Master Strategy Deck Build Set Charizard ex,33,,onderzoek
+https://dexli.st/sets/china/csvm1bc,zh-cn,CSVM1bC,Master Strategy Deck Build Set Gardevoir ex,33,,onderzoek
+https://dexli.st/sets/china/csvm1cc,zh-cn,CSVM1cC,Master Strategy Deck Build Set Miraidon ex,28,,onderzoek
+https://dexli.st/sets/china/csvsc,zh-cn,CSVSC,Battle Academy,74,,onderzoek
+https://dexli.st/sets/china/csv7c,zh-cn,CSV7C,Awakened Blades,259,zh-cn:CSV7C,code
+https://dexli.st/sets/china/promosv08,zh-cn,PROMOSV08,Cheek Rub Plush Card Display Box,7,,onderzoek
+https://dexli.st/sets/china/promosv07,zh-cn,PROMOSV07,Ancient & Future Gym Special Pack,2,,onderzoek
+https://dexli.st/sets/china/151promof,zh-cn,151PROMOf,Finishing Touch Collect 151 Figure Set,1,,onderzoek
+https://dexli.st/sets/china/csvl2c,zh-cn,CSVL2C,Journey Special Pack,139,zh-cn:CSVL2C,code
+https://dexli.st/sets/china/mission05,zh-cn,MISSION05,Mission Reward Pack 5,13,,onderzoek
+https://dexli.st/sets/china/csv6c,zh-cn,CSV6C,Reality and Mystery,163,zh-cn:CSV6C,code
+https://dexli.st/sets/china/csve2c2,zh-cn,CSVE2C2,Battle Party Radiant Dream Part 2,98,,onderzoek
+https://dexli.st/sets/china/csve2pc2,zh-cn,CSVE2pC2,Battle Party Radiant Dream Part 2 Reward Pack,12,,onderzoek
+https://dexli.st/sets/china/promosv151m1,zh-cn,PROMOSV151m1,Collect 151 First Partner Premium Box Bulbasaur,1,,onderzoek
+https://dexli.st/sets/china/promosv151m2,zh-cn,PROMOSV151m2,Collect 151 First Partner Premium Box Charmander,1,,onderzoek
+https://dexli.st/sets/china/promosv151m3,zh-cn,PROMOSV151m3,Collect 151 First Partner Premium Box Squirtle,1,,onderzoek
+https://dexli.st/sets/china/151c4,zh-cn,151C4,Collect 151 Gather,2,,onderzoek
+https://dexli.st/sets/china/cbb3c,zh-cn,CBB3C,Gem Pack Vol. 3,136,zh-cn:CBB3C,code
+https://dexli.st/sets/china/csv5c,zh-cn,CSV5C,Black Crystal Ardor,164,zh-cn:CSV5C,code
+https://dexli.st/sets/china/csvh3c,zh-cn,CSVH3C,Happy Set Altaria & Latios & Infernape & Maushold,68,,onderzoek
+https://dexli.st/sets/china/csvh3ac,zh-cn,CSVH3aC,Happy Set Altaria & Latios & Infernape & Maushold Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/csvh3pc,zh-cn,CSVH3pC,Happy Set Altaria & Latios & Infernape & Maushold Reward Pack,6,,onderzoek
+https://dexli.st/sets/china/mission04,zh-cn,MISSION04,Mission Reward Pack 4,13,,onderzoek
+https://dexli.st/sets/china/promosv05,zh-cn,PROMOSV05,Collect 151 First Partner Display Set,6,,onderzoek
+https://dexli.st/sets/china/csv4c,zh-cn,CSV4C,Reward Round,165,zh-cn:CSV4C,code
+https://dexli.st/sets/china/csve2c1,zh-cn,CSVE2C1,Battle Party Radiant Dream Part 1,112,,onderzoek
+https://dexli.st/sets/china/csve2pc,zh-cn,CSVE2pC,Battle Party Radiant Dream Part 1 Reward Pack,12,,onderzoek
+https://dexli.st/sets/china/151c3,zh-cn,151C3,Collect 151 Surprise,3,,onderzoek
+https://dexli.st/sets/china/mission03,zh-cn,MISSION03,Mission Reward Pack 3,13,,onderzoek
+https://dexli.st/sets/china/promosv04,zh-cn,PROMOSV04,Pokémon Metal Deck Box Set,14,,onderzoek
+https://dexli.st/sets/china/csvl1c,zh-cn,CSVL1C,Departure Special Pack,141,zh-cn:CSVL1C,code
+https://dexli.st/sets/china/mission02,zh-cn,MISSION02,Mission Reward Pack 2,13,,onderzoek
+https://dexli.st/sets/china/csv3c,zh-cn,CSV3C,Fearless Terastal,165,zh-cn:CSV3C,code
+https://dexli.st/sets/china/csvh2c,zh-cn,CSVH2C,Happy Set Lucario & Greninja & Zamazenta & Mabosstiff,62,,onderzoek
+https://dexli.st/sets/china/csvh2ac,zh-cn,CSVH2aC,Happy Set Lucario & Greninja & Zamazenta & Mabosstiff Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/csvh2pc,zh-cn,CSVH2pC,Happy Set Lucario & Greninja & Zamazenta & Mabosstiff Reward Pack,6,,onderzoek
+https://dexli.st/sets/china/cbb2c,zh-cn,CBB2C,Gem Pack Vol. 2,140,zh-cn:CBB2C,code
+https://dexli.st/sets/china/csve1c2,zh-cn,CSVE1C2,Battle Party Shared Dream Part 2,51,,onderzoek
+https://dexli.st/sets/china/csve1pc2,zh-cn,CSVE1pC2,Battle Party Shared Dream Part 2 Reward Pack,12,,onderzoek
+https://dexli.st/sets/china/151c2,zh-cn,151C2,Collect 151 Hope,1,,onderzoek
+https://dexli.st/sets/china/mission01,zh-cn,MISSION01,Mission Reward Pack 1,13,,onderzoek
+https://dexli.st/sets/china/csv2c,zh-cn,CSV2C,Miracle Departure,163,zh-cn:CSV2C,code
+https://dexli.st/sets/china/csve1c1,zh-cn,CSVE1C1,Battle Party Shared Dream Part 1,127,,onderzoek
+https://dexli.st/sets/china/csve1pc,zh-cn,CSVE1pC,Battle Party Shared Dream Part 1 Reward Pack,12,,onderzoek
+https://dexli.st/sets/china/151c1,zh-cn,151C1,Collect 151 Journey,1,,onderzoek
+https://dexli.st/sets/china/151c,zh-cn,151C,Collect 151 Event Pack,185,zh-cn:151C,code
+https://dexli.st/sets/china/csv1c,zh-cn,CSV1C,Ancient to Future,167,zh-cn:CSV1C,code
+https://dexli.st/sets/china/csvh1c,zh-cn,CSVH1C,Happy Set Pikachu & Clefairy & Turtwig & Gimmighoul,67,,onderzoek
+https://dexli.st/sets/china/csvh1ac,zh-cn,CSVH1aC,Happy Set Pikachu & Clefairy & Turtwig & Gimmighoul Upgrade Pack,23,,onderzoek
+https://dexli.st/sets/china/csvh1pc,zh-cn,CSVH1pC,Happy Set Pikachu & Clefairy & Turtwig & Gimmighoul Reward Pack,14,,onderzoek
+https://dexli.st/sets/china/cbb1c,zh-cn,CBB1C,Gem Pack Vol. 1,115,zh-cn:CBB1C,code
+https://dexli.st/sets/china/csxc,zh-cn,CSXC,Giratina VSTAR Deck Build Premium Box,20,,onderzoek
+https://dexli.st/sets/china/cs0lc,zh-cn,CS0LC,Pika & Eevee Together Glitter Card Charm Box,4,,onderzoek
+https://dexli.st/sets/china/csyc,zh-cn,CSYC,Poké Ball & Level Ball Box: Pokémon Art Illustration Celebration Gather,16,,onderzoek
+https://dexli.st/sets/china/promo25,zh-cn,PROMO25,Partners' Get-Together Exclusive Box,4,,onderzoek
+https://dexli.st/sets/china/cszc,zh-cn,CSZC,Ever-Changing Treasure Box,68,,onderzoek
+https://dexli.st/sets/china/cs6-5c,zh-cn,CS6.5C,Starguided Triumph,96,zh-cn:CS6.5C,code
+https://dexli.st/sets/china/csuc,zh-cn,CSUC,Pokémon Sleeve Box,13,,onderzoek
+https://dexli.st/sets/china/cs6-1c,zh-cn,CS6.1C,Radiant Energy Special Pack 3,24,,onderzoek
+https://dexli.st/sets/china/cs6ac,zh-cn,CS6aC,Azure Sea Shadows Roar,169,zh-cn:CS6aC,code
+https://dexli.st/sets/china/cs6bc,zh-cn,CS6bC,Azure Sea Shadows Chase,172,zh-cn:CS6bC,code
+https://dexli.st/sets/china/promo20,zh-cn,PROMO20,Battle Accessory Box Hisuian Days,5,,onderzoek
+https://dexli.st/sets/china/cs5-5c,zh-cn,CS5.5C,Shadow Eclipse,89,zh-cn:CS5.5C,code
+https://dexli.st/sets/china/cs5-1c,zh-cn,CS5.1C,Radiant Energy Special Pack 2,23,,onderzoek
+https://dexli.st/sets/china/csoc,zh-cn,CSOC,Fusion Deck Build Premium Box,19,,onderzoek
+https://dexli.st/sets/china/csjc,zh-cn,CSJC,Poké Ball & Ultra Ball Box: Pokémon Art Illustration Celebration Scenery,16,,onderzoek
+https://dexli.st/sets/china/promo18,zh-cn,PROMO18,Pokémon Collector Binder & Art Sleeve Box Diamond,1,,onderzoek
+https://dexli.st/sets/china/promo17,zh-cn,PROMO17,Pokémon Collector Binder & Art Sleeve Box Pearl,1,,onderzoek
+https://dexli.st/sets/china/promo16,zh-cn,PROMO16,Pearl & Diamond Box,2,,onderzoek
+https://dexli.st/sets/china/csmc,zh-cn,CSMC,Pokémon Card Sleeve Box,13,,onderzoek
+https://dexli.st/sets/china/cs5ac,zh-cn,CS5aC,Brave & Charming Stars Charm,176,zh-cn:CS5aC,code
+https://dexli.st/sets/china/cs5bc,zh-cn,CS5bC,Brave & Charming Stars Brave,178,zh-cn:CS5bC,code
+https://dexli.st/sets/china/cs5dc,zh-cn,CS5DC,Brave & Charming Stars V Starter Deck,163,,onderzoek
+https://dexli.st/sets/china/csnc,zh-cn,CSNC,Brave & Charming Stars Deck Build Box,24,,onderzoek
+https://dexli.st/sets/china/cs4dac,zh-cn,CS4DaC,Starter Deck 100,441,,onderzoek
+https://dexli.st/sets/china/csic,zh-cn,CSIC,Trainer Collection Box,8,,onderzoek
+https://dexli.st/sets/china/cshc1,zh-cn,CSHC1,Eevee Evolution Box Flareon,3,,onderzoek
+https://dexli.st/sets/china/cshc2,zh-cn,CSHC2,Eevee Evolution Box Vaporeon,3,,onderzoek
+https://dexli.st/sets/china/cshc,zh-cn,CSHC,Eevee Evolution Box Jolteon,3,,onderzoek
+https://dexli.st/sets/china/cs4-5c,zh-cn,CS4.5C,Final Flame Dance,83,zh-cn:CS4.5C,code
+https://dexli.st/sets/china/cs4-1c,zh-cn,CS4.1C,Radiant Energy Pokémon Art Sleeve Box Eternatus,23,,onderzoek
+https://dexli.st/sets/china/csgc,zh-cn,CSGC,Pokémon Card Sleeve Box,8,,onderzoek
+https://dexli.st/sets/china/csfc4,zh-cn,CSFC4,Return of the Dragon Premium Box Radiance,26,,onderzoek
+https://dexli.st/sets/china/cs4ac,zh-cn,CS4aC,Nine Colors Gathering Friends,184,zh-cn:CS4aC,code
+https://dexli.st/sets/china/cs4bc,zh-cn,CS4bC,Nine Colors Gathering Origin,177,zh-cn:CS4bC,code
+https://dexli.st/sets/china/csec,zh-cn,CSEC,Four-Way Link Box: Mewtwo V-UNION,4,,onderzoek
+https://dexli.st/sets/china/csec1,zh-cn,CSEC1,Four-Way Link Box: Greninja V-UNION,4,,onderzoek
+https://dexli.st/sets/china/csec2,zh-cn,CSEC2,Four-Way Link Box: Zacian V-UNION,4,,onderzoek
+https://dexli.st/sets/china/csec4,zh-cn,CSEC4,Four-Way Link Set Box: Morpeko,8,,onderzoek
+https://dexli.st/sets/china/promo12,zh-cn,PROMO12,Four-Way Link Box: Pikachu Gathering,4,,onderzoek
+https://dexli.st/sets/china/cs3-5c,zh-cn,CS3.5C,Skyscorching Fury,90,zh-cn:CS3.5C,code
+https://dexli.st/sets/china/csdc,zh-cn,CSDC,Poké Ball & Great Ball Box: Pikachu Legendary Celebration,25,,onderzoek
+https://dexli.st/sets/china/cs2-1c,zh-cn,CS2.1C,Meowth's Clever Tricks Special Pack,10,,onderzoek
+https://dexli.st/sets/china/cs2dac,zh-cn,CS2DaC,Pokémon Card Family Set,59,,onderzoek
+https://dexli.st/sets/china/csbc,zh-cn,CSBC,Deck Build Box Primordial Martial Arts Lush,19,,onderzoek
+https://dexli.st/sets/china/cscc,zh-cn,CSCC,Deck Build Box Primordial Martial Arts Surge,19,,onderzoek
+https://dexli.st/sets/china/cs3ac,zh-cn,CS3aC,Primordial Martial Arts Lush,184,zh-cn:CS3aC,code
+https://dexli.st/sets/china/cs3bc,zh-cn,CS3bC,Primordial Martial Arts Surge,179,zh-cn:CS3bC,code
+https://dexli.st/sets/china/cs3dc,zh-cn,CS3DC,Primordial Martial Arts V Starter Deck,183,,onderzoek
+https://dexli.st/sets/china/promo11,zh-cn,PROMO11,First Anniversary Exclusive Box,2,,onderzoek
+https://dexli.st/sets/china/promo10,zh-cn,PROMO10,First Anniversary Box,8,,onderzoek
+https://dexli.st/sets/china/cs2-5c,zh-cn,CS2.5C,Dazzling Counterattack,79,zh-cn:CS2.5C,code
+https://dexli.st/sets/china/promo7,zh-cn,PROMO7,Charizard VMAX Collection Box,1,,onderzoek
+https://dexli.st/sets/china/promo8,zh-cn,PROMO8,Charizard VMAX Battle Box,1,,onderzoek
+https://dexli.st/sets/china/cs2ac,zh-cn,CS2aC,Bold Strokes Dawn,143,zh-cn:CS2aC,code
+https://dexli.st/sets/china/cs2bc,zh-cn,CS2bC,Bold Strokes Indigo,143,zh-cn:CS2bC,code
+https://dexli.st/sets/china/cs1-5c,zh-cn,CS1.5C,Dynamax Battles,96,zh-cn:CS1.5C,code
+https://dexli.st/sets/china/cs1ac,zh-cn,CS1aC,Dynamax Showdown Thunder,217,zh-cn:CS1aC,code
+https://dexli.st/sets/china/cs1bc,zh-cn,CS1bC,Dynamax Showdown Flame,199,zh-cn:CS1bC,code
+https://dexli.st/sets/china/cs1dc,zh-cn,CS1DC,Dynamax Showdown V Starter Deck,230,,onderzoek
+https://dexli.st/sets/china/csac,zh-cn,CSAC,Dynamax Showdown Deck Build Box,24,,onderzoek
+https://dexli.st/sets/china/csmpjc,zh-cn,CSMPjC,Battle Party Set Upgrade Pack Grass,10,,onderzoek
+https://dexli.st/sets/china/csmpkc,zh-cn,CSMPkC,Battle Party Set Upgrade Pack Fire,10,,onderzoek
+https://dexli.st/sets/china/csmplc,zh-cn,CSMPlC,Battle Party Set Upgrade Pack Water,10,,onderzoek
+https://dexli.st/sets/china/csmpmc,zh-cn,CSMPmC,Battle Party Set Upgrade Pack Lightning,10,,onderzoek
+https://dexli.st/sets/china/csmpnc,zh-cn,CSMPnC,Battle Party Set Upgrade Pack Psychic,10,,onderzoek
+https://dexli.st/sets/china/csmpoc,zh-cn,CSMPoC,Battle Party Set Upgrade Pack Fighting,10,,onderzoek
+https://dexli.st/sets/china/csmppc,zh-cn,CSMPpC,Battle Party Set Upgrade Pack Darkness,10,,onderzoek
+https://dexli.st/sets/china/csmpqc,zh-cn,CSMPqC,Battle Party Set Upgrade Pack Metal,10,,onderzoek
+https://dexli.st/sets/china/csm2-1c,zh-cn,CSM2.1C,Radiant Gold Energy Box & Premium Box,54,,onderzoek
+https://dexli.st/sets/china/csmpac,zh-cn,CSMPaC,Battle Party Set Grass,24,,onderzoek
+https://dexli.st/sets/china/csmpbc,zh-cn,CSMPbC,Battle Party Set Fire,26,,onderzoek
+https://dexli.st/sets/china/csmpcc,zh-cn,CSMPcC,Battle Party Set Water,26,,onderzoek
+https://dexli.st/sets/china/csmpdc,zh-cn,CSMPdC,Battle Party Set Lightning,22,,onderzoek
+https://dexli.st/sets/china/csmpec,zh-cn,CSMPeC,Battle Party Set Psychic,22,,onderzoek
+https://dexli.st/sets/china/csmpfc,zh-cn,CSMPfC,Battle Party Set Fighting,25,,onderzoek
+https://dexli.st/sets/china/csmpgc,zh-cn,CSMPgC,Battle Party Set Darkness,25,,onderzoek
+https://dexli.st/sets/china/csmphc,zh-cn,CSMPhC,Battle Party Set Metal,25,,onderzoek
+https://dexli.st/sets/china/csmpic,zh-cn,CSMPiC,Battle Party Set Reward Pack,48,zh-cn:CSMPiC,code
+https://dexli.st/sets/china/csmac,zh-cn,CSMAC,Arceus & Dialga & Palkia GX Deck Build Premium Box,28,,onderzoek
+https://dexli.st/sets/china/csm2-5c,zh-cn,CSM2.5C,Marvels Contest,99,zh-cn:CSM2.5C,code
+https://dexli.st/sets/china/csmjc,zh-cn,CSMJC,Poké Ball Box: Shining Pokémon,15,,onderzoek
+https://dexli.st/sets/china/csm2cc,zh-cn,CSM2cC,Reflecting Light Call,192,zh-cn:CSM2cC,code
+https://dexli.st/sets/china/csm2bc,zh-cn,CSM2bC,Reflecting Light Champion,193,zh-cn:CSM2bC,code
+https://dexli.st/sets/china/csm2ac,zh-cn,CSM2aC,Reflecting Light Bask,194,zh-cn:CSM2aC,code
+https://dexli.st/sets/china/csm2dc,zh-cn,CSM2DC,Reflecting Light GX Starter Deck,357,,onderzoek
+https://dexli.st/sets/china/csmyc,zh-cn,CSMYC,Eevee GX Box,8,,onderzoek
+https://dexli.st/sets/china/csm1-5c,zh-cn,CSM1.5C,Battle Elite,88,zh-cn:CSM1.5C,code
+https://dexli.st/sets/china/csmlc,zh-cn,CSMLC,Lillie's Cheer Exclusive Box,5,,onderzoek
+https://dexli.st/sets/china/csm1dc,zh-cn,CSM1DC,Sudden Arrival GX Starter Deck,345,,onderzoek
+https://dexli.st/sets/china/csm1cc,zh-cn,CSM1cC,Sudden Arrival Water,212,zh-cn:CSM1cC,code
+https://dexli.st/sets/china/csm1bc,zh-cn,CSM1bC,Sudden Arrival Azure,204,zh-cn:CSM1bC,code
+https://dexli.st/sets/china/csm1ac,zh-cn,CSM1aC,Sudden Arrival Crimson,211,zh-cn:CSM1aC,code
+https://dexli.st/sets/china/30thsczslh,zh-cn,30thSCZSLH,Collection Display Box Espeon ex & Umbreon ex,2,,onderzoek
+https://dexli.st/sets/china/30thkpzsttz2,zh-cn,30thKPZSTTZ2,30th Celebration Card Sleeve Set Sylveon ex,1,,onderzoek
+https://dexli.st/sets/china/30thkpzsttz1,zh-cn,30thKPZSTTZ1,30th Celebration Card Sleeve Set Greninja ex,1,,onderzoek
+https://dexli.st/sets/china/30thdc,zh-cn,30thDC,30th Celebration Deluxe Deck Set,45,,onderzoek
+https://dexli.st/sets/china/30thc,zh-cn,30thC,30th Celebration,176,zh-cn:30thC,code
+https://dexli.st/sets/china/30th-p-03,zh-cn,30th-P-03,30th Celebration First Partner Special Illustration Holo Set Vol. 3,9,,onderzoek
+https://dexli.st/sets/china/30th-p-02,zh-cn,30th-P-02,30th Celebration First Partner Special Illustration Holo Set Vol. 2,9,,onderzoek
+https://dexli.st/sets/china/30th-p-01,zh-cn,30th-P-01,30th Celebration First Partner Special Illustration Holo Set Vol. 1,9,,onderzoek
+https://dexli.st/sets/china/promosvml04,zh-cn,PROMOSVML04,2025 Shenzhen Pokémon Masters Promo,11,,onderzoek
+https://dexli.st/sets/china/promosvml03,zh-cn,PROMOSVML03,2025 Beijing Pokémon Masters Promo,11,,onderzoek
+https://dexli.st/sets/china/promosv06,zh-cn,PROMOSV06,2025 Pokémon World Championships Promo,1,,onderzoek
+https://dexli.st/sets/china/promosvml02,zh-cn,PROMOSVML02,2025 Hangzhou Pokémon Masters Promo,10,,onderzoek
+https://dexli.st/sets/china/promosv02,zh-cn,PROMOSV02,2025 Guangzhou Pokémon Masters Promo,10,,onderzoek
+https://dexli.st/sets/china/promosv01,zh-cn,PROMOSV01,Super League Scarlet & Violet Promo,1,,onderzoek
+https://dexli.st/sets/china/promosv03,zh-cn,PROMOSV03,City League Scarlet & Violet Promo,2,,onderzoek
+https://dexli.st/sets/china/promo21,zh-cn,PROMO21,Scarlet & Violet Promo Cards,49,,onderzoek
+https://dexli.st/sets/china/promo27,zh-cn,PROMO27,2024 Shenzhen Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo26,zh-cn,PROMO26,2024 Suzhou Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo24,zh-cn,PROMO24,Charizard VSTAR Collection Box,1,,onderzoek
+https://dexli.st/sets/china/promo23,zh-cn,PROMO23,Mewtwo VSTAR Battle Box,1,,onderzoek
+https://dexli.st/sets/china/promo22,zh-cn,PROMO22,2024 Pokémon World Championships Promo,1,,onderzoek
+https://dexli.st/sets/china/promo19,zh-cn,PROMO19,2024 Beijing Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo14,zh-cn,PROMO14,2024 Guangzhou Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo13,zh-cn,PROMO13,2023 Shanghai Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo9,zh-cn,PROMO9,2023 Shenzhen Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo15,zh-cn,PROMO15,City League Sword & Shield Promo,2,,onderzoek
+https://dexli.st/sets/china/promo6,zh-cn,PROMO6,2023 Beijing Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo4,zh-cn,PROMO4,Super League Sword & Shield Promo,1,,onderzoek
+https://dexli.st/sets/china/promo3,zh-cn,PROMO3,Sword & Shield Promo Cards,189,,onderzoek
+https://dexli.st/sets/china/promo2,zh-cn,PROMO2,Super League Sun & Moon Promo,1,,onderzoek
+https://dexli.st/sets/china/promo1,zh-cn,PROMO1,2023 Guangzhou Pokémon Masters Promo,2,,onderzoek
+https://dexli.st/sets/china/promo,zh-cn,PROMO,Sun & Moon Promo Cards,50,,onderzoek

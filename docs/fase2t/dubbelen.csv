@@ -1,0 +1,8 @@
+set A,set B,regels A,regels B,gelijk nummer en naam,ook zelfde scan,ook zelfde uitvoeringen
+ja:ADV1,ja:PMCG1,55,102,0,0,0
+ja:SM1+,ja:SM1p,68,68,66,1,0
+ja:SM2p,ja:sm2+,65,66,61,1,0
+ja:SM4+,ja:SM4p,125,125,116,1,0
+ja:SM5+,ja:SM5p,63,63,61,1,0
+zh-tw:SV3,zh-tw:SVF,138,46,0,0,0
+zh-tw:SV4a,zh-tw:SVHM,360,24,0,0,0
