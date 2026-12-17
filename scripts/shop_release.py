@@ -49,8 +49,10 @@ def build(root=DATA):
     extra=read(root/'shop-art.json') if (root/'shop-art.json').exists() else {}
     en={s['id']:s for s in read(root/'sets.json')['sets']}
     totals={};changed=set();delta=[]
+    # A new set in an existing series shares its menu artwork.
+    series_art={(sets[sid]['language'],sets[sid]['seriesId']) for sid,info in base['art'].items() if info[2]}
     for sid,s in sets.items():
-        date,logo,seriesLogo=base['art'].get(sid,['',False,False])
+        date,logo,seriesLogo=base['art'].get(sid,['',False,(s['language'],s['seriesId']) in series_art])
         metadata=extra.get(sid,{})
         if digest(s)!=base['sets'].get(sid) or metadata:
             changed.add(sid)
